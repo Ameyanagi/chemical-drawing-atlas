@@ -39,7 +39,9 @@ html:has(dialog[open]) { overflow: hidden; }
 
 @layer base {
   html { scroll-behavior: smooth; scroll-padding-top: 1rem; scrollbar-gutter: stable; }
-  html:has(.gallery-bar) { scroll-padding-top: calc(var(--gallery-bar, 6.5rem) + 0.75rem); }
+  /* The gallery jumps instantly: a smooth browser history restore would otherwise run after, and undo, the page's own
+     landing when Back brings back different filters. Its jumps span thousands of pixels, where smoothing adds little. */
+  html:has(.gallery-bar) { scroll-behavior: auto; scroll-padding-top: calc(var(--gallery-bar, 6.5rem) + 0.75rem); }
   body { @apply bg-page text-ink font-sans antialiased; font-size: 1.0625rem; line-height: 1.55; }
   h1, h2, h3 { @apply font-bold; letter-spacing: -0.02em; line-height: 1.1; text-wrap: balance; }
   a { @apply underline decoration-line underline-offset-3; }

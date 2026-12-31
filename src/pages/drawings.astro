@@ -151,7 +151,24 @@ const tally = (tools: number, pictures: number, noun: string) => `${tools} tools
   const totalTools = new Set(groups.flatMap((group) => group.tiles.map(({ tool }) => tool))).size;
 
   // The sticky bar's real height keeps section links from landing under it.
-  if (bar) new ResizeObserver(() => document.documentElement.style.setProperty('--gallery-bar', `${bar.offsetHeight}px`)).observe(bar);
+  // It is measured right after the initial filters apply (below), so even the first landing uses it instead of the CSS
+  // fallback, and kept current as the bar wraps or its filter status line appears.
+  const setBarHeight = () => { if (bar) document.documentElement.style.setProperty('--gallery-bar', `${bar.offsetHeight}px`); };
+  if (bar) new ResizeObserver(setBarHeight).observe(bar);
+
+  // Lands a heading just under the sticky bar two frames from now: after the browser's own history or fragment scroll
+  // has run (it comes after popstate and would otherwise win) and after a filter change has resized the bar. Any real
+  // input before then cancels it, so it never snaps the page away from where the reader has started to go.
+  let landing = 0;
+  for (const type of ['wheel', 'keydown', 'pointerdown']) addEventListener(type, () => { landing += 1; }, { capture: true, passive: true });
+  function landSoon(target: () => Element | null, after: Promise<unknown> = Promise.resolve()) {
+    const token = ++landing;
+    after.then(() => requestAnimationFrame(() => requestAnimationFrame(() => {
+      if (token !== landing) return;
+      setBarHeight();
+      target()?.scrollIntoView({ behavior: 'instant', block: 'start' });
+    })));
+  }
 
   let announce = 0;
   function apply({ write = true } = {}) {
@@ -258,12 +275,11 @@ const tally = (tools: number, pictures: number, noun: string) => `${tools} tools
 
   // A link from the home page (or a shared address) can arrive with filters already set.
   const initial = readAddress();
-  if (initial.query || initial.pictures) {
-    apply();
-    (hashTarget() ?? gallery)?.scrollIntoView({ behavior: 'instant', block: 'start' });
-  } else if (initial.changed) {
-    apply({ write: false });
-  }
+  const filtered = Boolean(initial.query || initial.pictures);
+  if (filtered) apply();
+  else if (initial.changed) apply({ write: false });
+  // Measured after apply() may have revealed the filter status line, so the immediate jump below uses the final bar.
+  setBarHeight();
 
   // Back and Forward between this page's own entries (section jumps) bring back that entry's filters too. When they
   // are unchanged, nothing is touched and the browser's restored position stands; when they change, the tiles change
@@ -271,19 +287,16 @@ const tally = (tools: number, pictures: number, noun: string) => `${tools} tools
   addEventListener('popstate', () => {
     if (!readAddress().changed) return;
     apply({ write: false });
-    hashTarget()?.scrollIntoView({ behavior: 'instant', block: 'start' });
+    landSoon(hashTarget);
   });
 
   // Every tile keeps its real size (pictures load lazily into fixed 4:3 boxes), so section links land where they point.
-  // A fresh visit to an address with a section anchor lands once more after the web font settles, unless the reader has
-  // already moved; Back, Forward and reload keep the browser's own restored position.
+  // A fresh visit with a section anchor or filters (a shared link, or the home page's search) lands on its section, or on
+  // the gallery, once now and again after the web font settles. Back, Forward and reload keep the browser's own position.
   const navigation = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined;
-  if (location.hash && (!navigation || navigation.type === 'navigate')) {
-    let moved = false;
-    const stop = () => { moved = true; };
-    for (const type of ['wheel', 'touchmove', 'keydown', 'pointerdown']) addEventListener(type, stop, { once: true, passive: true });
-    document.fonts?.ready.then(() => {
-      if (!moved) requestAnimationFrame(() => hashTarget()?.scrollIntoView({ behavior: 'instant', block: 'start' }));
-    });
+  if ((!navigation || navigation.type === 'navigate') && (location.hash || filtered)) {
+    const target = () => hashTarget() ?? (filtered ? gallery : null);
+    target()?.scrollIntoView({ behavior: 'instant', block: 'start' });
+    landSoon(target, document.fonts?.ready ?? Promise.resolve());
   }
 </script>
