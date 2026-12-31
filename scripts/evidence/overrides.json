@@ -267,7 +267,7 @@
     ],
     "embed": {
       "limit": "One directly mounted editor per page. Use frames for multiple editors. Office integration and the assistant require the desktop app.",
-      "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/packages/editor/README.md#L40-L65"
+      "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/packages/editor/README.md"
     },
     "caveats": [
       "CDX and CDXML retain supported ChemDraw objects. Complex objects can lose information or arrive as pictures.",

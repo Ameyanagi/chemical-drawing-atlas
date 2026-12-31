@@ -204,6 +204,18 @@ test('ReShiki drawings and feature pictures all come from the current release', 
   }
 });
 
+test('Benchmark notes identify the five December measurements separately from the older Mac', async () => {
+  for (const slug of ['compare', 'under-the-hood', 'how-we-test']) {
+    const html = await fs.readFile(path.join(root, slug, 'index.html'), 'utf8');
+    const note = html.match(/Memory and startup for [^<>]+/)?.[0] ?? '';
+    assert.match(note, /31 Dec 2026.*Apple M1.*16 GB.*Apple M4.*32 GB/, slug);
+    for (const name of ['ChemDraw Prime', 'ReShiki', 'ChemDraft', 'MolDraw', 'Ketcher']) {
+      assert(note.split('Apple M1')[0].includes(name), slug + ' lacks ' + name);
+    }
+    assert(note.split('Apple M1')[1].includes('Octet Draw'), slug);
+  }
+});
+
 test('The ReShiki comparison reflects the 0.19.0 checks and separates documented support from tests', async () => {
   const { features: results } = tools.find((tool) => tool.slug === 'reshiki');
   const documented = new Set(['image-to-structure', 'ai-assistant', 'office-ole', 'plugins']);
@@ -338,7 +350,7 @@ test('Features locked behind a plan are labelled with that plan', async () => {
   assert(compare.includes('class="plan-tag plan-paid"') && compare.includes('data-free='));
 });
 
-test('Measured values say they come from one machine and are not guaranteed', async () => {
+test('Measurement pages warn that performance varies', async () => {
   for (const page of ['compare', 'under-the-hood', 'how-we-test']) {
     const html = await fs.readFile(path.join(root, page, 'index.html'), 'utf8');
     assert(html.includes('They are not guaranteed values'), page);

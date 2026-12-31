@@ -314,7 +314,7 @@ export const thirdPartyLibraries = (tool: Tool) =>
 export const portedLabel = (tool: Tool) =>
   tool.builtOn?.ported?.length ? `Ported into its own code: ${tool.builtOn.ported.join(', ')}` : null;
 
-export const measuredNote = "Memory and startup were measured on the maintainer's own Mac (Apple M4, 32 GB, macOS 27.0.1, 2× display). They are not guaranteed values. Yours will differ with your hardware, macOS and app versions, window size and what else is running.";
+export const measuredNote = 'Memory and startup for ChemDraw Prime, ReShiki, ChemDraft, MolDraw and Ketcher were measured on 31 Dec 2026 on an Apple M1 Mac with 16 GB of memory running macOS 27.0.1. The other figures, including Octet Draw, were measured earlier on an Apple M4 Mac with 32 GB of memory running macOS 27.0.1. They are not guaranteed values. Yours will differ with your hardware, macOS and app versions, window size and what else is running.';
 
 export function memoryUse(tool: Tool, key: 'idleMb' | 'paclitaxelMb') {
   const memory = tool.hands?.memory;

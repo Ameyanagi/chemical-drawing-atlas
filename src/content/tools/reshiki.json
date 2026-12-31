@@ -142,7 +142,7 @@
       "note": "Contract common groups replaced the methoxy group in anisole with OMe. Expand all restored its atoms and bonds.",
       "shot": {
         "image": "evidence/reshiki/f-abbreviations.webp",
-        "caption": "Anisole with its methoxy group abbreviated to OMe."
+        "caption": "Anisole with OMe and the Chemical abbreviations panel open."
       }
     },
     "atom-labels": {
@@ -464,7 +464,7 @@
       "note": "Expanded [Cl,Br,I] into three distinct compounds. Finite atom and group lists are supported. General query predicates and R-group logic are unavailable.",
       "shot": {
         "image": "evidence/reshiki/f-markush.webp",
-        "caption": "The [Cl,Br,I] list expanded into three benzyl halides."
+        "caption": "Generic expansion produced benzyl chloride, benzyl bromide and benzyl iodide."
       }
     },
     "polymers": {
@@ -480,7 +480,7 @@
     "biomolecules": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/docs/chemical-naming-rust.md#L115-L169",
+      "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/docs/chemical-naming-rust.md#L208-L234",
       "note": "Entered Gly-Ala and inserted the editable dipeptide. The name parser also accepts one-letter peptide sequences. HELM and nucleic acid assembly are unavailable.",
       "shot": {
         "image": "evidence/reshiki/f-biomolecules.webp",
@@ -686,7 +686,7 @@
     "mcp-agents": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/docs/agent-api.md#L80-L100",
+      "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/docs/agent-api.md",
       "note": "The standalone MCP server imported caffeine and returned its original InChIKey. The manual also describes an optional connection to a running editor. The API is experimental."
     },
     "plugins": {
@@ -698,7 +698,7 @@
     "embed": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/packages/editor/README.md#L40-L65",
+      "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/packages/editor/README.md",
       "note": "Mounted @ameyanagi/reshiki 0.19.0 in a web page, read caffeine as SMILES and exported SVG. The host also opened a second drawing and received a native file on save.",
       "shot": {
         "image": "evidence/reshiki/f-embed.webp",
