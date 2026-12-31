@@ -1,0 +1,929 @@
+import { createFragmentLoader } from './compare-loader';
+import { isFiltering, matches, wireFilterBar } from './filters';
+
+interface CompareColumnFragment {
+  slug: string;
+  name: string;
+  header: string;
+  cells: string[];
+  values: Record<string, string>;
+}
+
+interface ToolMeta {
+  slug: string;
+  name: string;
+  searchName: string;
+  rank: number;
+  hash: string;
+  starting: boolean;
+  tested: boolean;
+  input: HTMLInputElement;
+  item: HTMLElement;
+}
+
+interface DataRowRef {
+  tr: HTMLTableRowElement;
+  cellClass: string;
+  featureId?: string;
+}
+
+interface FeatureBodyRef {
+  id: string;
+  tbody: HTMLTableSectionElement;
+  rows: (DataRowRef & { featureId: string })[];
+}
+
+const FETCH_CONCURRENCY = 12;
+const INSERT_BATCH_SIZE = 12;
+const TRAY_COLLAPSE_LIMIT = 14;
+const TRAY_COLLAPSED_COUNT = 12;
+
+const normalizeSearch = (value: string) => value.normalize('NFKC').trim().toLowerCase();
+
+export function initComparePage() {
+  const matrix = document.querySelector<HTMLTableElement>('#matrix');
+  const bar = document.querySelector<HTMLElement>('#filter-bar');
+  const wrap = document.querySelector<HTMLElement>('#matrix-wrap');
+  const shell = document.querySelector<HTMLElement>('#matrix-shell');
+  const picker = document.querySelector<HTMLElement>('#tool-picker');
+  const pickerMenu = document.querySelector<HTMLDetailsElement>('#tool-picker-menu');
+  const pickerSearch = document.querySelector<HTMLInputElement>('#picker-search');
+  const pickerEmpty = document.querySelector<HTMLElement>('#picker-empty');
+  const pickerCount = document.querySelector<HTMLElement>('#picker-count');
+  const pickerMatchInfo = document.querySelector<HTMLElement>('#picker-match-info');
+  const differences = document.querySelector<HTMLInputElement>('#differences');
+  const diffStatus = document.querySelector<HTMLElement>('#diff-status');
+  const toolCount = document.querySelector<HTMLElement>('#tool-count');
+  const tray = document.querySelector<HTMLElement>('#compare-tray');
+  const trayList = document.querySelector<HTMLElement>('#compare-tray-list');
+  const statusEl = document.querySelector<HTMLElement>('#compare-status');
+  const errorEl = document.querySelector<HTMLElement>('#compare-error');
+  const errorText = document.querySelector<HTMLElement>('#compare-error-text');
+  const retryBtn = document.querySelector<HTMLButtonElement>('#compare-retry');
+  const emptySelection = document.querySelector<HTMLElement>('#compare-empty');
+  const emptySelectionText = document.querySelector<HTMLElement>('#compare-empty-text');
+  const filterEmpty = document.querySelector<HTMLElement>('#filter-empty');
+  const scrollLeftBtn = document.querySelector<HTMLButtonElement>('#scroll-left');
+  const scrollRightBtn = document.querySelector<HTMLButtonElement>('#scroll-right');
+  const scrollRange = document.querySelector<HTMLElement>('#scroll-range');
+  const sectionNav = document.querySelector<HTMLElement>('#section-nav');
+
+  if (!matrix || !wrap || !picker) return;
+
+  const fragmentBase = matrix.dataset.fragmentBase ?? '/data/compare/';
+  const headerRow = matrix.querySelector<HTMLTableRowElement>('thead tr');
+  if (!headerRow) return;
+
+  const dataRows: DataRowRef[] = [...matrix.querySelectorAll<HTMLTableCellElement>('tbody th[data-row-id]')].map((th) => ({
+    tr: th.parentElement as HTMLTableRowElement,
+    cellClass: th.dataset.cellClass ?? '',
+    featureId: th.dataset.featureId || undefined,
+  }));
+  const featureRows = dataRows.filter((row): row is DataRowRef & { featureId: string } => Boolean(row.featureId));
+  const featureBodies: FeatureBodyRef[] = [...matrix.querySelectorAll<HTMLTableSectionElement>('tbody[data-feature-group]')].map(
+    (tbody) => {
+      const ids = new Set(
+        [...tbody.querySelectorAll<HTMLTableCellElement>('th[data-feature-id]')].map((th) => th.dataset.featureId),
+      );
+      return {
+        id: tbody.dataset.sectionId ?? '',
+        tbody,
+        rows: featureRows.filter((row) => ids.has(row.featureId)),
+      };
+    },
+  );
+  const colgroupHeaders = [...matrix.querySelectorAll<HTMLTableCellElement>('th[scope="colgroup"]')];
+  const sectionBodies = [...matrix.querySelectorAll<HTMLTableSectionElement>('tbody[data-section-id]')];
+  const sectionButtons = new Map<string, HTMLButtonElement>(
+    [...(sectionNav?.querySelectorAll<HTMLButtonElement>('[data-jump-section]') ?? [])].map((btn) => [
+      btn.dataset.jumpSection ?? '',
+      btn,
+    ]),
+  );
+
+  // Build catalog from picker checkboxes.
+  const toolInputs = [...picker.querySelectorAll<HTMLInputElement>('input[type="checkbox"]')];
+  const toolsBySlug = new Map<string, ToolMeta>();
+  const allToolsByRank: ToolMeta[] = [];
+
+  for (const input of toolInputs) {
+    const item = input.closest<HTMLElement>('[data-picker-item]') ?? input.parentElement!;
+    const name = input.dataset.label ?? item.textContent?.trim() ?? input.value;
+    const meta: ToolMeta = {
+      slug: input.value,
+      name,
+      searchName: normalizeSearch(input.dataset.name ?? name),
+      rank: Number(input.dataset.rank ?? 0),
+      hash: input.dataset.hash ?? '',
+      starting: input.dataset.start === 'yes',
+      tested: input.dataset.tested === 'yes',
+      input,
+      item,
+    };
+    toolsBySlug.set(meta.slug, meta);
+    allToolsByRank.push(meta);
+  }
+  allToolsByRank.sort((a, b) => a.rank - b.rank);
+
+  const fragmentCache = new Map<string, CompareColumnFragment>();
+  const renderedOrder: string[] = [];
+  const renderedSet = new Set<string>();
+
+  // Snapshot any SSR columns currently in the table so toggling them off and back on needs 0 fetches.
+  const initialHeaders = [...headerRow.querySelectorAll<HTMLTableCellElement>('th[data-tool]')];
+  for (let colIndex = 0; colIndex < initialHeaders.length; colIndex++) {
+    const th = initialHeaders[colIndex];
+    const slug = th.dataset.tool;
+    if (!slug) continue;
+    const meta = toolsBySlug.get(slug);
+    renderedOrder.push(slug);
+    renderedSet.add(slug);
+    const cells: string[] = [];
+    const values: Record<string, string> = {};
+    for (const row of dataRows) {
+      const td = row.tr.children[colIndex + 1] as HTMLTableCellElement | undefined;
+      cells.push(td?.innerHTML ?? '');
+      if (row.featureId && td?.dataset.value) {
+        values[row.featureId] = td.dataset.value;
+      }
+    }
+    fragmentCache.set(slug, {
+      slug,
+      name: meta?.name ?? slug,
+      header: th.innerHTML,
+      cells,
+      values,
+    });
+  }
+
+  let pickerTab: 'all' | 'selected' | 'tested' = 'all';
+  let trayExpanded = false;
+  let scrollRaf = 0;
+  let lastUnknownUrlMessage = '';
+
+  const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function chosenSlugs(): string[] {
+    return allToolsByRank.filter((meta) => meta.input.checked).map((meta) => meta.slug);
+  }
+
+  function updateColspans() {
+    const span = Math.max(1, renderedOrder.length) + 1;
+    for (const th of colgroupHeaders) {
+      th.colSpan = span;
+    }
+  }
+
+  function removeColumns(slugs: string[]) {
+    if (slugs.length === 0) return;
+    const toRemove = new Set(slugs);
+    const indices: number[] = [];
+    for (let i = 0; i < renderedOrder.length; i++) {
+      if (toRemove.has(renderedOrder[i])) indices.push(i);
+    }
+    for (let i = indices.length - 1; i >= 0; i--) {
+      const colIdx = indices[i];
+      const slug = renderedOrder[colIdx];
+      headerRow!.children[colIdx + 1]?.remove();
+      for (const row of dataRows) {
+        row.tr.children[colIdx + 1]?.remove();
+      }
+      renderedOrder.splice(colIdx, 1);
+      renderedSet.delete(slug);
+    }
+  }
+
+  function insertFragments(fragments: CompareColumnFragment[]) {
+    if (fragments.length === 0) return;
+    const sorted = [...fragments]
+      .filter((frag) => !renderedSet.has(frag.slug) && toolsBySlug.has(frag.slug))
+      .sort((a, b) => (toolsBySlug.get(a.slug)?.rank ?? 0) - (toolsBySlug.get(b.slug)?.rank ?? 0));
+
+    for (const frag of sorted) {
+      const rank = toolsBySlug.get(frag.slug)!.rank;
+      let pos = renderedOrder.length;
+      for (let i = 0; i < renderedOrder.length; i++) {
+        if ((toolsBySlug.get(renderedOrder[i])?.rank ?? 0) > rank) {
+          pos = i;
+          break;
+        }
+      }
+      const domIdx = pos + 1;
+
+      const th = document.createElement('th');
+      th.scope = 'col';
+      th.className = 'min-w-40 align-top';
+      th.dataset.tool = frag.slug;
+      th.innerHTML = frag.header;
+      headerRow!.insertBefore(th, headerRow!.children[domIdx] ?? null);
+
+      for (let r = 0; r < dataRows.length; r++) {
+        const row = dataRows[r];
+        const td = document.createElement('td');
+        if (row.cellClass) td.className = row.cellClass;
+        td.dataset.tool = frag.slug;
+        if (row.featureId) {
+          td.dataset.value = frag.values[row.featureId] ?? 'unknown';
+        }
+        td.innerHTML = frag.cells[r] ?? '';
+        row.tr.insertBefore(td, row.tr.children[domIdx] ?? null);
+      }
+
+      renderedOrder.splice(pos, 0, frag.slug);
+      renderedSet.add(frag.slug);
+    }
+  }
+
+  function applyDifferences() {
+    const onlyDiff = Boolean(differences?.checked);
+    if (!onlyDiff) {
+      for (const row of featureRows) row.tr.hidden = false;
+      for (const body of featureBodies) {
+        body.tbody.hidden = false;
+        const btn = sectionButtons.get(body.id);
+        if (btn) {
+          btn.disabled = false;
+          btn.removeAttribute('aria-disabled');
+        }
+      }
+      if (diffStatus) {
+        diffStatus.hidden = true;
+        diffStatus.textContent = '';
+      }
+      return;
+    }
+
+    if (renderedOrder.length <= 1) {
+      for (const row of featureRows) row.tr.hidden = true;
+      for (const body of featureBodies) {
+        body.tbody.hidden = true;
+        const btn = sectionButtons.get(body.id);
+        if (btn) {
+          btn.disabled = true;
+          btn.setAttribute('aria-disabled', 'true');
+        }
+      }
+      if (diffStatus) {
+        diffStatus.hidden = false;
+        diffStatus.textContent =
+          renderedOrder.length === 0
+            ? 'Select tools to compare differences.'
+            : 'Select at least 2 tools to see rows that differ.';
+      }
+      return;
+    }
+
+    let shownCount = 0;
+    for (const body of featureBodies) {
+      let bodyShown = 0;
+      for (const row of body.rows) {
+        let first: string | undefined;
+        let differs = false;
+        for (const slug of renderedOrder) {
+          const val = fragmentCache.get(slug)?.values[row.featureId] ?? 'unknown';
+          if (first === undefined) first = val;
+          else if (val !== first) {
+            differs = true;
+            break;
+          }
+        }
+        row.tr.hidden = !differs;
+        if (differs) {
+          bodyShown++;
+          shownCount++;
+        }
+      }
+      body.tbody.hidden = bodyShown === 0;
+      const btn = sectionButtons.get(body.id);
+      if (btn) {
+        btn.disabled = bodyShown === 0;
+        if (bodyShown === 0) btn.setAttribute('aria-disabled', 'true');
+        else btn.removeAttribute('aria-disabled');
+      }
+    }
+
+    if (diffStatus) {
+      diffStatus.hidden = false;
+      diffStatus.textContent =
+        shownCount === 0
+          ? `All ${featureRows.length} feature rows match across these ${renderedOrder.length} tools.`
+          : `Showing ${shownCount} of ${featureRows.length} feature rows that differ`;
+    }
+  }
+
+  function syncTrayLoadingStates() {
+    if (!trayList) return;
+    for (const chip of trayList.querySelectorAll<HTMLElement>('[data-chip-slug]')) {
+      const slug = chip.dataset.chipSlug;
+      if (slug) chip.classList.toggle('compare-chip-loading', !renderedSet.has(slug));
+    }
+  }
+
+  function renderTray(chosen: string[], preferredFocusSelector?: string | null) {
+    if (!tray || !trayList) return;
+    const active = document.activeElement instanceof HTMLElement && trayList.contains(document.activeElement)
+      ? document.activeElement
+      : null;
+    let restoreSelector = preferredFocusSelector ?? null;
+    if (!restoreSelector && active) {
+      if (active.dataset.jumpTool) restoreSelector = `[data-jump-tool="${active.dataset.jumpTool}"]`;
+      else if (active.dataset.removeTool) restoreSelector = `[data-remove-tool="${active.dataset.removeTool}"]`;
+      else if (active.dataset.trayToggle) restoreSelector = '[data-tray-toggle]';
+    }
+
+    tray.hidden = chosen.length === 0;
+    if (chosen.length === 0) {
+      trayList.replaceChildren();
+      return;
+    }
+    const shouldCollapse = !trayExpanded && chosen.length > TRAY_COLLAPSE_LIMIT;
+    const shown = shouldCollapse ? chosen.slice(0, TRAY_COLLAPSED_COUNT) : chosen;
+    const nodes: Node[] = [];
+
+    for (const slug of shown) {
+      const meta = toolsBySlug.get(slug);
+      if (!meta) continue;
+      const chip = document.createElement('span');
+      chip.className = 'compare-chip';
+      chip.dataset.chipSlug = slug;
+      if (slug === 'chemdraw' || slug === 'reshiki') chip.classList.add('compare-chip-pinned');
+      if (!renderedSet.has(slug)) chip.classList.add('compare-chip-loading');
+
+      const jump = document.createElement('button');
+      jump.type = 'button';
+      jump.className = 'compare-chip-jump';
+      jump.dataset.jumpTool = slug;
+      jump.textContent = meta.name;
+      jump.title = `Scroll to ${meta.name}`;
+
+      const remove = document.createElement('button');
+      remove.type = 'button';
+      remove.className = 'compare-chip-remove';
+      remove.dataset.removeTool = slug;
+      remove.setAttribute('aria-label', `Remove ${meta.name} from comparison`);
+      remove.title = `Remove ${meta.name}`;
+      remove.textContent = '×';
+
+      chip.append(jump, remove);
+      nodes.push(chip);
+    }
+
+    if (shouldCollapse) {
+      const more = document.createElement('button');
+      more.type = 'button';
+      more.className = 'compare-chip-more';
+      more.dataset.trayToggle = 'expand';
+      more.textContent = `+${chosen.length - TRAY_COLLAPSED_COUNT} more`;
+      nodes.push(more);
+    } else if (trayExpanded && chosen.length > TRAY_COLLAPSE_LIMIT) {
+      const less = document.createElement('button');
+      less.type = 'button';
+      less.className = 'compare-chip-more';
+      less.dataset.trayToggle = 'collapse';
+      less.textContent = 'Show fewer';
+      nodes.push(less);
+    }
+
+    trayList.replaceChildren(...nodes);
+
+    if (restoreSelector) {
+      const target = trayList.querySelector<HTMLElement>(restoreSelector);
+      if (target) target.focus({ preventScroll: true });
+    }
+  }
+
+  function updatePickerCounts() {
+    const selectedTotal = allToolsByRank.reduce((sum, meta) => sum + (meta.input.checked ? 1 : 0), 0);
+    if (toolCount) toolCount.textContent = String(selectedTotal);
+    if (pickerCount) {
+      pickerCount.textContent = String(selectedTotal);
+      pickerCount.hidden = selectedTotal === 0;
+    }
+    const selectedTabBadge = pickerMenu?.querySelector<HTMLElement>('[data-picker-tab-count="selected"]');
+    if (selectedTabBadge) selectedTabBadge.textContent = String(selectedTotal);
+  }
+
+  function filterPickerList() {
+    const query = normalizeSearch(pickerSearch?.value ?? '');
+    let visible = 0;
+    for (const meta of allToolsByRank) {
+      const matchesTab =
+        pickerTab === 'all' || (pickerTab === 'selected' ? meta.input.checked : meta.tested);
+      const matchesQuery = !query || meta.searchName.includes(query) || meta.slug.includes(query);
+      const show = matchesTab && matchesQuery;
+      meta.item.hidden = !show;
+      if (show) visible++;
+    }
+    if (pickerEmpty) {
+      pickerEmpty.hidden = visible > 0;
+      pickerEmpty.textContent =
+        pickerTab === 'selected' && !query
+          ? 'No tools are selected.'
+          : query
+            ? `No tools match “${pickerSearch?.value.trim()}”.`
+            : 'No tools in this view.';
+    }
+    if (pickerMatchInfo) {
+      pickerMatchInfo.textContent = `${visible} shown`;
+    }
+  }
+
+  function refreshSelectedPicker(changedInput?: HTMLInputElement | null) {
+    if (pickerTab !== 'selected') return;
+    let nextFocus: HTMLElement | null = null;
+    if (changedInput && !changedInput.checked && document.activeElement === changedInput) {
+      const visibleInputs = toolInputs.filter((input) => !toolsBySlug.get(input.value)?.item.hidden);
+      const idx = visibleInputs.indexOf(changedInput);
+      if (idx >= 0) {
+        nextFocus = visibleInputs[idx + 1] ?? visibleInputs[idx - 1] ?? pickerSearch ?? null;
+      }
+    }
+    filterPickerList();
+    if (nextFocus) nextFocus.focus({ preventScroll: true });
+  }
+
+  function updatePickerPopAlignment() {
+    if (!pickerMenu || !pickerMenu.open || !bar) return;
+    const barRect = bar.getBoundingClientRect();
+    const summaryRect = (pickerMenu.querySelector('summary') ?? pickerMenu).getBoundingClientRect();
+    // Right-aligning a 352px popover under Pick tools clips left when Pick tools wraps onto a new row.
+    const needsBarAnchor = window.innerWidth < 768 || summaryRect.right - barRect.left < 368;
+    if (needsBarAnchor) pickerMenu.dataset.popAnchor = 'bar';
+    else delete pickerMenu.dataset.popAnchor;
+  }
+
+  function updateScrollUI() {
+    if (!wrap || !shell) return;
+    const maxScrollLeft = Math.max(0, wrap.scrollWidth - wrap.clientWidth);
+    const hasOverflow = maxScrollLeft > 4;
+    const atStart = wrap.scrollLeft <= 2;
+    const atEnd = wrap.scrollLeft >= maxScrollLeft - 2;
+
+    shell.dataset.scrolledLeft = String(hasOverflow && !atStart);
+    shell.dataset.scrolledRight = String(hasOverflow && !atEnd);
+    shell.dataset.hasOverflow = String(hasOverflow);
+
+    if (scrollLeftBtn) {
+      scrollLeftBtn.disabled = !hasOverflow || atStart;
+    }
+    if (scrollRightBtn) {
+      scrollRightBtn.disabled = !hasOverflow || atEnd;
+    }
+
+    if (scrollRange) {
+      const total = renderedOrder.length;
+      if (total === 0) {
+        scrollRange.textContent = '0 columns';
+      } else if (!hasOverflow) {
+        scrollRange.textContent = `${total} ${total === 1 ? 'column' : 'columns'}`;
+      } else {
+        const firstColWidth = headerRow!.children[0]?.getBoundingClientRect().width ?? 0;
+        const wrapRect = wrap.getBoundingClientRect();
+        const visibleLeft = wrapRect.left + firstColWidth + 4;
+        const visibleRight = wrapRect.right - 4;
+        let firstVisible = 0;
+        let lastVisible = 0;
+        for (let i = 0; i < total; i++) {
+          const th = headerRow!.children[i + 1];
+          if (!th) continue;
+          const rect = th.getBoundingClientRect();
+          if (rect.right > visibleLeft && rect.left < visibleRight) {
+            if (firstVisible === 0) firstVisible = i + 1;
+            lastVisible = i + 1;
+          }
+        }
+        scrollRange.textContent =
+          firstVisible > 0
+            ? `Columns ${firstVisible}–${lastVisible} of ${total}`
+            : `${total} columns`;
+      }
+    }
+
+    // Track active vertical section inside #matrix-wrap.
+    if (sectionButtons.size > 0) {
+      const headerHeight = headerRow!.getBoundingClientRect().height || 44;
+      const wrapTop = wrap.getBoundingClientRect().top + headerHeight + 12;
+      let activeId = sectionBodies.find((b) => !b.hidden)?.dataset.sectionId ?? '';
+      for (const body of sectionBodies) {
+        if (body.hidden) continue;
+        if (body.getBoundingClientRect().top <= wrapTop) {
+          activeId = body.dataset.sectionId ?? activeId;
+        }
+      }
+      for (const [id, btn] of sectionButtons) {
+        const isCurrent = id === activeId && !btn.disabled;
+        btn.classList.toggle('is-active', isCurrent);
+        if (isCurrent) btn.setAttribute('aria-current', 'true');
+        else btn.removeAttribute('aria-current');
+      }
+    }
+  }
+
+  function scheduleScrollUI() {
+    if (scrollRaf) return;
+    scrollRaf = requestAnimationFrame(() => {
+      scrollRaf = 0;
+      updateScrollUI();
+    });
+  }
+
+  async function fetchFragment(slug: string, signal: AbortSignal): Promise<CompareColumnFragment> {
+    const meta = toolsBySlug.get(slug);
+    if (!meta || !meta.hash) {
+      throw new Error(`No fragment metadata for ${slug}`);
+    }
+
+    const url = `${fragmentBase}${meta.slug}.${meta.hash}.json`;
+    const response = await fetch(url, { signal });
+    if (!response.ok) throw new Error(`HTTP ${response.status} for ${slug}`);
+    const data = (await response.json()) as CompareColumnFragment;
+    if (!data || data.slug !== slug || !Array.isArray(data.cells)) {
+      throw new Error(`Invalid fragment payload for ${slug}`);
+    }
+    return data;
+  }
+
+  const loader = createFragmentLoader<CompareColumnFragment>({
+    cache: fragmentCache,
+    fetchOne: fetchFragment,
+    concurrency: FETCH_CONCURRENCY,
+    batchSize: INSERT_BATCH_SIZE,
+  });
+
+  function setStatus(message: string) {
+    if (!statusEl) return;
+    statusEl.textContent = message;
+    statusEl.hidden = !message;
+  }
+
+  function setError(message: string) {
+    if (!errorEl || !errorText) return;
+    errorText.textContent = message;
+    errorEl.hidden = !message;
+  }
+
+  function updateEmptyState(chosen: string[]) {
+    const noTools = chosen.length === 0;
+    if (emptySelection) emptySelection.hidden = !noTools;
+    if (emptySelectionText && noTools) {
+      emptySelectionText.textContent =
+        lastUnknownUrlMessage || 'No tools are currently selected for comparison.';
+    }
+    if (shell) shell.hidden = noTools;
+  }
+
+  async function syncSelection({
+    updateUrl = true,
+    trayFocusSelector = null,
+  }: { updateUrl?: boolean; trayFocusSelector?: string | null } = {}) {
+    const chosen = chosenSlugs();
+    const chosenSet = new Set(chosen);
+
+    if (updateUrl) {
+      // Update URL immediately using replaceState (preserves hash and other params).
+      const url = new URL(location.href);
+      url.searchParams.set('tools', chosen.join(','));
+      if (differences?.checked) url.searchParams.set('diff', '1');
+      else url.searchParams.delete('diff');
+      history.replaceState(null, '', url);
+    }
+
+    updatePickerCounts();
+    if (pickerTab === 'selected') filterPickerList();
+    setError('');
+    updateEmptyState(chosen);
+
+    // Remove deselected columns immediately, then schedule all newly needed columns (cached or uncached)
+    // through the frame-paced loader so cumulative DOM insertions stay bounded per animation frame.
+    const toRemove = renderedOrder.filter((slug) => !chosenSet.has(slug));
+    removeColumns(toRemove);
+    updateColspans();
+    applyDifferences();
+    renderTray(chosen, trayFocusSelector);
+    updateScrollUI();
+
+    const needed = chosen.filter((slug) => !renderedSet.has(slug));
+    if (needed.length === 0) {
+      loader.abort();
+      wrap!.setAttribute('aria-busy', 'false');
+      setStatus('');
+      return;
+    }
+
+    wrap!.setAttribute('aria-busy', 'true');
+    const uncachedCount = needed.filter((slug) => !fragmentCache.has(slug)).length;
+    setStatus(
+      uncachedCount > 0
+        ? `Loading ${needed.length} ${needed.length === 1 ? 'tool' : 'tools'}…`
+        : `Showing ${needed.length} ${needed.length === 1 ? 'tool' : 'tools'}…`,
+    );
+
+    const result = await loader.load(needed, {
+      onBatch: (batch, { loaded, total }) => {
+        insertFragments(batch);
+        updateColspans();
+        applyDifferences();
+        syncTrayLoadingStates();
+        updateScrollUI();
+        if (loaded < total) {
+          setStatus(`Loaded ${loaded} of ${total} tools…`);
+        }
+      },
+      onProgress: ({ loaded, total }) => {
+        setStatus(`Loading ${loaded} of ${total} tools…`);
+      },
+    });
+
+    if (result.aborted) return;
+
+    wrap!.setAttribute('aria-busy', 'false');
+
+    if (result.failed.length > 0) {
+      setStatus('');
+      const names = result.failed
+        .slice(0, 3)
+        .map((slug) => toolsBySlug.get(slug)?.name ?? slug)
+        .join(', ');
+      const suffix = result.failed.length > 3 ? ` and ${result.failed.length - 3} more` : '';
+      setError(`Could not load ${names}${suffix}. Check your connection and try again.`);
+    } else {
+      setStatus('');
+    }
+  }
+
+  function selectByRule(rule: (input: HTMLInputElement) => boolean, clearUnknownMsg = true) {
+    if (clearUnknownMsg) lastUnknownUrlMessage = '';
+    for (const meta of allToolsByRank) {
+      meta.input.checked = rule(meta.input);
+    }
+    if (filterEmpty) filterEmpty.hidden = allToolsByRank.some((meta) => meta.input.checked);
+    trayExpanded = false;
+    void syncSelection();
+  }
+
+  function removeTool(slug: string, source: 'header' | 'tray' = 'header') {
+    const meta = toolsBySlug.get(slug);
+    if (!meta) return;
+    lastUnknownUrlMessage = '';
+
+    let focusTarget: HTMLElement | null = null;
+    let trayFocusSelector: string | null = null;
+
+    if (source === 'header') {
+      const idx = renderedOrder.indexOf(slug);
+      const neighborSlug = renderedOrder[idx + 1] ?? renderedOrder[idx - 1];
+      if (neighborSlug) {
+        focusTarget =
+          headerRow!.querySelector<HTMLElement>(`th[data-tool="${neighborSlug}"] a`) ?? null;
+      } else {
+        focusTarget = pickerMenu?.querySelector<HTMLElement>('summary') ?? null;
+      }
+    } else if (trayList) {
+      const visibleSlugs = [...trayList.querySelectorAll<HTMLElement>('[data-chip-slug]')].map(
+        (el) => el.dataset.chipSlug ?? '',
+      );
+      const idx = visibleSlugs.indexOf(slug);
+      const remaining = chosenSlugs().filter((s) => s !== slug);
+      if (remaining.length === 0) {
+        focusTarget = pickerMenu?.querySelector<HTMLElement>('summary') ?? null;
+      } else {
+        const nextSlug = visibleSlugs[idx + 1] ?? visibleSlugs[idx - 1] ?? remaining[0];
+        trayFocusSelector = nextSlug ? `[data-remove-tool="${nextSlug}"]` : '[data-tray-toggle]';
+      }
+    }
+
+    meta.input.checked = false;
+    if (filterEmpty) filterEmpty.hidden = true;
+    void syncSelection({ trayFocusSelector });
+    if (focusTarget) focusTarget.focus();
+  }
+
+  function ensureTableVisible(target: HTMLElement, minVisibleBelow = 0) {
+    const rect = target.getBoundingClientRect();
+    if (rect.top >= 0 && rect.bottom + minVisibleBelow <= window.innerHeight) return;
+    const anchor = shell ?? wrap!;
+    const top = Math.max(0, window.scrollY + anchor.getBoundingClientRect().top - 16);
+    window.scrollTo({
+      top,
+      behavior: prefersReducedMotion() ? 'auto' : 'smooth',
+    });
+  }
+
+  function scrollToTool(slug: string) {
+    const th = headerRow!.querySelector<HTMLElement>(`th[data-tool="${slug}"]`);
+    if (!th || !wrap) return;
+    const behavior = prefersReducedMotion() ? 'auto' : 'smooth';
+    ensureTableVisible(th);
+    const firstColWidth = headerRow!.children[0]?.getBoundingClientRect().width ?? 0;
+    const targetLeft = Math.max(0, th.offsetLeft - firstColWidth - 8);
+    wrap.scrollTo({
+      left: targetLeft,
+      behavior,
+    });
+    th.classList.remove('compare-col-flash');
+    void th.offsetWidth;
+    th.classList.add('compare-col-flash');
+    setTimeout(() => th.classList.remove('compare-col-flash'), 900);
+  }
+
+  function scrollToSection(sectionId: string) {
+    const tbody = matrix!.querySelector<HTMLElement>(`tbody[data-section-id="${sectionId}"]`);
+    if (!tbody || tbody.hidden || !wrap) return;
+    const behavior = prefersReducedMotion() ? 'auto' : 'smooth';
+    const stickyHeader =
+      headerRow!.querySelector<HTMLElement>('th.compare-corner')
+      ?? (headerRow!.firstElementChild as HTMLElement | null)
+      ?? headerRow!;
+    const headerHeight = stickyHeader.getBoundingClientRect().height || 44;
+    const targetTop = Math.max(0, tbody.offsetTop - headerHeight);
+    const maxScrollTop = Math.max(0, wrap.scrollHeight - wrap.clientHeight);
+    const clampedTop = Math.min(targetTop, maxScrollTop);
+    const clampedGap = Math.max(0, targetTop - clampedTop);
+    const sectionAllowance = Math.min(96, tbody.getBoundingClientRect().height || 96);
+    ensureTableVisible(stickyHeader, clampedGap + sectionAllowance);
+    wrap.scrollTo({
+      top: clampedTop,
+      behavior,
+    });
+  }
+
+  const isStarting = (input: HTMLInputElement) => input.dataset.start === 'yes';
+
+  // Wire FilterBar (same interface as homepage).
+  const filterBar =
+    bar &&
+    wireFilterBar(bar, (state) => {
+      selectByRule(isFiltering(state) ? (input) => matches(state, input) : isStarting);
+    });
+
+  // Top action buttons ("Show all", "Back to the starting 7", plus empty-state buttons).
+  document.addEventListener('click', (event) => {
+    const target = event.target instanceof Element ? event.target.closest<HTMLElement>('[data-action]') : null;
+    if (!target) return;
+    const action = target.dataset.action;
+    if (action === 'all' || action === 'default') {
+      filterBar?.clear();
+      selectByRule(action === 'all' ? () => true : isStarting);
+    }
+  });
+
+  // Tool picker controls: search, tabs, select shown, clear selection.
+  pickerSearch?.addEventListener('input', filterPickerList);
+
+  pickerMenu?.addEventListener('toggle', () => {
+    if (pickerMenu.open) {
+      updatePickerPopAlignment();
+      filterPickerList();
+      pickerSearch?.focus({ preventScroll: true });
+    } else {
+      delete pickerMenu.dataset.popAnchor;
+      if (pickerSearch && pickerSearch.value) {
+        pickerSearch.value = '';
+        pickerTab = 'all';
+        pickerMenu.querySelectorAll<HTMLButtonElement>('[data-picker-tab]').forEach((btn) => {
+          btn.setAttribute('aria-pressed', String(btn.dataset.pickerTab === 'all'));
+        });
+        filterPickerList();
+      }
+    }
+  });
+
+  pickerMenu?.addEventListener('click', (event) => {
+    const target = event.target instanceof Element ? event.target.closest<HTMLElement>('[data-picker-tab], [data-picker-action]') : null;
+    if (!target) return;
+
+    const tab = target.dataset.pickerTab as 'all' | 'selected' | 'tested' | undefined;
+    if (tab) {
+      pickerTab = tab;
+      pickerMenu.querySelectorAll<HTMLButtonElement>('[data-picker-tab]').forEach((btn) => {
+        btn.setAttribute('aria-pressed', String(btn.dataset.pickerTab === tab));
+      });
+      filterPickerList();
+      return;
+    }
+
+    const action = target.dataset.pickerAction;
+    if (action === 'select-shown') {
+      lastUnknownUrlMessage = '';
+      for (const meta of allToolsByRank) {
+        if (!meta.item.hidden) meta.input.checked = true;
+      }
+      if (filterEmpty) filterEmpty.hidden = true;
+      void syncSelection();
+    } else if (action === 'clear-all') {
+      filterBar?.clear();
+      lastUnknownUrlMessage = '';
+      for (const meta of allToolsByRank) meta.input.checked = false;
+      if (filterEmpty) filterEmpty.hidden = true;
+      void syncSelection();
+      if (pickerTab === 'selected') filterPickerList();
+    }
+  });
+
+  picker.addEventListener('change', (event) => {
+    lastUnknownUrlMessage = '';
+    if (filterEmpty) filterEmpty.hidden = true;
+    const changedInput = event.target instanceof HTMLInputElement ? event.target : null;
+    refreshSelectedPicker(changedInput);
+    void syncSelection();
+  });
+
+  differences?.addEventListener('change', () => {
+    const url = new URL(location.href);
+    if (differences.checked) url.searchParams.set('diff', '1');
+    else url.searchParams.delete('diff');
+    history.replaceState(null, '', url);
+    applyDifferences();
+    updateScrollUI();
+  });
+
+  // Active tray clicks: jump to column, remove column, expand/collapse.
+  tray?.addEventListener('click', (event) => {
+    const target = event.target instanceof Element ? event.target.closest<HTMLElement>('button') : null;
+    if (!target) return;
+    if (target.dataset.jumpTool) {
+      scrollToTool(target.dataset.jumpTool);
+    } else if (target.dataset.removeTool) {
+      removeTool(target.dataset.removeTool, 'tray');
+    } else if (target.dataset.trayToggle) {
+      const expanding = target.dataset.trayToggle === 'expand';
+      trayExpanded = expanding;
+      const chosen = chosenSlugs();
+      const focusSelector = expanding && chosen[TRAY_COLLAPSED_COUNT]
+        ? `[data-jump-tool="${chosen[TRAY_COLLAPSED_COUNT]}"]`
+        : '[data-tray-toggle]';
+      renderTray(chosen, focusSelector);
+    }
+  });
+
+  // Delegated column header remove button.
+  matrix.addEventListener('click', (event) => {
+    const btn = event.target instanceof Element ? event.target.closest<HTMLButtonElement>('[data-remove-tool]') : null;
+    if (!btn?.dataset.removeTool) return;
+    removeTool(btn.dataset.removeTool, 'header');
+  });
+
+  // Section jump rail.
+  sectionNav?.addEventListener('click', (event) => {
+    const btn = event.target instanceof Element ? event.target.closest<HTMLButtonElement>('[data-jump-section]') : null;
+    if (!btn || btn.disabled || !btn.dataset.jumpSection) return;
+    scrollToSection(btn.dataset.jumpSection);
+  });
+
+  // Horizontal scroll buttons.
+  const panHorizontal = (direction: -1 | 1) => {
+    const firstColWidth = headerRow!.children[0]?.getBoundingClientRect().width ?? 0;
+    const step = Math.max(220, Math.round((wrap.clientWidth - firstColWidth) * 0.75));
+    wrap.scrollBy({
+      left: direction * step,
+      behavior: prefersReducedMotion() ? 'auto' : 'smooth',
+    });
+  };
+  scrollLeftBtn?.addEventListener('click', () => panHorizontal(-1));
+  scrollRightBtn?.addEventListener('click', () => panHorizontal(1));
+
+  // Retry failed fragment fetches.
+  retryBtn?.addEventListener('click', () => {
+    void syncSelection({ updateUrl: false });
+  });
+
+  wrap.addEventListener('scroll', scheduleScrollUI, { passive: true });
+  if (typeof ResizeObserver !== 'undefined') {
+    const observer = new ResizeObserver(() => scheduleScrollUI());
+    observer.observe(wrap);
+  }
+  window.addEventListener(
+    'resize',
+    () => {
+      scheduleScrollUI();
+      updatePickerPopAlignment();
+    },
+    { passive: true },
+  );
+
+  // Apply initial URL state (?tools= and optional ?diff=1).
+  const params = new URLSearchParams(location.search);
+  const hasCustomToolsParam = params.has('tools');
+  if (params.get('diff') === '1' && differences) {
+    differences.checked = true;
+  }
+  if (hasCustomToolsParam) {
+    const rawList = (params.get('tools') ?? '')
+      .split(',')
+      .map((s) => s.trim())
+      .filter(Boolean);
+    const wanted = new Set(rawList);
+    let matched = 0;
+    for (const meta of allToolsByRank) {
+      const check = wanted.has(meta.slug);
+      meta.input.checked = check;
+      if (check) matched++;
+    }
+    if (rawList.length > 0 && matched === 0) {
+      lastUnknownUrlMessage = 'None of the tools in this link match a compared tool.';
+    }
+  }
+
+  // Preserve custom ?tools= query order (and clean /compare/ URL) until the user's first change.
+  void syncSelection({ updateUrl: false });
+}

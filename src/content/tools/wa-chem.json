@@ -1,7 +1,39 @@
 {
   "id": "p189",
-  "rank": 154,
+  "rank": 119,
   "features": {
+    "smiles": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p189",
+      "note": "Imported both SMILES and recovered both structures, including paclitaxel stereochemistry.",
+      "evidence": "tested",
+      "plan": "Self-hosted web editor",
+      "planLevel": "free",
+      "shot": {
+        "image": "evidence/wa-chem/f-smiles.webp",
+        "caption": "The editor’s default layout after loading the paclitaxel SMILES."
+      }
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p189",
+      "note": "Saved both drawings as vector SVG files from the editor.",
+      "evidence": "tested",
+      "plan": "Self-hosted web editor",
+      "planLevel": "free"
+    },
+    "valence-check": {
+      "status": "partial",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p189",
+      "note": "The web editor flagged caffeine despite matching exports in three formats.",
+      "evidence": "tested",
+      "plan": "Self-hosted web editor",
+      "planLevel": "free",
+      "shot": {
+        "image": "evidence/wa-chem/f-valence-check.webp",
+        "caption": "Red warnings appeared on caffeine in the guest session. All three saved records matched."
+      }
+    },
     "bonds-core": {
       "status": "yes",
       "evidence": "docs",
@@ -130,14 +162,6 @@
       "plan": "WA Chem",
       "planLevel": "paid"
     },
-    "valence-check": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L49",
-      "note": "Checks atom valences using charged, multivalent and radical-aware rules.",
-      "plan": "WA Chem",
-      "planLevel": "paid"
-    },
     "formula-mass": {
       "status": "yes",
       "evidence": "docs",
@@ -202,27 +226,11 @@
       "plan": "WA Chem",
       "planLevel": "paid"
     },
-    "smiles": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L62",
-      "note": "Imports and exports a common SMILES subset including tetrahedral and directional bond stereochemistry.",
-      "plan": "WA Chem",
-      "planLevel": "paid"
-    },
     "rxn": {
       "status": "yes",
       "evidence": "docs",
       "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L65",
       "note": "Exports RXN V2000 files only. RXN import is not supported.",
-      "plan": "WA Chem",
-      "planLevel": "paid"
-    },
-    "svg-export": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L63",
-      "note": "Exports vector SVG from the shared scene representation.",
       "plan": "WA Chem",
       "planLevel": "paid"
     },
@@ -243,13 +251,59 @@
       "planLevel": "paid"
     }
   },
-  "hands": null,
+  "hands": {
+    "testedVersion": "0.1.81",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium, self-hosted web release",
+    "route": "source",
+    "artifact": "https://github.com/huluxiaohuowa/wachem-web/releases/tag/v0.1.81",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/wa-chem/simple.svg",
+        "note": "The editor flagged valence warnings. MOL, CDXML and SMILES all matched caffeine.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/wa-chem/complex.svg",
+        "note": "The MOL, CDXML and SMILES exports preserved all 11 stereocenters.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": null,
+        "image": null,
+        "note": "We found no rotatable 3D model in the web editor.",
+        "structure": null
+      }
+    ],
+    "canvas": "evidence/wa-chem/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "We used the self-hosted web release in temporary guest mode. About reported 0.1.81.",
+      "The caffeine drawing shows red warnings. Its identity matched across three exports.",
+      "This run did not cover the paid Apple app, account features or image recognition."
+    ]
+  },
   "perf": null,
   "downloadBytes": null,
   "slug": "wa-chem",
   "name": "WA Chem",
   "tierReason": null,
-  "summary": "A native SwiftUI and Metal 2D structure editor for Mac, iPad and iPhone with on-device Core ML image recognition, reaction schemes, local SDF asset libraries and ACS 1996 styling.",
+  "summary": "WA Chem draws structures and reaction schemes on Apple devices and in a self-hosted web editor. The Apple app also offers on-device image recognition.",
   "website": "https://wa-chem.fuluwa.top",
   "repo": null,
   "docs": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md",
@@ -257,34 +311,36 @@
   "license": {
     "kind": "commercial",
     "spdx": null,
-    "text": "Paid Apple App Store app with no subscriptions or in-app purchases. The publisher documentation states that an open-source license has not been decided.",
+    "text": "The Apple app is paid. The publisher also distributes a self-hosted web package. We found no open-source license grant for the full product.",
     "source": "https://apps.apple.com/us/app/wa-chem/id6809643025"
   },
   "price": {
-    "text": "US$3.99 once for Mac, iPad and iPhone.",
+    "text": "The Apple app costs US$3.99 once. We used the self-hosted editor in guest mode without payment.",
     "source": "https://apps.apple.com/us/app/wa-chem/id6809643025"
   },
   "platforms": {
     "macos": true,
     "windows": false,
     "linux": false,
-    "web": false,
+    "web": true,
     "ios": true,
     "android": false,
     "offline": true
   },
   "engine": {
-    "rendering": "Metal interactive canvas with CoreGraphics export",
-    "chemistry": "Original Swift chemistry core (WAChemChemistryCore) with Core ML on-device image recognition",
-    "ui": "SwiftUI",
-    "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md"
+    "rendering": "Metal and CoreGraphics on Apple devices, SVG on the web",
+    "chemistry": "Swift on Apple devices and a TypeScript editor core on the web",
+    "ui": "SwiftUI on Apple devices, React 19 on the web",
+    "source": "https://github.com/huluxiaohuowa/wachem-web/blob/v0.1.81/README.md#L82-L84"
   },
   "languages": [
-    "Swift"
+    "Swift",
+    "TypeScript",
+    "Python"
   ],
   "caveats": [
-    "Requires an Apple Silicon Mac running macOS 13.0 or later, or an iPhone or iPad running iOS or iPadOS 16.0 or later. No Windows edition is planned in the short term.",
-    "A self-hosted web edition is described on the publisher site, with its first public release package listed as pending.",
+    "The native edition requires an Apple silicon Mac running macOS 13 or later, or iOS or iPadOS 16 or later.",
+    "The drawings come from the self-hosted web editor in guest mode. Native Apple features can differ.",
     "On-device image recognition uses a self-trained Core ML model whose weights the publisher describes as still under active training and update.",
     "The asset specification describes multiple SDF records. An older format overview describes only the first record. CDX import covers a limited subset and RXN supports export only."
   ],
@@ -296,18 +352,21 @@
     "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md",
     "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md",
     "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/asset-account-model.md",
-    "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/DEVELOPMENT.md"
+    "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/DEVELOPMENT.md",
+    "https://github.com/huluxiaohuowa/wachem-web/releases/tag/v0.1.81",
+    "https://github.com/huluxiaohuowa/wachem-web/blob/v0.1.81/README.md#L82-L84",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p189"
   ],
   "builtOn": {
     "relation": "original",
     "editor": null,
     "libraries": [],
-    "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md",
-    "note": "Built as a native Swift 6 app using SwiftUI, Metal, CoreGraphics and Core ML, with zero third-party dependencies in the Apple build."
+    "source": "https://github.com/huluxiaohuowa/wachem-web/blob/v0.1.81/README.md#L82-L84",
+    "note": "The Apple app uses WAChemAppleCanvas. The web editor uses React, TypeScript and SVG."
   },
   "appKind": {
     "desktop": true,
-    "web": false
+    "web": true
   },
   "embedding": null,
   "video": null,
@@ -316,13 +375,18 @@
       "name": "WA Chem",
       "level": "paid",
       "price": "US$3.99 one-time, Mac, iPad and iPhone (2026-12-31)"
+    },
+    {
+      "name": "Self-hosted web editor",
+      "level": "free",
+      "price": "Temporary guest editing in the self-hosted release. Hosting costs are separate."
     }
   ],
   "renderer": {
     "origin": "original",
-    "name": "WAChemAppleCanvas (Metal and CoreGraphics)",
-    "language": "Swift",
-    "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md"
+    "name": "WA Chem native and web canvases",
+    "language": "Swift and TypeScript",
+    "source": "https://github.com/huluxiaohuowa/wachem-web/blob/v0.1.81/README.md#L82-L84"
   },
   "enginesChecked": false,
   "thirdParty": {
@@ -331,9 +395,10 @@
   "drawingStyle": "ACS 1996",
   "tier": "alternative",
   "version": {
-    "name": "0.1.80",
-    "date": "2026-11-21",
-    "source": "https://apps.apple.com/us/app/wa-chem/id6809643025",
+    "name": "0.1.81",
+    "date": "2026-12-08",
+    "source": "https://github.com/huluxiaohuowa/wachem-web/releases/tag/v0.1.81",
+    "note": "Self-hosted web release, also confirmed in About. The Apple listing showed 0.1.80.",
     "checkedOn": "2026-12-31"
   },
   "github": null

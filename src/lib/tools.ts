@@ -121,8 +121,17 @@ export function canvasZoom(tool: Tool, mode: 'light' | 'dark' = 'light') {
   return zoomData(image, `${tool.name} main canvas, ${mode} mode`, caption, tool.docs);
 }
 
+/** A dated attempt that stopped at an access gate before any editor ran, or null. */
+export function accessCheck(tool: Tool) {
+  const { hands } = tool;
+  if (!hands || hands.ran || !hands.accessNote) return null;
+  return { note: hands.accessNote, failure: hands.failure, testedOn: hands.testedOn, platform: hands.platform };
+}
+
 /** Why a tool has no result of ours to show. */
 export function notRunReason(tool: Tool) {
+  const access = accessCheck(tool);
+  if (access) return access.note;
   if (tool.hands?.failure && /sign|log.?in|account|regist|purchase/i.test(tool.hands.failure)) return 'Needs an account or a purchase';
   if (tool.hands) return tool.hands.route === 'hosted' ? 'Would not load for us' : 'Would not run on our Mac';
   if (tool.license.kind === 'commercial') return 'Paid, checked from the manual';

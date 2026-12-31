@@ -2177,7 +2177,7 @@
       "Rust"
     ],
     "caveats": [
-      "RDKit read 11 molecules from the publisher sample Examples.cdxml at v0.0.209, including caffeine and a cholesterol structure with all eight stereocenters unassigned. The application itself was not run.",
+      "The publisher’s example CDXML contains an unspecified cholesterol stereoisomer. The new caffeine and paclitaxel exports both matched our reference structures.",
       "The publisher notes that some binary CDX style tags are best guesses and that NMR shifts rely on increment rules fitted to about 23,000 published spectra.",
       "Interface translations and localized compound names outside English and Russian have not been checked by native speakers."
     ],
@@ -2187,7 +2187,8 @@
       "https://github.com/Komnin1/formula/blob/v0.0.209/README.md",
       "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md",
       "https://github.com/Komnin1/formula/blob/v0.0.209/Cargo.toml",
-      "https://github.com/Komnin1/formula/blob/v0.0.209/THIRD-PARTY.md"
+      "https://github.com/Komnin1/formula/blob/v0.0.209/THIRD-PARTY.md",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p169"
     ],
     "builtOn": {
       "relation": "original",
@@ -2260,7 +2261,8 @@
       "https://github.com/emXXina/ChemKova/blob/v1.0.3/README.md",
       "https://github.com/emXXina/ChemKova/blob/v1.0.3/KNOWN-LIMITATIONS.md",
       "https://github.com/emXXina/ChemKova/blob/v1.0.3/docs/editor-reference.md",
-      "https://github.com/emXXina/ChemKova/blob/v1.0.3/REUSE.toml"
+      "https://github.com/emXXina/ChemKova/blob/v1.0.3/REUSE.toml",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p170"
     ],
     "builtOn": {
       "relation": "original",
@@ -2333,7 +2335,8 @@
       "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md",
       "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/package.json",
       "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/CITATION.cff",
-      "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/src/vendor/rdkit/THIRD-PARTY-NOTICES.txt"
+      "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/src/vendor/rdkit/THIRD-PARTY-NOTICES.txt",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p171"
     ],
     "builtOn": {
       "relation": "original",
@@ -2418,7 +2421,7 @@
     "caveats": [
       "Version 0.1.0 is a GitHub prerelease with no compiled binary assets attached. Running the editor requires compiling from source with Rust 1.89 or newer.",
       "macOS compilation is unresolved at v0.1.0 because app/src/main.rs references winit without declaring it in app/Cargo.toml, and the release workflow targets Linux and Windows x86-64 only.",
-      "MOL and SDF support is limited to V2000 with at most 999 atoms and bonds, 3D optimization uses geometric relaxation rather than a physical force field, and a dedicated 3D view is still on the roadmap."
+      "MOL and SDF use V2000 with a 999-atom and 999-bond limit. The 3D tool rotates the main canvas and uses geometric relaxation. It does not report an energy."
     ],
     "references": [
       "https://github.com/juanjosecas/chemol",
@@ -2427,7 +2430,8 @@
       "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/DESIGN.md",
       "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/Cargo.toml",
       "https://github.com/juanjosecas/chemol/blob/v0.1.0/LICENSE",
-      "https://github.com/juanjosecas/chemol/blob/v0.1.0/ROADMAP.md"
+      "https://github.com/juanjosecas/chemol/blob/v0.1.0/ROADMAP.md",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p172"
     ],
     "builtOn": {
       "relation": "original",
@@ -2532,7 +2536,9 @@
       "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/README.md",
       "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md",
       "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/NOTICE",
-      "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/Cargo.toml"
+      "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/Cargo.toml",
+      "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/app/src/view3d.rs#L83-L92",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p173"
     ],
     "builtOn": {
       "relation": "original",
@@ -2616,7 +2622,7 @@
       "Independent open-source project unrelated to Revvity ChemDraw.",
       "The README states that the repository has moved to low-frequency maintenance mode.",
       "Cargo.toml and the README specify MIT OR Apache-2.0, while the root LICENSE file contains only the MIT text.",
-      "Release v0.0.1 packages macOS DMG, Windows EXE and MSI, and Linux AppImage and amd64 .deb binaries. The tagged build has not been run to verify packaged RDKit availability or file round trips."
+      "The macOS build produced a crowded fallback layout for both SMILES. The 3D panel returned invalid coordinates for cholesterol."
     ],
     "references": [
       "https://github.com/map-A/chemdraw-rs",
@@ -2626,7 +2632,11 @@
       "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/02-drawing-basics.md",
       "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/03-academic-formatting.md",
       "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/04-chemical-analysis.md",
-      "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/python_api/README.md"
+      "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/python_api/README.md",
+      "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-algorithms/src/conformer_3d.rs#L151-L183",
+      "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/src-tauri/src/commands/document.rs#L1381-L1387",
+      "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/standalone_plugins/chemdraw-chem3d/src/ui/Chem3DHotLinkWindow.tsx#L80-L94",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p174"
     ],
     "builtOn": {
       "relation": "original",
@@ -2797,7 +2807,8 @@
       "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/docs/design.md",
       "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L56",
       "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L55",
-      "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L57-L59"
+      "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L57-L59",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p176"
     ],
     "builtOn": {
       "relation": "wrapper",
@@ -2929,7 +2940,8 @@
       "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/package.json",
       "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/docs/product-features.md",
       "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/docs/extensions.md",
-      "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/docs/chemistry-engine.md"
+      "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/docs/chemistry-engine.md",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p177"
     ],
     "builtOn": {
       "relation": "original",
@@ -3145,14 +3157,15 @@
     ],
     "caveats": [
       "The portable CLI needs Python 3.11 or newer and compatible RDKit packages. Native CDX checks need a licensed Windows copy of ChemDraw.",
-      "We inspected the publisher’s sample CDXML. Its three structures matched the stated formulas and each had one S center. We did not run the generator."
+      "The portable CLI preserved caffeine and paclitaxel in CDXML. The publisher’s sample series is a separate example."
     ],
     "references": [
       "https://github.com/huangchengzhi123/molquill-chemdraw/blob/v0.4.0/gallery/series.cdxml",
       "https://github.com/huangchengzhi123/molquill-chemdraw/releases/tag/v0.4.0",
       "https://github.com/huangchengzhi123/molquill-chemdraw/blob/v0.4.0/README.md",
       "https://github.com/huangchengzhi123/molquill-chemdraw",
-      "https://github.com/huangchengzhi123/molquill-chemdraw/blob/v0.4.0/skills/molquill-chemdraw/references/runtime.md"
+      "https://github.com/huangchengzhi123/molquill-chemdraw/blob/v0.4.0/skills/molquill-chemdraw/references/runtime.md",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p180"
     ],
     "builtOn": {
       "relation": null,
@@ -3218,7 +3231,8 @@
     "references": [
       "https://github.com/hnakada123/MolForma",
       "https://github.com/hnakada123/MolForma/releases/tag/v1.1.0",
-      "https://github.com/hnakada123/MolForma/blob/v1.1.0/README.md"
+      "https://github.com/hnakada123/MolForma/blob/v1.1.0/README.md",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p181"
     ],
     "builtOn": {
       "relation": null,
@@ -3373,7 +3387,8 @@
       "https://github.com/katalystnord/ketcher-desktop",
       "https://github.com/katalystnord/ketcher-desktop/releases/tag/v3.21.0",
       "https://github.com/katalystnord/ketcher-desktop/releases/tag/v3.23.0-rc.1",
-      "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md"
+      "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p183"
     ],
     "builtOn": {
       "relation": "wrapper",
@@ -3437,7 +3452,7 @@
       "Java"
     ],
     "caveats": [
-      "The v1.0.3 release links to SLICEDesigner-1.0.0.Setup.exe. We could not confirm the version inside the installer.",
+      "The Windows download linked from release v1.0.3 contains binary and package version 1.0.0. The running editor shows 1.3.",
       "The macOS and Linux downloads are separate 1.0.0 releases. The 1.0.3 tag only links the Windows installer."
     ],
     "references": [
@@ -3446,7 +3461,8 @@
       "https://github.com/tarasovan/SLICE-public/blob/v1.0.3/README.md",
       "https://github.com/tarasovan/SLICE-public/releases/tag/v1.0.0macos-x64",
       "https://github.com/tarasovan/SLICE-public/releases/tag/v1.0.0-mac-silicon",
-      "https://github.com/tarasovan/SLICE-public/releases/tag/v1.0.0-linux"
+      "https://github.com/tarasovan/SLICE-public/releases/tag/v1.0.0-linux",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p184"
     ],
     "builtOn": null,
     "appKind": {
@@ -3504,7 +3520,8 @@
     "references": [
       "https://github.com/fuyu-myk/moiety",
       "https://github.com/fuyu-myk/moiety/releases/tag/v0.6.0",
-      "https://github.com/fuyu-myk/moiety/blob/v0.6.0/README.md"
+      "https://github.com/fuyu-myk/moiety/blob/v0.6.0/README.md",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p185"
     ],
     "builtOn": null,
     "appKind": {
@@ -3786,7 +3803,7 @@
     "slug": "wa-chem",
     "name": "WA Chem",
     "tierReason": null,
-    "summary": "A native SwiftUI and Metal 2D structure editor for Mac, iPad and iPhone with on-device Core ML image recognition, reaction schemes, local SDF asset libraries and ACS 1996 styling.",
+    "summary": "WA Chem draws structures and reaction schemes on Apple devices and in a self-hosted web editor. The Apple app also offers on-device image recognition.",
     "website": "https://wa-chem.fuluwa.top",
     "repo": null,
     "docs": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md",
@@ -3794,34 +3811,36 @@
     "license": {
       "kind": "commercial",
       "spdx": null,
-      "text": "Paid Apple App Store app with no subscriptions or in-app purchases. The publisher documentation states that an open-source license has not been decided.",
+      "text": "The Apple app is paid. The publisher also distributes a self-hosted web package. We found no open-source license grant for the full product.",
       "source": "https://apps.apple.com/us/app/wa-chem/id6809643025"
     },
     "price": {
-      "text": "US$3.99 once for Mac, iPad and iPhone.",
+      "text": "The Apple app costs US$3.99 once. We used the self-hosted editor in guest mode without payment.",
       "source": "https://apps.apple.com/us/app/wa-chem/id6809643025"
     },
     "platforms": {
       "macos": true,
       "windows": false,
       "linux": false,
-      "web": false,
+      "web": true,
       "ios": true,
       "android": false,
       "offline": true
     },
     "engine": {
-      "rendering": "Metal interactive canvas with CoreGraphics export",
-      "chemistry": "Original Swift chemistry core (WAChemChemistryCore) with Core ML on-device image recognition",
-      "ui": "SwiftUI",
-      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md"
+      "rendering": "Metal and CoreGraphics on Apple devices, SVG on the web",
+      "chemistry": "Swift on Apple devices and a TypeScript editor core on the web",
+      "ui": "SwiftUI on Apple devices, React 19 on the web",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/v0.1.81/README.md#L82-L84"
     },
     "languages": [
-      "Swift"
+      "Swift",
+      "TypeScript",
+      "Python"
     ],
     "caveats": [
-      "Requires an Apple Silicon Mac running macOS 13.0 or later, or an iPhone or iPad running iOS or iPadOS 16.0 or later. No Windows edition is planned in the short term.",
-      "A self-hosted web edition is described on the publisher site, with its first public release package listed as pending.",
+      "The native edition requires an Apple silicon Mac running macOS 13 or later, or iOS or iPadOS 16 or later.",
+      "The drawings come from the self-hosted web editor in guest mode. Native Apple features can differ.",
       "On-device image recognition uses a self-trained Core ML model whose weights the publisher describes as still under active training and update.",
       "The asset specification describes multiple SDF records. An older format overview describes only the first record. CDX import covers a limited subset and RXN supports export only."
     ],
@@ -3833,18 +3852,21 @@
       "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md",
       "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md",
       "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/asset-account-model.md",
-      "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/DEVELOPMENT.md"
+      "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/DEVELOPMENT.md",
+      "https://github.com/huluxiaohuowa/wachem-web/releases/tag/v0.1.81",
+      "https://github.com/huluxiaohuowa/wachem-web/blob/v0.1.81/README.md#L82-L84",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p189"
     ],
     "builtOn": {
       "relation": "original",
       "editor": null,
       "libraries": [],
-      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md",
-      "note": "Built as a native Swift 6 app using SwiftUI, Metal, CoreGraphics and Core ML, with zero third-party dependencies in the Apple build."
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/v0.1.81/README.md#L82-L84",
+      "note": "The Apple app uses WAChemAppleCanvas. The web editor uses React, TypeScript and SVG."
     },
     "appKind": {
       "desktop": true,
-      "web": false
+      "web": true
     },
     "embedding": null,
     "video": null,
@@ -3853,13 +3875,18 @@
         "name": "WA Chem",
         "level": "paid",
         "price": "US$3.99 one-time, Mac, iPad and iPhone (2026-12-31)"
+      },
+      {
+        "name": "Self-hosted web editor",
+        "level": "free",
+        "price": "Temporary guest editing in the self-hosted release. Hosting costs are separate."
       }
     ],
     "renderer": {
       "origin": "original",
-      "name": "WAChemAppleCanvas (Metal and CoreGraphics)",
-      "language": "Swift",
-      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md"
+      "name": "WA Chem native and web canvases",
+      "language": "Swift and TypeScript",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/v0.1.81/README.md#L82-L84"
     },
     "enginesChecked": false,
     "thirdParty": {
@@ -3921,7 +3948,8 @@
       "https://flaskconnect.com/en/changelog",
       "https://flaskconnect.com/en/licenses",
       "https://flaskconnect.com/en/privacy",
-      "https://displaycatalog.mp.microsoft.com/v7.0/products/9PJ5ZKF3MLS3?market=US&languages=en-us"
+      "https://displaycatalog.mp.microsoft.com/v7.0/products/9PJ5ZKF3MLS3?market=US&languages=en-us",
+      "https://apps.microsoft.com/detail/9pj5zkf3mls3?hl=en-US&gl=US"
     ],
     "builtOn": {
       "relation": "original",
@@ -4146,7 +4174,8 @@
       "https://molconstr.com/faq/",
       "https://molconstr.com/license/",
       "https://play.google.com/store/apps/details?id=com.alextepl.molconstr&hl=en",
-      "https://apps.apple.com/us/app/molecular-constructor/id1299401504"
+      "https://apps.apple.com/us/app/molecular-constructor/id1299401504",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p193"
     ],
     "builtOn": {
       "relation": "original",
@@ -4320,7 +4349,7 @@
       "Java"
     ],
     "caveats": [
-      "The installer is 6.1.0. In-app updates may install a later version.",
+      "The desktop download is installer 6.1.0. Its update service offered version 6.7.4, the build used here.",
       "Query features stored in ID-Codes do not establish SMARTS file interchange."
     ],
     "references": [
@@ -4328,7 +4357,8 @@
       "https://openmolecules.org/datawarrior/download.html",
       "https://github.com/thsa/datawarrior",
       "https://github.com/thsa/datawarrior/blob/master/README.md#license",
-      "https://openmolecules.org/datawarrior/index.html"
+      "https://openmolecules.org/datawarrior/index.html",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p196"
     ],
     "builtOn": {
       "relation": null,
@@ -4399,7 +4429,10 @@
       "https://www.molsoft.com/products.html",
       "https://www.molsoft.com/icm-chemist.html",
       "https://www.molsoft.com/products.html#licensing",
-      "https://www.molsoft.com/evaluation.html"
+      "https://www.molsoft.com/evaluation.html",
+      "https://www.molsoft.com/icm/release-notes.html",
+      "https://www.molsoft.com/feature-comparison.html",
+      "https://www.molsoft.com/gui/molecule-editor.html"
     ],
     "builtOn": null,
     "appKind": {
@@ -4456,7 +4489,9 @@
       "https://www.ccdc.cam.ac.uk/solutions/software/conquest/",
       "https://www.ccdc.cam.ac.uk/media/conquest-1.pdf#page=18",
       "https://www.ccdc.cam.ac.uk/solutions/csd-licence/",
-      "https://support.ccdc.cam.ac.uk/support/solutions/articles/103000306119-csd-portfolio-software-suites-requirements-and-supported-platforms"
+      "https://support.ccdc.cam.ac.uk/support/solutions/articles/103000306119-csd-portfolio-software-suites-requirements-and-supported-platforms",
+      "https://www.ccdc.cam.ac.uk/media/release-installation-notes-1.pdf#page=5",
+      "https://support.ccdc.cam.ac.uk/support/solutions/articles/103000306198-how-do-i-obtain-conquest-mogul-or-gold-"
     ],
     "builtOn": null,
     "appKind": {

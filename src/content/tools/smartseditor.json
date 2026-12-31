@@ -2,7 +2,27 @@
   "id": "p194",
   "rank": 197,
   "features": {},
-  "hands": null,
+  "hands": {
+    "testedVersion": null,
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64",
+    "route": "NAOMI ChemBio Suite",
+    "artifact": "https://www.zbh.uni-hamburg.de/en/forschung/amd/software/smartseditor.html",
+    "ran": false,
+    "failure": "The University of Hamburg requires registration to download SMARTSeditor as part of the NAOMI suite.",
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [],
+    "canvas": null,
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "Academic and noncommercial users can register for the suite."
+    ],
+    "accessNote": "Registration required"
+  },
   "perf": null,
   "downloadBytes": null,
   "slug": "smartseditor",

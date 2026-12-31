@@ -1,7 +1,19 @@
 {
   "id": "p174",
-  "rank": 132,
+  "rank": 122,
   "features": {
+    "svg-export": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p174",
+      "note": "Saved both drawings as vector SVG files from the editor.",
+      "evidence": "tested"
+    },
+    "model-3d": {
+      "status": "partial",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p174",
+      "note": "Cholesterol produced invalid coordinates with both SMILES and 3D SDF.",
+      "evidence": "tested"
+    },
     "bonds-core": {
       "status": "yes",
       "evidence": "docs",
@@ -218,12 +230,6 @@
       "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/README.md#L24",
       "note": "Builds peptide, nucleic acid and HELM sequences and reads and writes HELM notation."
     },
-    "model-3d": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/04-chemical-analysis.md#L38",
-      "note": "Chem3D plugin shows rotatable ball-and-stick, wireframe and CPK models from RDKit ETKDGv3 conformers with geometry measurements."
-    },
     "cdxml": {
       "status": "yes",
       "evidence": "source",
@@ -266,12 +272,6 @@
       "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-codecs/src/convert.rs#L587",
       "note": "Imports and exports MDL RXN files through chemdraw-codecs."
     },
-    "svg-export": {
-      "status": "yes",
-      "evidence": "source",
-      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-render/src/xcdx_export.rs#L41",
-      "note": "Exports native vector SVG directly from XcdxDocument."
-    },
     "pdf-export": {
       "status": "yes",
       "evidence": "source",
@@ -309,9 +309,55 @@
       "note": "Documents a .cdxpkg plugin format running in an Extism WebAssembly sandbox with workbench UI slots."
     }
   },
-  "hands": null,
+  "hands": {
+    "testedVersion": "0.0.1",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64",
+    "route": "dmg",
+    "artifact": "https://github.com/map-A/chemdraw-rs/releases/download/v0.0.1/ChemDraw-RS-v0.0.1-macOS.dmg",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 62348714,
+    "installedBytes": 125255680,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "failed",
+        "input": "smiles",
+        "image": "evidence/chemdraw-rs/simple.svg",
+        "note": "The automatic layout overlaps bonds. The exported MOL matched caffeine.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "failed",
+        "input": "smiles",
+        "image": "evidence/chemdraw-rs/complex.svg",
+        "note": "Severe overlap. The MOL lost all 11 stereocenters.",
+        "structure": "stereo"
+      },
+      {
+        "fixture": "threed",
+        "result": "failed",
+        "input": "smiles",
+        "image": null,
+        "note": "The 3D panel produced invalid coordinates from both SMILES and the reference SDF.",
+        "structure": null
+      }
+    ],
+    "canvas": "evidence/chemdraw-rs/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "Both untouched SVG exports show the automatic layout. Parts of the drawing extend outside the page in the editor.",
+      "Caffeine kept its molecular identity in MOL. Paclitaxel kept connectivity but lost all 11 stereocenters.",
+      "The 3D panel returned NaN coordinates on both cholesterol inputs. No usable model appeared."
+    ]
+  },
   "perf": null,
-  "downloadBytes": null,
+  "downloadBytes": 62348714,
   "slug": "chemdraw-rs",
   "name": "ChemDraw-RS",
   "tierReason": null,
@@ -354,7 +400,7 @@
     "Independent open-source project unrelated to Revvity ChemDraw.",
     "The README states that the repository has moved to low-frequency maintenance mode.",
     "Cargo.toml and the README specify MIT OR Apache-2.0, while the root LICENSE file contains only the MIT text.",
-    "Release v0.0.1 packages macOS DMG, Windows EXE and MSI, and Linux AppImage and amd64 .deb binaries. The tagged build has not been run to verify packaged RDKit availability or file round trips."
+    "The macOS build produced a crowded fallback layout for both SMILES. The 3D panel returned invalid coordinates for cholesterol."
   ],
   "references": [
     "https://github.com/map-A/chemdraw-rs",
@@ -364,7 +410,11 @@
     "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/02-drawing-basics.md",
     "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/03-academic-formatting.md",
     "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/04-chemical-analysis.md",
-    "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/python_api/README.md"
+    "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/python_api/README.md",
+    "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-algorithms/src/conformer_3d.rs#L151-L183",
+    "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/src-tauri/src/commands/document.rs#L1381-L1387",
+    "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/standalone_plugins/chemdraw-chem3d/src/ui/Chem3DHotLinkWindow.tsx#L80-L94",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p174"
   ],
   "builtOn": {
     "relation": "original",

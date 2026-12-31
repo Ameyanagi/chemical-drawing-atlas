@@ -1,7 +1,23 @@
 {
   "id": "p170",
-  "rank": 153,
+  "rank": 124,
   "features": {
+    "svg-export": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p170",
+      "note": "Saved both drawings as vector SVG files from the editor.",
+      "evidence": "tested"
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p170",
+      "note": "Opened and saved both V2000 MOL files without changing molecular identity.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemkova/f-mol-sdf.webp",
+        "caption": "Paclitaxel after opening the reference MOL. The file supplied the original coordinates."
+      }
+    },
     "bonds-core": {
       "status": "yes",
       "evidence": "docs",
@@ -146,12 +162,6 @@
       "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/docs/editor-reference.md#L342",
       "note": "Supports R-group labels, attachment points, definitions and MDL RGfile read and write."
     },
-    "mol-sdf": {
-      "status": "yes",
-      "evidence": "source",
-      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/apps/chemkova/lib/src/editor/file_format.dart#L10-L13",
-      "note": "Reads and writes V2000 MOL files and RGfiles up to 999 atoms and bonds. SDF support is unconfirmed."
-    },
     "mol-v3000": {
       "status": "no",
       "evidence": "source",
@@ -163,12 +173,6 @@
       "evidence": "source",
       "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/packages/chemkova_core/lib/src/formats/smiles.dart#L30-L31",
       "note": "Exports non-canonical SMILES with stereochemistry to the clipboard. SMILES import is not implemented."
-    },
-    "svg-export": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/docs/editor-reference.md#L1339",
-      "note": "Exports drawings as vector SVG matching the screen drawing list."
     },
     "pdf-export": {
       "status": "yes",
@@ -189,9 +193,54 @@
       "note": "PNG export defaults to a transparent background with an option for a white background."
     }
   },
-  "hands": null,
+  "hands": {
+    "testedVersion": "1.0.3",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64",
+    "route": "zip",
+    "artifact": "https://github.com/emXXina/ChemKova/releases/download/v1.0.3/chemkova-1.0.3-macos-universal.zip",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 21700836,
+    "installedBytes": 52932608,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "mol",
+        "image": "evidence/chemkova/simple.svg",
+        "note": "MOL supplied the layout. The exported MOL matched caffeine.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "mol",
+        "image": "evidence/chemkova/complex.svg",
+        "note": "Some central labels crowd together. All 11 stereocenters survived MOL export.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": null,
+        "image": null,
+        "note": "No rotatable 3D viewer was found in the tested editor.",
+        "structure": null
+      }
+    ],
+    "canvas": "evidence/chemkova/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "The editor did not open SMILES files. Both drawings use the reference MOL coordinates.",
+      "The macOS bundle reports 1.0.3, build 5."
+    ]
+  },
   "perf": null,
-  "downloadBytes": null,
+  "downloadBytes": 21700836,
   "slug": "chemkova",
   "name": "ChemKova",
   "tierReason": null,
@@ -239,7 +288,8 @@
     "https://github.com/emXXina/ChemKova/blob/v1.0.3/README.md",
     "https://github.com/emXXina/ChemKova/blob/v1.0.3/KNOWN-LIMITATIONS.md",
     "https://github.com/emXXina/ChemKova/blob/v1.0.3/docs/editor-reference.md",
-    "https://github.com/emXXina/ChemKova/blob/v1.0.3/REUSE.toml"
+    "https://github.com/emXXina/ChemKova/blob/v1.0.3/REUSE.toml",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p170"
   ],
   "builtOn": {
     "relation": "original",

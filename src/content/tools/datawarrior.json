@@ -1,10 +1,58 @@
 {
   "id": "p196",
-  "rank": 186,
+  "rank": 133,
   "features": {},
-  "hands": null,
+  "hands": {
+    "testedVersion": "6.7.4",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64",
+    "route": "dmg",
+    "artifact": "https://openmolecules.org/datawarrior/update/datawarrior_v06.07.04.jar",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 224653973,
+    "installedBytes": 661995520,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/datawarrior/simple.png",
+        "note": "DataWarrior detected a SMILES column. Its V3000 structure matched caffeine.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/datawarrior/complex.png",
+        "note": "The default layout crowds oxygen labels. V3000 retained all 11 stereocenters.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/datawarrior/threed.png",
+        "note": "Generate Conformers produced one model. Its 3D SD file retained all eight centers.",
+        "structure": "match",
+        "coordinateCheck": "match"
+      }
+    ],
+    "canvas": null,
+    "canvasLight": null,
+    "canvasDark": "evidence/datawarrior/canvas-dark.webp",
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "The 6.1.0 installer offered 6.7.4. We launched the unmodified update JAR in an isolated copy of the macOS bundle.",
+      "The 2D images are crops from the molecule editor. We left the default dark colors and layout intact.",
+      "The 3D image shows the rotating molecular detail pane after MMFF94s+ minimization. We exported its coordinates separately from the 2D table.",
+      "The download size covers the installer. The update added a separate 59,107,003-byte download."
+    ]
+  },
   "perf": null,
-  "downloadBytes": null,
+  "downloadBytes": 224653973,
   "slug": "datawarrior",
   "name": "DataWarrior / Osiris",
   "tierReason": "DataWarrior is built around analysis tables and structure filters. Its sketcher enters molecules and search fragments into that workflow.",
@@ -42,7 +90,7 @@
     "Java"
   ],
   "caveats": [
-    "The installer is 6.1.0. In-app updates may install a later version.",
+    "The desktop download is installer 6.1.0. Its update service offered version 6.7.4, the build used here.",
     "Query features stored in ID-Codes do not establish SMARTS file interchange."
   ],
   "references": [
@@ -50,7 +98,8 @@
     "https://openmolecules.org/datawarrior/download.html",
     "https://github.com/thsa/datawarrior",
     "https://github.com/thsa/datawarrior/blob/master/README.md#license",
-    "https://openmolecules.org/datawarrior/index.html"
+    "https://openmolecules.org/datawarrior/index.html",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p196"
   ],
   "builtOn": {
     "relation": null,
@@ -76,10 +125,10 @@
   },
   "tier": "related",
   "version": {
-    "name": "6.1.0",
+    "name": "6.7.4",
     "date": null,
     "source": "https://openmolecules.org/datawarrior/download.html",
-    "note": "Latest published installer. Automatic updates can install a newer build.",
+    "note": "The 6.1.0 installer offered 6.7.4. About confirmed version 6.7.4, built 7 December 2026.",
     "checkedOn": "2026-12-31"
   },
   "github": {

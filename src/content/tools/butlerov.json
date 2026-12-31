@@ -2,7 +2,7 @@
   "id": "p56",
   "slug": "butlerov",
   "name": "Butlerov",
-  "rank": 77,
+  "rank": 78,
   "tier": "embeddable",
   "tierReason": "Butlerov primarily supplies a single-structure input component for embedding in web applications.",
   "summary": "An embeddable 2D chemical structure editor for drawing molecules in web applications.",

@@ -2,7 +2,7 @@
   "id": "p93",
   "slug": "chempencil",
   "name": "ChemPencil",
-  "rank": 141,
+  "rank": 153,
   "tier": "alternative",
   "tierReason": "Released desktop editors support 2D structures, reaction schemes, and vector publication exports.",
   "summary": "A desktop editor for drawing 2D chemical structures, reaction schemes, and publication figures.",

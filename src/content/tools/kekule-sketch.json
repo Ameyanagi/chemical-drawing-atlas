@@ -1,7 +1,43 @@
 {
   "id": "p171",
-  "rank": 169,
+  "rank": 108,
   "features": {
+    "smiles": {
+      "status": "partial",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p171",
+      "note": "Paclitaxel lost all 11 stereocenters during SMILES exchange.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/kekule-sketch/f-smiles.webp",
+        "caption": "Paclitaxel from SMILES. The exported SMILES no longer specifies the stereocenters."
+      }
+    },
+    "formula-mass": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p171",
+      "note": "Caffeine gave C₈H₁₀N₄O₂ and 194.194 g/mol.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/kekule-sketch/f-formula-mass.webp",
+        "caption": "Kekule Sketch displays the formula, mass, SMILES and atom count alongside caffeine."
+      }
+    },
+    "model-3d": {
+      "status": "partial",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p171",
+      "note": "Cholesterol rotated, but the saved coordinates changed its stereochemistry.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/kekule-sketch/f-model-3d.webp",
+        "caption": "The in-app check passed. A separate check of the 3D coordinates found a stereochemical difference."
+      }
+    },
+    "geometry-optimization": {
+      "status": "partial",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p171",
+      "note": "Generate 3D minimized cholesterol with MMFF94. The resulting stereochemistry differed.",
+      "evidence": "tested"
+    },
     "bonds-core": {
       "status": "yes",
       "evidence": "docs",
@@ -62,29 +98,11 @@
       "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L158",
       "note": "The Limits and FAQ sections explicitly state there is no E/Z or R/S perception."
     },
-    "formula-mass": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L92",
-      "note": "Displays live molecular formula, molecular weight and net charge."
-    },
     "markush": {
       "status": "no",
       "evidence": "docs",
       "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L158",
       "note": "The Limits section explicitly states there are no query atoms or R-groups."
-    },
-    "model-3d": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L83",
-      "note": "Generate 3D builds a conformer with RDKit and opens a rotatable, zoomable 3D view with built-in geometry checks."
-    },
-    "geometry-optimization": {
-      "status": "partial",
-      "evidence": "docs",
-      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L65-L66",
-      "note": "MMFF94 or UFF minimization runs within Generate 3D when building a 3D structure. A separate command to minimize existing 3D coordinates is unconfirmed."
     },
     "cdx": {
       "status": "no",
@@ -110,12 +128,6 @@
       "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L213",
       "note": "The FAQ explicitly states that the app opens only the first molecule in an SDF file."
     },
-    "smiles": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L62-L63",
-      "note": "Reads and writes SMILES and exports CXSMILES."
-    },
     "inchi": {
       "status": "yes",
       "evidence": "docs",
@@ -129,9 +141,56 @@
       "note": "PNG export always fills the offscreen canvas with opaque white #fff before drawing."
     }
   },
-  "hands": null,
+  "hands": {
+    "testedVersion": "1.0.7",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64",
+    "route": "zip",
+    "artifact": "https://github.com/sachinharle/kekule-sketch/releases/download/v1.0.7/Kekule.Sketch-1.0.7-arm64.zip",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 118645579,
+    "installedBytes": 292470784,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/kekule-sketch/simple.png",
+        "note": "The formula and atom count agreed with caffeine.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "failed",
+        "input": "smiles",
+        "image": "evidence/kekule-sketch/complex.png",
+        "note": "The saved MOL and SMILES lost all 11 stereocenters.",
+        "structure": "stereo"
+      },
+      {
+        "fixture": "threed",
+        "result": "failed",
+        "input": "smiles",
+        "image": "evidence/kekule-sketch/threed.png",
+        "note": "The geometry check passed, but the exported coordinates give a different stereoisomer.",
+        "structure": "stereo",
+        "coordinateCheck": "stereo"
+      }
+    ],
+    "canvas": "evidence/kekule-sketch/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "The default PNG shows the layout exactly as generated. No cleanup was applied.",
+      "Both paclitaxel exports kept the connectivity but omitted all 11 stereocenters.",
+      "The editor reported that the 3D check passed. Reading the saved coordinates gave a different cholesterol stereoisomer."
+    ]
+  },
   "perf": null,
-  "downloadBytes": null,
+  "downloadBytes": 118645579,
   "slug": "kekule-sketch",
   "name": "Kekule Sketch",
   "tierReason": null,
@@ -179,7 +238,8 @@
     "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md",
     "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/package.json",
     "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/CITATION.cff",
-    "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/src/vendor/rdkit/THIRD-PARTY-NOTICES.txt"
+    "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/src/vendor/rdkit/THIRD-PARTY-NOTICES.txt",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p171"
   ],
   "builtOn": {
     "relation": "original",

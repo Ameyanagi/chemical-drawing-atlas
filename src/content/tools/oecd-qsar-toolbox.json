@@ -1,8 +1,28 @@
 {
   "id": "p195",
-  "rank": 195,
+  "rank": 196,
   "features": {},
-  "hands": null,
+  "hands": {
+    "testedVersion": null,
+    "testedOn": "2026-12-31",
+    "platform": "Windows 11 Pro 26H2 x64",
+    "route": "Windows installer",
+    "artifact": "https://qsartoolbox.org/download/",
+    "ran": false,
+    "failure": "The installer link for 4.9.1 redirected to the QSAR Toolbox sign-in page. We did not obtain an installer.",
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [],
+    "canvas": null,
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "The separate patch needs an existing 4.9 installation."
+    ],
+    "accessNote": "Download requires a QSAR Toolbox account"
+  },
   "perf": null,
   "downloadBytes": null,
   "slug": "oecd-qsar-toolbox",

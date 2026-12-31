@@ -19,14 +19,18 @@ const { total } = Astro.props;
   ))}
   <details class="filter-menu" data-features>
     <summary>Has feature<span class="filter-count" hidden></span></summary>
-    <div class="filter-pop max-h-80 overflow-y-auto md:right-0 md:left-auto md:w-72">
-      <label class="border-line mb-1 border-b font-semibold"><input type="checkbox" data-filter="free" />Only without paying</label>
+    <div class="filter-pop max-h-80 overflow-y-auto md:w-72 xl:right-0 xl:left-auto">
+      <div class="bg-paper border-line sticky -top-1.5 z-10 -mx-1.5 -mt-1.5 mb-1 border-b px-2 pt-2 pb-1.5">
+        <input class="field mb-1 w-full text-[0.9rem]" type="search" data-feature-search placeholder={`Filter ${features.length} features…`} aria-label="Filter features list" />
+        <label class="font-semibold"><input type="checkbox" data-filter="free" />Only without paying</label>
+      </div>
       {groups.map((group) => (
-        <>
+        <div data-feature-group>
           <p class="filter-heading">{group.name}</p>
-          {features.filter((feature) => feature.group === group.id).map((feature) => <label><input type="checkbox" data-filter="option" value={feature.id} />{feature.name}</label>)}
-        </>
+          {features.filter((feature) => feature.group === group.id).map((feature) => <label data-feature-item={feature.name.toLowerCase()}><input type="checkbox" data-filter="option" value={feature.id} />{feature.name}</label>)}
+        </div>
       ))}
+      <p class="text-muted px-2 py-1.5 text-[0.85rem]" data-feature-empty hidden>No matching features.</p>
     </div>
   </details>
   <slot name="menus" />

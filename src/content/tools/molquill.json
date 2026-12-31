@@ -1,8 +1,54 @@
 {
   "id": "p180",
-  "rank": 194,
+  "rank": 137,
   "features": {},
-  "hands": null,
+  "hands": {
+    "testedVersion": "0.4.0",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Python 3.12.15, portable CLI",
+    "route": "source",
+    "artifact": "https://github.com/huangchengzhi123/molquill-chemdraw/releases/tag/v0.4.0",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/molquill/simple.svg",
+        "note": "The CDXML retained all 14 heavy atoms and 15 bonds after reopening.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/molquill/complex.svg",
+        "note": "MolQuill warned of crowding. The CDXML retained all 11 stereocenters after reopening.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": null,
+        "image": null,
+        "note": "The drawing CLI has no rotatable 3D viewer.",
+        "structure": null
+      }
+    ],
+    "canvas": null,
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "The local command line generated CDXML, SVG and PNG directly from SMILES in its default studio style.",
+      "Both CDXML files matched the reference structures before and after MolQuill read them back and redrew them.",
+      "The portable engine used RDKit 2026.09.3. We did not test the Windows CDX bridge."
+    ]
+  },
   "perf": null,
   "downloadBytes": null,
   "slug": "molquill",
@@ -43,14 +89,15 @@
   ],
   "caveats": [
     "The portable CLI needs Python 3.11 or newer and compatible RDKit packages. Native CDX checks need a licensed Windows copy of ChemDraw.",
-    "We inspected the publisher’s sample CDXML. Its three structures matched the stated formulas and each had one S center. We did not run the generator."
+    "The portable CLI preserved caffeine and paclitaxel in CDXML. The publisher’s sample series is a separate example."
   ],
   "references": [
     "https://github.com/huangchengzhi123/molquill-chemdraw/blob/v0.4.0/gallery/series.cdxml",
     "https://github.com/huangchengzhi123/molquill-chemdraw/releases/tag/v0.4.0",
     "https://github.com/huangchengzhi123/molquill-chemdraw/blob/v0.4.0/README.md",
     "https://github.com/huangchengzhi123/molquill-chemdraw",
-    "https://github.com/huangchengzhi123/molquill-chemdraw/blob/v0.4.0/skills/molquill-chemdraw/references/runtime.md"
+    "https://github.com/huangchengzhi123/molquill-chemdraw/blob/v0.4.0/skills/molquill-chemdraw/references/runtime.md",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p180"
   ],
   "builtOn": {
     "relation": null,

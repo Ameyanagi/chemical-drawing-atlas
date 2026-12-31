@@ -556,4 +556,5 @@ for rank, tool in enumerate(ranked, start=1):
     (content / f"{tool['slug']}.json").write_text(json.dumps(tool, indent=2, ensure_ascii=False) + "\n")
 for name in old_files - published_files(records):
     (repo / "public" / name).unlink(missing_ok=True)
-print(len(records), "tools written;", sum(bool(t["hands"]) for t in records), "with hands-on results")
+runs = sum(1 for t in records if t["hands"] and t["hands"]["ran"])
+print(f"{len(records)} tools written, {runs} with hands-on results")

@@ -1,262 +1,697 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Legend from '../components/Legend.astro';
-import Mark from '../components/Mark.astro';
-import Canvas from '../components/Canvas.astro';
 import FilterBar from '../components/FilterBar.astro';
-import Thumb from '../components/Thumb.astro';
 import { href } from '../lib/paths';
-import { downloadSize, featureEngine, firstCommit, historyLabel, featureOf, features, featuresOf, freeFeaturesOf, groups, installedSize, isTested, licenseShort, measuredNote, memoryUse, loadTools, mainLanguage, molecules, otherLanguages, planTag, plansLabel, platformNames, proofOf, reliesOn, rendererFeatures, rendererLabel, starsCount, starsDate, thirdPartyLibraries, thirdPartySummary, toolTags, type Tool } from '../lib/tools';
+import {
+  buildToolFragment,
+  COMPARE_SCHEMA,
+  STARTING_SET,
+} from '../lib/compare-columns';
+import {
+  featuresOf,
+  freeFeaturesOf,
+  isTested,
+  loadTools,
+  toolTags,
+} from '../lib/tools';
 
 const tools = (await loadTools()).filter((tool) => tool.tier !== 'related');
-const starting = new Set(['chemdraw', 'reshiki', 'moldraw', 'octet-draw', 'chemdraft', 'ketcher', 'marvin-js']);
-const notPublished = 'Not published';
+const startingTools = tools.filter((tool) => STARTING_SET.has(tool.slug));
+const rankBySlug = new Map(tools.map((tool, index) => [tool.slug, index]));
+const fragmentsBySlug = new Map(tools.map((tool) => [tool.slug, buildToolFragment(tool)]));
 const byName = [...tools].sort((a, b) => a.name.localeCompare(b.name));
-const day = (date: string) => {
-  const parsed = new Date(date);
-  return Number.isNaN(parsed.getTime()) ? date : parsed.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
-};
-const sameVersion = (a: string, b: string) =>
-  a.replace(/^v/i, '').trim().toLowerCase() === b.replace(/^v/i, '').trim().toLowerCase();
-// The release we found and the build we ran sit on separate lines, each with its own date.
-function runNote(tool: Tool) {
-  const { hands } = tool;
-  if (!hands) return null;
-  const build = hands.testedVersion;
-  const date = day(hands.testedOn);
-  // A failed attempt is stated plainly with its date, without guessing why it stopped.
-  if (!isTested(tool)) return `Could not test ${build ? `${build} ` : ''}on ${date}`;
-  const verb = hands.captures.some((capture) => capture.result === 'ok' && capture.image) ? 'Drawn' : 'Ran';
-  return build && !(tool.version.name && sameVersion(build, tool.version.name)) ? `${verb} with ${build} on ${date}` : `${verb} on ${date}`;
-}
-function versionCell(tool: Tool) {
-  const { name, date, source, checkedOn, current } = tool.version;
-  return {
-    prefix: name && current === false ? 'Last known ' : null,
-    label: name ?? 'Version unconfirmed',
-    hasName: Boolean(name),
-    href: source?.startsWith('http') ? source : null,
-    dates: [name && date && `released ${day(date)}`, checkedOn && `checked ${day(checkedOn)}`].filter(Boolean).join(', '),
-    note: runNote(tool),
-  };
-}
-interface Fact { label: string; value: (tool: Tool) => string; source?: (tool: Tool) => string | null | undefined; detail?: (tool: Tool) => string | null | undefined }
-const sections: { title: string; note?: string; rows: Fact[] }[] = [
-  {
-    title: 'How it is built',
-    rows: [
-      { label: 'Renderer', value: rendererLabel, source: (tool) => tool.renderer?.source },
-      { label: 'Main language', value: mainLanguage },
-      { label: 'Other languages', value: otherLanguages },
-      { label: 'Interface framework', value: (tool) => tool.engine.ui ?? notPublished, source: (tool) => tool.engine.source },
-    ],
-  },
-  {
-    title: 'Library behind each feature',
-    rows: rendererFeatures.map((id) => ({
-      label: features.find((feature) => feature.id === id)?.name ?? id,
-      value: (tool: Tool) => featureEngine(tool, id),
-      source: (tool: Tool) => featureOf(tool, id).engine?.source,
-    })),
-  },
-  {
-    title: 'Price, license, size and memory',
-    note: measuredNote,
-    rows: [
-      { label: 'Runs on', value: (tool) => platformNames(tool).join(', ') || notPublished },
-      { label: 'Price', value: (tool) => tool.price.text, source: (tool) => tool.price.source },
-      { label: 'Plans', value: (tool) => plansLabel(tool) ?? 'One plan, or none' },
-      { label: 'License', value: licenseShort, source: (tool) => tool.license.source },
-      { label: 'Third-party licenses', value: thirdPartySummary, source: (tool) => tool.thirdParty.source ?? tool.thirdParty.notice, detail: thirdPartyLibraries },
-      { label: 'Download size', value: downloadSize },
-      { label: 'Installed size', value: installedSize },
-      { label: 'Memory at idle', value: (tool) => memoryUse(tool, 'idleMb') },
-      { label: 'Memory with paclitaxel', value: (tool) => memoryUse(tool, 'paclitaxelMb') },
-    ],
-  },
-];
+const testedCount = tools.filter(isTested).length;
+const fragmentBase = href('data/compare/');
 ---
 <Layout title="Compare features" description="Every feature, tool by tool, with evidence for each mark.">
-  <section class="page py-10">
-    <h1 class="text-5xl">Compare features</h1>
-    <p class="lede mt-4">Select a drawing or screenshot to enlarge it here, or a feature to see every tool that has it.</p>
-    <div class="mt-6">
-      <FilterBar total={tools.length}>
-        <details slot="menus" class="filter-menu">
-          <summary>Pick tools</summary>
-          <div class="filter-pop max-h-80 overflow-y-auto md:right-0 md:left-auto md:w-72" id="tool-picker">
-            {byName.map((tool) => <label><input type="checkbox" value={tool.slug} checked={starting.has(tool.slug)} data-start={starting.has(tool.slug) ? 'yes' : undefined} data-name={tool.name.toLowerCase()} data-tags={toolTags(tool).join(' ')} data-has={featuresOf(tool).join(' ')} data-free={freeFeaturesOf(tool).join(' ')} />{tool.name}</label>)}
-          </div>
-        </details>
-        <p slot="status" class="font-semibold"><span id="tool-count">{starting.size}</span> of {tools.length} tools shown</p>
-        <div slot="status" class="flex flex-wrap items-center gap-x-4" id="tool-actions">
-          <button class="text-button" type="button" data-action="all">Show all</button>
-          <button class="text-button" type="button" data-action="default">Back to the starting 7</button>
-          <label class="flex items-center gap-1.5 text-[0.95rem]"><input type="checkbox" id="differences" /> Only rows that differ</label>
-        </div>
-      </FilterBar>
-    </div>
-    <div class="mt-4"><Legend /></div>
-  </section>
-  <section class="page">
-    <div class="table-wrap max-h-[80vh] overflow-y-auto" tabindex="0" role="region" aria-label="Feature comparison table">
-      <table class="data-table" id="matrix">
-        <thead>
-          <tr>
-            <th scope="col" class="sticky left-0 z-20 min-w-36 md:min-w-56">Feature</th>
-            {tools.map((tool) => <th scope="col" class="min-w-40 align-top" data-tool={tool.slug}><a class="no-underline" href={href(`tools/${tool.slug}/`)}>{tool.name}</a></th>)}
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row" class="bg-paper sticky left-0 z-[5] font-semibold">GitHub</th>
-            {tools.map((tool) => (
-              <td class="min-w-40 text-[0.9rem]" data-tool={tool.slug}>
-                {tool.github ? <><a class="font-semibold" href={tool.github.url}>{starsCount(tool) ?? 'Repository'}</a> {starsDate(tool)}</> : 'No public repository'}
-                {tool.github && <span class="cell-note">{tool.github.url.replace('https://github.com/', '')}</span>}
-              </td>
-            ))}
-          </tr>
-          <tr>
-            <th scope="row" class="bg-paper sticky left-0 z-[5] font-semibold">First commit</th>
-            {tools.map((tool) => (
-              <td class="min-w-40 text-[0.9rem]" data-tool={tool.slug}>
-                {firstCommit(tool) ?? 'Not public'}
-                {historyLabel(tool) && <span class="cell-note">{historyLabel(tool)}</span>}
-              </td>
-            ))}
-          </tr>
-          <tr>
-            <th scope="row" class="bg-paper sticky left-0 z-[5] font-semibold">Relies on</th>
-            {tools.map((tool) => (
-              <td class="min-w-40 text-[0.9rem]" data-tool={tool.slug}>
-                {tool.builtOn?.source?.startsWith('http') ? <a href={tool.builtOn.source}>{reliesOn(tool)}</a> : reliesOn(tool)}
-                {tool.builtOn?.note && <span class="cell-note">{tool.builtOn.note}</span>}
-              </td>
-            ))}
-          </tr>
-          <tr>
-            <th scope="row" class="bg-paper sticky left-0 z-[5] font-semibold">Version</th>
-            {tools.map((tool) => {
-              const cell = versionCell(tool);
-              return (
-                <td class="min-w-40 text-[0.9rem] [overflow-wrap:anywhere]" data-tool={tool.slug}>
-                  {cell.prefix}
-                  {cell.href ? <a class:list={{ 'font-semibold': cell.hasName }} href={cell.href}>{cell.label}</a> : <span class:list={{ 'font-semibold': cell.hasName }}>{cell.label}</span>}
-                  {cell.dates && `, ${cell.dates}`}
-                  {cell.note && <span class="cell-note">{cell.note}</span>}
-                </td>
-              );
-            })}
-          </tr>
-        </tbody>
-        <tbody>
-          <tr><th colspan={tools.length + 1} scope="colgroup" class="bg-paper text-lg"><span class="group-title">Main canvas and default drawings</span></th></tr>
-          {(['light', 'dark'] as const).map((mode) => (
-            <tr>
-              <th scope="row" class="bg-paper sticky left-0 z-[5] font-normal">Main canvas, {mode} mode</th>
-              {tools.map((tool) => <td data-tool={tool.slug}><Canvas class="h-24 w-36" tool={tool} mode={mode} /></td>)}
-            </tr>
-          ))}
-          {molecules.map((molecule) => (
-            <tr>
-              <th scope="row" class="bg-paper sticky left-0 z-[5] font-normal">{molecule.label}</th>
-              {tools.map((tool) => <td data-tool={tool.slug}><Thumb class="h-24 w-36" tool={tool} fixture={molecule.id} /></td>)}
-            </tr>
-          ))}
-        </tbody>
-        {sections.map((section) => (
-          <tbody>
-            <tr><th colspan={tools.length + 1} scope="colgroup" class="bg-paper text-lg"><span class="group-title">{section.title}{section.note && <span class="text-muted mt-1 block max-w-[70ch] text-[0.85rem] leading-snug font-normal whitespace-normal">{section.note}</span>}</span></th></tr>
-            {section.rows.map((row) => (
-              <tr>
-                <th scope="row" class="bg-paper sticky left-0 z-[5] font-normal">{row.label}</th>
-                {tools.map((tool) => {
-                  const source = row.source?.(tool);
-                  const detail = row.detail?.(tool);
+  <div id="compare-app">
+    <section class="page py-10">
+      <h1 class="text-5xl">Compare features</h1>
+      <p class="lede mt-4">Select a drawing or screenshot to enlarge it here, or a feature to see every tool that has it.</p>
+      <div class="mt-6">
+        <FilterBar total={tools.length}>
+          <details slot="menus" class="filter-menu" id="tool-picker-menu">
+            <summary>Pick tools<span class="filter-count" id="picker-count">{startingTools.length}</span></summary>
+            <div class="filter-pop compare-picker-pop">
+              <div class="compare-picker-head">
+                <input
+                  class="field w-full text-[0.9rem]"
+                  type="search"
+                  id="picker-search"
+                  placeholder={`Find among ${tools.length} tools…`}
+                  aria-label="Find a tool in the picker"
+                />
+                <div class="compare-picker-tabs" role="group" aria-label="Filter tool picker list">
+                  <button type="button" class="compare-tab" data-picker-tab="all" aria-pressed="true">
+                    All <span>{tools.length}</span>
+                  </button>
+                  <button type="button" class="compare-tab" data-picker-tab="selected" aria-pressed="false">
+                    Selected <span data-picker-tab-count="selected">{startingTools.length}</span>
+                  </button>
+                  <button type="button" class="compare-tab" data-picker-tab="tested" aria-pressed="false">
+                    Tested <span>{testedCount}</span>
+                  </button>
+                </div>
+                <div class="compare-picker-actions">
+                  <span class="text-muted text-[0.8rem]" id="picker-match-info">{tools.length} shown</span>
+                  <div class="flex items-center gap-3">
+                    <button type="button" class="text-button text-[0.85rem]" data-picker-action="select-shown">Add shown</button>
+                    <button type="button" class="text-button text-[0.85rem]" data-picker-action="clear-all">Clear</button>
+                  </div>
+                </div>
+              </div>
+              <div class="compare-picker-list" id="tool-picker">
+                {byName.map((tool) => {
+                  const hasList = featuresOf(tool).join(' ');
+                  const freeList = freeFeaturesOf(tool).join(' ');
+                  const kind = tool.appKind.desktop && tool.appKind.web
+                    ? 'Desktop & Web'
+                    : tool.appKind.desktop
+                      ? 'Desktop'
+                      : tool.appKind.web
+                        ? 'Web'
+                        : '';
                   return (
-                    <td class="min-w-40 text-[0.9rem]" data-tool={tool.slug}>
-                      {source?.startsWith('http') ? <a href={source}>{row.value(tool)}</a> : row.value(tool)}
-                      {detail && <span class="cell-note">{detail}</span>}
-                    </td>
+                    <label class="compare-picker-item" data-picker-item>
+                      <input
+                        type="checkbox"
+                        value={tool.slug}
+                        checked={STARTING_SET.has(tool.slug)}
+                        data-start={STARTING_SET.has(tool.slug) ? 'yes' : undefined}
+                        data-rank={rankBySlug.get(tool.slug)}
+                        data-hash={fragmentsBySlug.get(tool.slug)?.hash}
+                        data-tested={isTested(tool) ? 'yes' : undefined}
+                        data-label={tool.name}
+                        data-name={tool.name.toLowerCase()}
+                        data-tags={toolTags(tool).join(' ')}
+                        data-has={hasList}
+                        data-free={freeList === hasList ? undefined : freeList}
+                      />
+                      <span class="compare-picker-name">{tool.name}</span>
+                      <span class="compare-picker-meta">
+                        {isTested(tool) && <span class="compare-tested-dot" title="Tested hands-on" aria-hidden="true"></span>}
+                        {kind}
+                      </span>
+                    </label>
                   );
                 })}
-              </tr>
+              </div>
+              <p class="text-muted px-3 py-2 text-[0.85rem]" id="picker-empty" hidden>No matching tools.</p>
+            </div>
+          </details>
+          <p slot="status" class="font-semibold"><span id="tool-count">{startingTools.length}</span> of {tools.length} tools shown</p>
+          <div slot="status" class="flex flex-wrap items-center gap-x-4 gap-y-1" id="tool-actions">
+            <button class="text-button" type="button" data-action="all">Show all</button>
+            <button class="text-button" type="button" data-action="default">Back to the starting 7</button>
+            <label class="flex items-center gap-1.5 text-[0.95rem]"><input type="checkbox" id="differences" /> Only rows that differ</label>
+          </div>
+        </FilterBar>
+      </div>
+      <div class="mt-4"><Legend /></div>
+    </section>
+
+    <section class="page">
+      <div class="compare-tray" id="compare-tray" role="group" aria-label="Selected tools">
+        <div class="compare-tray-list" id="compare-tray-list">
+          {startingTools.map((tool) => (
+            <span class:list={['compare-chip', { 'compare-chip-pinned': tool.slug === 'chemdraw' || tool.slug === 'reshiki' }]}>
+              <button type="button" class="compare-chip-jump" data-jump-tool={tool.slug} title={`Scroll to ${tool.name}`}>{tool.name}</button>
+              <button type="button" class="compare-chip-remove" data-remove-tool={tool.slug} aria-label={`Remove ${tool.name} from comparison`} title={`Remove ${tool.name}`}>&times;</button>
+            </span>
+          ))}
+        </div>
+      </div>
+
+      <div class="compare-banners">
+        <p class="compare-status text-muted text-[0.9rem]" id="compare-status" role="status" aria-live="polite" hidden></p>
+        <p class="compare-diff-status text-muted text-[0.9rem]" id="diff-status" role="status" aria-live="polite" hidden></p>
+        <div class="compare-error" id="compare-error" role="alert" hidden>
+          <span id="compare-error-text"></span>
+          <button type="button" class="text-button font-semibold" id="compare-retry">Retry</button>
+        </div>
+      </div>
+
+      <div class="compare-empty" id="compare-empty" hidden>
+        <p class="font-semibold" id="compare-empty-text">No tools are currently selected for comparison.</p>
+        <div class="mt-3 flex flex-wrap gap-3">
+          <button class="button" type="button" data-action="default">Back to the starting 7</button>
+          <button class="text-button" type="button" data-action="all">Show all {tools.length} tools</button>
+        </div>
+      </div>
+
+      <div class="compare-shell" id="matrix-shell" data-scrolled-left="false" data-scrolled-right="false" data-has-overflow="false">
+        <div class="compare-toolbar" id="compare-nav">
+          <nav class="compare-sections" id="section-nav" aria-label="Jump to table section">
+            {COMPARE_SCHEMA.sections.map((section, index) => (
+              <button
+                type="button"
+                class:list={['compare-section-pill', { 'is-active': index === 0 }]}
+                data-jump-section={section.id}
+                aria-current={index === 0 ? 'true' : undefined}
+              >
+                {section.shortTitle}
+              </button>
             ))}
-          </tbody>
-        ))}
-        {groups.map((group) => (
-          <tbody>
-            <tr><th colspan={tools.length + 1} scope="colgroup" class="bg-paper text-lg"><span class="group-title">{group.name}</span></th></tr>
-            {features.filter((feature) => feature.group === group.id).map((feature) => (
-              <tr data-row>
-                <th scope="row" class="bg-paper sticky left-0 z-[5] font-normal" title={feature.test}><a href={href(`features/${feature.id}/`)}>{feature.name}</a></th>
-                {tools.map((tool) => {
-                  const value = featureOf(tool, feature.id);
-                  return <td data-tool={tool.slug} data-value={value.status}><Mark feature={value} proof={proofOf(tool, feature.id)} reason thumb plan={planTag(tool, feature.id)} />{feature.id === 'embed' && Boolean(tool.embedding?.methods.length) && <span class="cell-note">{tool.embedding?.methods.join(', ')}{value.status === 'yes' && tool.embedding?.limit && `. ${tool.embedding.limit}`}</span>}</td>;
-                })}
+          </nav>
+          <div class="compare-pan" role="group" aria-label="Table column navigation">
+            <span class="compare-range" id="scroll-range">{startingTools.length} columns</span>
+            <div class="compare-pan-buttons">
+              <button type="button" class="compare-pan-btn" id="scroll-left" aria-label="Scroll table left" title="Scroll left" disabled>&larr;</button>
+              <button type="button" class="compare-pan-btn" id="scroll-right" aria-label="Scroll table right" title="Scroll right" disabled>&rarr;</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="table-wrap compare-table-wrap max-h-[80vh] overflow-y-auto" id="matrix-wrap" tabindex="0" role="region" aria-label="Feature comparison table">
+          <table class="data-table" id="matrix" data-fragment-base={fragmentBase}>
+            <thead>
+              <tr>
+                <th scope="col" class="compare-corner sticky left-0 z-30 min-w-36 md:min-w-56">Feature</th>
+                {startingTools.map((tool) => (
+                  <th
+                    scope="col"
+                    class="min-w-40 align-top"
+                    data-tool={tool.slug}
+                    set:html={fragmentsBySlug.get(tool.slug)?.fragment.header}
+                  />
+                ))}
               </tr>
+            </thead>
+            {COMPARE_SCHEMA.sections.map((section) => (
+              <tbody data-section-id={section.id} data-feature-group={section.isFeatureGroup ? 'yes' : undefined}>
+                {section.title && (
+                  <tr class="compare-group-row">
+                    <th colspan={startingTools.length + 1} scope="colgroup" class="bg-paper text-lg">
+                      <span class="group-title">
+                        {section.title}
+                        {section.note && (
+                          <span class="text-muted mt-1 block max-w-[70ch] text-[0.85rem] leading-snug font-normal whitespace-normal">
+                            {section.note}
+                          </span>
+                        )}
+                      </span>
+                    </th>
+                  </tr>
+                )}
+                {section.rows.map((row) => (
+                  row.featureId ? (
+                    <tr data-row>
+                      <th
+                        scope="row"
+                        class="compare-row-head bg-paper sticky left-0 z-[5] font-normal"
+                        title={row.title}
+                        data-row-id={row.id}
+                        data-feature-id={row.featureId}
+                      >
+                        {row.href ? <a href={row.href}>{row.label}</a> : row.label}
+                      </th>
+                      {startingTools.map((tool) => {
+                        const frag = fragmentsBySlug.get(tool.slug)!.fragment;
+                        return (
+                          <td
+                            data-tool={tool.slug}
+                            data-value={frag.values[row.featureId!]}
+                            set:html={frag.cells[row.index]}
+                          />
+                        );
+                      })}
+                    </tr>
+                  ) : (
+                    <tr data-zoom-group={section.id === 'drawings' ? '' : undefined}>
+                      <th
+                        scope="row"
+                        class:list={['compare-row-head bg-paper sticky left-0 z-[5]', row.headerBold ? 'font-semibold' : 'font-normal']}
+                        title={row.title}
+                        data-row-id={row.id}
+                        data-cell-class={row.cellClass || undefined}
+                      >
+                        {row.href ? <a href={row.href}>{row.label}</a> : row.label}
+                      </th>
+                      {startingTools.map((tool) => {
+                        const frag = fragmentsBySlug.get(tool.slug)!.fragment;
+                        return (
+                          <td
+                            class={row.cellClass || undefined}
+                            data-tool={tool.slug}
+                            set:html={frag.cells[row.index]}
+                          />
+                        );
+                      })}
+                    </tr>
+                  )
+                ))}
+              </tbody>
             ))}
-          </tbody>
-        ))}
-      </table>
-    </div>
-  </section>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
 </Layout>
-<style id="matrix-columns" is:inline></style>
+
+<script is:inline>
+  // Prune unrequested starting columns before first paint on custom ?tools= deep links so hidden images are never fetched.
+  (() => {
+    const params = new URLSearchParams(location.search);
+    if (!params.has('tools')) return;
+    const wanted = new Set((params.get('tools') || '').split(',').map((s) => s.trim()).filter(Boolean));
+    const table = document.getElementById('matrix');
+    if (!table) return;
+    const headers = table.querySelectorAll('thead th[data-tool]');
+    const drop = [];
+    headers.forEach((th, idx) => {
+      if (!wanted.has(th.getAttribute('data-tool') || '')) drop.push(idx);
+    });
+    if (drop.length === 0) return;
+    const headRow = table.querySelector('thead tr');
+    const rowHeads = table.querySelectorAll('tbody th[data-row-id]');
+    for (let i = drop.length - 1; i >= 0; i--) {
+      const col = drop[i] + 1;
+      headRow && headRow.children[col] && headRow.children[col].remove();
+      rowHeads.forEach((th) => {
+        const tr = th.parentElement;
+        if (tr && tr.children[col]) tr.children[col].remove();
+      });
+    }
+    const remaining = Math.max(1, headers.length - drop.length) + 1;
+    table.querySelectorAll('th[scope="colgroup"]').forEach((th) => { th.colSpan = remaining; });
+  })();
+</script>
+
 <style is:global>
-  #matrix [data-tool='chemdraw'], #matrix [data-tool='reshiki'] { background: color-mix(in srgb, var(--color-accent) 5%, var(--color-paper)); }
-  #matrix thead [data-tool='chemdraw'], #matrix thead [data-tool='reshiki'] { background: color-mix(in srgb, var(--color-accent) 12%, var(--color-silica)); }
+  /* Scoped strictly to the comparison page (#compare-app / #matrix). */
+  /* Anchor the tool picker popover to the whole filter bar until the bar has room for a single row. */
+  #compare-app #tool-picker-menu {
+    position: static;
+  }
+  #compare-app .compare-picker-pop {
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    max-height: min(72vh, 29rem);
+    left: 0.625rem;
+    right: 0.625rem;
+    width: auto;
+  }
+  @media (min-width: 768px) {
+    #compare-app .compare-picker-pop {
+      left: 0.625rem;
+      right: auto;
+      width: min(22rem, calc(100% - 1.25rem));
+    }
+  }
+  @media (min-width: 1280px) {
+    #compare-app #tool-picker-menu:not([data-pop-anchor='bar']) {
+      position: relative;
+    }
+    #compare-app #tool-picker-menu:not([data-pop-anchor='bar']) .compare-picker-pop {
+      left: auto;
+      right: 0;
+      width: 22rem;
+    }
+  }
+  #compare-app .compare-picker-head {
+    padding: 0.625rem;
+    border-bottom: 1px solid var(--color-line);
+    background: var(--color-paper);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  #compare-app .compare-picker-tabs {
+    display: flex;
+    gap: 0.25rem;
+  }
+  #compare-app .compare-tab {
+    flex: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3rem;
+    padding: 0.25rem 0.45rem;
+    border-radius: 0.375rem;
+    border: 1px solid var(--color-line);
+    background: var(--color-paper);
+    color: var(--color-muted);
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  #compare-app .compare-tab:hover {
+    background: var(--color-silica);
+    color: var(--color-ink);
+  }
+  #compare-app .compare-tab[aria-pressed='true'] {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+    background: color-mix(in srgb, var(--color-accent) 10%, var(--color-paper));
+  }
+  #compare-app .compare-tab span {
+    font-weight: 400;
+    opacity: 0.85;
+  }
+  #compare-app .compare-picker-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+  }
+  #compare-app .compare-picker-list {
+    overflow-y: auto;
+    padding: 0.375rem;
+    flex: 1;
+  }
+  #compare-app .compare-picker-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.35rem 0.5rem;
+    border-radius: 0.375rem;
+    cursor: pointer;
+    font-size: 0.95rem;
+  }
+  #compare-app .compare-picker-item[hidden] {
+    display: none;
+  }
+  #compare-app .compare-picker-item:hover {
+    background: var(--color-silica);
+  }
+  #compare-app .compare-picker-name {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  #compare-app .compare-picker-meta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.75rem;
+    color: var(--color-muted);
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  #compare-app .compare-tested-dot {
+    width: 0.45rem;
+    height: 0.45rem;
+    border-radius: 9999px;
+    background: var(--color-accent);
+    display: inline-block;
+  }
+
+  /* Active comparison tray */
+  #compare-app .compare-tray {
+    margin-bottom: 0.75rem;
+  }
+  #compare-app .compare-tray-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.375rem;
+  }
+  #compare-app .compare-chip {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid var(--color-line);
+    background: var(--color-paper);
+    border-radius: 9999px;
+    font-size: 0.85rem;
+    line-height: 1.2;
+    overflow: hidden;
+  }
+  #compare-app .compare-chip-pinned {
+    border-color: color-mix(in srgb, var(--color-accent) 45%, var(--color-line));
+    background: color-mix(in srgb, var(--color-accent) 8%, var(--color-paper));
+  }
+  #compare-app .compare-chip-loading {
+    opacity: 0.72;
+  }
+  #compare-app .compare-chip-jump {
+    padding: 0.28rem 0.4rem 0.28rem 0.65rem;
+    color: var(--color-ink);
+    font-weight: 600;
+    cursor: pointer;
+    background: transparent;
+    border: 0;
+  }
+  /* Chips clip their content to the pill and the section row scrolls, so focus rings sit inside the control. */
+  #compare-app .compare-chip button:focus-visible,
+  #compare-app .compare-section-pill:focus-visible {
+    outline-offset: -3px;
+  }
+  #compare-app .compare-chip-jump:hover {
+    color: var(--color-accent);
+  }
+  #compare-app .compare-chip-remove {
+    padding: 0.28rem 0.55rem 0.28rem 0.25rem;
+    color: var(--color-muted);
+    cursor: pointer;
+    background: transparent;
+    border: 0;
+    font-size: 1rem;
+    line-height: 1;
+  }
+  #compare-app .compare-chip-remove:hover {
+    color: var(--color-accent);
+  }
+  #compare-app .compare-chip-more {
+    border: 1px dashed var(--color-line);
+    background: var(--color-silica);
+    color: var(--color-ink);
+    border-radius: 9999px;
+    padding: 0.28rem 0.7rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  #compare-app .compare-chip-more:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+  }
+
+  /* Status, differences, error & empty states */
+  #compare-app .compare-banners {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1.25rem;
+    margin-bottom: 0.5rem;
+  }
+  #compare-app .compare-banners:not(:has(> :not([hidden]))) {
+    margin-bottom: 0;
+  }
+  #compare-app .compare-error {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.375rem;
+    border: 1px solid color-mix(in srgb, var(--color-oxygen) 45%, var(--color-line));
+    background: color-mix(in srgb, var(--color-oxygen) 10%, var(--color-paper));
+    color: var(--color-ink);
+    font-size: 0.9rem;
+  }
+  #compare-app .compare-error[hidden] {
+    display: none;
+  }
+  #compare-app .compare-empty {
+    border: 1px solid var(--color-line);
+    background: var(--color-paper);
+    border-radius: 0.5rem;
+    padding: 2rem 1.5rem;
+  }
+
+  /* Table shell & wide-table navigation toolbar */
+  #compare-app .compare-shell {
+    position: relative;
+  }
+  #compare-app .compare-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 0.75rem;
+    padding: 0.5rem 0.75rem;
+    background: var(--color-silica);
+    border: 1px solid var(--color-line);
+    border-bottom: 0;
+    border-radius: 0.5rem 0.5rem 0 0;
+  }
+  #compare-app .compare-sections {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    overflow-x: auto;
+    max-width: 100%;
+    padding-bottom: 2px;
+    scrollbar-width: thin;
+  }
+  #compare-app .compare-section-pill {
+    flex-shrink: 0;
+    padding: 0.25rem 0.6rem;
+    border-radius: 9999px;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--color-muted);
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  #compare-app .compare-section-pill:hover:not(:disabled) {
+    color: var(--color-ink);
+    background: color-mix(in srgb, var(--color-paper) 75%, transparent);
+  }
+  #compare-app .compare-section-pill.is-active {
+    background: var(--color-paper);
+    border-color: var(--color-line);
+    color: var(--color-accent);
+  }
+  #compare-app .compare-section-pill:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+  #compare-app .compare-pan {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-left: auto;
+    flex-shrink: 0;
+  }
+  #compare-app .compare-range {
+    font-size: 0.85rem;
+    color: var(--color-muted);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  #compare-app .compare-pan-buttons {
+    display: inline-flex;
+    gap: 0.25rem;
+  }
+  #compare-app .compare-pan-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.85rem;
+    height: 1.85rem;
+    border-radius: 0.375rem;
+    border: 1px solid var(--color-line);
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-size: 0.95rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+  #compare-app .compare-pan-btn:hover:not(:disabled) {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+  }
+  #compare-app .compare-pan-btn:disabled {
+    opacity: 0.38;
+    cursor: default;
+  }
+
+  /* Table scroll container & edge shadows */
+  #compare-app .compare-table-wrap {
+    border-radius: 0 0 0.5rem 0.5rem;
+  }
+  #compare-app .compare-shell[data-scrolled-right='true']::after {
+    content: '';
+    position: absolute;
+    top: 2.85rem;
+    right: 1px;
+    bottom: 1px;
+    width: 1.25rem;
+    pointer-events: none;
+    z-index: 25;
+    background: linear-gradient(to left, color-mix(in srgb, var(--color-ink) 12%, transparent), transparent);
+  }
+  #compare-app .compare-shell[data-scrolled-left='true'] #matrix .compare-corner,
+  #compare-app .compare-shell[data-scrolled-left='true'] #matrix .compare-row-head {
+    box-shadow: 6px 0 10px -6px color-mix(in srgb, var(--color-ink) 22%, transparent);
+    border-right: 1px solid var(--color-line);
+  }
+
+  /* Sticky column headers & remove button */
+  #matrix thead th {
+    z-index: 20;
+  }
+  #matrix .compare-corner {
+    z-index: 30;
+  }
+  #matrix .compare-col-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.35rem;
+  }
+  #matrix .compare-col-remove {
+    flex-shrink: 0;
+    width: 1.5rem;
+    height: 1.5rem;
+    border-radius: 0.25rem;
+    border: 0;
+    background: transparent;
+    color: var(--color-muted);
+    font-size: 1rem;
+    line-height: 1;
+    cursor: pointer;
+    opacity: 0.65;
+  }
+  #matrix .compare-col-remove:hover,
+  #matrix .compare-col-remove:focus-visible {
+    opacity: 1;
+    color: var(--color-accent);
+    background: color-mix(in srgb, var(--color-accent) 12%, transparent);
+  }
+
+  /* Column highlights & subtle row hover */
+  #matrix [data-tool='chemdraw'],
+  #matrix [data-tool='reshiki'] {
+    background: color-mix(in srgb, var(--color-accent) 5%, var(--color-paper));
+  }
+  #matrix thead [data-tool='chemdraw'],
+  #matrix thead [data-tool='reshiki'] {
+    background: color-mix(in srgb, var(--color-accent) 12%, var(--color-silica));
+  }
+  #matrix tbody tr:not(.compare-group-row):hover > th.compare-row-head,
+  #matrix tbody tr:not(.compare-group-row):hover > td {
+    background-image: linear-gradient(
+      color-mix(in srgb, var(--color-silica) 55%, transparent),
+      color-mix(in srgb, var(--color-silica) 55%, transparent)
+    );
+  }
+  #matrix thead th.compare-col-flash {
+    animation: compare-col-flash 850ms ease-out;
+  }
+  @keyframes compare-col-flash {
+    0% { box-shadow: inset 0 -3px 0 var(--color-accent); }
+    100% { box-shadow: inset 0 -3px 0 transparent; }
+  }
+  @media (max-width: 767px) {
+    #matrix .compare-corner,
+    #matrix .compare-row-head {
+      min-width: 8.25rem;
+      max-width: 9.5rem;
+    }
+    #matrix th[data-tool],
+    #matrix td[data-tool] {
+      min-width: 9.25rem;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #matrix thead th.compare-col-flash {
+      animation: none;
+    }
+  }
 </style>
+
 <script>
-  import { isFiltering, matches, wireFilterBar } from '../lib/filters';
-
-  const picker = document.querySelector<HTMLElement>('#tool-picker');
-  const differences = document.querySelector<HTMLInputElement>('#differences');
-  const columns = document.querySelector<HTMLStyleElement>('#matrix-columns');
-  const rows = [...document.querySelectorAll<HTMLElement>('[data-row]')];
-
-  function apply() {
-    const chosen = [...(picker?.querySelectorAll<HTMLInputElement>('input:checked') ?? [])].map((input) => input.value);
-    if (columns) {
-      const visible = chosen.map((slug) => `#matrix [data-tool="${slug}"]{display:table-cell}`).join('');
-      columns.textContent = `#matrix [data-tool]{display:none}${visible}`;
-    }
-    for (const row of rows) {
-      const values = chosen.map((slug) => row.querySelector<HTMLElement>(`[data-tool="${slug}"]`)?.dataset.value);
-      row.hidden = Boolean(differences?.checked) && new Set(values).size <= 1;
-    }
-    const count = document.querySelector('#tool-count');
-    if (count) count.textContent = String(chosen.length);
-    const url = new URL(location.href);
-    url.searchParams.set('tools', chosen.join(','));
-    history.replaceState(null, '', url);
-  }
-
-  const toolInputs = [...(picker?.querySelectorAll<HTMLInputElement>('input') ?? [])];
-  const empty = document.querySelector<HTMLElement>('#filter-empty');
-
-  function select(rule: (input: HTMLInputElement) => boolean) {
-    toolInputs.forEach((input) => { input.checked = rule(input); });
-    if (empty) empty.hidden = toolInputs.some((input) => input.checked);
-    apply();
-  }
-
-  const isStarting = (input: HTMLInputElement) => input.dataset.start === 'yes';
-  const bar = document.querySelector<HTMLElement>('#filter-bar');
-  const filterBar = bar && wireFilterBar(bar, (state) => {
-    select(isFiltering(state) ? (input) => matches(state, input) : isStarting);
-  });
-  document.querySelector('#tool-actions')?.addEventListener('click', (event) => {
-    const action = event.target instanceof HTMLElement ? event.target.dataset.action : undefined;
-    if (!action) return;
-    filterBar?.clear();
-    select(action === 'all' ? () => true : isStarting);
-  });
-
-  const fromUrl = new URLSearchParams(location.search).get('tools')?.split(',');
-  if (fromUrl) picker?.querySelectorAll<HTMLInputElement>('input').forEach((input) => { input.checked = fromUrl.includes(input.value); });
-  picker?.addEventListener('change', apply);
-  differences?.addEventListener('change', apply);
-  apply();
+  import { initComparePage } from '../lib/compare-client';
+  initComparePage();
 </script>

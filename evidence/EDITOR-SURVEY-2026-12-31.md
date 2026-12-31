@@ -6,9 +6,11 @@ Checked 31 December 2026 against the [atlas snapshot](https://github.com/Ameyana
 
 The [43-row inventory](editor-survey-2026-12-31.csv) distinguishes 41 previously unlisted candidates from two watchlist follow-ups, ChemEditor and SLICE Designer. All 43 have individual [atlas profiles](https://atlas.reshiki.com/). The [comparison](https://atlas.reshiki.com/compare/) includes 29 drawing applications and five embeddable editors from the survey. Nine related products have profiles explaining their specialized roles. Several use the same underlying editor. The rows record the source, available version information, access route, evidence and next test. A blank version means that no applicable number was confirmed.
 
-We ran 17 editors. Sixteen drew both caffeine and paclitaxel, including two on Windows. One more had a preset-only check. We researched the other 26 through source code, documentation, store listings or published examples. The gallery includes 32 paired drawings, eight cholesterol views and the failed preset.
+**We ran 33 of the 43 tools.** Thirty produced both 2D drawings, two produced only a 3D view and one had a preset-only check. The gallery now holds 31 caffeine drawings, 30 paclitaxel drawings and 16 cholesterol views from this survey. The other ten profiles state the access requirement that prevented a run.
 
-The first pass covered 14 of the 16 paired tests. Across those 60 molecular readbacks, the full InChIKeys and canonical isomeric SMILES agreed with the fixtures. One V3000 file still described a mixture. A follow-up with cholesterol found the same issue. We ran two more editors locally in the [follow-up tests](#additional-checks-before-publication).
+The initial round covered 17 tools. The first 14 paired tests yielded 60 molecular readbacks. Their full InChIKeys and canonical isomeric SMILES agreed with the fixtures. One V3000 file still described a mixture. A follow-up with cholesterol found the same issue. We ran two more editors locally in the [additional checks](#additional-checks-before-publication).
+
+The [second round](EDITOR-TESTS-2026-12-31.md) covered the remaining 26 products. We ran 16, including two more on Windows. We found four paclitaxel exports from three editors that lost stereochemistry, a native project that lost atom and bond types on reopening, and two cholesterol models whose coordinates describe a different stereoisomer. The report identifies the files and the access checks.
 
 ## What the browser tests showed
 
@@ -57,7 +59,7 @@ The CSZ paclitaxel CDXML contains two such hashed bonds (file IDs 87 and 141), a
 - We reopened paclitaxel CDXML from [CSZ](https://atlas.reshiki.com/tools/csz/) and [Radicraft](https://atlas.reshiki.com/tools/radicraft/) in the originating editors. Each returned the reference structure in a new MOL file. We also reopened a caffeine SVG and extended a chain in CSZ. Radicraft recovered 62 editable atoms and 68 bonds from its paclitaxel SVG.
 - We opened cholesterol in [MyMol Web](https://atlas.reshiki.com/tools/mymol-web/), [ChemStudio](https://atlas.reshiki.com/tools/chemstudio-workbench/) and [ChemEditor](https://atlas.reshiki.com/tools/chemeditor-quangtran/) and rotated each model. For these three tools and Zephyrlea we checked the linked 2D MOL or SMILES. For the other four cholesterol views we checked the 3D coordinates independently.
 - ChemStudio’s cholesterol SMILES matched the reference. The 2D V3000 file assigned all eight centers to an AND group. Its paclitaxel file had the same problem at 11 centers.
-- The [Android listing for Chem Draw touch](https://play.google.com/store/apps/details?id=com.jumpjones.exwmolchem&hl=en&gl=US) identified 5.0.0. Molecular Constructor showed [1.5.4 for Android](https://play.google.com/store/apps/details?id=com.alextepl.molconstr&hl=en&gl=US), [1.5.1 for iOS](https://apps.apple.com/us/app/molecular-constructor/id1299401504) and [2.0.0 for desktop](https://molconstr.com/download/). The inventory uses the Android edition for these two entries.
+- The [Android listing for Chem Draw touch](https://play.google.com/store/apps/details?id=com.jumpjones.exwmolchem&hl=en&gl=US) identified 5.0.0. Molecular Constructor showed [1.5.4 for Android](https://play.google.com/store/apps/details?id=com.alextepl.molconstr&hl=en&gl=US), [1.5.1 for iOS](https://apps.apple.com/us/app/molecular-constructor/id1299401504) and [2.0.0 for desktop](https://molconstr.com/download/). The inventory uses the Android edition of Chem Draw touch and the [tested desktop edition of Molecular Constructor](EDITOR-TESTS-2026-12-31.md#p193).
 
 ## Why a matching InChIKey can miss a problem
 
@@ -78,9 +80,9 @@ Four earlier cholesterol tests used the [supplied 3D SDF](fixtures/threed-3d.sdf
 
 CSZ and Radicraft exported 74-atom XYZ files. RDKit inferred bonds for a neutral molecule and recovered all eight assigned stereocenters and `HVYWMOMLDIMFJA-DPAQBDIFSA-N` in each case. CSZ’s MOL also matched. Its short header triggered a dimensionality warning in RDKit, which used the nonzero Z coordinates. Both HexaDraw files matched. In Chemica we checked the exported MOL and all 19 conformers in the SDF. Each had 74 atoms and 77 bonds and recovered all eight centers.
 
-We also [checked 26 saved models across the atlas](coordinate-checks.json), one per editor, including the four above. Twenty-two matched. The coordinates from Kekule.js, BondForge and BondSmith gave different stereochemistry. XDrawChem’s exported model had different connectivity. In [BondSmith 1.3.3](https://atlas.reshiki.com/tools/bondsmith/) the linked MOL matched, while the XYZ coordinates reversed two centers. A checked 2D record alone cannot confirm a 3D model.
+We [checked 34 saved models across the atlas](coordinate-checks.json), one per editor, including the four above. Twenty-eight matched. The coordinates from Kekule.js, BondForge, BondSmith, Kekule Sketch and CheMol gave different stereochemistry. XDrawChem’s exported model had different connectivity. In [BondSmith 1.3.3](https://atlas.reshiki.com/tools/bondsmith/) the linked MOL matched, while the XYZ coordinates reversed two centers. A checked 2D record alone cannot confirm a 3D model.
 
-The [coordinate check](../scripts/evidence/check-coordinates.py) clears the saved stereo tags, assigns stereo from the coordinates and compares the full InChIKey. It uses the first model in an SDF. For Chematic Draw’s heavy-atom XYZ we used companion MOL bond orders after checking atom order and every edge. These checks assess molecular identity only. They do not measure geometric accuracy or conformer energy.
+The [coordinate check](../scripts/evidence/check-coordinates.py) clears the saved stereo tags, assigns stereo from the coordinates and compares the full InChIKey. It uses the first model in an SDF. For the heavy-atom XYZ files from Chematic Draw and CheMol we used companion MOL bond orders after checking atom order and every edge. These checks assess molecular identity only. They do not measure geometric accuracy or conformer energy.
 
 ## SMARTS
 
@@ -102,9 +104,13 @@ In [Chemica 0.11.2](https://atlas.reshiki.com/tools/chemica/) we compared five q
 
 In [ChemEditor](https://quangtran2605.github.io/ChemEditor/molecule_drawing.html), pasting the non-ring query and choosing **SMARTS** produced `[#6;!x]=[#8]`. RDKit kept only acetone on this panel. The default **SMILES** representation, `C=O`, also matched cyclohexanone. The ring query `[#6;R](=[#8])` [came back as `[#6;x4]=[#8]`](https://atlas.reshiki.com/shots/chemeditor-quangtran/smarts/), losing the cyclohexanone match and both caffeine matches. The chosen export format matters. This test covers conversion. Editing a predicate and saving and reopening a project still need separate checks.
 
+The [Ketcher Desktop 3.21.0 file test](EDITOR-TESTS-2026-12-31.md#p183) reproduced the same loss of three ring carbonyl matches and retained the non-ring control.
+
 For interface research, [Hamburg’s SMARTSeditor](https://www.zbh.uni-hamburg.de/en/forschung/amd/software/smartseditor.html) shows logical constraints and atom environments with positive and negative examples. The [OECD QSAR Toolbox](https://qsartoolbox.org/features/input/) embeds a dedicated editor in its subfragment search. [DataWarrior](https://openmolecules.org/help/chemistry.html) stores atom and bond query features. The [desktop ICM editor](https://www.molsoft.com/chemical-editor.html) and its [SMARTS search](https://www.molsoft.com/chemical-search.html) are distinct from the [Molsoft HTML5 editor](https://www.molsoft.com/moledit.html) in the atlas. Search or storage alone does not establish editable SMARTS interchange.
 
-## Where to look next
+## From publisher claims to tests
+
+The initial short list below records what the publishers advertised. The [follow-up report](EDITOR-TESTS-2026-12-31.md) covers the first three rows, the web edition of WA Chem and access checks for the mobile apps.
 
 | Workflow | Candidates and reason to test |
 | --- | --- |
@@ -114,13 +120,15 @@ For interface research, [Hamburg’s SMARTSeditor](https://www.zbh.uni-hamburg.d
 | Touch and handwriting | [Bondline 1.0.2](https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685) puts structure and vector export behind membership. [MolVanilla 1.4](https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847) advertises CDXML export. [WA Chem 0.1.80](https://apps.apple.com/us/app/wa-chem/id6809643025) adds on-device recognition. |
 | Teaching and lab diagrams | [C.chem 2.1](https://apps.apple.com/us/app/c-chem-organic-chemistry/id6804392281) includes named projections and PDF output. [FlaskConnect 1.2.0](https://apps.apple.com/us/app/flaskconnect-chemistry-draw/id6792490928) combines apparatus and schemes. Its chemistry tools require Pro. |
 
-The table above is based on publisher material. The inventory also covers Android apps and narrower integrations. Product names and versions need care. For example, [SLICE Designer’s 1.0.3 release](https://github.com/tarasovan/SLICE-public/releases/tag/v1.0.3) links to an installer named `SLICEDesigner-1.0.0.Setup.exe`. The installed version remains open. The [Heisenberg Draw repository](https://github.com/chaseeddie/Heisenberg-Draw) points to Octet Draw and was excluded pending evidence of an independent product.
+The table above is based on publisher material. The inventory also covers Android apps and narrower integrations. Product names and versions need care. For example, [SLICE Designer’s 1.0.3 release](https://github.com/tarasovan/SLICE-public/releases/tag/v1.0.3) links to an installer named `SLICEDesigner-1.0.0.Setup.exe`. The [Windows test](EDITOR-TESTS-2026-12-31.md#p184) found 1.0.0 in the package and binary, and 1.3 in the window title. The [Heisenberg Draw repository](https://github.com/chaseeddie/Heisenberg-Draw) points to Octet Draw and was excluded pending evidence of an independent product.
 
 ### Two CDXML examples from the publishers
 
 RDKit read 11 molecules from [Formula’s sample page](https://github.com/Komnin1/formula/blob/v0.0.209/examples/Examples.cdxml). One matched caffeine. Another had cholesterol’s connectivity with all eight centers unspecified. That observation applies only to the sample. In [MolQuill’s series](https://github.com/huangchengzhi123/molquill-chemdraw/blob/v0.4.0/gallery/series.cdxml), RDKit read three structures with the displayed molecular formulas and an S-configured center in each, consistent with the [input list](https://github.com/huangchengzhi123/molquill-chemdraw/blob/v0.4.0/examples/series.json). These examples are separate from the 60 readbacks generated during testing.
 
 ## Scope and reproduction
+
+These details cover the initial round. The [second round has its own methods and file checks](EDITOR-TESTS-2026-12-31.md#method).
 
 - We checked project and store listings, the release and tag lists of the 28 GitHub candidates, available deployment metadata and running UI labels. Nineteen GitHub searches returned 277 distinct repository names. We inspected metadata for 106 of those repositories and seven additional repositories for cross-checks. We also searched vendor sites, university documentation and mobile stores. The search prioritized active, accessible editors with reproducible workflows.
 - The Windows inputs were pinned to [an earlier revision](https://github.com/Ameyanagi/chemical-drawing-atlas/tree/f34ff754d13eaf57d397271cf924efb017c8aa60/evidence/fixtures). The input files and reference index had identical checksums in both revisions. We used the [atlas fixtures](fixtures/index.json) for [caffeine](https://pubchem.ncbi.nlm.nih.gov/compound/2519), [paclitaxel](https://pubchem.ncbi.nlm.nih.gov/compound/36314) and [cholesterol](https://pubchem.ncbi.nlm.nih.gov/compound/5997). We used Chromium on macOS and the Windows workflows above. We preserved the initial layout. Zoom and fit were allowed. Only MolPaintJS received supplied 2D coordinates.

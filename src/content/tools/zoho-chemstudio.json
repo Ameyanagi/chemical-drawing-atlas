@@ -2,7 +2,7 @@
   "id": "p99",
   "slug": "zoho-chemstudio",
   "name": "Zoho ChemStudio",
-  "rank": 143,
+  "rank": 155,
   "tier": "alternative",
   "tierReason": "Documented multipage layouts, journal presets, editable structures, and SVG exports support publication-grade 2D drawing.",
   "summary": "A web and desktop editor for drawing chemical structures, reaction schemes, and publication figures.",

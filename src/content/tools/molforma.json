@@ -1,10 +1,56 @@
 {
   "id": "p181",
-  "rank": 192,
+  "rank": 136,
   "features": {},
-  "hands": null,
+  "hands": {
+    "testedVersion": "1.1.0",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64",
+    "route": "zip",
+    "artifact": "https://github.com/hnakada123/MolForma/releases/download/v1.1.0/MolForma-1.1.0-macos-arm64.zip",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 86995206,
+    "installedBytes": 223924224,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "unsupported",
+        "input": "smiles",
+        "image": null,
+        "note": "The SMILES builder created a 3D model, outside the 2D drawing test.",
+        "structure": null
+      },
+      {
+        "fixture": "complex",
+        "result": "unsupported",
+        "input": "smiles",
+        "image": null,
+        "note": "SMILES generation failed. The MOL opened only in the 3D workspace.",
+        "structure": null
+      },
+      {
+        "fixture": "threed",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/molforma/threed.png",
+        "note": "The model rotated. XYZ retained all eight stereocenters.",
+        "structure": null,
+        "coordinateCheck": "match"
+      }
+    ],
+    "canvas": "evidence/molforma/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "File → From SMILES built caffeine and cholesterol in the 3D workspace. Paclitaxel returned a coordinate-generation error.",
+      "The paclitaxel MOL opened in the 3D workspace. We found no separate 2D drawing output."
+    ]
+  },
   "perf": null,
-  "downloadBytes": null,
+  "downloadBytes": 86995206,
   "slug": "molforma",
   "name": "MolForma",
   "tierReason": "Its editing tools prepare molecular geometries for computational chemistry. We did not establish a 2D publication drawing workflow.",
@@ -45,7 +91,8 @@
   "references": [
     "https://github.com/hnakada123/MolForma",
     "https://github.com/hnakada123/MolForma/releases/tag/v1.1.0",
-    "https://github.com/hnakada123/MolForma/blob/v1.1.0/README.md"
+    "https://github.com/hnakada123/MolForma/blob/v1.1.0/README.md",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p181"
   ],
   "builtOn": {
     "relation": null,

@@ -2,7 +2,7 @@
   "id": "p28",
   "slug": "kekule-js",
   "name": "Kekule.js",
-  "rank": 55,
+  "rank": 56,
   "tier": "embeddable",
   "tierReason": "Its primary product is a JavaScript toolkit whose Composer editor is embedded into web applications.",
   "summary": "JavaScript toolkit for embedding chemical structure editors, molecule viewers, and cheminformatics functions in web applications.",

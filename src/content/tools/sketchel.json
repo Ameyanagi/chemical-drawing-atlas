@@ -2,7 +2,7 @@
   "id": "p107",
   "slug": "sketchel",
   "name": "SketchEl",
-  "rank": 70,
+  "rank": 71,
   "tier": "alternative",
   "tierReason": "The complete standalone editor produces 2D molecular drawings and vector SVG/ODG exports suitable for publication workflows.",
   "summary": "A standalone Java editor for drawing 2D molecular structures and editing molecular datasheets.",

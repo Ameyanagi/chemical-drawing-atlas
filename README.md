@@ -40,6 +40,7 @@ bun run test    # generated pages and internal links
 | `evidence/repositories.json` | Dated GitHub counts and the last verified statistics for unavailable projects |
 | [3D coordinate checks](evidence/coordinate-checks.json) | Source file hashes and molecular identities recovered from cholesterol coordinates |
 | [Editor survey](evidence/EDITOR-SURVEY-2026-12-31.md) | [43 profiles and their sources](evidence/editor-survey-2026-12-31.csv), comparison scope, exchange tests and stereo warnings |
+| [Follow-up on the remaining 26 tools](evidence/EDITOR-TESTS-2026-12-31.md) | 16 runs, 10 access checks, stereo and SMARTS losses, and native project results |
 | `evidence/*.md` | The brief for each research and capture pass |
 | `evidence/perf.json` | Measured startup and page size |
 | `src/content/tools/*.json` | Generated records the site reads |

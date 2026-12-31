@@ -1,7 +1,65 @@
 {
   "id": "p183",
-  "rank": 176,
+  "rank": 89,
   "features": {
+    "smiles": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p183",
+      "note": "Imported both SMILES and recovered both structures, including paclitaxel stereochemistry.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/ketcher-desktop/f-smiles.webp",
+        "caption": "The editor’s default layout after loading the paclitaxel SMILES."
+      }
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p183",
+      "note": "Saved both drawings as vector SVG files from the editor.",
+      "evidence": "tested"
+    },
+    "formula-mass": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p183",
+      "note": "Calculated Values reported caffeine’s formula and exact mass of 194.080 Da.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/ketcher-desktop/f-formula-mass.webp",
+        "caption": "Caffeine in the desktop Calculated Values dialog with mass and elemental analysis."
+      }
+    },
+    "model-3d": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p183",
+      "note": "Miew rotated cholesterol from SDF. The rotated MOL retained all eight stereocenters.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/ketcher-desktop/f-model-3d.webp",
+        "caption": "The reference SDF opened in Miew with explicit hydrogens."
+      }
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p183",
+      "note": "The editor opened 3D SDF and saved V2000 MOL files.",
+      "evidence": "tested"
+    },
+    "cdxml": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p183",
+      "note": "Reopened paclitaxel CDXML. Re-exporting as MOL retained all 11 stereocenters.",
+      "evidence": "tested"
+    },
+    "smarts": {
+      "status": "partial",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p183",
+      "note": "The exported ring carbonyl query lost all three expected matches.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/ketcher-desktop/f-smarts.webp",
+        "caption": "The ring query [#6;R](=[#8]) became [#6;x4]=[#8] on export and lost three matches."
+      }
+    },
     "templates": {
       "status": "yes",
       "evidence": "docs",
@@ -26,24 +84,6 @@
       "source": "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md#L11-L25",
       "note": "The main toolbar switches to macromolecule editing."
     },
-    "model-3d": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md#L11-L25",
-      "note": "The standalone desktop distribution uses Miew for interactive 3D viewing."
-    },
-    "mol-sdf": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md#L11-L25",
-      "note": "Reads and writes MOL files. The stable desktop guide does not specify SDF."
-    },
-    "smiles": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md#L11-L25",
-      "note": "The desktop guide lists ChemAxon Extended SMILES for import and export."
-    },
     "inchi": {
       "status": "yes",
       "evidence": "docs",
@@ -57,9 +97,57 @@
       "note": "The desktop guide lists loading and saving RXN files."
     }
   },
-  "hands": null,
+  "hands": {
+    "testedVersion": "3.21.0",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64",
+    "route": "dmg",
+    "artifact": "https://github.com/katalystnord/ketcher-desktop/releases/download/v3.21.0/Ketcher.Desktop-3.21.0-arm64.dmg",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 117410002,
+    "installedBytes": 273031168,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/ketcher-desktop/simple.svg",
+        "note": "The native viewer reported a molecular weight of 194.194 g/mol.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/ketcher-desktop/complex.svg",
+        "note": "The exported MOL, CDXML and SMILES retained all 11 stereocenters.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "ok",
+        "input": "sdf",
+        "image": "evidence/ketcher-desktop/threed.png",
+        "note": "The SMILES view was planar. Miew rotated the supplied SDF and retained its stereochemistry.",
+        "structure": "match",
+        "coordinateCheck": "match"
+      }
+    ],
+    "canvas": "evidence/ketcher-desktop/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "About identified Ketcher 3.21.0 and Indigo 1.49.0.0 in the stable desktop build.",
+      "MOL, SMILES and CDXML matched both fixtures. The SVGs came from Save As.",
+      "The cholesterol view from SMILES was flat. Applying a rotation to the SDF produced nonzero Z coordinates despite the MOL’s 2D header.",
+      "The SMARTS export changed the ring predicate R to x4. The non-ring control kept the expected acetone match."
+    ]
+  },
   "perf": null,
-  "downloadBytes": null,
+  "downloadBytes": 117410002,
   "slug": "ketcher-desktop",
   "name": "Ketcher Desktop",
   "tierReason": null,
@@ -103,7 +191,8 @@
     "https://github.com/katalystnord/ketcher-desktop",
     "https://github.com/katalystnord/ketcher-desktop/releases/tag/v3.21.0",
     "https://github.com/katalystnord/ketcher-desktop/releases/tag/v3.23.0-rc.1",
-    "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md"
+    "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p183"
   ],
   "builtOn": {
     "relation": "wrapper",

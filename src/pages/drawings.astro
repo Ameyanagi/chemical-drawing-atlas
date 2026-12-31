@@ -3,11 +3,17 @@ import Layout from '../layouts/Layout.astro';
 import Canvas from '../components/Canvas.astro';
 import Specimen from '../components/Specimen.astro';
 import { href } from '../lib/paths';
-import { canvasFromRun, canvasImage, captureCheckText, captureOf, drawingRunLabel, hasDrawingEvidence, inputNote, isTested, loadTools, molecules, testedVersion, type Tool } from '../lib/tools';
+import { canvasFromRun, canvasImage, captureCheckText, captureOf, drawingRunLabel, hasDrawingEvidence, inputNote, isTested, loadTools, molecules, testedVersion, type Fixture, type Tool } from '../lib/tools';
 
 const tools = (await loadTools()).filter((tool) => isTested(tool) && (tool.tier !== 'related' || hasDrawingEvidence(tool)));
 const canvasMode = (tool: Tool): 'light' | 'dark' => (!canvasImage(tool, 'light') && canvasImage(tool, 'dark') ? 'dark' : 'light');
 const canvasTools = tools.filter((tool) => tool.tier !== 'related' || Boolean(canvasImage(tool, 'light') || canvasImage(tool, 'dark')));
+const moleculeTools = (fixture: Fixture) => tools.filter((tool) => {
+  const capture = captureOf(tool, fixture);
+  return tool.tier !== 'related' || Boolean(capture?.image || capture?.structure);
+});
+const walls = molecules.map((molecule) => ({ ...molecule, tools: moleculeTools(molecule.id) }));
+const sections = [{ id: 'canvas', label: 'Main canvas', count: canvasTools.length }, ...walls.map(({ id, label, tools }) => ({ id, label, count: tools.length }))];
 ---
 <Layout title="Drawings" description="Caffeine, paclitaxel and cholesterol drawn by the tools we ran, up to three molecules per tool and mostly with default settings. ChemDraw is shown in its ACS Document 1996 style.">
   <section class="page py-10">
@@ -15,53 +21,209 @@ const canvasTools = tools.filter((tool) => tool.tier !== 'related' || Boolean(ca
     <p class="lede mt-4">Each tool's default settings, no tidying. ChemDraw is the one exception: it is shown in its ACS Document 1996 style. Where the tool lays out a pasted SMILES itself, you see its own layout. <a href={href('how-we-test/')}>How we made these</a>.</p>
     <p class="text-muted mt-3 max-w-[66ch]">Many tools built on Ketcher look alike here because Ketcher's normal export hands the image to Indigo, so those tiles are largely one renderer's output. They can differ from the screen: in our test, Ketcher's on-screen ABS label became Chiral in the export, and methyl labels moved. Not every tool does this: FreeChemDraw's SVG comes from the canvas, while its PNG comes from Indigo.</p>
   </section>
-  <section class="page mb-14" id="canvas">
-    <h2 class="text-3xl">Main canvas</h2>
-    <p class="text-muted mt-1 mb-4">The app as you see it while drawing. Select one to enlarge it.</p>
-    <div class="wall">
-      {canvasTools.map((tool) => {
-        const mode = canvasMode(tool);
-        const fromRun = canvasFromRun(tool, mode);
-        const run = fromRun ? `Screenshot from ${fromRun}` : drawingRunLabel(tool);
-        return (
-          <div class="bg-paper flex flex-col p-3">
-            <Canvas class="aspect-[4/3]" tool={tool} mode={mode} />
-            <a class="mt-2 font-semibold no-underline" href={href(`tools/${tool.slug}/`)}>{tool.name}{tool.tier === 'related' && <span class="text-muted font-normal"> (related)</span>}</a>
-            {canvasImage(tool, mode) && run && <p class="text-muted text-[0.9rem] [overflow-wrap:anywhere]">{run}</p>}
-          </div>
-        );
-      })}
+
+  <div class="gallery" id="gallery" data-size="m">
+    <script is:inline>try { const size = localStorage.getItem('gallery-size'); if (size === 's' || size === 'l') document.currentScript.parentElement.dataset.size = size; } catch {}</script>
+    <div class="gallery-bar">
+      <div class="page flex flex-col gap-2 py-2 lg:flex-row lg:items-center lg:gap-4">
+        <nav aria-label="Gallery sections" class="section-nav scroll-row -mx-4 px-4 pr-8 md:-mx-8 md:px-8 lg:m-0 lg:shrink-0 lg:p-0">
+          {sections.map((section) => (
+            <a href={`#${section.id}`} data-section-link={section.id}>{section.label}{' '}<span class="count" data-section-count>{section.count}</span><span class="sr-only"> tools</span></a>
+          ))}
+        </nav>
+        <div class="js-only flex items-center gap-2 lg:flex-1">
+          <label class="search-field">
+            <span class="sr-only">Find a tool in the gallery</span>
+            <input class="field" type="search" id="gallery-q" placeholder={`Find one of ${tools.length} tools`} autocomplete="off" spellcheck="false" aria-keyshortcuts="/" aria-describedby="gallery-status" />
+            <kbd aria-hidden="true">/</kbd>
+          </label>
+          <fieldset class="segmented" id="gallery-size">
+            <legend class="sr-only">Tile size</legend>
+            <label title="Small tiles"><input type="radio" name="gallery-size" value="s" /><span aria-hidden="true">S</span><span class="sr-only">Small</span></label>
+            <label title="Medium tiles"><input type="radio" name="gallery-size" value="m" checked /><span aria-hidden="true">M</span><span class="sr-only">Medium</span></label>
+            <label title="Large tiles"><input type="radio" name="gallery-size" value="l" /><span aria-hidden="true">L</span><span class="sr-only">Large</span></label>
+          </fieldset>
+        </div>
+      </div>
+      <div class="page js-only flex flex-wrap items-baseline gap-x-3 pb-2 text-[0.95rem]" data-gallery-filtering hidden>
+        <p class="font-semibold" id="gallery-status"></p>
+        <button class="text-button" type="button" data-gallery-clear>Show every tool</button>
+      </div>
+      <p class="sr-only" aria-live="polite" data-gallery-live></p>
     </div>
-  </section>
-  {molecules.map((molecule) => (
-    <section class="page mb-14" id={molecule.id}>
-      <h2 class="text-3xl">{molecule.label}</h2>
-      <p class="text-muted mt-1 mb-4">{molecule.detail}</p>
-      <div class="wall">
-        {tools.filter((tool) => {
-          const capture = captureOf(tool, molecule.id);
-          return tool.tier !== 'related' || Boolean(capture?.image || capture?.structure);
-        }).map((tool, index) => {
-          const capture = captureOf(tool, molecule.id);
-          const run = drawingRunLabel(tool) ?? testedVersion(tool);
-          const meta = [
-            run,
-            capture?.image && tool.drawingStyle && `${tool.drawingStyle} style`,
-            capture?.input && inputNote(capture.input),
-          ].filter(Boolean).join(', ');
-          const check = capture ? captureCheckText(capture) : null;
-          const problem = [capture?.structure, capture?.coordinateCheck].some((value) => value === 'stereo' || value === 'mismatch');
+
+    <section class="page mt-8 mb-14" id="canvas" data-gallery-section>
+      <h2 class="text-3xl">Main canvas</h2>
+      <p class="text-muted mt-1 mb-4">The app as you see it while drawing. Select one to enlarge it.</p>
+      <div class="wall wall-lazy">
+        {canvasTools.map((tool, index) => {
+          const mode = canvasMode(tool);
+          const fromRun = canvasFromRun(tool, mode);
+          const run = fromRun ? `Screenshot from ${fromRun}` : drawingRunLabel(tool);
           return (
-            <a class="bg-paper hover:bg-silica flex flex-col p-3 no-underline" href={href(`tools/${tool.slug}/`)}>
-              <div class="aspect-[4/3] overflow-hidden"><Specimen tool={tool} fixture={molecule.id} index={index} zoom /></div>
-              <p class="mt-2 font-semibold">{tool.name}{tool.tier === 'related' && <span class="text-muted font-normal"> (related)</span>}</p>
-              {meta && <p class="text-muted text-[0.9rem] [overflow-wrap:anywhere]">{meta}</p>}
-              {check && <p class:list={['text-[0.9rem]', problem ? 'text-oxygen' : 'text-muted']}>{check}</p>}
-              {capture?.image && capture.note && <p class:list={['text-[0.9rem]', capture.result === 'failed' ? 'text-oxygen' : 'text-muted']}>{capture.note}</p>}
-            </a>
+            <div class="tile tile-box">
+              <Canvas class="aspect-[4/3]" tool={tool} mode={mode} eager={index < 4} />
+              <a class="tile-name no-underline" href={href(`tools/${tool.slug}/`)}>{tool.name}{tool.tier === 'related' && <span class="text-muted font-normal"> (related)</span>}</a>
+              {canvasImage(tool, mode) && run && <p class="tile-meta tile-note text-muted">{run}</p>}
+            </div>
           );
         })}
       </div>
+      <p class="gallery-empty" data-gallery-empty hidden></p>
     </section>
-  ))}
+
+    {walls.map((molecule) => (
+      <section class="page mb-14" id={molecule.id} data-gallery-section>
+        <h2 class="text-3xl">{molecule.label}</h2>
+        <p class="text-muted mt-1 mb-4">{molecule.detail}</p>
+        <div class="wall wall-lazy">
+          {molecule.tools.map((tool, index) => {
+            const capture = captureOf(tool, molecule.id);
+            const run = drawingRunLabel(tool) ?? testedVersion(tool);
+            const meta = [
+              run,
+              capture?.image && tool.drawingStyle && `${tool.drawingStyle} style`,
+              capture?.input && inputNote(capture.input),
+            ].filter(Boolean).join(', ');
+            const check = capture ? captureCheckText(capture) : null;
+            const problem = [capture?.structure, capture?.coordinateCheck].some((value) => value === 'stereo' || value === 'mismatch');
+            return (
+              <div class="tile">
+                <a class="tile-link" href={href(`tools/${tool.slug}/`)}>
+                  <div class="aspect-[4/3] overflow-hidden"><Specimen tool={tool} fixture={molecule.id} index={index} zoom /></div>
+                  <p class="tile-name">{tool.name}{tool.tier === 'related' && <span class="text-muted font-normal"> (related)</span>}</p>
+                  {meta && <p class="tile-meta tile-note text-muted">{meta}</p>}
+                  {check && <p class:list={['tile-note', problem ? 'text-oxygen' : 'text-muted']}>{check}</p>}
+                  {capture?.image && capture.note && <p class:list={['tile-note', capture.result === 'failed' ? 'text-oxygen' : 'text-muted']}>{capture.note}</p>}
+                </a>
+              </div>
+            );
+          })}
+        </div>
+        <p class="gallery-empty" data-gallery-empty hidden></p>
+      </section>
+    ))}
+  </div>
 </Layout>
+
+<script>
+  const gallery = document.querySelector<HTMLElement>('#gallery');
+  const bar = document.querySelector<HTMLElement>('.gallery-bar');
+  const nav = document.querySelector<HTMLElement>('.section-nav');
+  const input = document.querySelector<HTMLInputElement>('#gallery-q');
+  const filtering = document.querySelector<HTMLElement>('[data-gallery-filtering]');
+  const status = document.querySelector<HTMLElement>('#gallery-status');
+  const live = document.querySelector<HTMLElement>('[data-gallery-live]');
+
+  // Latin accents fold away ("Mölecule" finds "Molecule"); every other script keeps its letters, digits and marks,
+  // and full-width forms fold to their plain ones, so "構造式メーカー（Web版）" and "構造式メーカー (web版)" match each other.
+  const normalize = (text: string) => text.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}\p{M}]+/gu, ' ').trim();
+  const groups = [...document.querySelectorAll<HTMLElement>('[data-gallery-section]')].map((section) => {
+    const wall = section.querySelector<HTMLElement>('.wall');
+    const tiles = [...(wall?.children ?? [])] as HTMLElement[];
+    return {
+      section,
+      wall,
+      // The filter matches the shown name and the slug, with and without spaces, so "chemdraw" also finds "Chem Draw".
+      tiles: tiles.map((tile) => {
+        const tool = tile.querySelector<HTMLAnchorElement>('a[href]')?.pathname.split('/').filter(Boolean).pop() ?? '';
+        const name = normalize(`${tile.querySelector('.tile-name')?.textContent ?? ''} ${tool}`);
+        return { tile, tool, key: `${name} ${name.replaceAll(' ', '')}` };
+      }),
+      empty: section.querySelector<HTMLElement>('[data-gallery-empty]'),
+      link: nav?.querySelector<HTMLElement>(`[data-section-link="${section.id}"]`) ?? null,
+      count: nav?.querySelector<HTMLElement>(`[data-section-link="${section.id}"] [data-section-count]`) ?? null,
+    };
+  });
+  const totalTools = new Set(groups.flatMap((group) => group.tiles.map(({ tool }) => tool))).size;
+
+  // The sticky bar's real height keeps section links from landing under it.
+  if (bar) new ResizeObserver(() => document.documentElement.style.setProperty('--gallery-bar', `${bar.offsetHeight}px`)).observe(bar);
+
+  let announce = 0;
+  function apply(raw: string) {
+    const query = raw.trim();
+    const terms = normalize(query).split(' ').filter(Boolean);
+    const matched = new Set<string>();
+    for (const group of groups) {
+      let shown = 0;
+      for (const { tile, tool, key } of group.tiles) {
+        const hit = terms.every((term) => key.includes(term));
+        tile.hidden = !hit;
+        if (hit) { shown += 1; matched.add(tool); }
+      }
+      if (group.wall) group.wall.hidden = shown === 0;
+      if (group.empty) {
+        group.empty.hidden = shown > 0;
+        group.empty.textContent = `No tool matching “${query}” is in this section.`;
+      }
+      if (group.count) group.count.textContent = String(shown);
+    }
+    const message = terms.length ? `${matched.size} of ${totalTools} tools match “${query}”` : '';
+    if (filtering) filtering.hidden = !terms.length;
+    if (status) status.textContent = message;
+    clearTimeout(announce);
+    announce = window.setTimeout(() => { if (live) live.textContent = message; }, 500);
+    // The filter goes in the address, so a filtered gallery can be shared; the section anchor stays as it was.
+    const url = new URL(location.href);
+    if (terms.length) url.searchParams.set('q', query); else url.searchParams.delete('q');
+    history.replaceState(history.state, '', url);
+  }
+
+  input?.addEventListener('input', () => apply(input.value));
+  input?.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+    if (input.value) { input.value = ''; apply(''); } else input.blur();
+    event.stopPropagation();
+  });
+  document.querySelector('[data-gallery-clear]')?.addEventListener('click', () => {
+    if (!input) return;
+    input.value = '';
+    apply('');
+    input.focus();
+  });
+
+  // "/" jumps to the filter from anywhere on the page, as on many reference sites.
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== '/' || event.ctrlKey || event.metaKey || event.altKey || event.defaultPrevented || !input) return;
+    const target = event.target as HTMLElement | null;
+    if (target?.closest('input, textarea, select, [contenteditable="true"]') || document.querySelector('dialog[open]')) return;
+    event.preventDefault();
+    input.focus();
+    input.select();
+  });
+
+  // Tile size, remembered between visits.
+  const sizes = document.querySelector<HTMLFieldSetElement>('#gallery-size');
+  const currentSize = sizes?.querySelector<HTMLInputElement>(`input[value="${gallery?.dataset.size ?? 'm'}"]`);
+  if (currentSize) currentSize.checked = true;
+  sizes?.addEventListener('change', (event) => {
+    const size = (event.target as HTMLInputElement).value;
+    if (gallery) gallery.dataset.size = size;
+    try { localStorage.setItem('gallery-size', size); } catch {}
+  });
+
+  // The section link for the part of the page being read is highlighted, and kept in view in the scrolling row.
+  const reading = new Set<Element>();
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (entry.isIntersecting) reading.add(entry.target); else reading.delete(entry.target);
+    }
+    const active = groups.find((group) => reading.has(group.section));
+    if (!active) return;
+    for (const group of groups) group.link?.toggleAttribute('data-active', group === active);
+    if (nav && active.link && nav.scrollWidth > nav.clientWidth) {
+      nav.scrollTo({ left: active.link.offsetLeft - nav.offsetLeft - 16, behavior: 'smooth' });
+    }
+  }, { rootMargin: '-30% 0px -60% 0px' });
+  for (const group of groups) observer.observe(group.section);
+
+  // A link from the home page (or a shared address) can arrive with a filter already set.
+  const initial = new URLSearchParams(location.search).get('q')?.trim() ?? '';
+  if (input && initial) {
+    input.value = initial;
+    apply(initial);
+    const target = location.hash ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : gallery;
+    target?.scrollIntoView({ behavior: 'instant', block: 'start' });
+  }
+</script>

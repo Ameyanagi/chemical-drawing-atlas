@@ -28,12 +28,18 @@
 
 /* Exports often have transparent backgrounds and black lines, so they stay on white in dark mode. */
 main img, #zoom-image { background: #fff; }
+
+/* Controls that need scripts stay out of the way until a script runs; the links underneath keep working. */
+html:not(.js) .js-only { display: none !important; }
+/* The page behind an open enlargement stays put, so closing it returns to the same tile. */
+html:has(dialog[open]) { overflow: hidden; }
 .theme-sun { display: none; }
 :root[data-theme='dark'] .theme-sun { display: block; }
 :root[data-theme='dark'] .theme-moon { display: none; }
 
 @layer base {
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; scroll-padding-top: 1rem; scrollbar-gutter: stable; }
+  html:has(.gallery-bar) { scroll-padding-top: calc(var(--gallery-bar, 6.5rem) + 0.75rem); }
   body { @apply bg-page text-ink font-sans antialiased; font-size: 1.0625rem; line-height: 1.55; }
   h1, h2, h3 { @apply font-bold; letter-spacing: -0.02em; line-height: 1.1; text-wrap: balance; }
   a { @apply underline decoration-line underline-offset-3; }
@@ -47,13 +53,12 @@ main img, #zoom-image { background: #fff; }
   .prose-col { @apply max-w-[66ch]; }
   .lede { @apply text-muted max-w-[60ch] text-xl; }
   .button { @apply bg-accent inline-block rounded-md px-4 py-2 font-semibold text-paper no-underline hover:text-white; }
+  .button-quiet { @apply bg-paper border-line text-ink hover:bg-silica hover:text-ink inline-block shrink-0 cursor-pointer rounded-md border px-4 py-1.5 font-semibold no-underline; }
   .chip { @apply border-line text-ink has-checked:bg-ink cursor-pointer rounded-full border px-3.5 py-1.5 text-[0.95rem] select-none has-checked:border-ink has-checked:text-paper has-focus-visible:outline-3 has-focus-visible:outline-accent; }
   .chip input { @apply sr-only; }
 
   /* One mark per feature cell. Shape carries the meaning, so it survives grayscale printing. */
   .mark { @apply inline-block size-3.5 rounded-full align-[-1px]; }
-  .zoom { @apply bg-paper text-ink m-auto max-h-[94vh] w-[min(92vw,70rem)] overflow-auto p-5; }
-  .zoom::backdrop { background: rgb(22 32 58 / 0.6); }
   .mark-reason, .cell-note { @apply text-muted mt-1 block min-w-40 text-[0.8rem] leading-snug; }
   .relies { @apply text-muted block text-[0.85rem] leading-snug font-normal whitespace-normal; }
   .group-title { @apply sticky left-3 inline-block; }
@@ -70,20 +75,24 @@ main img, #zoom-image { background: #fff; }
 
   .wall { @apply border-line grid grid-cols-2 gap-px border md:grid-cols-3 xl:grid-cols-4; }
   .wall > * { outline: 1px solid var(--color-line); }
-  .wall img { animation: settle 240ms ease-out both; animation-delay: calc(var(--i, 0) * 18ms); }
+  /* The stagger stops after the first rows, so tiles far down a long gallery never wait to appear. */
+  .wall img { animation: settle 240ms ease-out both; animation-delay: calc(min(var(--i, 0), 12) * 18ms); }
   @keyframes settle { from { opacity: 0; transform: scale(0.985); } }
   .notice { @apply border-accent text-ink rounded-md border-l-4 px-4 py-2.5 font-semibold; background: color-mix(in srgb, var(--color-accent) 12%, var(--color-paper)); }
   .notice a { @apply text-accent decoration-accent; }
   .field { @apply bg-paper border-line text-ink rounded-md border px-2.5 py-1.5 text-[0.95rem]; }
   .filter-bar { @apply bg-paper border-line relative flex flex-wrap items-center gap-2 rounded-lg border p-2.5; }
-  .filter-menu { @apply md:relative; }
+  /* Below xl the bar can wrap, so a popover anchored to its own chip can hang off either edge. Until then menus are
+     positioned against the whole bar: each popover still opens directly under its chip's row (its static position),
+     starting at the bar's left edge and never wider than the bar. From xl every bar fits on one row, so popovers sit under their chip. */
+  .filter-menu { @apply xl:relative; }
   .filter-menu > summary { @apply border-line hover:bg-silica flex cursor-pointer list-none items-center gap-1.5 rounded-md border px-3 py-1.5 text-[0.95rem] select-none; }
   .filter-menu > summary::-webkit-details-marker { display: none; }
   .filter-menu > summary::after { content: ''; width: 0.4rem; height: 0.4rem; margin: -0.15rem 0.1rem 0 0.25rem; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); }
   .filter-menu.active > summary, .filter-menu[open] > summary { @apply border-accent; }
   .filter-menu.active > summary { @apply text-accent font-semibold; }
   .filter-count { @apply bg-accent text-paper min-w-5 rounded-full px-1 text-center text-[0.75rem] leading-5 font-semibold; }
-  .filter-pop { @apply bg-paper border-line absolute inset-x-2.5 z-30 mt-1 rounded-lg border p-1.5 shadow-lg md:right-auto md:left-0 md:w-60; accent-color: var(--color-accent); }
+  .filter-pop { @apply bg-paper border-line absolute inset-x-2.5 z-30 mt-1 rounded-lg border p-1.5 shadow-lg md:right-auto md:w-60 md:max-w-[calc(100%-1.25rem)] xl:left-0 xl:max-w-none; accent-color: var(--color-accent); }
   .plan-tag { @apply bg-silica text-muted mt-1 block w-fit rounded-sm px-1.5 py-0.5 text-[0.75rem] leading-tight font-semibold; }
   .plan-paid { @apply text-accent; background: color-mix(in srgb, var(--color-accent) 12%, var(--color-paper)); }
   .filter-heading { @apply text-muted px-2 pt-2 pb-0.5 text-[0.85rem] font-semibold; }
@@ -96,9 +105,83 @@ main img, #zoom-image { background: #fff; }
   .data-table { @apply w-full border-collapse text-left text-[0.95rem]; }
   .data-table th, .data-table td { @apply border-line border-b px-3 py-2 align-top; }
   .data-table thead th { @apply bg-silica sticky top-0 z-10 font-semibold whitespace-nowrap; }
+
+  /* A single row that scrolls sideways on small screens instead of wrapping into a tall block. The fade marks hidden items. */
+  .scroll-row { @apply flex gap-1 overflow-x-auto overscroll-x-contain; scrollbar-width: none; scroll-snap-type: x proximity; mask-image: linear-gradient(to right, #000 calc(100% - 2rem), transparent); }
+  .scroll-row::-webkit-scrollbar { display: none; }
+  .scroll-row > * { @apply shrink-0; scroll-snap-align: start; }
+  /* A scrolling row clips anything drawn outside it, so focus rings sit inside each item. */
+  .scroll-row > :focus-visible { outline-offset: -3px; }
+
+  /* Site header: one row on wide screens; on small screens the links get their own scrolling row under the name. */
+  .brand { @apply text-ink inline-flex items-center gap-2 py-2 font-bold whitespace-nowrap no-underline; }
+  .brand svg { @apply text-accent size-6 shrink-0; }
+  .site-nav { @apply order-last -mx-4 basis-full px-4 pr-8 pb-1.5 md:-mx-8 md:px-8 xl:order-none xl:mx-0 xl:min-w-0 xl:basis-auto xl:p-0; }
+  @media (width >= 80rem) { .site-nav { mask-image: none; } }
+  .site-nav a { @apply text-ink hover:bg-silica rounded-md px-2.5 py-2 whitespace-nowrap no-underline xl:px-2; }
+  .site-nav a[aria-current='page'] { @apply text-accent font-semibold; box-shadow: inset 0 -2px 0 currentColor; }
+  .to-top { @apply bg-paper border-line text-ink hover:text-accent fixed right-4 bottom-4 z-20 inline-flex size-11 items-center justify-center rounded-full border shadow-md no-underline; }
+
+  /* Gallery tiles: the tile links to the profile, and a separate button enlarges the drawing from the keyboard. */
+  .tile { @apply bg-paper relative flex flex-col; }
+  .tile-link { @apply hover:bg-silica flex flex-1 flex-col p-3 no-underline; }
+  .tile-box { @apply p-3; }
+  .tile-link:focus-visible { outline-offset: -3px; }
+  .tile-name { @apply mt-2 font-semibold; }
+  .tile-note { @apply text-[0.9rem] [overflow-wrap:anywhere]; }
+  .zoom-button { @apply bg-paper/90 text-ink border-line hover:border-accent hover:text-accent absolute top-4 right-4 z-[1] inline-flex size-9 cursor-zoom-in items-center justify-center rounded-md border opacity-0 shadow-sm transition-opacity; }
+  .zoom-button::before { content: ''; width: 1.15rem; height: 1.15rem; background: currentColor; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6'/%3E%3C/svg%3E") center / contain no-repeat; }
+  .tile:hover .zoom-button, .tile:focus-within .zoom-button { @apply opacity-100; }
+  @media (hover: none) { .zoom-button { @apply opacity-100; } }
+
+  /* Drawings gallery: sticky section links, a name filter and a tile size. */
+  .gallery-bar { @apply border-line bg-page/95 sticky top-0 z-20 border-y backdrop-blur-sm; }
+  .section-nav a { @apply border-line text-ink hover:bg-silica inline-flex items-baseline gap-1.5 rounded-full border px-3 py-1.5 text-[0.95rem] whitespace-nowrap no-underline; }
+  .section-nav a[data-active] { @apply border-accent text-accent font-semibold; background: color-mix(in srgb, var(--color-accent) 10%, var(--color-paper)); }
+  .section-nav .count { @apply text-[0.85rem] tabular-nums opacity-70; }
+  @media (width >= 64rem) { .section-nav { mask-image: none; } }
+  .search-field { @apply relative flex min-w-0 flex-1 items-center; }
+  .search-field .field { @apply w-full py-2 pr-9 md:py-1.5; }
+  .search-field kbd { @apply border-line text-muted pointer-events-none absolute right-2 hidden rounded border px-1.5 font-sans text-[0.75rem] leading-5 md:block; }
+  .search-field:focus-within kbd { display: none; }
+  .segmented { @apply bg-paper border-line inline-flex shrink-0 rounded-md border p-0.5; }
+  .segmented label { @apply text-muted hover:text-ink has-checked:bg-ink has-checked:text-paper has-focus-visible:outline-accent inline-flex min-w-8 cursor-pointer items-center justify-center rounded px-2 py-1 text-[0.9rem] font-semibold select-none has-focus-visible:outline-3; }
+  .segmented input { @apply sr-only; }
+  .gallery-empty { @apply border-line text-muted rounded-md border border-dashed px-4 py-6 text-center; }
+  .gallery[data-size='s'] .wall { @apply grid-cols-3 md:grid-cols-4 xl:grid-cols-6; }
+  .gallery[data-size='s'] .tile-link, .gallery[data-size='s'] .tile-box { @apply p-2; }
+  .gallery[data-size='s'] .tile-name { @apply text-[0.9rem] leading-snug; }
+  .gallery[data-size='s'] .tile-meta { display: none; }
+  .gallery[data-size='s'] .tile-note { @apply text-[0.8rem] leading-snug; }
+  .gallery[data-size='l'] .wall { @apply grid-cols-1 sm:grid-cols-2 xl:grid-cols-3; }
+  /* Off-screen tiles skip rendering until they are scrolled near, which keeps the 600-tile page responsive. */
+  .wall-lazy > * { content-visibility: auto; contain-intrinsic-size: auto 19rem; }
+
+  /* Enlarged drawing: a full-screen sheet on phones, a centered panel on larger screens. */
+  .zoom { @apply bg-paper text-ink m-auto h-dvh max-h-none w-full max-w-none overflow-hidden p-0 sm:h-[94dvh] sm:max-h-[60rem] sm:w-[min(92vw,70rem)] sm:rounded-lg sm:shadow-2xl; }
+  .zoom[open] { @apply flex flex-col; }
+  .zoom::backdrop { background: rgb(22 32 58 / 0.6); }
+  .zoom-head { @apply border-line flex items-start gap-3 border-b px-4 py-2.5; }
+  .zoom-stage { @apply relative flex min-h-0 flex-1 cursor-zoom-in items-center justify-center overflow-auto bg-white; touch-action: pan-y pinch-zoom; }
+  .zoom-stage img { @apply size-full object-contain transition-opacity duration-150; }
+  .zoom-stage.is-loading img { @apply opacity-30; }
+  .zoom-stage.is-magnified { @apply block cursor-zoom-out; touch-action: auto; }
+  .zoom-stage.is-magnified img { height: auto; max-width: none; }
+  .zoom-foot { @apply border-line max-h-[32dvh] shrink-0 overflow-y-auto border-t px-4 py-3; }
+  .zoom-stage.is-magnified img { margin-inline: auto; }
+  .zoom-stage:focus-visible { outline-offset: -3px; }
+  .zoom-stage.is-failed { cursor: default; }
+  .zoom-stage.is-failed img { visibility: hidden; }
+  .zoom-error { @apply bg-paper text-ink absolute inset-0 flex flex-col items-center justify-center gap-3 p-6 text-center; }
+  #zoom-magnify[aria-pressed='true'] { @apply bg-silica text-ink; }
+  #zoom-magnify[aria-pressed='true'] .zoom-plus { display: none; }
+  .icon-button:disabled { @apply cursor-default opacity-35; background: transparent; }
+  .touch-hint { display: none; }
+  @media (hover: none) { .pointer-hint { display: none; } .touch-hint { display: inline; } }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .wall img { animation: none; }
+  .zoom-stage img, .zoom-button { transition: none; }
 }

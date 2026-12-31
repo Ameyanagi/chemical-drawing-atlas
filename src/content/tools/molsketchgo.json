@@ -2,7 +2,7 @@
   "id": "p131",
   "slug": "molsketchgo",
   "name": "MolSketchGo",
-  "rank": 165,
+  "rank": 173,
   "tier": "alternative",
   "tierReason": "It is a standalone 2D chemical drawing editor with vector SVG export for structure figures.",
   "summary": "Mobile app for sketching 2D molecular structures, exporting drawings, and viewing molecules in 3D.",

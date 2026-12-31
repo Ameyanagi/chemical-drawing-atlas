@@ -2,7 +2,7 @@
   "id": "p90",
   "slug": "vue-chemdraw",
   "name": "vue-chemdraw (0chem)",
-  "rank": 105,
+  "rank": 110,
   "tier": "embeddable",
   "tierReason": "It is distributed as a Vue 3 structure-editor component for embedding in other applications.",
   "summary": "A Vue 3 component for embedding a browser-based chemical structure editor.",

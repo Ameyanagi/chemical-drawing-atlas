@@ -2,7 +2,7 @@
   "id": "p88",
   "slug": "molsketch-cljs",
   "name": "molsketch-cljs",
-  "rank": 91,
+  "rank": 95,
   "tier": "alternative",
   "tierReason": "This basic browser structure editor lacks the document and reliable export workflows needed for publication-grade chemical drawing.",
   "summary": "A browser prototype for drawing basic two-dimensional molecular structures with keyboard shortcuts.",

@@ -116,6 +116,8 @@ const tools = defineCollection({
       artifact: z.string().nullable(),
       ran: z.boolean(),
       failure: z.string().nullable(),
+      // A short label for an attempt that stopped at an access gate (an account, a licence, a device or a purchase) before any editor ran.
+      accessNote: z.string().optional(),
       downloadBytes: z.number().nullable(),
       installedBytes: z.number().nullable(),
       captures: z.array(capture),

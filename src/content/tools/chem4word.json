@@ -2,7 +2,7 @@
   "id": "p25",
   "slug": "chem4word",
   "name": "Chem4Word",
-  "rank": 149,
+  "rank": 160,
   "tier": "alternative",
   "tierReason": "Creates editable vector chemical structures and reaction schemes within printable Word documents.",
   "summary": "A Microsoft Word add-in for drawing and editing chemical structures and reactions in documents.",

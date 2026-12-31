@@ -1,6 +1,6 @@
 {
   "id": "p192",
-  "rank": 182,
+  "rank": 188,
   "features": {
     "templates": {
       "status": "partial",
@@ -19,7 +19,27 @@
       "planLevel": "paid"
     }
   },
-  "hands": null,
+  "hands": {
+    "testedVersion": null,
+    "testedOn": "2026-12-31",
+    "platform": "Android availability check",
+    "route": "Google Play",
+    "artifact": "https://play.google.com/store/apps/details?id=com.jumpjones.exwmolchem&hl=en&gl=US",
+    "ran": false,
+    "failure": "The Android app requires a paid Google Play download. There was no available Android test device.",
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [],
+    "canvas": null,
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "The US listing showed a price of US$7.99."
+    ],
+    "accessNote": "Requires an Android device and a purchase"
+  },
   "perf": null,
   "downloadBytes": null,
   "slug": "chem-draw-touch",

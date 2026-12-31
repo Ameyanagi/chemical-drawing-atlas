@@ -1,7 +1,51 @@
 {
   "id": "p169",
-  "rank": 135,
+  "rank": 92,
   "features": {
+    "smiles": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p169",
+      "note": "Imported both SMILES and recovered both structures, including paclitaxel stereochemistry.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/formula/f-smiles.webp",
+        "caption": "The editor’s default layout after loading the paclitaxel SMILES."
+      }
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p169",
+      "note": "Saved both drawings as vector SVG files from the editor.",
+      "evidence": "tested"
+    },
+    "pdf-export": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p169",
+      "note": "The caffeine PDF contains vector paths and text.",
+      "evidence": "tested"
+    },
+    "structure-to-name": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p169",
+      "note": "The inspector gave caffeine’s systematic and common names.",
+      "evidence": "tested"
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p169",
+      "note": "The analysis panel listed isotope peaks and their relative intensities.",
+      "evidence": "tested"
+    },
+    "formula-mass": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p169",
+      "note": "Caffeine gave C₈H₁₀N₄O₂ and 194.0804 Da.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/formula/f-formula-mass.webp",
+        "caption": "Caffeine with the formula, mass spectrum and names in the analysis panel."
+      }
+    },
     "bonds-core": {
       "status": "yes",
       "evidence": "docs",
@@ -158,18 +202,6 @@
       "source": "https://github.com/Komnin1/formula/blob/v0.0.209/README.md#L141-L142",
       "note": "Computes R/S and E/Z stereodescriptors from drawn structures when generating systematic IUPAC names."
     },
-    "formula-mass": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L202-L203",
-      "note": "Computes molecular formula, exact mass, molecular weight and elemental analysis for the drawing or selection."
-    },
-    "isotope-pattern": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/README.md#L100-L101",
-      "note": "Calculates ion isotopic distributions as an m/z list and predicted mass spectrum with a peak table."
-    },
     "properties": {
       "status": "yes",
       "evidence": "docs",
@@ -181,12 +213,6 @@
       "evidence": "docs",
       "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L223",
       "note": "Converts systematic and common names in English and Russian into structures offline."
-    },
-    "structure-to-name": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/README.md#L139-L140",
-      "note": "Generates systematic IUPAC names offline for organic structures, organometallics and phosphines, plus eight localized name languages."
     },
     "nmr-prediction": {
       "status": "yes",
@@ -236,29 +262,11 @@
       "source": "https://github.com/Komnin1/formula/blob/v0.0.209/src/formats.rs#L1867-L1872",
       "note": "Splits SD files on $$$$ delimiters and merges multiple records side by side on the canvas."
     },
-    "smiles": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L284",
-      "note": "Opens, pastes, copies and saves SMILES strings."
-    },
     "rxn": {
       "status": "yes",
       "evidence": "docs",
       "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L283",
       "note": "Opens and saves MDL RXN V2000 and V3000 files."
-    },
-    "svg-export": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L285",
-      "note": "Exports drawings and predicted NMR spectra as vector SVG."
-    },
-    "pdf-export": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L285",
-      "note": "Exports drawings and predicted NMR spectra as vector PDF."
     },
     "transparent-png": {
       "status": "no",
@@ -285,9 +293,54 @@
       "note": "On Windows, pasted structures act as OLE objects in Word, PowerPoint, Excel and LibreOffice that reopen in Formula on double-click."
     }
   },
-  "hands": null,
+  "hands": {
+    "testedVersion": "0.0.209",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64",
+    "route": "dmg",
+    "artifact": "https://github.com/Komnin1/formula/releases/download/v0.0.209/Formula-0.0.209.dmg",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 36853031,
+    "installedBytes": 72388608,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/formula/simple.svg",
+        "note": "The inspector identified caffeine and displayed its isotope pattern.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/formula/complex.svg",
+        "note": "The upper ester bonds crowd one another. All 11 stereocenters survived export.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": "sdf",
+        "image": null,
+        "note": "The SDF opened as a flat drawing.",
+        "structure": null
+      }
+    ],
+    "canvas": "evidence/formula/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "MOL, CDXML and SMILES preserved both molecules. The default paclitaxel drawing still has nearby bonds.",
+      "Caffeine also exported as PNG and vector PDF. The PNG had no resolution metadata."
+    ]
+  },
   "perf": null,
-  "downloadBytes": null,
+  "downloadBytes": 36853031,
   "slug": "formula",
   "name": "Formula",
   "tierReason": null,
@@ -325,7 +378,7 @@
     "Rust"
   ],
   "caveats": [
-    "RDKit read 11 molecules from the publisher sample Examples.cdxml at v0.0.209, including caffeine and a cholesterol structure with all eight stereocenters unassigned. The application itself was not run.",
+    "The publisher’s example CDXML contains an unspecified cholesterol stereoisomer. The new caffeine and paclitaxel exports both matched our reference structures.",
     "The publisher notes that some binary CDX style tags are best guesses and that NMR shifts rely on increment rules fitted to about 23,000 published spectra.",
     "Interface translations and localized compound names outside English and Russian have not been checked by native speakers."
   ],
@@ -335,7 +388,8 @@
     "https://github.com/Komnin1/formula/blob/v0.0.209/README.md",
     "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md",
     "https://github.com/Komnin1/formula/blob/v0.0.209/Cargo.toml",
-    "https://github.com/Komnin1/formula/blob/v0.0.209/THIRD-PARTY.md"
+    "https://github.com/Komnin1/formula/blob/v0.0.209/THIRD-PARTY.md",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p169"
   ],
   "builtOn": {
     "relation": "original",

@@ -27,23 +27,76 @@ test('Every tool has a page that cites its sources', async () => {
   }
 });
 
+let baseCache;
+async function siteBase() {
+  if (!baseCache) {
+    baseCache = (async () => {
+      const home = await fs.readFile(path.join(root, 'index.html'), 'utf8');
+      const canonical = new URL(home.match(/rel="canonical" href="([^"]+)"/)?.[1] ?? '');
+      return canonical.pathname.endsWith('/') ? canonical.pathname : `${canonical.pathname}/`;
+    })();
+  }
+  return baseCache;
+}
+
+let compareCache;
+async function loadCompareOutput() {
+  if (!compareCache) {
+    compareCache = (async () => {
+      const base = await siteBase();
+      const compare = await fs.readFile(path.join(root, 'compare/index.html'), 'utf8');
+      const fragmentBase = compare.match(/data-fragment-base="([^"]+)"/)?.[1];
+      assert(fragmentBase, 'Comparison table lacks data-fragment-base');
+      assert(fragmentBase.startsWith(base), `Fragment base escapes project base: ${fragmentBase}`);
+      const relDir = fragmentBase.slice(base.length);
+      const hashes = new Map();
+      for (const match of compare.matchAll(/<input\b[^>]*type="checkbox"[^>]*value="([^"]+)"[^>]*data-hash="([0-9a-f]{10})"/g)) {
+        hashes.set(match[1], match[2]);
+      }
+      const compared = tools.filter((item) => item.tier !== 'related');
+      assert.deepEqual([...hashes.keys()].sort(), compared.map((item) => item.slug).sort(), 'Every compared tool has a fragment hash');
+      const fragments = new Map();
+      for (const tool of compared) {
+        const hash = hashes.get(tool.slug);
+        const file = path.join(root, relDir, `${tool.slug}.${hash}.json`);
+        const raw = await fs.readFile(file, 'utf8');
+        assert.equal(createHash('sha256').update(raw).digest('hex').slice(0, 10), hash, `Fragment hash mismatch: ${tool.slug}`);
+        const data = JSON.parse(raw);
+        const html = [data.header, ...data.cells].join('\n');
+        fragments.set(tool.slug, { hash, file, raw, data, html });
+      }
+      const starting = new Set([...compare.matchAll(/thead[\s\S]*?<\/thead>/g)][0][0].matchAll(/data-tool="([^"]+)"/g).map((m) => m[1]));
+      return { base, fragmentBase, compare, fragments, starting };
+    })();
+  }
+  return compareCache;
+}
+
 test('Each mark leads to its proof, and each screenshot to the manual', async () => {
-  const read = async (...parts) => (await fs.readFile(path.join(root, ...parts), 'utf8')).replaceAll('&#38;', '&').replaceAll('&amp;', '&');
-  const compare = await read('compare/index.html');
+  const decode = (text) => text.replaceAll('&#38;', '&').replaceAll('&amp;', '&');
+  const read = async (...parts) => decode(await fs.readFile(path.join(root, ...parts), 'utf8'));
+  const { compare: rawCompare, fragments, starting } = await loadCompareOutput();
+  const compare = decode(rawCompare);
   assert(compare.includes('data-zoom='), 'Comparison table has nothing to enlarge');
   for (const label of ['Runs on', 'Price', 'License', 'Relies on', 'GitHub', 'Renderer', 'Main language', 'Other languages', 'Interface framework', 'Third-party licenses', 'Name to structure', 'Structure to name', 'Download size', 'Installed size', 'Memory at idle', 'Memory with paclitaxel']) assert(compare.includes(`>${label}</th>`), `Table lacks ${label}`);
-  const partial = tools.filter((tool) => tool.tier !== 'related').flatMap((tool) => Object.values(tool.features)).filter((value) => value.status === 'partial');
-  assert(partial.every((value) => value.note), 'A partly mark has no reason');
-  assert.equal(compare.split('class="mark-reason"').length - 1, partial.length, 'Every partly mark shows its reason');
   const compared = tools.filter((item) => item.tier !== 'related');
+  const partial = compared.flatMap((tool) => Object.values(tool.features)).filter((value) => value.status === 'partial');
+  assert(partial.every((value) => value.note), 'A partly mark has no reason');
+  const allFragmentsHtml = [...fragments.values()].map((entry) => decode(entry.html)).join('\n');
+  assert.equal(allFragmentsHtml.split('class="mark-reason"').length - 1, partial.length, 'Every partly mark shows its reason');
+  const startingPartial = compared.filter((tool) => starting.has(tool.slug)).flatMap((tool) => Object.values(tool.features)).filter((value) => value.status === 'partial');
+  assert.equal(compare.split('class="mark-reason"').length - 1, startingPartial.length, 'Every starting partly mark shows its reason inline');
   const handsOnShots = compared.flatMap((tool) => Object.values(tool.features)).filter((value) => value.shot && ['tested', 'ui'].includes(value.evidence));
-  assert.equal(compare.split('class="mark-thumb"').length - 1, handsOnShots.length, 'Every hands-on screenshot sits in the table');
+  assert.equal(allFragmentsHtml.split('class="mark-thumb"').length - 1, handsOnShots.length, 'Every hands-on screenshot sits in the table fragments');
+  const startingShots = compared.filter((tool) => starting.has(tool.slug)).flatMap((tool) => Object.values(tool.features)).filter((value) => value.shot && ['tested', 'ui'].includes(value.evidence));
+  assert.equal(compare.split('class="mark-thumb"').length - 1, startingShots.length, 'Every starting hands-on screenshot sits inline');
   for (const tool of compared) {
+    const columnHtml = decode(fragments.get(tool.slug).html);
     for (const [id, value] of Object.entries(tool.features)) {
       const source = value.source?.startsWith('http') ? value.source : null;
       const handsOn = value.shot && ['tested', 'ui'].includes(value.evidence);
-      if (handsOn) assert(compare.includes(`shots/${tool.slug}/${id}/`), `${tool.name} ${id}: no screenshot link`);
-      else if (source && value.status !== 'unknown') assert(compare.includes(source), `${tool.name} ${id}: no manual link`);
+      if (handsOn) assert(columnHtml.includes(`shots/${tool.slug}/${id}/`), `${tool.name} ${id}: no screenshot link`);
+      else if (source && value.status !== 'unknown') assert(columnHtml.includes(source), `${tool.name} ${id}: no manual link`);
       if (!value.shot) continue;
       const shot = await read('shots', tool.slug, id, 'index.html');
       if (source) assert(shot.includes(source), `${tool.name} ${id}: screenshot lacks manual link`);
@@ -52,9 +105,7 @@ test('Each mark leads to its proof, and each screenshot to the manual', async ()
 });
 
 test('Internal links and assets resolve under the project base path', async () => {
-  const home = await fs.readFile(path.join(root, 'index.html'), 'utf8');
-  const canonical = new URL(home.match(/rel="canonical" href="([^"]+)"/)?.[1] ?? '');
-  const base = canonical.pathname.endsWith('/') ? canonical.pathname : `${canonical.pathname}/`;
+  const base = await siteBase();
   for (const file of (await walk(root)).filter((name) => name.endsWith('.html'))) {
     const html = await fs.readFile(file, 'utf8');
     assert.equal((html.match(/<h1(?:\s|>)/g) ?? []).length, 1, `Expected one h1: ${file}`);
@@ -71,10 +122,14 @@ test('Internal links and assets resolve under the project base path', async () =
 });
 
 test('Main canvas screenshots are in the table, and ChemDraw has none', async () => {
-  const compare = await fs.readFile(path.join(root, 'compare/index.html'), 'utf8');
+  const { compare, fragments, starting } = await loadCompareOutput();
   const withCanvas = tools.filter((tool) => tool.tier !== 'related' && tool.hands?.canvas);
   assert(withCanvas.length > 0);
-  for (const tool of withCanvas) assert(compare.includes(`alt="${tool.name.replaceAll('&', '&#38;')} main canvas`), tool.name);
+  for (const tool of withCanvas) {
+    const expected = `alt="${tool.name.replaceAll('&', '&#38;')} main canvas`;
+    assert(fragments.get(tool.slug).html.includes(expected), `${tool.name} fragment`);
+    if (starting.has(tool.slug)) assert(compare.includes(expected), `${tool.name} inline`);
+  }
   assert.equal(tools.find((tool) => tool.slug === 'chemdraw').hands.canvas, null);
   for (const file of ['canvas.webp', 'canvas-light.webp', 'canvas-dark.webp']) await assert.rejects(fs.access(path.join(root, 'evidence/chemdraw', file)));
 });
@@ -212,22 +267,25 @@ test('Profiles, gallery and zoom distinguish linked records from 3D coordinates'
 });
 
 test('The comparison table starts with the chosen tools', async () => {
-  const compare = await fs.readFile(path.join(root, 'compare/index.html'), 'utf8');
+  const { compare, starting } = await loadCompareOutput();
+  const expected = ['chemdraft', 'chemdraw', 'ketcher', 'marvin-js', 'moldraw', 'octet-draw', 'reshiki'];
   const checked = [...compare.matchAll(/<input type="checkbox" value="([^"]+)" checked/g)].map((match) => match[1]).sort();
-  assert.deepEqual(checked, ['chemdraft', 'chemdraw', 'ketcher', 'marvin-js', 'moldraw', 'octet-draw', 'reshiki']);
+  assert.deepEqual(checked, expected);
+  assert.deepEqual([...starting].sort(), expected, 'Only the starting 7 columns render inline on initial load');
 });
 
 test('The comparison distinguishes checked releases, earlier runs and unavailable repositories', async () => {
-  const compare = await fs.readFile(path.join(root, 'compare/index.html'), 'utf8');
+  const { compare, fragments } = await loadCompareOutput();
+  const allColumns = [compare, ...[...fragments.values()].map((entry) => entry.html)].join('\n');
   const repositories = JSON.parse(await fs.readFile('evidence/repositories.json', 'utf8'));
   const published = Object.fromEntries(tools.filter((tool) => tool.github).map((tool) => [tool.id, tool.github]));
   assert.deepEqual(published, repositories);
   assert.match(compare, />Version<\/th>/);
   assert.match(compare, /Drawn with 26\.1\.0\.6801 on 31 Dec 2026/);
-  assert.match(compare, /Could not test 1\.1\.0 on 5 Nov 2026/);
-  assert.match(compare, /last counted on 6 Nov 2026, repository unavailable on 31 Dec 2026/);
-  assert.match(compare, /measured with 1\.1\.0, drawing tested 5 Nov 2026/);
-  assert.match(compare, /measured with the hosted 3\.18\.0 demo on 31 Dec 2026/);
+  assert.match(allColumns, /Could not test 1\.1\.0 on 5 Nov 2026/);
+  assert.match(allColumns, /last counted on 6 Nov 2026, repository unavailable on 31 Dec 2026/);
+  assert.match(allColumns, /measured with 1\.1\.0, drawing tested 5 Nov 2026/);
+  assert.match(allColumns, /measured with the hosted 3\.18\.0 demo on 31 Dec 2026/);
   const ketcher = tools.find((tool) => tool.slug === 'ketcher');
   assert.equal(ketcher.hands.testedVersion, '3.21.0');
   for (const slug of ['chemdraw', 'chemdraft', 'reshiki', 'ketcher', 'moldraw']) {
@@ -262,12 +320,13 @@ test('Ported code is never listed as a linked library', () => {
 });
 
 test('The table states what each tool relies on, without categories', async () => {
-  const compare = await fs.readFile(path.join(root, 'compare/index.html'), 'utf8');
+  const { compare, fragments } = await loadCompareOutput();
   const home = await fs.readFile(path.join(root, 'index.html'), 'utf8');
   assert(home.includes('Relies on Ketcher') && home.includes('Ported from RDKit, OPSIN'));
-  assert(!compare.includes('class="relies"'), 'The table header stays clean; the Relies on row carries this');
-  for (const label of ['Wraps Ketcher', 'Fork of', 'own editor']) assert(!compare.includes(label), label);
-  assert(!compare.includes('Library not established'), 'Unchecked cells must not read as findings');
+  const combined = [compare, ...[...fragments.values()].map((entry) => entry.html)].join('\n');
+  assert(!combined.includes('class="relies"'), 'The table header stays clean; the Relies on row carries this');
+  for (const label of ['Wraps Ketcher', 'Fork of', 'own editor']) assert(!combined.includes(label), label);
+  assert(!combined.includes('Library not established'), 'Unchecked cells must not read as findings');
   assert.equal(tools.find((tool) => tool.slug === 'chemdraw').builtOn.libraries, null, 'RDKit is bundled in ChemDraw, but its role is undocumented');
 });
 
@@ -364,7 +423,7 @@ test('The extra checks have evidence pages and agree with every comparison colum
     'reaction-smiles', 'isotope-pattern', 'enumeration', 'geometry-optimization', 'smarts', 'mol-v3000',
     'multi-sdf', 'editable-images', 'transparent-png',
   ];
-  const compare = await fs.readFile(path.join(root, 'compare/index.html'), 'utf8');
+  const { compare, fragments, starting } = await loadCompareOutput();
   const rows = compare.split('<tr data-row>').slice(1).map((row) => row.split('</tr>')[0]);
   const compared = tools.filter((tool) => tool.tier !== 'related');
   for (const id of ids) {
@@ -373,9 +432,12 @@ test('The extra checks have evidence pages and agree with every comparison colum
     assert(page.includes(feature.name), id);
     assert(compared.filter((tool) => tool.features[id]?.status === 'yes').length >= 2, id);
     const row = rows.find((item) => item.includes(`/features/${id}/`));
-    const marks = new Map(Array.from(row.matchAll(/data-tool="([^"]+)" data-value="(\w+)"/g), ([, slug, status]) => [slug, status]));
+    assert(row, `Missing row for ${id}`);
+    const inlineMarks = new Map(Array.from(row.matchAll(/data-tool="([^"]+)" data-value="(\w+)"/g), ([, slug, status]) => [slug, status]));
     for (const tool of compared) {
-      assert.equal(marks.get(tool.slug), tool.features[id]?.status ?? 'unknown', `${id} for ${tool.name}`);
+      const expected = tool.features[id]?.status ?? 'unknown';
+      assert.equal(fragments.get(tool.slug).data.values[id], expected, `${id} fragment for ${tool.name}`);
+      if (starting.has(tool.slug)) assert.equal(inlineMarks.get(tool.slug), expected, `${id} inline for ${tool.name}`);
     }
   }
 });
@@ -505,11 +567,12 @@ test('Every page offers the GitHub link and the theme toggle', async () => {
 });
 
 test('Every GitHub project shows a link and a dated star count', async () => {
-  const compare = await fs.readFile(path.join(root, 'compare/index.html'), 'utf8');
+  const { compare, fragments, starting } = await loadCompareOutput();
   const withRepo = tools.filter((tool) => tool.tier !== 'related' && tool.github);
   assert(withRepo.length > 40);
   for (const tool of withRepo) {
-    assert(compare.includes(tool.github.url), tool.name);
+    assert(fragments.get(tool.slug).html.includes(tool.github.url), `${tool.name} fragment`);
+    if (starting.has(tool.slug)) assert(compare.includes(tool.github.url), `${tool.name} inline`);
     assert(/^\d{4}-\d{2}-\d{2}$/.test(tool.github.checkedOn), tool.name);
   }
   assert(/[\d,]+ stars<\/a> on \d+ \w+ \d{4}/.test(compare), 'The count is the bold link, and the date is plain text');
@@ -528,6 +591,47 @@ test('The comparison table can show everything, and filter it', async () => {
   const compare = await fs.readFile(path.join(root, 'compare/index.html'), 'utf8');
   for (const id of ['data-action="all"', 'id="filter-bar"', 'data-filter="name"', 'data-features', 'data-has=', 'First commit', 'MIT or Apache-2.0', 'Desktop app', 'Web app', 'Windows Office OLE']) assert(compare.includes(id), id);
   for (const removed of ['Tested by us', 'Relies on Ketcher<']) assert(!compare.includes(removed), removed);
+});
+
+test('Comparison fragments are content-hashed, resolve under base path, match SSR, and keep initial HTML lean', async () => {
+  const { base, compare, fragments, starting } = await loadCompareOutput();
+  const rowCount = (compare.match(/data-row-id="/g) ?? []).length;
+  assert(rowCount > features.length, 'Comparison table includes overview, drawings, facts and feature rows');
+  assert(Buffer.byteLength(compare) < 1_000_000, `compare/index.html should stay lean (<1 MB), got ${Buffer.byteLength(compare)} bytes`);
+
+  const inlineTools = new Set(Array.from(compare.matchAll(/<td\b[^>]*data-tool="([^"]+)"/g), (m) => m[1]));
+  assert.deepEqual([...inlineTools].sort(), [...starting].sort(), 'Only starting 7 columns exist in initial table DOM');
+  const inlineTdCount = (compare.match(/<td\b[^>]*data-tool="/g) ?? []).length;
+  assert.equal(inlineTdCount, starting.size * rowCount, 'No hidden non-starting cells in initial HTML');
+
+  const checkedAssets = new Set();
+  for (const [slug, { data, html }] of fragments) {
+    assert.equal(data.slug, slug);
+    assert.equal(data.cells.length, rowCount, `${slug} fragment row count matches table`);
+    assert.equal(Object.keys(data.values).length, features.length, `${slug} fragment has every feature value`);
+    for (const [, link] of html.matchAll(/(?:href|src)="([^"#]+)"/g)) {
+      if (!link.startsWith('/') || link.startsWith('//')) continue;
+      if (checkedAssets.has(link)) continue;
+      checkedAssets.add(link);
+      const parsed = new URL(link, 'https://local.test');
+      const pathname = decodeURIComponent(parsed.pathname);
+      assert(pathname.startsWith(base), `Fragment link escapes project base: ${link} in ${slug}`);
+      const relPath = pathname.slice(base.length);
+      const target = path.join(root, relPath);
+      const stat = await fs.stat(target).catch(() => null);
+      assert(stat, `Missing fragment internal target: ${link} in ${slug}`);
+      if (stat.isDirectory()) await fs.access(path.join(target, 'index.html'));
+      if (relPath.startsWith('evidence/')) {
+        const v = parsed.searchParams.get('v');
+        assert.match(v ?? '', /^[0-9a-f]{10}$/, `Unhashed evidence image in fragment ${slug}: ${link}`);
+        assert.equal(v, createHash('sha256').update(await fs.readFile(target)).digest('hex').slice(0, 10), relPath);
+      }
+    }
+    if (starting.has(slug)) {
+      assert(compare.includes(data.header), `SSR header matches fragment for ${slug}`);
+      assert(compare.includes(data.cells[0]), `SSR GitHub cell matches fragment for ${slug}`);
+    }
+  }
 });
 
 test('Every GitHub project shows its first commit date', () => {
@@ -571,12 +675,24 @@ test('Mark tooltips end the note with one full stop', async () => {
 });
 
 test('Evidence images carry their content hash, so a replaced image is not read from a cache', async () => {
+  const base = await siteBase();
+  const escapedBase = base.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const html = await fs.readFile(path.join(root, 'drawings/index.html'), 'utf8');
-  const links = [...html.matchAll(/src="\/(evidence\/[^"?]+)\?v=([0-9a-f]{10})"/g)];
+  const hashed = new RegExp(`(?:src|data-zoom)="${escapedBase}(evidence/[^"?]+)\\?v=([0-9a-f]{10})"`, 'g');
+  const unhashed = new RegExp(`(?:src|data-zoom)="${escapedBase}evidence/[^"?]+"`);
+  const allEvidence = [...html.matchAll(/(?:src|data-zoom)="[^"]*evidence\/[^"]*"/g)];
+  const links = [...html.matchAll(hashed)];
   assert(links.length > 100, `${links.length} hashed images`);
-  assert.doesNotMatch(html, /src="\/evidence\/[^"?]+"/);
+  assert.equal(links.length, allEvidence.length, 'Every evidence image URL uses the project base and carries a 10-hex content hash');
+  assert.doesNotMatch(html, unhashed);
+  const digests = new Map();
   for (const [, file, version] of links) {
-    assert.equal(version, createHash('sha256').update(await fs.readFile(path.join(root, file))).digest('hex').slice(0, 10), file);
+    let expected = digests.get(file);
+    if (!expected) {
+      expected = createHash('sha256').update(await fs.readFile(path.join(root, file))).digest('hex').slice(0, 10);
+      digests.set(file, expected);
+    }
+    assert.equal(version, expected, file);
   }
 });
 
@@ -589,4 +705,23 @@ test('Octet Draw sits directly above ChemDraft, and the page says that is a choi
   assert.equal(slugs.indexOf('octet-draw'), slugs.indexOf('chemdraft') - 1);
   const page = await fs.readFile(path.join(root, 'how-we-test/index.html'), 'utf8');
   assert(page.includes('Octet Draw sits directly above ChemDraft'));
+});
+
+test('An access check that never reached an editor shows one dated note with its full reason, not empty drawing cards', async () => {
+  const decode = (html) => html.replaceAll('&#39;', "'").replaceAll('&quot;', '"').replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&#38;', '&').replaceAll('&amp;', '&');
+  const accessOnly = tools.filter(({ hands }) => hands && !hands.ran && hands.accessNote
+    && !hands.canvas && !hands.canvasLight && !hands.canvasDark
+    && !hands.captures.some((capture) => capture.image || capture.structure));
+  for (const tool of accessOnly) {
+    const page = decode(await fs.readFile(path.join(root, 'tools', tool.slug, 'index.html'), 'utf8'));
+    assert(page.includes('>Access checked</h2>'), tool.slug);
+    assert(page.includes(tool.hands.accessNote), `${tool.slug}: access note`);
+    if (tool.hands.failure) assert(page.includes(tool.hands.failure), `${tool.slug}: full reason`);
+    assert(!page.includes('>Default drawings</h2>') && !page.includes('>Main canvas</h2>'), `${tool.slug}: empty drawing cards`);
+  }
+  // Attempts without an access label keep the earlier wording.
+  for (const tool of tools.filter(({ hands }) => hands && !hands.ran && !hands.accessNote && hands.route === 'hosted' && !/sign|log.?in|account|regist|purchase/i.test(hands.failure ?? ''))) {
+    const page = await fs.readFile(path.join(root, 'tools', tool.slug, 'index.html'), 'utf8');
+    assert(!page.includes('>Access checked</h2>'), tool.slug);
+  }
 });

@@ -2,7 +2,7 @@
   "id": "p24",
   "slug": "cdraw",
   "name": "cDraw",
-  "rank": 58,
+  "rank": 59,
   "tier": "alternative",
   "tierReason": "It creates styled 2D structures and reaction figures with text, layout tools and vector export.",
   "summary": "A Java desktop editor for creating publication-quality 2D chemical structures and reaction schemes.",

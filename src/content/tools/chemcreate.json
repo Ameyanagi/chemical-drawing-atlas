@@ -1,6 +1,6 @@
 {
   "id": "p188",
-  "rank": 174,
+  "rank": 181,
   "features": {
     "bonds-core": {
       "status": "yes",
@@ -91,7 +91,27 @@
       "planLevel": "paid"
     }
   },
-  "hands": null,
+  "hands": {
+    "testedVersion": null,
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64",
+    "route": "Mac App Store",
+    "artifact": "https://apps.apple.com/us/app/chemcreate/id6822207195",
+    "ran": false,
+    "failure": "ChemCreate requires a paid App Store download. We had no installed copy to test.",
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [],
+    "canvas": null,
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "The Japanese store listed a one-time price of ¥1,200."
+    ],
+    "accessNote": "Paid App Store download"
+  },
   "perf": null,
   "downloadBytes": null,
   "slug": "chemcreate",

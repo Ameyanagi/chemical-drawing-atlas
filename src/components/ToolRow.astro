@@ -7,8 +7,10 @@ interface Props { tool: Tool }
 const { tool } = Astro.props;
 const tags = toolTags(tool).join(' ');
 const count = coverage(tool);
+const has = featuresOf(tool).join(' ');
+const free = freeFeaturesOf(tool).join(' ');
 ---
-<li data-tags={tags} data-name={tool.name.toLowerCase()} data-has={featuresOf(tool).join(' ')} data-free={freeFeaturesOf(tool).join(' ')} class="border-line grid grid-cols-[96px_1fr] gap-x-4 gap-y-1 border-b py-3 md:grid-cols-[140px_minmax(0,1fr)_230px_170px]">
+<li data-tags={tags} data-name={tool.name.toLowerCase()} data-has={has} data-free={free === has ? undefined : free} class="border-line grid grid-cols-[96px_1fr] gap-x-4 gap-y-1 border-b py-3 md:grid-cols-[140px_minmax(0,1fr)_230px_170px]">
   <Thumb class="row-span-3 aspect-[4/3] md:row-span-1" tool={tool} fixture="complex" />
   <div>
     <h3 class="text-lg tracking-normal"><a class="no-underline" href={href(`tools/${tool.slug}/`)}>{tool.name}</a></h3>

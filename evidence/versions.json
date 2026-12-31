@@ -184,20 +184,20 @@
     "p181": {"name": "1.1.0", "date": "2026-11-25", "source": "https://github.com/hnakada123/MolForma/releases/tag/v1.1.0"},
     "p182": {"name": "0.11.2", "date": null, "source": "https://github.com/emirbay/Chemica/tree/f6760c54e570d5e7855797a4bf59bc7a0c985c9a", "note": "The packaged demo and browser API both reported 0.11.2."},
     "p183": {"name": "3.21.0", "date": "2026-11-29", "source": "https://github.com/katalystnord/ketcher-desktop/releases/tag/v3.21.0", "note": "Stable desktop package. A newer 3.23.0-rc.1 prerelease is also available."},
-    "p184": {"name": "1.0.3", "date": "2026-02-03", "source": "https://github.com/tarasovan/SLICE-public/releases/tag/v1.0.3", "note": "Release tag only. The linked installer has 1.0.0 in its filename.", "current": false},
+    "p184": {"name": "1.0.3", "date": "2026-02-03", "source": "https://github.com/tarasovan/SLICE-public/releases/tag/v1.0.3", "note": "Release tag only. The Windows package and binary reported 1.0.0. The running editor displayed 1.3.", "current": false},
     "p185": {"name": "0.6.0", "date": "2026-11-04", "source": "https://github.com/fuyu-myk/moiety/releases/tag/v0.6.0"},
     "p186": {"name": "1.0.2", "date": "2026-12-28", "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685"},
     "p187": {"name": "1.4", "date": "2026-10-07", "source": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847"},
     "p188": {"name": "1.0", "date": "2026-11-03", "source": "https://apps.apple.com/us/app/chemcreate/id6822207195"},
-    "p189": {"name": "0.1.80", "date": "2026-11-21", "source": "https://apps.apple.com/us/app/wa-chem/id6809643025"},
+    "p189": {"name": "0.1.81", "date": "2026-12-08", "source": "https://github.com/huluxiaohuowa/wachem-web/releases/tag/v0.1.81", "note": "Self-hosted web release, also confirmed in About. The Apple listing showed 0.1.80."},
     "p190": {"name": "1.2.0", "date": "2026-12-28", "source": "https://apps.apple.com/us/app/flaskconnect-chemistry-draw/id6792490928"},
     "p191": {"name": "2.1", "date": "2026-12-31", "source": "https://apps.apple.com/us/app/c-chem-organic-chemistry/id6804392281"},
     "p192": {"name": "5.0.0", "date": "2026-05-14", "source": "https://play.google.com/store/apps/details?id=com.jumpjones.exwmolchem&hl=en&gl=US", "note": "Android edition. Google Play reports an update on 14 May 2026."},
-    "p193": {"name": "1.5.4", "date": "2026-09-30", "source": "https://play.google.com/store/apps/details?id=com.alextepl.molconstr&hl=en&gl=US", "note": "Android edition. The desktop downloads are 2.0.0 and the iOS listing is 1.5.1."},
+    "p193": {"name": "2.0.0", "date": null, "source": "https://molconstr.com/download/", "note": "Desktop edition, confirmed in the macOS bundle. Google Play lists 1.5.4 and Apple lists 1.5.1 for mobile."},
     "p194": {"name": null, "date": null, "source": "https://www.zbh.uni-hamburg.de/en/forschung/amd/software/smartseditor.html", "note": "The university describes availability through the NAOMI ChemBio Suite without a separate editor version."},
     "p195": {"name": "4.9.1", "date": null, "source": "https://qsartoolbox.org/download/", "note": "Version on the public installer page."},
-    "p196": {"name": "6.1.0", "date": null, "source": "https://openmolecules.org/datawarrior/download.html", "note": "Latest published installer. Automatic updates can install a newer build."},
-    "p197": {"name": null, "date": null, "source": "https://www.molsoft.com/chemical-editor.html", "note": "The ICM documentation does not identify a separate molecular editor build."},
-    "p198": {"name": null, "date": null, "source": "https://www.ccdc.cam.ac.uk/solutions/software/conquest/", "note": "The CCDC product page describes the search tool without identifying a current version."}
+    "p196": {"name": "6.7.4", "date": null, "source": "https://openmolecules.org/datawarrior/download.html", "note": "The 6.1.0 installer offered 6.7.4. About confirmed version 6.7.4, built 7 December 2026."},
+    "p197": {"name": "ICM 3.9-5a", "date": "2026-12-22", "source": "https://www.molsoft.com/icm/release-notes.html", "note": "Version of the host suite. Molsoft does not give the molecular editor a separate release number."},
+    "p198": {"name": "2026.3", "date": null, "source": "https://www.ccdc.cam.ac.uk/media/release-installation-notes-1.pdf#page=5", "note": "The CSD release notes list ConQuest 2026.3 on page 5."}
   }
 }

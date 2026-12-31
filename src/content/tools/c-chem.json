@@ -1,6 +1,6 @@
 {
   "id": "p191",
-  "rank": 178,
+  "rank": 184,
   "features": {
     "stereo-bonds": {
       "status": "partial",
@@ -51,7 +51,27 @@
       "note": "Exports PNG diagrams, including white artwork for dark slides. Print resolution of 300 dpi or better is unconfirmed."
     }
   },
-  "hands": null,
+  "hands": {
+    "testedVersion": null,
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64",
+    "route": "Mac App Store and Google Play",
+    "artifact": "https://apps.apple.com/us/app/c-chem-organic-chemistry/id6804392281",
+    "ran": false,
+    "failure": "The Mac App Store offered the iPad edition, but no signed-in installation or Android device was available.",
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [],
+    "canvas": null,
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "The Mac App Store marks this iPad version as unverified on macOS."
+    ],
+    "accessNote": "App Store sign-in or Android device needed"
+  },
   "perf": null,
   "downloadBytes": null,
   "slug": "c-chem",

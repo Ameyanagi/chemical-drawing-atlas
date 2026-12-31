@@ -2,7 +2,7 @@
   "id": "p112",
   "slug": "kemia",
   "name": "Kemia",
-  "rank": 82,
+  "rank": 84,
   "tier": "embeddable",
   "tierReason": "Kemia provides a reusable browser structure and reaction editor, with incomplete document-authoring and export functionality.",
   "summary": "A JavaScript editor and chemistry toolkit for embedding 2D molecular structures and reactions in web pages.",

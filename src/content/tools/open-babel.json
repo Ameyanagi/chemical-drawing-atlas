@@ -2,7 +2,7 @@
   "id": "p37",
   "slug": "open-babel",
   "name": "Open Babel",
-  "rank": 124,
+  "rank": 139,
   "tier": "related",
   "tierReason": "Open Babel converts chemical data and generates depictions, but its conversion GUI does not provide ChemDraw-style drawing document authoring.",
   "summary": "A chemical data conversion toolkit for translating file formats, analyzing molecules, and generating molecular depictions.",

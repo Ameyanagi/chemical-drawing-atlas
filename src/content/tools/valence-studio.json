@@ -1,7 +1,61 @@
 {
   "id": "p176",
-  "rank": 134,
+  "rank": 82,
   "features": {
+    "smiles": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p176",
+      "note": "Imported both SMILES and recovered both structures, including paclitaxel stereochemistry.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/valence-studio/f-smiles.webp",
+        "caption": "The editor’s default layout after loading the paclitaxel SMILES."
+      }
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p176",
+      "note": "Saved both drawings as vector SVG files from the editor.",
+      "evidence": "tested"
+    },
+    "model-3d": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p176",
+      "note": "Generated and rotated cholesterol. Three coordinate exports retained all eight stereocenters.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/valence-studio/f-model-3d.webp",
+        "caption": "Cholesterol in the local 3D viewer after MMFF94s optimization."
+      }
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p176",
+      "note": "Cholesterol converged with MMFF94s at 104.9149 kcal/mol.",
+      "evidence": "tested"
+    },
+    "formula-mass": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p176",
+      "note": "The structure panel showed caffeine’s formula and exact mass.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/valence-studio/f-formula-mass.webp",
+        "caption": "Caffeine with calculated properties in the local Valence Studio web client."
+      }
+    },
+    "structure-to-name": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p176",
+      "note": "The systematic name for caffeine passed the local OPSIN check.",
+      "evidence": "tested"
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p176",
+      "note": "The local calculation returned isotope peaks and relative intensities for caffeine.",
+      "evidence": "tested"
+    },
     "bonds-core": {
       "status": "yes",
       "evidence": "source",
@@ -116,18 +170,6 @@
       "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/main.tsx#L61",
       "note": "Command menu and export styles compute and display CIP stereodescriptors."
     },
-    "formula-mass": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/docs/guide.zh-CN.md#L34",
-      "note": "Displays molecular formula, molar mass and exact mass in the structure sidebar."
-    },
-    "isotope-pattern": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/docs/guide.zh-CN.md#L34",
-      "note": "Computes isotope distributions in the structure sidebar."
-    },
     "properties": {
       "status": "yes",
       "evidence": "source",
@@ -139,12 +181,6 @@
       "evidence": "docs",
       "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/README.md#L30",
       "note": "Resolves systematic and common names offline using bundled OPSIN and local name tables."
-    },
-    "structure-to-name": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md#L16",
-      "note": "Generates systematic name candidates with smiles-to-iupac and verifies them by round-trip reading with OPSIN."
     },
     "nmr-prediction": {
       "status": "yes",
@@ -163,18 +199,6 @@
       "evidence": "source",
       "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L69-L71",
       "note": "Exposes the Macromolecules editor for HELM, sequences, FASTA and peptides and exports FASTA, sequence and IDT files."
-    },
-    "model-3d": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/README.md#L31",
-      "note": "Provides a Three.js 3D viewer for comparing conformers, editing bond distances and angles, and inspecting trajectories."
-    },
-    "geometry-optimization": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/README.md#L31",
-      "note": "Runs force-field optimizations, constrained optimizations and torsion scans locally."
     },
     "crystals": {
       "status": "yes",
@@ -212,12 +236,6 @@
       "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/docs/guide.zh-CN.md#L38",
       "note": "Batch imports multi-record SDF files into the structure table and exports or opens multi-frame trajectory SDFs."
     },
-    "smiles": {
-      "status": "yes",
-      "evidence": "source",
-      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L60",
-      "note": "Resolves SMILES input and exports SMILES and CXSMILES."
-    },
     "smarts": {
       "status": "yes",
       "evidence": "source",
@@ -241,12 +259,6 @@
       "evidence": "source",
       "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/engine/toolset.py#L69",
       "note": "Parses reaction SMILES and exports reaction SMILES via the drawing export controls."
-    },
-    "svg-export": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/README.md#L33",
-      "note": "Exports vector SVG figures from both the app and the CLI."
     },
     "pdf-export": {
       "status": "yes",
@@ -285,7 +297,54 @@
       "note": "Built-in assistant supports Kimi K3.2 Flash and OpenAI-compatible Chat Completions models to draw, check and visually review structures and mechanisms."
     }
   },
-  "hands": null,
+  "hands": {
+    "testedVersion": "commit 39a7a46b69",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium, local web client",
+    "route": "source",
+    "artifact": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/tree/39a7a46b694e439401914d784cdf3b82177f56ee",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/valence-studio/simple.svg",
+        "note": "The structure panel reported caffeine’s formula, mass and verified name.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/valence-studio/complex.svg",
+        "note": "Some bonds overlap. All three exported records preserve the 11 stereocenters.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/valence-studio/threed.png",
+        "note": "The MMFF94s optimization converged. MOL, SDF and XYZ preserved all eight stereocenters.",
+        "structure": "match",
+        "coordinateCheck": "match"
+      }
+    ],
+    "canvas": null,
+    "canvasLight": null,
+    "canvasDark": "evidence/valence-studio/canvas-dark.webp",
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "We ran the web client and local chemistry service from the pinned source revision with RDKit 2026.09.3.",
+      "Both MOL files, both CDXML files and both SMILES strings matched their references.",
+      "The gallery uses the 3D viewer’s own PNG. The saved MOL, SDF and XYZ agree on the cholesterol stereochemistry."
+    ]
+  },
   "perf": null,
   "downloadBytes": null,
   "slug": "valence-studio",
@@ -342,7 +401,8 @@
     "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/docs/design.md",
     "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L56",
     "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L55",
-    "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L57-L59"
+    "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L57-L59",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p176"
   ],
   "builtOn": {
     "relation": "wrapper",

@@ -1,30 +1,112 @@
 {
   "id": "p172",
-  "rank": 146,
+  "rank": 48,
   "features": {
     "bonds-core": {
       "status": "yes",
-      "evidence": "source",
-      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/src/model.rs#L25-L31",
-      "note": "Supports single, double, triple and aromatic bonds with 30-degree angular snapping."
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p172",
+      "note": "Drew single bonds and cycled them to double and triple.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemol/f-bonds-core.webp",
+        "caption": "Bond order changes on a separate test drawing."
+      }
     },
     "stereo-bonds": {
       "status": "yes",
-      "evidence": "source",
-      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/src/model.rs#L56-L61",
-      "note": "Supports up-wedge, down-hash and undefined wavy bonds."
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p172",
+      "note": "Drew solid, hashed and wavy bonds in a separate document.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemol/f-stereo-bonds.webp",
+        "caption": "A separate drawing with solid, hashed and wavy bonds."
+      }
+    },
+    "rings": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p172",
+      "note": "Placed benzene and cyclohexane from the ring toolbar.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemol/f-rings.webp",
+        "caption": "Benzene and cyclohexane were placed with the ring tools."
+      }
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p172",
+      "note": "Drew forward and equilibrium arrows with default conditions.",
+      "evidence": "tested"
+    },
+    "formula-mass": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p172",
+      "note": "Caffeine 194.1940 and paclitaxel 853.9180 g/mol displayed alongside formulas.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemol/f-formula-mass.webp",
+        "caption": "Caffeine with its calculated molecular properties."
+      }
+    },
+    "structure-to-name": {
+      "status": "partial",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p172",
+      "note": "Generated names for both molecules. The documented naming scope is limited.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemol/f-structure-to-name.webp",
+        "caption": "The naming panel for a test structure."
+      }
+    },
+    "smiles": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p172",
+      "note": "Opened three SMILES files. Saved SMILES match all fixture identities.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemol/f-smiles.webp",
+        "caption": "Paclitaxel after SMILES import, with crowding near the center."
+      }
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p172",
+      "note": "File Export wrote both SVG files.",
+      "evidence": "tested"
+    },
+    "pdf-export": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p172",
+      "note": "File Export wrote both PDF files.",
+      "evidence": "tested"
+    },
+    "png-export": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p172",
+      "note": "Both native PNG exports record 300 dpi.",
+      "evidence": "tested"
+    },
+    "model-3d": {
+      "status": "partial",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p172",
+      "note": "The model rotated, but two cholesterol stereocenters were inverted.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemol/f-model-3d.webp",
+        "caption": "The rotated model. The exported coordinates invert two stereocenters."
+      }
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p172",
+      "note": "Properties displayed calculated isotope masses and relative intensities.",
+      "evidence": "tested"
     },
     "special-bonds": {
       "status": "partial",
       "evidence": "source",
       "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/src/model.rs#L25-L31",
       "note": "BondOrder includes Coordinating bonds, while hydrogen and quadruple bond types are not present."
-    },
-    "rings": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md#L16",
-      "note": "Includes built-in Cycles templates supporting free placement, atom attachment and bond fusion."
     },
     "aromaticity": {
       "status": "yes",
@@ -92,12 +174,6 @@
       "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/src/app/canvas_input.rs#L578-L589",
       "note": "Rotate3D drags and orbits a structure's XYZ coordinates directly on the 2D drawing canvas."
     },
-    "reaction-arrows": {
-      "status": "yes",
-      "evidence": "source",
-      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/src/model.rs#L281-L286",
-      "note": "Draws forward, equilibrium, resonance and retrosynthesis arrows with above and below conditions."
-    },
     "shapes": {
       "status": "yes",
       "evidence": "source",
@@ -146,30 +222,6 @@
       "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/DESIGN.md#L68",
       "note": "Computes R/S and E/Z stereodescriptors using IUPAC 2013 CIP rules 1a, 1b and 2."
     },
-    "formula-mass": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md#L23",
-      "note": "Calculates molecular formula, exact mass, molecular weight, m/z ions and elemental composition."
-    },
-    "isotope-pattern": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md#L27",
-      "note": "Computes mass-spectrometry isotope patterns and common adducts."
-    },
-    "structure-to-name": {
-      "status": "partial",
-      "evidence": "docs",
-      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md#L28",
-      "note": "Generates offline IUPAC names via chematic-iupac and rustchem-iupac for common organic classes and R/S or E/Z stereo, reporting polycyclic heterocycles, isotopes, radicals, R-groups, polymers and reactions as unsupported."
-    },
-    "model-3d": {
-      "status": "partial",
-      "evidence": "docs",
-      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/ROADMAP.md#L135",
-      "note": "Rotates XYZ coordinates directly on the 2D drawing canvas, while a dedicated 3D viewer remains planned on the roadmap."
-    },
     "geometry-optimization": {
       "status": "no",
       "evidence": "docs",
@@ -194,30 +246,6 @@
       "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md#L34",
       "note": "Supports multi-page SDF files."
     },
-    "smiles": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/DESIGN.md#L76",
-      "note": "Reads and writes canonical SMILES with tetrahedral and double-bond stereochemistry."
-    },
-    "svg-export": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/DESIGN.md#L140",
-      "note": "Exports recorded vector primitives as SVG at physical size."
-    },
-    "pdf-export": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/DESIGN.md#L141",
-      "note": "Writes vector PDF natively with one page for each page containing content."
-    },
-    "png-export": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/DESIGN.md#L142",
-      "note": "Exports PNG images from 150 to 1200 dpi."
-    },
     "transparent-png": {
       "status": "yes",
       "evidence": "docs",
@@ -225,9 +253,58 @@
       "note": "Supports optional transparent backgrounds on PNG export."
     }
   },
-  "hands": null,
+  "hands": {
+    "testedVersion": "0.1.0",
+    "testedOn": "2026-12-31",
+    "platform": "Windows 11 Pro 26H2 x64 (10.0.26300.10251)",
+    "route": "source",
+    "artifact": "https://github.com/juanjosecas/chemol/archive/refs/tags/v0.1.0.zip",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 1449677,
+    "installedBytes": 18259456,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/chemol/simple.svg",
+        "note": "Zoom changed only the view. MOL, SDF and SMILES matched caffeine.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/chemol/complex.svg",
+        "note": "Central labels overlap. The three exported records preserve all 11 stereocenters.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "failed",
+        "input": "smiles",
+        "image": "evidence/chemol/threed.png",
+        "note": "The model rotates. XYZ coordinates invert stereocenters at atom rows 2 and 12.",
+        "structure": "stereo",
+        "coordinateCheck": "stereo"
+      }
+    ],
+    "canvas": "evidence/chemol/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "MOL, SDF and SMILES exports preserved both 2D structures.",
+      "The default paclitaxel layout crowds methyl labels near the center.",
+      "3D Opt uses geometric relaxation on the main drawing canvas.",
+      "Cholesterol SMILES matches, while both XYZ orientations imply two inverted centers.",
+      "The MOL and SDF headers say 2D despite nonzero Z coordinates."
+    ]
+  },
   "perf": null,
-  "downloadBytes": null,
+  "downloadBytes": 1449677,
   "slug": "chemol",
   "name": "CheMol",
   "tierReason": null,
@@ -267,7 +344,7 @@
   "caveats": [
     "Version 0.1.0 is a GitHub prerelease with no compiled binary assets attached. Running the editor requires compiling from source with Rust 1.89 or newer.",
     "macOS compilation is unresolved at v0.1.0 because app/src/main.rs references winit without declaring it in app/Cargo.toml, and the release workflow targets Linux and Windows x86-64 only.",
-    "MOL and SDF support is limited to V2000 with at most 999 atoms and bonds, 3D optimization uses geometric relaxation rather than a physical force field, and a dedicated 3D view is still on the roadmap."
+    "MOL and SDF use V2000 with a 999-atom and 999-bond limit. The 3D tool rotates the main canvas and uses geometric relaxation. It does not report an energy."
   ],
   "references": [
     "https://github.com/juanjosecas/chemol",
@@ -276,7 +353,8 @@
     "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/DESIGN.md",
     "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/Cargo.toml",
     "https://github.com/juanjosecas/chemol/blob/v0.1.0/LICENSE",
-    "https://github.com/juanjosecas/chemol/blob/v0.1.0/ROADMAP.md"
+    "https://github.com/juanjosecas/chemol/blob/v0.1.0/ROADMAP.md",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p172"
   ],
   "builtOn": {
     "relation": "original",

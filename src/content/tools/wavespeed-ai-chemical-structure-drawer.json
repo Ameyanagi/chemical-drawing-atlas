@@ -2,7 +2,7 @@
   "id": "p136",
   "slug": "wavespeed-ai-chemical-structure-drawer",
   "name": "WaveSpeed AI Chemical Structure Drawer",
-  "rank": 53,
+  "rank": 54,
   "tier": "alternative",
   "tierReason": "A standalone molecular drawing editor with documented vector SVG export for publication figures.",
   "summary": "Browser editor for drawing molecules, calculating properties, exporting images and structure files, and viewing 3D models.",

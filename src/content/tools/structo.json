@@ -2,7 +2,7 @@
   "id": "p134",
   "slug": "structo",
   "name": "Structo",
-  "rank": 175,
+  "rank": 182,
   "tier": "alternative",
   "tierReason": "Standalone editor creates saved 2D chemical drawings, reaction schemes, and annotations for image export.",
   "summary": "An Android editor for drawing chemical structures, reaction schemes, and mechanisms with touch controls.",

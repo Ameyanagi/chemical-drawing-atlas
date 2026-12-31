@@ -1,7 +1,29 @@
 {
   "id": "p173",
-  "rank": 136,
+  "rank": 115,
   "features": {
+    "svg-export": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p173",
+      "note": "Saved both drawings as vector SVG files from the editor.",
+      "evidence": "tested"
+    },
+    "formula-mass": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p173",
+      "note": "Paclitaxel gave C₄₇H₅₁NO₁₄ and 853.331 Da.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/ketcher-in-rust/f-formula-mass.webp",
+        "caption": "The Calculated Values dialog shows the formula, molecular weight and exact mass."
+      }
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p173",
+      "note": "Opened a 3D SDF and wrote MOL with nonzero depth coordinates.",
+      "evidence": "tested"
+    },
     "bonds-core": {
       "status": "yes",
       "evidence": "source",
@@ -170,12 +192,6 @@
       "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L15",
       "note": "Ports Ketcher's enhanced stereochemistry support."
     },
-    "formula-mass": {
-      "status": "yes",
-      "evidence": "source",
-      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/indigo/src/lib.rs#L134-L138",
-      "note": "Calculates molecular weight, monoisotopic mass, most abundant mass, mass composition and gross formula via Indigo, plus polymer chain weights."
-    },
     "markush": {
       "status": "yes",
       "evidence": "docs",
@@ -218,12 +234,6 @@
       "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/app/src/files.rs#L33-L36",
       "note": "Reads binary CDX files and exports CDX through EPAM Indigo."
     },
-    "mol-sdf": {
-      "status": "yes",
-      "evidence": "source",
-      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/app/src/files.rs#L157-L160",
-      "note": "Reads and writes MOL and SDF files."
-    },
     "mol-v3000": {
       "status": "yes",
       "evidence": "source",
@@ -260,12 +270,6 @@
       "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/app/src/files.rs#L189",
       "note": "Reads and writes MDL RXN V2000 natively and V3000 through EPAM Indigo."
     },
-    "svg-export": {
-      "status": "yes",
-      "evidence": "source",
-      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/app/src/files.rs#L180",
-      "note": "Exports vector SVG natively without requiring Indigo."
-    },
     "pdf-export": {
       "status": "yes",
       "evidence": "docs",
@@ -285,9 +289,56 @@
       "note": "PNG rasterization explicitly composites transparent pixels onto opaque white."
     }
   },
-  "hands": null,
+  "hands": {
+    "testedVersion": "0.3.1",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64 (Intel binary via Rosetta)",
+    "route": "tar.gz",
+    "artifact": "https://github.com/katalystnord/ketcher-rust/releases/download/v0.3.1/Ketcher-Rust-0.3.1-macos-intel.tar.gz",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 16496492,
+    "installedBytes": 45948928,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/ketcher-in-rust/simple.svg",
+        "note": "The V2000 export matched caffeine.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/ketcher-in-rust/complex.svg",
+        "note": "The V2000 export retained all 11 stereocenters.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "ok",
+        "input": "sdf",
+        "image": "evidence/ketcher-in-rust/threed.png",
+        "note": "The viewer retained the supplied depth coordinates. A drag produced no visible rotation.",
+        "structure": "match",
+        "coordinateCheck": "match"
+      }
+    ],
+    "canvas": "evidence/ketcher-in-rust/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "The Intel release ran under Rosetta with a local launcher. It used its bundled Indigo library.",
+      "SMILES produced a flat cholesterol view. The reference SDF retained all eight centers after applying the 3D view.",
+      "The release’s rotation test passed. We could not reproduce a visible turn by dragging this macOS window."
+    ]
+  },
   "perf": null,
-  "downloadBytes": null,
+  "downloadBytes": 16496492,
   "slug": "ketcher-in-rust",
   "name": "Ketcher in Rust",
   "tierReason": null,
@@ -335,7 +386,9 @@
     "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/README.md",
     "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md",
     "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/NOTICE",
-    "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/Cargo.toml"
+    "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/Cargo.toml",
+    "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/app/src/view3d.rs#L83-L92",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p173"
   ],
   "builtOn": {
     "relation": "original",

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="26.73 22.13 134.85 131.04">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="38.36" y1="37.20" x2="45.11" y2="57.96" stroke="#000000" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="42.27" y1="73.12" x2="30.00" y2="90.00" stroke="#000000" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="30.00" y1="90.00" x2="42.27" y2="106.88" stroke="#000000" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="36.00" y1="90.09" x2="46.15" y2="104.06" stroke="#000000" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="54.31" y1="112.10" x2="76.17" y2="105.00" stroke="#000000" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="76.17" y1="105.00" x2="76.17" y2="75.00" stroke="#000000" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="71.37" y1="101.40" x2="71.37" y2="78.60" stroke="#000000" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="54.31" y1="67.90" x2="76.17" y2="75.00" stroke="#000000" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="76.17" y1="75.00" x2="102.15" y2="60.00" stroke="#000000" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="104.55" y1="60.00" x2="104.55" y2="37.53" stroke="#000000" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="99.75" y1="60.00" x2="99.75" y2="37.53" stroke="#000000" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="102.15" y1="60.00" x2="121.37" y2="71.10" stroke="#000000" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="128.13" y1="82.77" x2="128.13" y2="105.00" stroke="#000000" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="126.93" y1="107.08" x2="146.52" y2="118.39" stroke="#000000" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="129.33" y1="102.92" x2="148.92" y2="114.24" stroke="#000000" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="128.13" y1="105.00" x2="108.82" y2="116.15" stroke="#000000" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="76.17" y1="105.00" x2="95.39" y2="116.10" stroke="#000000" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="102.15" y1="127.77" x2="102.15" y2="150.00" stroke="#000000" stroke-width="1.10" stroke-linecap="round"/>
+<line x1="134.80" y1="71.15" x2="154.11" y2="60.00" stroke="#000000" stroke-width="1.10" stroke-linecap="round"/>
+<text x="42.62" y="70.70" font-family="Arial, Helvetica, sans-serif" font-size="13.89" fill="#000000">N</text>
+<text x="42.62" y="119.24" font-family="Arial, Helvetica, sans-serif" font-size="13.89" fill="#000000">N</text>
+<text x="96.74" y="34.97" font-family="Arial, Helvetica, sans-serif" font-size="13.89" fill="#000000">O</text>
+<text x="123.11" y="79.97" font-family="Arial, Helvetica, sans-serif" font-size="13.89" fill="#000000">N</text>
+<text x="148.70" y="124.97" font-family="Arial, Helvetica, sans-serif" font-size="13.89" fill="#000000">O</text>
+<text x="97.13" y="124.97" font-family="Arial, Helvetica, sans-serif" font-size="13.89" fill="#000000">N</text>
+</svg>

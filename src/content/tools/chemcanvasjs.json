@@ -2,7 +2,7 @@
   "id": "p111",
   "slug": "chemcanvasjs",
   "name": "ChemCanvasJS",
-  "rank": 85,
+  "rank": 87,
   "tier": "embeddable",
   "tierReason": "It provides real browser drawing and editable-SVG code, but remains an incomplete component prototype without a publication-document workflow.",
   "summary": "An unfinished browser editor for drawing molecules and experimenting with editable SVG structure exchange.",

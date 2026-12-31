@@ -1,7 +1,29 @@
 {
   "id": "p177",
-  "rank": 152,
+  "rank": 118,
   "features": {
+    "smiles": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p177",
+      "note": "Imported both SMILES and recovered both structures, including paclitaxel stereochemistry.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/molecule-workbench/f-smiles.webp",
+        "caption": "The editor’s default layout after loading the paclitaxel SMILES."
+      }
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p177",
+      "note": "Saved both drawings as vector SVG files from the editor.",
+      "evidence": "tested"
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p177",
+      "note": "Both exported V3000 records preserved the reference structures.",
+      "evidence": "tested"
+    },
     "bonds-core": {
       "status": "yes",
       "evidence": "docs",
@@ -146,23 +168,11 @@
       "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L67",
       "note": "Imports and exports single-structure MOL V2000 and V3000 files. Multi-record SDF is explicitly unsupported."
     },
-    "mol-v3000": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L68",
-      "note": "Reads and writes MOL V3000 ATOM and BOND blocks while rejecting COLLECTION, SGROUP, query and 3D blocks."
-    },
     "multi-sdf": {
       "status": "no",
       "evidence": "docs",
       "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L72",
       "note": "The README explicitly states that multi-record SDF is not yet integrated."
-    },
-    "smiles": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L72",
-      "note": "Imports single-molecule SMILES and copies calculated SMILES via local RDKit."
     },
     "smarts": {
       "status": "no",
@@ -175,12 +185,6 @@
       "evidence": "docs",
       "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L69",
       "note": "Imports and exports single-step MDL RXN V2000 and V3000 files."
-    },
-    "svg-export": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L70",
-      "note": "Exports standalone vector SVG images via the UI or exportSvg()."
     },
     "editable-images": {
       "status": "no",
@@ -219,7 +223,52 @@
       "note": "Optional AI assistant plugin connects to OpenAI Responses or Chat Completions endpoints and executes 14 structured tools covering 24 editing operations plus local RDKit calls."
     }
   },
-  "hands": null,
+  "hands": {
+    "testedVersion": "0.1.0",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium, local build",
+    "route": "source",
+    "artifact": "https://github.com/zeratul0608/marvin-new/tree/97ce8720b8f05a3f64f30d410c49603c27eff8f8",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/molecule-workbench/simple.svg",
+        "note": "The editor rendered the imported aromatic bonds as dashed lines.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/molecule-workbench/complex.svg",
+        "note": "All 11 stereocenters survived both MOL versions, CDXML and SMILES export.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": null,
+        "image": null,
+        "note": "No rotatable 3D viewer was found in the tested editor.",
+        "structure": null
+      }
+    ],
+    "canvas": "evidence/molecule-workbench/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "We used the chemical calculations extension to replace a blank canvas with each SMILES string.",
+      "Both V2000 and V3000 MOL, CDXML and SMILES preserved the two molecular identities."
+    ]
+  },
   "perf": null,
   "downloadBytes": null,
   "slug": "molecule-workbench",
@@ -272,7 +321,8 @@
     "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/package.json",
     "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/docs/product-features.md",
     "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/docs/extensions.md",
-    "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/docs/chemistry-engine.md"
+    "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/docs/chemistry-engine.md",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p177"
   ],
   "builtOn": {
     "relation": "original",

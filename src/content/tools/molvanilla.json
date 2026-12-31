@@ -1,6 +1,6 @@
 {
   "id": "p187",
-  "rank": 161,
+  "rank": 169,
   "features": {
     "bonds-core": {
       "status": "yes",
@@ -163,7 +163,27 @@
       "planLevel": "paid"
     }
   },
-  "hands": null,
+  "hands": {
+    "testedVersion": null,
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64",
+    "route": "Mac App Store",
+    "artifact": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847",
+    "ran": false,
+    "failure": "The iPad app appeared in the Mac App Store. No signed-in installation was available for this test.",
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [],
+    "canvas": null,
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "The store marks this iPad version as unverified on macOS."
+    ],
+    "accessNote": "App Store sign-in needed"
+  },
   "perf": null,
   "downloadBytes": null,
   "slug": "molvanilla",

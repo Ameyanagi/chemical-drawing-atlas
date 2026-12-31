@@ -2,7 +2,7 @@
   "id": "p15",
   "slug": "molsketch-web",
   "name": "MolSketch",
-  "rank": 64,
+  "rank": 65,
   "tier": "alternative",
   "tierReason": "Its standalone editor creates chemical drawings with reaction arrows and rich text, with vector SVG and editable PowerPoint export.",
   "summary": "A free browser editor for drawing chemical structures and reaction schemes and exporting figures.",

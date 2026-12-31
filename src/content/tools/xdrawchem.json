@@ -2,7 +2,7 @@
   "id": "p22",
   "slug": "xdrawchem",
   "name": "XDrawChem",
-  "rank": 56,
+  "rank": 57,
   "tier": "alternative",
   "tierReason": "A standalone desktop editor provides chemical drawing documents with reaction schemes, annotations, templates, and layout controls.",
   "summary": "Desktop editor for drawing two-dimensional chemical structures, reaction schemes, and annotated chemistry figures.",

@@ -2,7 +2,7 @@
   "id": "p77",
   "slug": "chemsema",
   "name": "ChemSema",
-  "rank": 54,
+  "rank": 55,
   "tier": "alternative",
   "tierReason": "Its standalone editor creates editable 2D chemical figures and reaction schemes with vector export and Office integration.",
   "summary": "Chemical drawing editor for structures, reaction schemes, ChemDraw file exchange, and editable Office documents.",

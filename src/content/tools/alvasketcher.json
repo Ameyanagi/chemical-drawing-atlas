@@ -2,7 +2,7 @@
   "id": "p08",
   "slug": "alvasketcher",
   "name": "alvaSketcher",
-  "rank": 180,
+  "rank": 186,
   "tier": "alternative",
   "tierReason": "Its standalone 2D editor and image clipboard output support chemical figure creation, although publication layout capabilities remain unverified.",
   "summary": "A desktop molecular editor for drawing, editing and preparing 2D chemical structures.",

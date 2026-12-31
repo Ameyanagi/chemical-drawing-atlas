@@ -2,7 +2,7 @@
   "id": "p84",
   "slug": "chemical-structure-editor",
   "name": "Chemical Structure Editor (CSE)",
-  "rank": 86,
+  "rank": 88,
   "tier": "alternative",
   "tierReason": "Implements standalone 2D structure and reaction drawing with geometric editing and vector SVG export.",
   "summary": "Browser editor for drawing chemical structures, reaction schemes and geometric figures for publication.",

@@ -2,7 +2,7 @@
   "id": "p35",
   "slug": "chemicalize",
   "name": "Chemicalize",
-  "rank": 185,
+  "rank": 191,
   "tier": "related",
   "tierReason": "Chemicalize offers property prediction and structure search through a service that embeds Marvin JS. The comparison covers that editor under Marvin JS.",
   "summary": "Browser service for chemical property prediction, structure search, and publication-oriented molecule drawing with Marvin JS.",

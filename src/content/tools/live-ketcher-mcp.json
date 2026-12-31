@@ -2,7 +2,7 @@
   "id": "p58",
   "slug": "live-ketcher-mcp",
   "name": "live-ketcher-mcp",
-  "rank": 188,
+  "rank": 193,
   "tier": "related",
   "tierReason": "It automates an external Ketcher editor through MCP rather than providing its own publication drawing application, so it is not a standalone drawing tool.",
   "summary": "MCP server for AI-assisted editing and automation in a live Ketcher chemical structure editor.",

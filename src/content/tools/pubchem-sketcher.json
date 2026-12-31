@@ -2,7 +2,7 @@
   "id": "p40",
   "slug": "pubchem-sketcher",
   "name": "PubChem Sketcher",
-  "rank": 125,
+  "rank": 140,
   "tier": "related",
   "tierReason": "Its documented workflow creates PubChem query structures and exports them for further publication cleanup in ChemDraw, rather than authoring complete drawing documents.",
   "summary": "A browser editor for drawing chemical structures as PubChem search queries and exporting structure files or images.",

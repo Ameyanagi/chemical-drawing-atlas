@@ -1017,5 +1017,235 @@
         "The demonstration address led to the vendor’s announcement. We could not measure the editor."
       ]
     }
+  },
+  "p186": {
+    "attempt": {
+      "testedVersion": null,
+      "testedOn": "2026-12-31",
+      "platform": "macOS 27.0.1 arm64",
+      "route": "Mac App Store",
+      "artifact": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "ran": false,
+      "failure": "The Mac App Store offered the iPad app on Apple silicon. The store was signed out, so we could not install it.",
+      "downloadBytes": null,
+      "installedBytes": null,
+      "captures": [],
+      "canvas": null,
+      "canvasLight": null,
+      "canvasDark": null,
+      "themes": null,
+      "memory": null,
+      "observations": [
+        "The listing marks macOS compatibility as unverified."
+      ],
+      "accessNote": "App Store sign-in needed"
+    }
+  },
+  "p187": {
+    "attempt": {
+      "testedVersion": null,
+      "testedOn": "2026-12-31",
+      "platform": "macOS 27.0.1 arm64",
+      "route": "Mac App Store",
+      "artifact": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847",
+      "ran": false,
+      "failure": "The iPad app appeared in the Mac App Store. No signed-in installation was available for this test.",
+      "downloadBytes": null,
+      "installedBytes": null,
+      "captures": [],
+      "canvas": null,
+      "canvasLight": null,
+      "canvasDark": null,
+      "themes": null,
+      "memory": null,
+      "observations": [
+        "The store marks this iPad version as unverified on macOS."
+      ],
+      "accessNote": "App Store sign-in needed"
+    }
+  },
+  "p188": {
+    "attempt": {
+      "testedVersion": null,
+      "testedOn": "2026-12-31",
+      "platform": "macOS 27.0.1 arm64",
+      "route": "Mac App Store",
+      "artifact": "https://apps.apple.com/us/app/chemcreate/id6822207195",
+      "ran": false,
+      "failure": "ChemCreate requires a paid App Store download. We had no installed copy to test.",
+      "downloadBytes": null,
+      "installedBytes": null,
+      "captures": [],
+      "canvas": null,
+      "canvasLight": null,
+      "canvasDark": null,
+      "themes": null,
+      "memory": null,
+      "observations": [
+        "The Japanese store listed a one-time price of ¥1,200."
+      ],
+      "accessNote": "Paid App Store download"
+    }
+  },
+  "p190": {
+    "attempt": {
+      "testedVersion": null,
+      "testedOn": "2026-12-31",
+      "platform": "Windows 11 Pro 26H2 x64 and macOS 27.0.1 arm64",
+      "route": "Microsoft Store and App Store",
+      "artifact": "https://apps.microsoft.com/detail/9pj5zkf3mls3?hl=en-US&gl=US",
+      "ran": false,
+      "failure": "The structure editor and chemical file import require FlaskConnect Pro. We did not start a trial or buy a subscription.",
+      "downloadBytes": null,
+      "installedBytes": null,
+      "captures": [],
+      "canvas": null,
+      "canvasLight": null,
+      "canvasDark": null,
+      "themes": null,
+      "memory": null,
+      "observations": [
+        "The free mode covers apparatus diagrams. Both stores describe the structure tools as Pro features."
+      ],
+      "accessNote": "Requires FlaskConnect Pro"
+    }
+  },
+  "p191": {
+    "attempt": {
+      "testedVersion": null,
+      "testedOn": "2026-12-31",
+      "platform": "macOS 27.0.1 arm64",
+      "route": "Mac App Store and Google Play",
+      "artifact": "https://apps.apple.com/us/app/c-chem-organic-chemistry/id6804392281",
+      "ran": false,
+      "failure": "The Mac App Store offered the iPad edition, but no signed-in installation or Android device was available.",
+      "downloadBytes": null,
+      "installedBytes": null,
+      "captures": [],
+      "canvas": null,
+      "canvasLight": null,
+      "canvasDark": null,
+      "themes": null,
+      "memory": null,
+      "observations": [
+        "The Mac App Store marks this iPad version as unverified on macOS."
+      ],
+      "accessNote": "App Store sign-in or Android device needed"
+    }
+  },
+  "p192": {
+    "attempt": {
+      "testedVersion": null,
+      "testedOn": "2026-12-31",
+      "platform": "Android availability check",
+      "route": "Google Play",
+      "artifact": "https://play.google.com/store/apps/details?id=com.jumpjones.exwmolchem&hl=en&gl=US",
+      "ran": false,
+      "failure": "The Android app requires a paid Google Play download. There was no available Android test device.",
+      "downloadBytes": null,
+      "installedBytes": null,
+      "captures": [],
+      "canvas": null,
+      "canvasLight": null,
+      "canvasDark": null,
+      "themes": null,
+      "memory": null,
+      "observations": [
+        "The US listing showed a price of US$7.99."
+      ],
+      "accessNote": "Requires an Android device and a purchase"
+    }
+  },
+  "p194": {
+    "attempt": {
+      "testedVersion": null,
+      "testedOn": "2026-12-31",
+      "platform": "macOS 27.0.1 arm64",
+      "route": "NAOMI ChemBio Suite",
+      "artifact": "https://www.zbh.uni-hamburg.de/en/forschung/amd/software/smartseditor.html",
+      "ran": false,
+      "failure": "The University of Hamburg requires registration to download SMARTSeditor as part of the NAOMI suite.",
+      "downloadBytes": null,
+      "installedBytes": null,
+      "captures": [],
+      "canvas": null,
+      "canvasLight": null,
+      "canvasDark": null,
+      "themes": null,
+      "memory": null,
+      "observations": [
+        "Academic and noncommercial users can register for the suite."
+      ],
+      "accessNote": "Registration required"
+    }
+  },
+  "p195": {
+    "attempt": {
+      "testedVersion": null,
+      "testedOn": "2026-12-31",
+      "platform": "Windows 11 Pro 26H2 x64",
+      "route": "Windows installer",
+      "artifact": "https://qsartoolbox.org/download/",
+      "ran": false,
+      "failure": "The installer link for 4.9.1 redirected to the QSAR Toolbox sign-in page. We did not obtain an installer.",
+      "downloadBytes": null,
+      "installedBytes": null,
+      "captures": [],
+      "canvas": null,
+      "canvasLight": null,
+      "canvasDark": null,
+      "themes": null,
+      "memory": null,
+      "observations": [
+        "The separate patch needs an existing 4.9 installation."
+      ],
+      "accessNote": "Download requires a QSAR Toolbox account"
+    }
+  },
+  "p197": {
+    "attempt": {
+      "testedVersion": null,
+      "testedOn": "2026-12-31",
+      "platform": "macOS 27.0.1 arm64",
+      "route": "ICM desktop suite",
+      "artifact": "https://www.molsoft.com/feature-comparison.html",
+      "ran": false,
+      "failure": "The free ICM Browser lacks the desktop molecule editor. We did not have a licensed editing edition.",
+      "downloadBytes": null,
+      "installedBytes": null,
+      "captures": [],
+      "canvas": null,
+      "canvasLight": null,
+      "canvasDark": null,
+      "themes": null,
+      "memory": null,
+      "observations": [
+        "The desktop and HTML5 editors are separate products."
+      ],
+      "accessNote": "Requires a licensed ICM editing edition"
+    }
+  },
+  "p198": {
+    "attempt": {
+      "testedVersion": null,
+      "testedOn": "2026-12-31",
+      "platform": "macOS 27.0.1 arm64",
+      "route": "CSD Portfolio",
+      "artifact": "https://support.ccdc.cam.ac.uk/support/solutions/articles/103000306198-how-do-i-obtain-conquest-mogul-or-gold-",
+      "ran": false,
+      "failure": "CCDC requires a customer number and activation key to request the ConQuest installer.",
+      "downloadBytes": null,
+      "installedBytes": null,
+      "captures": [],
+      "canvas": null,
+      "canvasLight": null,
+      "canvasDark": null,
+      "themes": null,
+      "memory": null,
+      "observations": [
+        "The separate web sketcher was outside this desktop check."
+      ],
+      "accessNote": "Requires a CSD license"
+    }
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "p197",
-  "rank": 177,
+  "rank": 183,
   "features": {
     "rings": {
       "status": "partial",
@@ -57,7 +57,27 @@
       "note": "SMILES is displayed as the drawing changes. Import through this editor was not confirmed."
     }
   },
-  "hands": null,
+  "hands": {
+    "testedVersion": null,
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64",
+    "route": "ICM desktop suite",
+    "artifact": "https://www.molsoft.com/feature-comparison.html",
+    "ran": false,
+    "failure": "The free ICM Browser lacks the desktop molecule editor. We did not have a licensed editing edition.",
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [],
+    "canvas": null,
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "The desktop and HTML5 editors are separate products."
+    ],
+    "accessNote": "Requires a licensed ICM editing edition"
+  },
   "perf": null,
   "downloadBytes": null,
   "slug": "molsoft-icm-molecular-editor",
@@ -104,7 +124,10 @@
     "https://www.molsoft.com/products.html",
     "https://www.molsoft.com/icm-chemist.html",
     "https://www.molsoft.com/products.html#licensing",
-    "https://www.molsoft.com/evaluation.html"
+    "https://www.molsoft.com/evaluation.html",
+    "https://www.molsoft.com/icm/release-notes.html",
+    "https://www.molsoft.com/feature-comparison.html",
+    "https://www.molsoft.com/gui/molecule-editor.html"
   ],
   "builtOn": null,
   "appKind": {
@@ -121,10 +144,10 @@
   },
   "tier": "alternative",
   "version": {
-    "name": null,
-    "date": null,
-    "source": "https://www.molsoft.com/chemical-editor.html",
-    "note": "The ICM documentation does not identify a separate molecular editor build.",
+    "name": "ICM 3.9-5a",
+    "date": "2026-12-22",
+    "source": "https://www.molsoft.com/icm/release-notes.html",
+    "note": "Version of the host suite. Molsoft does not give the molecular editor a separate release number.",
     "checkedOn": "2026-12-31"
   },
   "github": null

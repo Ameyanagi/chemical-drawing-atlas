@@ -5818,10 +5818,10 @@
       "note": "Builds peptide, nucleic acid and HELM sequences and reads and writes HELM notation."
     },
     "model-3d": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/04-chemical-analysis.md#L38",
-      "note": "Chem3D plugin shows rotatable ball-and-stick, wireframe and CPK models from RDKit ETKDGv3 conformers with geometry measurements."
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-algorithms/src/conformer_3d.rs#L151-L183",
+      "note": "This release builds coordinates from the 2D drawing using VSEPR rules and distance restraints. The panel did not produce a usable cholesterol model in the macOS test."
     },
     "cdxml": {
       "status": "yes",

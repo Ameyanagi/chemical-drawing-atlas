@@ -1,34 +1,267 @@
-<dialog id="zoom" class="zoom" aria-labelledby="zoom-title">
-  <div class="flex items-start justify-between gap-4">
-    <h2 id="zoom-title" class="text-2xl"></h2>
-    <form method="dialog"><button class="button">Close</button></form>
+<dialog id="zoom" class="zoom" aria-labelledby="zoom-title" aria-describedby="zoom-caption">
+  <div class="zoom-head">
+    <div class="min-w-0 flex-1">
+      <p id="zoom-count" class="text-muted text-[0.85rem] tabular-nums" hidden></p>
+      <h2 id="zoom-title" class="text-xl sm:text-2xl"></h2>
+    </div>
+    <div class="flex shrink-0 items-center gap-1">
+      <button type="button" class="icon-button" id="zoom-prev" aria-label="Previous drawing" aria-keyshortcuts="ArrowLeft" title="Previous (←)" hidden>
+        <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+      </button>
+      <button type="button" class="icon-button" id="zoom-next" aria-label="Next drawing" aria-keyshortcuts="ArrowRight" title="Next (→)" hidden>
+        <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+      </button>
+      <button type="button" class="icon-button" id="zoom-magnify" aria-pressed="false" aria-label="Magnify" title="Magnify, or select the picture">
+        <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="M15.5 15.5 21 21M7.5 10.5h6" /><path class="zoom-plus" d="M10.5 7.5v6" /></svg>
+      </button>
+      <form method="dialog"><button class="button ml-1" autofocus>Close</button></form>
+    </div>
   </div>
-  <img id="zoom-image" class="mx-auto mt-3 max-h-[72vh] w-full object-contain" alt="" />
-  <p id="zoom-caption" class="text-muted mt-3"></p>
-  <p class="mt-1 flex flex-wrap gap-x-5"><a id="zoom-page">Open the full page</a><a id="zoom-manual">Manual</a></p>
+  <figure class="flex min-h-0 flex-1 flex-col">
+    <div class="zoom-stage" id="zoom-stage" tabindex="0" role="region" aria-label="Picture. When magnified, the arrow keys pan it.">
+      <img id="zoom-image" alt="" />
+      <div class="zoom-error" id="zoom-error" role="alert" hidden>
+        <p id="zoom-error-text"></p>
+        <button type="button" class="button-quiet" id="zoom-retry">Try again</button>
+      </div>
+    </div>
+    <figcaption class="zoom-foot">
+      <p id="zoom-caption" class="text-muted"></p>
+      <p class="mt-1 flex flex-wrap items-baseline gap-x-5 gap-y-1">
+        <a id="zoom-page">Open the full page</a><a id="zoom-manual">Manual</a>
+        <span class="zoom-hint text-muted ml-auto text-[0.85rem]" id="zoom-hint" hidden><span class="pointer-hint" id="zoom-hint-pointer">← → to browse, Esc to close</span><span class="touch-hint" id="zoom-hint-touch">Swipe to browse</span></span>
+      </p>
+    </figcaption>
+  </figure>
 </dialog>
 <script>
   const dialog = document.querySelector<HTMLDialogElement>('#zoom');
-  const title = document.querySelector('#zoom-title');
-  const image = document.querySelector<HTMLImageElement>('#zoom-image');
-  const caption = document.querySelector('#zoom-caption');
-  const page = document.querySelector<HTMLAnchorElement>('#zoom-page');
-  const manual = document.querySelector<HTMLAnchorElement>('#zoom-manual');
+  const pick = <T extends HTMLElement>(id: string) => document.getElementById(id) as T | null;
+  const title = pick('zoom-title');
+  const count = pick('zoom-count');
+  const stage = pick('zoom-stage');
+  const image = pick<HTMLImageElement>('zoom-image');
+  const caption = pick('zoom-caption');
+  const page = pick<HTMLAnchorElement>('zoom-page');
+  const manual = pick<HTMLAnchorElement>('zoom-manual');
+  const prev = pick<HTMLButtonElement>('zoom-prev');
+  const next = pick<HTMLButtonElement>('zoom-next');
+  const magnify = pick<HTMLButtonElement>('zoom-magnify');
+  const hint = pick('zoom-hint');
+  const hintPointer = pick('zoom-hint-pointer');
+  const hintTouch = pick('zoom-hint-touch');
+  const failure = pick('zoom-error');
+  const failureText = pick('zoom-error-text');
+  const retry = pick<HTMLButtonElement>('zoom-retry');
+
+  let items: HTMLElement[] = [];
+  let index = 0;
+  let origin: HTMLElement | null = null;
+  let magnified = false;
+  let wanted = '';
+
+  const shown = (element: HTMLElement) =>
+    typeof element.checkVisibility === 'function' ? element.checkVisibility() : element.offsetParent !== null;
+
+  // Stepping stays within one wall (one molecule, or the canvases), and skips tiles a filter or the molecule picker has hidden.
+  function siblings(trigger: HTMLElement) {
+    const group = trigger.closest<HTMLElement>('[data-zoom-group], .wall');
+    if (!group) return [trigger];
+    const list = [...group.querySelectorAll<HTMLElement>('[data-zoom]')].filter((item) => item === trigger || shown(item));
+    return list.length > 0 ? list : [trigger];
+  }
+
+  // The hint says what the arrow keys and swipes do right now: browse the wall, or pan a magnified picture.
+  function hints() {
+    if (hint) hint.hidden = !magnified && items.length < 2;
+    if (hintPointer) hintPointer.textContent = magnified ? 'Arrow keys pan, Esc to close' : '← → to browse, Esc to close';
+    if (hintTouch) hintTouch.textContent = magnified ? 'Drag to pan' : 'Swipe to browse';
+  }
+
+  function setMagnified(on: boolean, point?: { x: number; y: number }) {
+    if (!stage || !image) return;
+    magnified = on;
+    magnify?.setAttribute('aria-pressed', String(on));
+    hints();
+    if (!on) {
+      stage.classList.remove('is-magnified');
+      image.style.width = '';
+      stage.scrollTo(0, 0);
+      return;
+    }
+    // Twice the fitted size, centred on the point that was selected.
+    const box = stage.getBoundingClientRect();
+    const { naturalWidth: width, naturalHeight: height } = image;
+    const fit = width && height ? Math.min(box.width / width, box.height / height) : 1;
+    const fitWidth = width ? width * fit : box.width;
+    const fitHeight = height ? height * fit : box.height;
+    const clamp = (value: number) => Math.min(1, Math.max(0, value));
+    const fx = point ? clamp((point.x - box.left - (box.width - fitWidth) / 2) / fitWidth) : 0.5;
+    const fy = point ? clamp((point.y - box.top - (box.height - fitHeight) / 2) / fitHeight) : 0.5;
+    stage.classList.add('is-magnified');
+    image.style.width = `${Math.round(fitWidth * 2)}px`;
+    stage.scrollLeft = fx * fitWidth * 2 - box.width / 2;
+    stage.scrollTop = fy * fitHeight * 2 - box.height / 2;
+  }
+
+  function show(position: number) {
+    const trigger = items[position];
+    if (!trigger || !image) return;
+    index = position;
+    const { zoom = '', zoomTitle = '', zoomCaption = '', zoomManual } = trigger.dataset;
+    setMagnified(false);
+    image.alt = zoomTitle;
+    // A failed picture has no src left (see the error handler), so reopening it always asks again.
+    if (image.getAttribute('src') !== zoom) load(zoom);
+    if (title) title.textContent = zoomTitle;
+    if (caption) { caption.textContent = zoomCaption; caption.hidden = !zoomCaption; }
+    if (page) { page.href = trigger.closest('a')?.href ?? ''; page.hidden = !page.getAttribute('href'); }
+    if (manual) { manual.hidden = !zoomManual; manual.href = zoomManual ?? ''; }
+    const many = items.length > 1;
+    if (count) { count.hidden = !many; count.textContent = `${position + 1} of ${items.length}`; }
+    if (prev) { prev.hidden = !many; prev.disabled = position === 0; }
+    if (next) { next.hidden = !many; next.disabled = position === items.length - 1; }
+    hints();
+    // Fetch the neighbours now, so stepping through a wall does not wait on the network.
+    for (const near of [items[position + 1], items[position - 1]]) {
+      if (near?.dataset.zoom) new Image().src = near.dataset.zoom;
+    }
+  }
+
+  function setFailed(failed: boolean) {
+    stage?.classList.toggle('is-failed', failed);
+    if (magnify) magnify.disabled = failed;
+    if (!failure) return;
+    failure.hidden = !failed;
+    // Set after unhiding, so the alert is announced.
+    if (failureText) failureText.textContent = failed ? `${image?.alt || 'This picture'} did not load. Check the connection and try again.` : '';
+  }
+
+  function load(url: string) {
+    if (!image) return;
+    wanted = url;
+    setFailed(false);
+    stage?.classList.add('is-loading');
+    image.src = url;
+  }
+
+  const step = (by: number) => { if (items[index + by]) show(index + by); };
+
+  function open(trigger: HTMLElement) {
+    if (!dialog) return;
+    items = siblings(trigger);
+    origin = trigger;
+    show(Math.max(0, items.indexOf(trigger)));
+    if (!dialog.open) dialog.showModal();
+  }
+
+  // A tile's enlarge button stands outside its link; it opens whichever drawing the tile is showing.
+  function fromOpener(opener: HTMLElement) {
+    const scope = opener.closest<HTMLElement>('.tile') ?? opener.parentElement;
+    return [...(scope?.querySelectorAll<HTMLElement>('[data-zoom]') ?? [])].find(shown) ?? null;
+  }
 
   // Triggers sit on or inside real links, so a new tab or a page without scripts still reaches the page.
   document.addEventListener('click', (event) => {
-    const trigger = event.target instanceof Element ? event.target.closest<HTMLElement>('[data-zoom]') : null;
-    if (!trigger || !dialog || !image || !page || !manual || event.metaKey || event.ctrlKey || event.shiftKey) return;
+    if (!(event.target instanceof Element) || !dialog || event.defaultPrevented) return;
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+    const opener = event.target.closest<HTMLElement>('[data-zoom-open]');
+    const trigger = opener ? fromOpener(opener) : event.target.closest<HTMLElement>('[data-zoom]');
+    if (!trigger || dialog.contains(trigger)) return;
     event.preventDefault();
-    const { zoom, zoomTitle, zoomCaption, zoomManual } = trigger.dataset;
-    image.src = zoom ?? '';
-    image.alt = zoomTitle ?? '';
-    if (title) title.textContent = zoomTitle ?? '';
-    if (caption) caption.textContent = zoomCaption ?? '';
-    page.href = trigger.closest('a')?.href ?? '';
-    manual.hidden = !zoomManual;
-    manual.href = zoomManual ?? '';
-    dialog.showModal();
+    open(trigger);
   });
+
+  image?.addEventListener('load', () => { stage?.classList.remove('is-loading'); setFailed(false); });
+  image?.addEventListener('error', () => {
+    if (!image.getAttribute('src')) return;
+    stage?.classList.remove('is-loading');
+    // Drop the broken source, so Retry or reopening the same drawing fetches it again.
+    image.removeAttribute('src');
+    setFailed(true);
+  });
+  retry?.addEventListener('click', (event) => {
+    event.stopPropagation();
+    if (wanted) load(wanted);
+  });
+  prev?.addEventListener('click', () => step(-1));
+  next?.addEventListener('click', () => step(1));
+  magnify?.addEventListener('click', () => setMagnified(!magnified));
+
+  // Arrow keys browse the wall, except on a magnified picture, where they pan it: natively when the stage
+  // has focus (it is focusable for exactly this), and by the same distance when focus is on a button.
+  const panKeys: Record<string, [number, number]> = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] };
+  dialog?.addEventListener('keydown', (event) => {
+    if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    const direction = panKeys[event.key];
+    if (!direction) return;
+    if (magnified && stage) {
+      if (event.target === stage) return;
+      event.preventDefault();
+      stage.scrollBy({ left: direction[0] * 48, top: direction[1] * 48 });
+      return;
+    }
+    if (direction[0] === 0) return;
+    event.preventDefault();
+    step(direction[0]);
+  });
+
+  // A horizontal swipe steps through the wall; a tap magnifies around the tapped point.
+  let start: { x: number; y: number } | null = null;
+  let swiped = false;
+  stage?.addEventListener('pointerdown', (event) => {
+    swiped = false;
+    start = event.isPrimary && event.pointerType !== 'mouse' && !magnified ? { x: event.clientX, y: event.clientY } : null;
+  });
+  stage?.addEventListener('pointercancel', () => { start = null; });
+  stage?.addEventListener('pointerup', (event) => {
+    if (!start || !event.isPrimary) return;
+    const dx = event.clientX - start.x;
+    const dy = event.clientY - start.y;
+    start = null;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+      swiped = true;
+      step(dx < 0 ? 1 : -1);
+    }
+  });
+  stage?.addEventListener('click', (event) => {
+    if (swiped) { swiped = false; return; }
+    if (stage.classList.contains('is-failed') || (event.target instanceof Element && event.target.closest('#zoom-error'))) return;
+    setMagnified(!magnified, { x: event.clientX, y: event.clientY });
+  });
+
   dialog?.addEventListener('click', (event) => { if (event.target === dialog) dialog.close(); });
+
+  // Each gallery tile gets its keyboard enlarge button here, not in the HTML: the gallery has hundreds and they need this script anyway.
+  // Pages that change which drawing a tile shows send `zoom:refresh`.
+  function tileButtons() {
+    for (const tile of document.querySelectorAll<HTMLElement>('.tile')) {
+      if (!tile.querySelector('.tile-link [data-zoom]')) continue;
+      let button = tile.querySelector<HTMLButtonElement>(':scope > [data-zoom-open]');
+      if (!button) {
+        button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'zoom-button';
+        button.dataset.zoomOpen = '';
+        tile.append(button);
+      }
+      const target = fromOpener(button);
+      button.hidden = !target;
+      button.setAttribute('aria-label', `Enlarge ${target?.dataset.zoomTitle ?? 'the drawing'}`);
+    }
+  }
+  tileButtons();
+  document.addEventListener('zoom:refresh', tileButtons);
+
+  // After stepping, closing returns focus to the drawing last shown rather than the one first opened.
+  dialog?.addEventListener('close', () => {
+    setMagnified(false);
+    const current = items[index];
+    if (!current || current === origin) return;
+    const target = current.closest('.tile')?.querySelector<HTMLElement>('[data-zoom-open]:not([hidden])')
+      ?? current.closest<HTMLElement>('a, button')
+      ?? current;
+    target.focus({ preventScroll: true });
+    current.scrollIntoView({ block: 'nearest' });
+  });
 </script>

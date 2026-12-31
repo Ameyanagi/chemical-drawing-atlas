@@ -1,6 +1,6 @@
 {
   "id": "p190",
-  "rank": 147,
+  "rank": 158,
   "features": {
     "bonds-core": {
       "status": "yes",
@@ -267,7 +267,27 @@
       "planLevel": "free"
     }
   },
-  "hands": null,
+  "hands": {
+    "testedVersion": null,
+    "testedOn": "2026-12-31",
+    "platform": "Windows 11 Pro 26H2 x64 and macOS 27.0.1 arm64",
+    "route": "Microsoft Store and App Store",
+    "artifact": "https://apps.microsoft.com/detail/9pj5zkf3mls3?hl=en-US&gl=US",
+    "ran": false,
+    "failure": "The structure editor and chemical file import require FlaskConnect Pro. We did not start a trial or buy a subscription.",
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [],
+    "canvas": null,
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "The free mode covers apparatus diagrams. Both stores describe the structure tools as Pro features."
+    ],
+    "accessNote": "Requires FlaskConnect Pro"
+  },
   "perf": null,
   "downloadBytes": null,
   "slug": "flaskconnect",
@@ -322,7 +342,8 @@
     "https://flaskconnect.com/en/changelog",
     "https://flaskconnect.com/en/licenses",
     "https://flaskconnect.com/en/privacy",
-    "https://displaycatalog.mp.microsoft.com/v7.0/products/9PJ5ZKF3MLS3?market=US&languages=en-us"
+    "https://displaycatalog.mp.microsoft.com/v7.0/products/9PJ5ZKF3MLS3?market=US&languages=en-us",
+    "https://apps.microsoft.com/detail/9pj5zkf3mls3?hl=en-US&gl=US"
   ],
   "builtOn": {
     "relation": "original",

@@ -2,8 +2,9 @@
 import { href } from '../lib/paths';
 import { captureOf, drawingZoom, notRunReason, type Fixture, type Tool } from '../lib/tools';
 
-interface Props { tool: Tool; fixture: Fixture; index?: number; compact?: boolean; zoom?: boolean }
-const { tool, fixture, index = 0, compact = false, zoom = false } = Astro.props;
+// `eager` is for the few drawings in the first screenful, so the largest picture is not held back by lazy loading.
+interface Props { tool: Tool; fixture: Fixture; index?: number; compact?: boolean; zoom?: boolean; eager?: boolean }
+const { tool, fixture, index = 0, compact = false, zoom = false, eager = false } = Astro.props;
 const capture = captureOf(tool, fixture);
 const moleculeName = { simple: 'caffeine', complex: 'paclitaxel', threed: 'cholesterol' }[fixture];
 // A recorded note says what actually happened, so it wins over the generic fallback.
@@ -11,5 +12,5 @@ const fallback = capture?.result === 'unsupported' ? (fixture === 'threed' ? 'No
 const reason = tool.hands?.ran ? capture?.note ?? fallback : notRunReason(tool);
 ---
 {capture?.image
-  ? <img class:list={['size-full object-contain', { 'cursor-zoom-in': zoom }]} style={`--i:${index}`} src={href(capture.image)} {...(zoom ? drawingZoom(tool, fixture) : {})} loading="lazy" decoding="async" alt={`${moleculeName} as drawn by ${tool.name} with default settings`} />
+  ? <img class:list={['size-full object-contain', { 'cursor-zoom-in': zoom }]} style={`--i:${index}`} src={href(capture.image)} {...(zoom ? drawingZoom(tool, fixture) : {})} loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : undefined} decoding="async" alt={`${moleculeName} as drawn by ${tool.name} with default settings`} />
   : <p class:list={['text-muted flex size-full items-center justify-center text-center', compact ? 'bg-silica px-2 text-[0.8rem] leading-tight' : 'text-[0.95rem]']} title={reason}><span class:list={{ 'line-clamp-4': compact }}>{reason}</span></p>}

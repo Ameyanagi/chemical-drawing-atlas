@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="285.53 178.31 281.93 198.14">
+  <line x1="504.16" y1="283.22" x2="498.84" y2="278.43" stroke-linecap="round" stroke="#181818" stroke-width="2.00"/>
+  <line x1="485.90" y1="251.19" x2="489.21" y2="219.69" stroke-linecap="round" stroke="#181818" stroke-width="2.00"/>
+  <line x1="489.21" y1="219.69" x2="461.62" y2="207.40" stroke-linecap="round" stroke="#181818" stroke-width="2.00"/>
+  <line x1="480.69" y1="223.01" x2="461.62" y2="214.52" stroke-linecap="round" stroke="#181818" stroke-width="2.00"/>
+  <line x1="434.36" y1="215.23" x2="416.41" y2="235.16" stroke-linecap="round" stroke="#181818" stroke-width="2.00"/>
+  <line x1="416.41" y1="235.16" x2="439.41" y2="275.00" stroke-linecap="round" stroke="#181818" stroke-width="2.00"/>
+  <line x1="425.26" y1="237.49" x2="441.82" y2="266.17" stroke-linecap="round" stroke="#181818" stroke-width="2.00"/>
+  <line x1="469.98" y1="268.50" x2="439.41" y2="275.00" stroke-linecap="round" stroke="#181818" stroke-width="2.00"/>
+  <line x1="439.41" y1="275.00" x2="416.41" y2="314.84" stroke-linecap="round" stroke="#181818" stroke-width="2.00"/>
+  <line x1="413.82" y1="316.33" x2="427.73" y2="340.42" stroke-linecap="round" stroke="#181818" stroke-width="2.00"/>
+  <line x1="419.00" y1="313.34" x2="434.64" y2="340.42" stroke-linecap="round" stroke="#181818" stroke-width="2.00"/>
+  <line x1="416.41" y1="314.84" x2="384.84" y2="314.84" stroke-linecap="round" stroke="#181818" stroke-width="2.00"/>
+  <line x1="362.18" y1="300.59" x2="347.41" y2="275.00" stroke-linecap="round" stroke="#181818" stroke-width="2.00"/>
+  <line x1="347.41" y1="272.01" x2="316.68" y2="272.01" stroke-linecap="round" stroke="#181818" stroke-width="2.00"/>
+  <line x1="347.41" y1="277.99" x2="316.68" y2="277.99" stroke-linecap="round" stroke="#181818" stroke-width="2.00"/>
+  <line x1="347.41" y1="275.00" x2="362.18" y2="249.41" stroke-linecap="round" stroke="#181818" stroke-width="2.00"/>
+  <line x1="416.41" y1="235.16" x2="384.84" y2="235.16" stroke-linecap="round" stroke="#181818" stroke-width="2.00"/>
+  <line x1="362.18" y1="220.91" x2="355.64" y2="209.58" stroke-linecap="round" stroke="#181818" stroke-width="2.00"/>
+  <line x1="362.18" y1="329.09" x2="355.64" y2="340.42" stroke-linecap="round" stroke="#181818" stroke-width="2.00"/>
+  <text x="507.76" y="306.87" font-family="Arial, Helvetica, sans-serif" font-size="30.00" xml:space="preserve" fill="#191919">CH</text>
+  <text x="551.08" y="312.27" font-family="Arial, Helvetica, sans-serif" font-size="21.00" xml:space="preserve" fill="#191919">3</text>
+  <text x="473.58" y="276.09" font-family="Arial, Helvetica, sans-serif" font-size="30.00" xml:space="preserve" fill="#2044cc">N</text>
+  <text x="436.36" y="211.63" font-family="Arial, Helvetica, sans-serif" font-size="30.00" xml:space="preserve" fill="#2044cc">N</text>
+  <text x="427.74" y="365.32" font-family="Arial, Helvetica, sans-serif" font-size="30.00" xml:space="preserve" fill="#d22020">O</text>
+  <text x="359.58" y="325.49" font-family="Arial, Helvetica, sans-serif" font-size="30.00" xml:space="preserve" fill="#2044cc">N</text>
+  <text x="289.74" y="285.65" font-family="Arial, Helvetica, sans-serif" font-size="30.00" xml:space="preserve" fill="#d22020">O</text>
+  <text x="359.58" y="245.81" font-family="Arial, Helvetica, sans-serif" font-size="30.00" xml:space="preserve" fill="#2044cc">N</text>
+  <text x="303.24" y="205.98" font-family="Arial, Helvetica, sans-serif" font-size="30.00" xml:space="preserve" fill="#191919">H</text>
+  <text x="324.90" y="211.38" font-family="Arial, Helvetica, sans-serif" font-size="21.00" xml:space="preserve" fill="#191919">3</text>
+  <text x="336.58" y="205.98" font-family="Arial, Helvetica, sans-serif" font-size="30.00" xml:space="preserve" fill="#191919">C</text>
+  <text x="303.24" y="365.32" font-family="Arial, Helvetica, sans-serif" font-size="30.00" xml:space="preserve" fill="#191919">H</text>
+  <text x="324.90" y="370.72" font-family="Arial, Helvetica, sans-serif" font-size="21.00" xml:space="preserve" fill="#191919">3</text>
+  <text x="336.58" y="365.32" font-family="Arial, Helvetica, sans-serif" font-size="30.00" xml:space="preserve" fill="#191919">C</text>
+</svg>

@@ -175,6 +175,51 @@
     "atoms": 74,
     "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
   },
+  "p171": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "1.0.7",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.mol": "0926aa675b5a7bafcf930d9257b6ebe9c749c2c06cb410c3da3128ee7f71b784"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-LFGIZHSOSA-N"
+  },
+  "p172": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "0.1.0",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.xyz": "a0ce5c30cd4a395fd89bb8637fa93e99ac77472297494ce6658bbe924a028a40",
+      "threed-out.mol": "d5fcb5d242c51c60edb140b1e1eadadcedae21c81a2c29f12e455b3787ae78e8"
+    },
+    "atoms": 28,
+    "inchiKey": "HVYWMOMLDIMFJA-FACRZSERSA-N"
+  },
+  "p173": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "0.3.1",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.mol": "232cdfd9c0269a65bb18694cc3bc43a9b178fec5ab4445b2e811a1ce98c4e9c2"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p176": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "commit 39a7a46b69",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.mol": "9ec01492dd81dbcadbfb166e553d0a1f20f2021b26cf3bfb1d755fe9863813b6"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
   "p178": {
     "testedOn": "2026-12-31",
     "testedVersion": "1.12.9",
@@ -186,6 +231,17 @@
     "atoms": 74,
     "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
   },
+  "p181": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "1.1.0",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.xyz": "6d57314505392d876fffc1a0bafd1a5b320608af530ab26861ef1207faa5b175"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
   "p182": {
     "testedOn": "2026-12-31",
     "testedVersion": "0.11.2",
@@ -193,6 +249,39 @@
     "rdkit": "2026.09.3",
     "sha256": {
       "threed-out.mol": "e83c000c2d4b752ec7a66de8d64c433c0f82a0562b2dea0bb983e3f6c16b558c"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p183": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "3.21.0",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.mol": "35b28da7d5f9c38b369424993878d188d761f98ede1cd1e6f580fb340a74143b"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p193": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "2.0.0",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.xyz": "6afb393b065b810ab8320806ad27ea8fea0ec2d701c71f5db53b434a21923a48"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p196": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "6.7.4",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.sdf": "691ca5b065a96087689d28272baffc462be6c5b04d1eba78a5a7ed4e4eb80f69"
     },
     "atoms": 74,
     "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"

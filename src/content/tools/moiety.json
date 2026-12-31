@@ -1,8 +1,53 @@
 {
   "id": "p185",
-  "rank": 190,
+  "rank": 134,
   "features": {},
-  "hands": null,
+  "hands": {
+    "testedVersion": "0.6.0",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium",
+    "route": "hosted",
+    "artifact": "https://fuyu-myk.github.io/moiety/",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/moiety/simple.svg",
+        "note": "The displayed SMILES matched caffeine.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/moiety/complex.svg",
+        "note": "The SVG shows stereo bonds. The returned SMILES omitted all 11 stereocenters.",
+        "structure": "stereo"
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": null,
+        "image": null,
+        "note": "The public playground displayed a 2D SVG only.",
+        "structure": null
+      }
+    ],
+    "canvas": "evidence/moiety/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "These are the SVGs displayed in the hosted playground. Its JavaScript matched the tagged release.",
+      "The paclitaxel SVG retains six solid wedges and five hashed wedges. The displayed output SMILES loses all 11 centers."
+    ]
+  },
   "perf": null,
   "downloadBytes": null,
   "slug": "moiety",
@@ -45,7 +90,8 @@
   "references": [
     "https://github.com/fuyu-myk/moiety",
     "https://github.com/fuyu-myk/moiety/releases/tag/v0.6.0",
-    "https://github.com/fuyu-myk/moiety/blob/v0.6.0/README.md"
+    "https://github.com/fuyu-myk/moiety/blob/v0.6.0/README.md",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p185"
   ],
   "builtOn": null,
   "appKind": {
