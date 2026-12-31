@@ -51,12 +51,12 @@
   ],
   "github": {
     "url": "https://github.com/OpenChemistry/avogadroapp",
-    "stars": 273,
-    "checkedOn": "2026-11-06",
+    "stars": 280,
+    "checkedOn": "2026-12-31",
     "firstCommit": "2012-02-08",
-    "commits": 2289,
-    "contributors": 171,
-    "pushedAt": "2026-11-05T19:10:11Z",
+    "commits": 2411,
+    "contributors": 188,
+    "pushedAt": "2026-12-30T19:08:31Z",
     "archived": false
   },
   "hands": {

@@ -40,6 +40,7 @@ overrides = json.loads((repo / "scripts/evidence/overrides.json").read_text())
 perf = json.loads(p.read_text()) if (p := repo / "evidence/perf.json").exists() else {}
 tiers = json.loads((repo / "scripts/evidence/tiers.json").read_text())
 versions = json.loads((repo / "evidence/versions.json").read_text())
+repositories = json.loads((repo / "evidence/repositories.json").read_text())
 additions = json.loads((repo / "scripts/evidence/additions.json").read_text())
 tier_of = {tool: tier for tier, tools in tiers.items() for tool in tools}
 license_file = research / "library-licenses.json"
@@ -284,6 +285,10 @@ def capture_run(tool_id: str, slug: str, features: dict, previous: dict | None) 
 
 def apply_overrides(tool: dict) -> None:
     extra = overrides.get(tool["id"], {})
+    if attempt := extra.get("attempt"):
+        run = tool.get("hands")
+        if not run or (not run["ran"] and run["testedOn"] <= attempt["testedOn"]):
+            tool["hands"] = attempt
     for key, patch in extra.get("features", {}).items():
         tool["features"][key].update(patch)
     tool["thirdParty"].update(extra.get("thirdParty", {}))
@@ -291,7 +296,7 @@ def apply_overrides(tool: dict) -> None:
         tool["embedding"]["limit"] = extra["embed"]["limit"]
         if "source" in extra["embed"]:
             tool["features"]["embed"]["source"] = extra["embed"]["source"]
-    tool.update({k: v for k, v in extra.items() if k not in ("features", "embed", "thirdParty")})
+    tool.update({k: v for k, v in extra.items() if k not in ("features", "embed", "thirdParty", "attempt")})
 
 
 def published_files(tools: list[dict]) -> set[str]:
@@ -455,6 +460,16 @@ for tool in records:
     if version := versions["tools"].get(tool["id"]):
         tool["version"] = {**version, "checkedOn": versions["checkedOn"]}
     apply_overrides(tool)
+    expected = tool.get("repo") or ""
+    if not expected.startswith("https://github.com/"):
+        tool["github"] = None
+    elif refresh or tool["id"] in repositories or "github" not in tool:
+        github = repositories.get(tool["id"])
+        if not github or github["url"] != expected:
+            sys.exit(f"Run fetch-repo-meta.py --refresh to check the repository for {tool['id']}.")
+        tool["github"] = github
+    if tool["id"] in perf:
+        tool["perf"] = perf[tool["id"]]
     # Related tools can supply drawings but are outside the feature comparison.
     if tool["tier"] == "related":
         tool["features"] = {}

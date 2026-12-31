@@ -568,7 +568,8 @@
     "commits": 781,
     "contributors": 2,
     "pushedAt": "2026-11-04T14:13:50Z",
-    "archived": false
+    "archived": false,
+    "unavailableOn": "2026-12-31"
   },
   "hands": {
     "testedVersion": "1.1.0",

@@ -695,12 +695,12 @@
   ],
   "github": {
     "url": "https://github.com/Ameyanagi/ReShiki",
-    "stars": 146,
-    "checkedOn": "2026-11-06",
+    "stars": 246,
+    "checkedOn": "2026-12-31",
     "firstCommit": "2026-09-16",
-    "commits": 2831,
-    "contributors": 3,
-    "pushedAt": "2026-11-05T16:23:53Z",
+    "commits": 7629,
+    "contributors": 6,
+    "pushedAt": "2026-12-31T01:56:30Z",
     "archived": false
   },
   "hands": {
@@ -749,15 +749,15 @@
       "note": "Changed the appearance in ReShiki and restored the light theme."
     },
     "memory": {
-      "idleMb": 206.42,
-      "paclitaxelMb": 225.91,
+      "idleMb": 247.42,
+      "paclitaxelMb": 266.21,
+      "rssIdleMb": 103.19,
+      "rssPaclitaxelMb": 131.84,
       "baselineMb": null,
-      "rssIdleMb": 193.88,
-      "rssPaclitaxelMb": 255.72,
-      "runs": 3,
       "processes": 5,
-      "method": "Median summed per-process phys_footprint; descendants plus lsappinfo coalition; fresh HOME; MiB.",
-      "note": "Paclitaxel on the canvas with the Import panel closed; 225 MB with it open."
+      "runs": 3,
+      "method": "Median physical footprint of each app and its macOS helpers across three fresh launches.",
+      "note": "Paclitaxel from the Add panel, with Properties visible."
     },
     "observations": [
       "Imported each SMILES into a blank drawing. Kept the default JACS Publication style and exported SVG.",
@@ -765,13 +765,12 @@
       "Exported caffeine as binary CDX, reopened the file and checked the full InChIKey.",
       "The CDXML clipboard test used ChemDraw Prime 26.1.0.6801. ReShiki exported the returned caffeine as MOL with the original InChIKey.",
       "The assistant screenshots show the signed-out interface. Image recognition and assistant-generated edits were not run."
-    ],
-    "measuredVersion": "0.14.0"
+    ]
   },
   "perf": {
     "kind": "desktop",
-    "launchMs": 380,
-    "idleMb": 147,
+    "launchMs": 1126,
+    "idleMb": 102,
     "loadMs": null,
     "transferBytes": null
   },

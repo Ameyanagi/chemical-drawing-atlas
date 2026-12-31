@@ -533,12 +533,12 @@
   ],
   "github": {
     "url": "https://github.com/schrodinger/sketcher",
-    "stars": 43,
-    "checkedOn": "2026-11-06",
+    "stars": 44,
+    "checkedOn": "2026-12-31",
     "firstCommit": "2009-09-22",
-    "commits": 2340,
-    "contributors": 64,
-    "pushedAt": "2026-11-05T15:48:25Z",
+    "commits": 2489,
+    "contributors": 65,
+    "pushedAt": "2026-12-31T04:22:20Z",
     "archived": false
   },
   "hands": {

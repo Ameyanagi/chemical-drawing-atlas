@@ -522,12 +522,12 @@
   ],
   "github": {
     "url": "https://github.com/bryanherger/xdrawchem",
-    "stars": 56,
-    "checkedOn": "2026-11-06",
+    "stars": 59,
+    "checkedOn": "2026-12-31",
     "firstCommit": "2016-11-25",
-    "commits": 300,
+    "commits": 342,
     "contributors": 12,
-    "pushedAt": "2026-10-31T12:04:44Z",
+    "pushedAt": "2026-12-06T20:32:55Z",
     "archived": false
   },
   "hands": {

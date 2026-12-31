@@ -53,12 +53,12 @@
   ],
   "github": {
     "url": "https://github.com/rdkit/rdkit",
-    "stars": 3670,
-    "checkedOn": "2026-11-06",
+    "stars": 3767,
+    "checkedOn": "2026-12-31",
     "firstCommit": "2006-05-06",
-    "commits": 8738,
-    "contributors": 297,
-    "pushedAt": "2026-11-05T14:04:05Z",
+    "commits": 8868,
+    "contributors": 321,
+    "pushedAt": "2026-12-31T06:15:17Z",
     "archived": false
   },
   "hands": {

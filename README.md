@@ -36,6 +36,7 @@ bun run test    # generated pages and internal links
 | `scripts/evidence/additions.json` | Sourced entries added since the original research pass |
 | `scripts/evidence/overrides.json` | Hand-written corrections applied last |
 | `evidence/versions.json` | Dated release checks, including unnumbered and historical builds |
+| `evidence/repositories.json` | Dated GitHub counts and the last verified statistics for unavailable projects |
 | `evidence/*.md` | The brief for each research and capture pass |
 | `evidence/perf.json` | Measured startup and page size |
 | `src/content/tools/*.json` | Generated records the site reads |
@@ -46,6 +47,8 @@ bun run test    # generated pages and internal links
 For a full research pass, `scripts/evidence/run-research.py` makes one read-only job per tool and `scripts/evidence/run-capture.py` drives each app in turn. `scripts/evidence/merge.py` combines the results and checks readable structure exports against PubChem's InChIKeys.
 
 For a metadata update, edit the source tables above and run `uv run scripts/evidence/merge.py --refresh`. This keeps the existing captures and needs no local research archive. The release check and the version used for a drawing can differ. See the [December 2026 run notes](evidence/REFRESH-2026-12-31.md).
+
+To update repository counts, sign in to the GitHub CLI and run `uv run scripts/evidence/fetch-repo-meta.py --refresh` before merging. It checks the default branch history and counts contributors including anonymous authors. A 404 retains the last verified statistics and records the unsuccessful lookup separately. Other API failures stop the refresh before it writes the snapshot.
 
 To replace selected drawings, prepare complete local runs in `evidence/raw/<id>/` following [the capture brief](evidence/CAPTURE.md). Give the merge command only the IDs of those runs.
 

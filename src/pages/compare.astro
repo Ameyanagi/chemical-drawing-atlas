@@ -6,12 +6,40 @@ import Canvas from '../components/Canvas.astro';
 import FilterBar from '../components/FilterBar.astro';
 import Thumb from '../components/Thumb.astro';
 import { href } from '../lib/paths';
-import { downloadSize, featureEngine, firstCommit, historyLabel, featureOf, features, featuresOf, freeFeaturesOf, groups, installedSize, licenseShort, measuredNote, memoryUse, loadTools, mainLanguage, molecules, otherLanguages, planTag, plansLabel, platformNames, proofOf, reliesOn, rendererFeatures, rendererLabel, starsCount, starsDate, thirdPartyLibraries, thirdPartySummary, toolTags, type Tool } from '../lib/tools';
+import { downloadSize, featureEngine, firstCommit, historyLabel, featureOf, features, featuresOf, freeFeaturesOf, groups, installedSize, isTested, licenseShort, measuredNote, memoryUse, loadTools, mainLanguage, molecules, otherLanguages, planTag, plansLabel, platformNames, proofOf, reliesOn, rendererFeatures, rendererLabel, starsCount, starsDate, thirdPartyLibraries, thirdPartySummary, toolTags, type Tool } from '../lib/tools';
 
 const tools = (await loadTools()).filter((tool) => tool.tier !== 'related');
 const starting = new Set(['chemdraw', 'reshiki', 'moldraw', 'octet-draw', 'chemdraft', 'ketcher', 'marvin-js']);
 const notPublished = 'Not published';
 const byName = [...tools].sort((a, b) => a.name.localeCompare(b.name));
+const day = (date: string) => {
+  const parsed = new Date(date);
+  return Number.isNaN(parsed.getTime()) ? date : parsed.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+};
+const sameVersion = (a: string, b: string) =>
+  a.replace(/^v/i, '').trim().toLowerCase() === b.replace(/^v/i, '').trim().toLowerCase();
+// The release we found and the build we ran sit on separate lines, each with its own date.
+function runNote(tool: Tool) {
+  const { hands } = tool;
+  if (!hands) return null;
+  const build = hands.testedVersion;
+  const date = day(hands.testedOn);
+  // A failed attempt is stated plainly with its date, without guessing why it stopped.
+  if (!isTested(tool)) return `Could not test ${build ? `${build} ` : ''}on ${date}`;
+  const verb = hands.captures.some((capture) => capture.result === 'ok' && capture.image) ? 'Drawn' : 'Ran';
+  return build && !(tool.version.name && sameVersion(build, tool.version.name)) ? `${verb} with ${build} on ${date}` : `${verb} on ${date}`;
+}
+function versionCell(tool: Tool) {
+  const { name, date, source, checkedOn, current } = tool.version;
+  return {
+    prefix: name && current === false ? 'Last known ' : null,
+    label: name ?? 'Version unconfirmed',
+    hasName: Boolean(name),
+    href: source?.startsWith('http') ? source : null,
+    dates: [name && date && `released ${day(date)}`, checkedOn && `checked ${day(checkedOn)}`].filter(Boolean).join(', '),
+    note: runNote(tool),
+  };
+}
 interface Fact { label: string; value: (tool: Tool) => string; source?: (tool: Tool) => string | null | undefined; detail?: (tool: Tool) => string | null | undefined }
 const sections: { title: string; note?: string; rows: Fact[] }[] = [
   {
@@ -106,6 +134,20 @@ const sections: { title: string; note?: string; rows: Fact[] }[] = [
                 {tool.builtOn?.note && <span class="cell-note">{tool.builtOn.note}</span>}
               </td>
             ))}
+          </tr>
+          <tr>
+            <th scope="row" class="bg-paper sticky left-0 z-[5] font-semibold">Version</th>
+            {tools.map((tool) => {
+              const cell = versionCell(tool);
+              return (
+                <td class="min-w-40 text-[0.9rem] [overflow-wrap:anywhere]" data-tool={tool.slug}>
+                  {cell.prefix}
+                  {cell.href ? <a class:list={{ 'font-semibold': cell.hasName }} href={cell.href}>{cell.label}</a> : <span class:list={{ 'font-semibold': cell.hasName }}>{cell.label}</span>}
+                  {cell.dates && `, ${cell.dates}`}
+                  {cell.note && <span class="cell-note">{cell.note}</span>}
+                </td>
+              );
+            })}
           </tr>
         </tbody>
         <tbody>

@@ -17,7 +17,7 @@
     "source": "https://docs.chemaxon.com/latest/marvin-js_installation-and-upgrade.html#license-requirement"
   },
   "price": {
-    "text": "Commercial; contact vendor for pricing (2026-11-05).",
+    "text": "No public price found. New licence sales end on 31 Dec 2026.",
     "source": "https://www.certara.com/announcement/marvin-js-end-of-life-and-transition-notice/"
   },
   "platforms": {
@@ -563,19 +563,19 @@
     }
   },
   "caveats": [
-    "New license sales end December 31, 2026; maintenance and support end December 31, 2027.",
+    "Certara’s notice sets 31 December 2026 as the last day to buy a new licence. Support ends on 31 December 2027. Existing perpetual licences continue to work.",
     "Cleanup, stereochemical calculations and extra file formats require configured web services; naming requires additional licenses.",
     "Marvin JS is the legacy embeddable editor, separate from the newer Marvin product."
   ],
   "github": null,
   "hands": {
     "testedVersion": null,
-    "testedOn": "2026-11-05",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "hosted",
     "artifact": "https://marvinjs-demo.chemaxon.com/latest/demo.html",
     "ran": false,
-    "failure": "The public demo URL redirects immediately to a Marvin JS end-of-life notice; no drawing editor is served.",
+    "failure": "On 31 December the public demo redirected to Certara’s retirement notice. No editor loaded.",
     "downloadBytes": null,
     "installedBytes": null,
     "captures": [],
@@ -585,8 +585,7 @@
     "themes": null,
     "memory": null,
     "observations": [
-      "The requested public demo redirected to Certara's end-of-life notice.",
-      "The demo response contained no editor scripts or version identifier."
+      "The demonstration address led to the vendor’s announcement. We could not measure the editor."
     ]
   },
   "perf": null,
@@ -627,7 +626,7 @@
     {
       "name": "Marvin JS",
       "level": "paid",
-      "price": "Contact vendor (2026-11-06)"
+      "price": "Support for existing licences ends on 31 Dec 2027."
     }
   ],
   "renderer": {

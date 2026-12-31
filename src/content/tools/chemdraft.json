@@ -548,12 +548,12 @@
   ],
   "github": {
     "url": "https://github.com/jgassens/ChemDraft",
-    "stars": 64,
-    "checkedOn": "2026-11-06",
+    "stars": 111,
+    "checkedOn": "2026-12-31",
     "firstCommit": "2026-05-29",
-    "commits": 1020,
-    "contributors": 6,
-    "pushedAt": "2026-11-03T15:17:56Z",
+    "commits": 5621,
+    "contributors": 15,
+    "pushedAt": "2026-12-31T03:20:55Z",
     "archived": false
   },
   "hands": {
@@ -597,27 +597,26 @@
     "canvasDark": null,
     "themes": null,
     "memory": {
-      "idleMb": 1341.77,
-      "paclitaxelMb": 1571.83,
+      "idleMb": 724.12,
+      "paclitaxelMb": 1042.81,
+      "rssIdleMb": 216.73,
+      "rssPaclitaxelMb": 272.84,
       "baselineMb": null,
-      "rssIdleMb": 2307.73,
-      "rssPaclitaxelMb": 2153.84,
+      "processes": 13,
       "runs": 3,
-      "processes": 21,
-      "method": "Three fresh runs; median phys_footprint sums; ps trees plus lsappinfo coalition helpers; MiB.",
-      "note": "Published SMILES paste; 10-second settling; one document; WebKit helpers included."
+      "method": "Median physical footprint of each app and its macOS helpers across three fresh launches.",
+      "note": "Pasted paclitaxel SMILES on an empty canvas. Includes WebKit processes."
     },
     "observations": [
       "Pasted the three SMILES into separate blank tabs. Used Copy As for SVG and MOL V3000.",
       "All three MOL records matched. The cholesterol MOL had zero Z values before and after opening the 3D Workshop.",
       "The Workshop provided rotation instructions and exported a shaded model. We could not complete a rotation drag in this build."
-    ],
-    "measuredVersion": "1.1.0"
+    ]
   },
   "perf": {
     "kind": "desktop",
-    "launchMs": 386,
-    "idleMb": 598,
+    "launchMs": 2296,
+    "idleMb": 73,
     "loadMs": null,
     "transferBytes": null
   },

@@ -1,8 +1,8 @@
 {
   "p42": {
     "kind": "desktop",
-    "launchMs": 386,
-    "idleMb": 598,
+    "launchMs": 2296,
+    "idleMb": 73,
     "loadMs": null,
     "transferBytes": null
   },
@@ -15,8 +15,8 @@
   },
   "p02": {
     "kind": "desktop",
-    "launchMs": 380,
-    "idleMb": 147,
+    "launchMs": 1126,
+    "idleMb": 102,
     "loadMs": null,
     "transferBytes": null
   },
@@ -29,8 +29,8 @@
   },
   "p01": {
     "kind": "desktop",
-    "launchMs": 1951,
-    "idleMb": 434,
+    "launchMs": 7221,
+    "idleMb": 124,
     "loadMs": null,
     "transferBytes": null
   },
@@ -164,8 +164,8 @@
     "kind": "web",
     "launchMs": null,
     "idleMb": null,
-    "loadMs": 1098,
-    "transferBytes": 3524896
+    "loadMs": 5101,
+    "transferBytes": 5164547
   },
   "p100": {
     "kind": "web",
@@ -255,8 +255,9 @@
     "kind": "web",
     "launchMs": null,
     "idleMb": null,
-    "loadMs": 926,
-    "transferBytes": 8598936
+    "loadMs": 956,
+    "transferBytes": 8600582,
+    "measuredVersion": "the hosted 3.18.0 demo on 31 Dec 2026"
   },
   "p127": {
     "kind": "web",

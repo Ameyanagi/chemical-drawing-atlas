@@ -223,18 +223,22 @@ export function shotProvenance(tool: Tool, feature: string | Feature): string[] 
   return [`${verb}: ${checkRun}`, `Screenshot from ${fromRun}`];
 }
 
-export const measuredVersion = (tool: Tool) =>
-  tool.hands?.measuredVersion ?? testedVersion(tool);
-
-/** Historical version for memory, startup and browser transfer measurements when older than the current tested version. */
-export const priorMeasuredVersion = (tool: Tool) => {
-  const version = tool.hands?.measuredVersion;
-  return version && version !== testedVersion(tool) ? version : null;
+/** The older run behind startup and page transfer ('perf') or memory figures, when it differs from the run we tested. */
+export const priorMeasuredVersion = (tool: Tool, kind: 'perf' | 'memory' = 'perf') => {
+  const version = (kind === 'perf' ? tool.perf?.measuredVersion : tool.hands?.memory?.measuredVersion) ?? tool.hands?.measuredVersion;
+  if (version) return version !== testedVersion(tool) ? version : null;
+  // Without a label, a run made before the repository became unavailable is an earlier run, so it is named with its date.
+  const { hands, github } = tool;
+  if (!hands?.testedOn || !github?.unavailableOn || hands.testedOn >= github.unavailableOn) return null;
+  const tested = testedVersion(tool);
+  const date = seenOn(hands.testedOn);
+  if (!tested) return date;
+  return tested.includes(date) ? tested : `${tested} on ${date}`;
 };
 
-const measuredSuffix = (tool: Tool) => {
-  const version = priorMeasuredVersion(tool);
-  return version ? ` (measured on ${version})` : '';
+const measuredSuffix = (tool: Tool, kind: 'perf' | 'memory') => {
+  const version = priorMeasuredVersion(tool, kind);
+  return version ? ` (measured with ${version})` : '';
 };
 
 export const structureNotes = {
@@ -250,14 +254,14 @@ export function formatBytes(bytes: number | null | undefined): string {
 }
 
 export const downloadSize = (tool: Tool) =>
-  tool.perf?.transferBytes ? `${formatBytes(tool.perf.transferBytes)} page${measuredSuffix(tool)}` : formatBytes(tool.downloadBytes);
+  tool.perf?.transferBytes ? `${formatBytes(tool.perf.transferBytes)} page${measuredSuffix(tool, 'perf')}` : formatBytes(tool.downloadBytes);
 
 export const installedSize = (tool: Tool) =>
   !tool.hands?.installedBytes && tool.hands?.route === 'hosted' ? 'Runs in the browser' : formatBytes(tool.hands?.installedBytes);
 
 export function startupTime(tool: Tool) {
   const ms = tool.perf?.launchMs ?? tool.perf?.loadMs;
-  return ms ? `${(ms / 1000).toFixed(1)} s${measuredSuffix(tool)}` : 'Not measured';
+  return ms ? `${(ms / 1000).toFixed(1)} s${measuredSuffix(tool, 'perf')}` : 'Not measured';
 }
 
 const reliedNames = (tool: Tool) => {
@@ -318,7 +322,7 @@ export function memoryUse(tool: Tool, key: 'idleMb' | 'paclitaxelMb') {
   if (!memory) return 'Not measured';
   const value = memory[key];
   if (value === null) return memory.note ?? 'Not measured';
-  return `${Math.round(value)} MB${memory.baselineMb ? `, of which ${Math.round(memory.baselineMb)} MB is the empty browser` : ''}${measuredSuffix(tool)}`;
+  return `${Math.round(value)} MB${memory.baselineMb ? `, of which ${Math.round(memory.baselineMb)} MB is the empty browser` : ''}${measuredSuffix(tool, 'memory')}`;
 }
 
 export const filterGroups: { id: string; label: string; options: [string, string][] }[] = [
@@ -372,16 +376,22 @@ export const featuresOf = (tool: Tool) => features.filter((feature) => hasFeatur
 export const starsCount = (tool: Tool) =>
   tool.github?.stars === null || !tool.github ? null : `${tool.github.stars.toLocaleString('en-US')} stars`;
 
-export const starsDate = (tool: Tool) => (tool.github ? `on ${seenOn(tool.github.checkedOn)}` : null);
+export function starsDate(tool: Tool) {
+  if (!tool.github) return null;
+  const checked = seenOn(tool.github.checkedOn);
+  return tool.github.unavailableOn ? `last counted on ${checked}, repository unavailable on ${seenOn(tool.github.unavailableOn)}` : `on ${checked}`;
+}
 
 export const starsLabel = (tool: Tool) => (starsCount(tool) ? `${starsCount(tool)} ${starsDate(tool)}` : null);
 
 export const firstCommit = (tool: Tool) => (tool.github?.firstCommit ? seenOn(tool.github.firstCommit) : null);
 
 export function historyLabel(tool: Tool) {
-  const { commits, contributors, pushedAt } = tool.github ?? {};
+  const { commits, contributors, pushedAt, unavailableOn } = tool.github ?? {};
   const plural = (count: number, word: string) => `${count.toLocaleString('en-US')} ${word}${count === 1 ? '' : 's'}`;
-  return [commits && plural(commits, 'commit'), contributors && plural(contributors, 'contributor'), pushedAt && `last push ${seenOn(pushedAt)}`].filter(Boolean).join(', ') || null;
+  const summary = [commits && plural(commits, 'commit'), contributors && plural(contributors, 'contributor'), pushedAt && `last push ${seenOn(pushedAt)}`].filter(Boolean).join(', ');
+  if (!summary) return null;
+  return unavailableOn ? `Last seen with ${summary}` : summary;
 }
 
 export const licenseShort = (tool: Tool) => tool.license.spdx?.replaceAll(' OR ', ' or ').replaceAll(' AND ', ' and ') ?? tool.license.text;

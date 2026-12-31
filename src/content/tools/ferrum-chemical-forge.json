@@ -467,12 +467,12 @@
   ],
   "github": {
     "url": "https://github.com/vosslab/ferrum-chemical-forge",
-    "stars": 0,
-    "checkedOn": "2026-11-06",
+    "stars": 2,
+    "checkedOn": "2026-12-31",
     "firstCommit": "2026-08-03",
-    "commits": 65,
+    "commits": 101,
     "contributors": 1,
-    "pushedAt": "2026-10-11T19:34:35Z",
+    "pushedAt": "2026-12-29T00:01:58Z",
     "archived": false
   },
   "hands": {

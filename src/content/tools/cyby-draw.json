@@ -456,11 +456,11 @@
   "github": {
     "url": "https://github.com/stefan-hoeck/idris2-cyby-draw",
     "stars": 10,
-    "checkedOn": "2026-11-06",
+    "checkedOn": "2026-12-31",
     "firstCommit": "2024-08-22",
-    "commits": 178,
+    "commits": 184,
     "contributors": 6,
-    "pushedAt": "2026-10-07T05:12:12Z",
+    "pushedAt": "2026-12-19T19:47:02Z",
     "archived": false
   },
   "hands": {

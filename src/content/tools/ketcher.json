@@ -560,12 +560,12 @@
   ],
   "github": {
     "url": "https://github.com/epam/ketcher",
-    "stars": 930,
-    "checkedOn": "2026-11-06",
+    "stars": 970,
+    "checkedOn": "2026-12-31",
     "firstCommit": "2010-11-04",
-    "commits": 7732,
-    "contributors": 258,
-    "pushedAt": "2026-11-05T16:57:06Z",
+    "commits": 8327,
+    "contributors": 271,
+    "pushedAt": "2026-12-31T04:01:37Z",
     "archived": false
   },
   "hands": {
@@ -609,15 +609,15 @@
     "canvasDark": null,
     "themes": null,
     "memory": {
-      "idleMb": 364.84,
-      "paclitaxelMb": 339.94,
-      "baselineMb": 50.33,
-      "rssIdleMb": 669.8,
-      "rssPaclitaxelMb": 668.31,
+      "idleMb": 350.16,
+      "paclitaxelMb": 409.82,
+      "baselineMb": 45.33,
+      "rssIdleMb": 253.08,
+      "rssPaclitaxelMb": 252.25,
       "runs": 3,
       "processes": 4,
-      "method": "Playwright headless Chromium; summed process-tree phys_footprint; medians of three runs.",
-      "note": null
+      "method": "Fresh headless Chromium, summed macOS physical footprints after ten seconds, median of three runs.",
+      "note": "Standalone 3.21.0 used for memory. Transfer and startup use the hosted 3.18.0 demo."
     },
     "observations": [
       "Ketcher 3.21.0 reported Indigo 1.49.0.0 in About.",
@@ -625,15 +625,15 @@
       "Each SMILES was imported into an empty canvas using setMolecule.",
       "The editor zoom was changed only for the window captures.",
       "Miew displayed a flat SMILES layout and used the supplied 3D SDF coordinates."
-    ],
-    "measuredVersion": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+    ]
   },
   "perf": {
     "kind": "web",
     "launchMs": null,
     "idleMb": null,
-    "loadMs": 926,
-    "transferBytes": 8598936
+    "loadMs": 956,
+    "transferBytes": 8600582,
+    "measuredVersion": "the hosted 3.18.0 demo on 31 Dec 2026"
   },
   "downloadBytes": 13050414,
   "references": [

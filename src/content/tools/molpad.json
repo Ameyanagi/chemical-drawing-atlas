@@ -467,11 +467,11 @@
   "github": {
     "url": "https://github.com/chemistry/molpad",
     "stars": 8,
-    "checkedOn": "2026-11-06",
+    "checkedOn": "2026-12-31",
     "firstCommit": "2020-12-27",
-    "commits": 127,
-    "contributors": 3,
-    "pushedAt": "2026-10-31T02:14:27Z",
+    "commits": 140,
+    "contributors": 4,
+    "pushedAt": "2026-12-28T01:16:37Z",
     "archived": false
   },
   "hands": {

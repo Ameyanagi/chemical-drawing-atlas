@@ -159,16 +159,6 @@
       "JavaScript"
     ],
     "caveats": [],
-    "github": {
-      "url": "https://github.com/jan-salomon/olomol",
-      "stars": 2,
-      "checkedOn": "2026-12-31",
-      "firstCommit": "2026-11-20",
-      "commits": 33,
-      "contributors": 1,
-      "pushedAt": "2026-12-09T13:15:28Z",
-      "archived": false
-    },
     "references": [
       "https://github.com/jan-salomon/olomol/blob/v0.8.0/README.md",
       "https://github.com/jan-salomon/olomol/commit/37243be14a66110408a84c2f60667e9e59c5bbc1"
@@ -235,16 +225,6 @@
     "caveats": [
       "The developer documents additional chemistry features for the desktop app. We used the browser edition."
     ],
-    "github": {
-      "url": "https://github.com/jameshyojaelee/BondSmith",
-      "stars": 17,
-      "checkedOn": "2026-12-31",
-      "firstCommit": "2026-12-20",
-      "commits": 112,
-      "contributors": 2,
-      "pushedAt": "2026-12-30T17:25:45Z",
-      "archived": false
-    },
     "references": [
       "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/README.md",
       "https://jameshyojaelee.github.io/BondSmith/guide/",
@@ -303,16 +283,6 @@
       "HTML"
     ],
     "caveats": [],
-    "github": {
-      "url": "https://github.com/opendraw-dev/opendraw",
-      "stars": 2,
-      "checkedOn": "2026-12-31",
-      "firstCommit": "2026-12-16",
-      "commits": 11,
-      "contributors": 2,
-      "pushedAt": "2026-12-30T09:11:30Z",
-      "archived": false
-    },
     "references": [
       "https://github.com/opendraw-dev/opendraw/blob/v4.7.3/README.md",
       "https://github.com/opendraw-dev/opendraw/blob/v4.7.3/cli/README.md",
@@ -385,16 +355,6 @@
     },
     "languages": [],
     "caveats": [],
-    "github": {
-      "url": "https://github.com/sbtimlee-git/molply",
-      "stars": 0,
-      "checkedOn": "2026-12-31",
-      "firstCommit": "2026-12-13",
-      "commits": 3,
-      "contributors": 1,
-      "pushedAt": "2026-12-24T03:15:55Z",
-      "archived": false
-    },
     "references": [
       "https://github.com/sbtimlee-git/molply/blob/main/README.md",
       "https://sbtimlee-git.github.io/molply/assets/index-DjAb0VTS.js",
@@ -514,16 +474,6 @@
     "caveats": [
       "The browser interface runs locally."
     ],
-    "github": {
-      "url": "https://github.com/nodemode-dev/formchem",
-      "stars": 7,
-      "checkedOn": "2026-12-31",
-      "firstCommit": "2026-12-02",
-      "commits": 2406,
-      "contributors": 2,
-      "pushedAt": "2026-12-30T21:43:38Z",
-      "archived": false
-    },
     "references": [
       "https://github.com/nodemode-dev/formchem/blob/v0.19.1/README.md",
       "https://github.com/nodemode-dev/formchem/commit/16ad47ab5eb0f8dcd6b29ef9db8afe3a22eb858e"
@@ -581,16 +531,6 @@
       "TypeScript"
     ],
     "caveats": [],
-    "github": {
-      "url": "https://github.com/ppaivaa/mechdraw",
-      "stars": 0,
-      "checkedOn": "2026-12-31",
-      "firstCommit": "2026-12-23",
-      "commits": 14,
-      "contributors": 1,
-      "pushedAt": "2026-12-28T23:42:29Z",
-      "archived": false
-    },
     "references": [
       "https://github.com/ppaivaa/mechdraw/blob/v0.4-1/README.md",
       "https://github.com/ppaivaa/mechdraw/commit/13ed46c7fc658f1faf4118da5716a9a797f7b63d"
@@ -650,16 +590,6 @@
     "caveats": [
       "SMILES import uses the Open Babel command-line program."
     ],
-    "github": {
-      "url": "https://github.com/JimmyChen-chem/JChemDraft",
-      "stars": 37,
-      "checkedOn": "2026-12-31",
-      "firstCommit": "2026-12-05",
-      "commits": 29,
-      "contributors": 1,
-      "pushedAt": "2026-12-30T12:21:09Z",
-      "archived": false
-    },
     "references": [
       "https://github.com/JimmyChen-chem/JChemDraft/blob/v2.0.0/README.md",
       "https://github.com/JimmyChen-chem/JChemDraft/commit/f6736c61b52c549e71e55f0f2a8bfe9c4e74918e"
@@ -719,16 +649,6 @@
     "caveats": [
       "The publisher provides desktop bundles for Windows and Linux. The standalone JAR rendered all three examples offline on macOS through its Java classes."
     ],
-    "github": {
-      "url": "https://github.com/Hooooooooonza/molboard",
-      "stars": 0,
-      "checkedOn": "2026-12-31",
-      "firstCommit": "2026-12-28",
-      "commits": 9,
-      "contributors": 1,
-      "pushedAt": "2026-12-30T11:02:55Z",
-      "archived": false
-    },
     "references": [
       "https://github.com/Hooooooooonza/molboard/blob/v1.3.2/README.md",
       "https://github.com/Hooooooooonza/molboard/commit/f9f11203e5373343f2a6d1e980a202965c495d4a"
@@ -786,16 +706,6 @@
       "Rust"
     ],
     "caveats": [],
-    "github": {
-      "url": "https://github.com/nosidak/chiralcraft",
-      "stars": 2,
-      "checkedOn": "2026-12-31",
-      "firstCommit": "2026-11-26",
-      "commits": 22,
-      "contributors": 1,
-      "pushedAt": "2026-12-21T08:56:24Z",
-      "archived": false
-    },
     "references": [
       "https://github.com/nosidak/chiralcraft/blob/v1.2.1/README.md",
       "https://github.com/nosidak/chiralcraft/commit/f84b108afee30b0786d4fb1bb90efdf3422de965"
@@ -858,16 +768,6 @@
       "Opening the cholesterol SDF produced a flat projection.",
       "The tests used the stable portable build, with its Chinese interface."
     ],
-    "github": {
-      "url": "https://github.com/Nanamiwww/OpenDraw",
-      "stars": 3,
-      "checkedOn": "2026-12-31",
-      "firstCommit": "2026-11-03",
-      "commits": 20,
-      "contributors": 1,
-      "pushedAt": "2026-12-28T10:57:52Z",
-      "archived": false
-    },
     "references": [
       "https://nanamiwww.github.io/OpenDraw/index-en.html#download",
       "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
@@ -967,16 +867,6 @@
     "repo": "https://github.com/xaerogonzo/OpenChem-Studio",
     "docs": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md",
     "vendor": null,
-    "github": {
-      "url": "https://github.com/xaerogonzo/OpenChem-Studio",
-      "stars": 3,
-      "checkedOn": "2026-12-31",
-      "firstCommit": "2026-07-29",
-      "commits": 2100,
-      "contributors": 2,
-      "pushedAt": "2026-12-31T04:07:59Z",
-      "archived": false
-    },
     "platforms": {
       "macos": false,
       "windows": true,
@@ -1048,16 +938,6 @@
     "repo": "https://github.com/AllexSpectra/Elk_Draw",
     "docs": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
     "vendor": null,
-    "github": {
-      "url": "https://github.com/AllexSpectra/Elk_Draw",
-      "stars": 3,
-      "checkedOn": "2026-12-31",
-      "firstCommit": "2026-10-20",
-      "commits": 12,
-      "contributors": 1,
-      "pushedAt": "2026-12-30T08:52:14Z",
-      "archived": false
-    },
     "platforms": {
       "macos": true,
       "windows": true,

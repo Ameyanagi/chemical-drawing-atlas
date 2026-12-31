@@ -17,7 +17,7 @@
     "source": "https://support.revvitysignals.com/hc/en-us/article_attachments/35629914245652"
   },
   "price": {
-    "text": "Prime: US$700 per user annually (2026-11-05).",
+    "text": "Prime costs US$700 per named user per year (31 Dec 2026).",
     "source": "https://shop.revvitysignals.com/product/chemdraw-prime-named-user-subscription-includes-support-and-maintenance/01tHs000009rOuFIAU"
   },
   "platforms": {
@@ -610,34 +610,34 @@
     "canvasDark": null,
     "themes": null,
     "memory": {
-      "idleMb": 254.14,
-      "paclitaxelMb": 291.46,
+      "idleMb": 183.58,
+      "paclitaxelMb": 187.77,
       "baselineMb": null,
-      "rssIdleMb": 477.38,
-      "rssPaclitaxelMb": 581.69,
+      "rssIdleMb": 228.92,
+      "rssPaclitaxelMb": 194.84,
+      "processes": 8,
       "runs": 3,
-      "processes": 10,
-      "method": "Median physical footprint MiB; process descendants plus lsappinfo coalition helpers; 10-second waits.",
-      "note": "Idle 181.96–285.99 MiB; paclitaxel 222.35–294.21 MiB; protected user instance excluded."
+      "method": "Median physical footprint of three isolated launches including macOS helper processes.",
+      "note": "Opened an empty CDXML document and pasted paclitaxel SMILES. Excludes the existing application session."
     },
     "observations": [
       "Opened a new ACS Document 1996 for each SMILES and exported the automatic layout.",
       "Copy As SMILES preserved the full InChIKey of each molecule.",
       "Caffeine stayed editable after transfer through ChemDraw Prime 26.1 to and from both ReShiki 0.19.0 and BondCraft 0.2.9."
-    ],
-    "measuredVersion": "26.0.0.6599"
+    ]
   },
   "perf": {
     "kind": "desktop",
-    "launchMs": 1951,
-    "idleMb": 434,
+    "launchMs": 7221,
+    "idleMb": 124,
     "loadMs": null,
     "transferBytes": null
   },
   "downloadBytes": null,
   "references": [
     "https://revvitysignals.com/products/research/signals-chemdraw",
-    "https://shop.revvitysignals.com/product/signals-chemdraw-named-user-includes-chemdraw-desktop-chemdraw-chemdraw-collections-helm-curation-chemdraw-applications-signals-std-tenant-subscription-includes-support-maintenance/01tQk000003YPzxIAG"
+    "https://shop.revvitysignals.com/product/signals-chemdraw-named-user-includes-chemdraw-desktop-chemdraw-chemdraw-collections-helm-curation-chemdraw-applications-signals-std-tenant-subscription-includes-support-maintenance/01tQk000003YPzxIAG",
+    "https://shop.revvitysignals.com/product/chemdraw-professional-named-user-subscription-includes-support-and-maintenance/01tHs000009rOzeIAE"
   ],
   "builtOn": {
     "relation": "original",
@@ -672,17 +672,17 @@
     {
       "name": "ChemDraw Prime",
       "level": "paid",
-      "price": "US$700/user/year (2026-11-06)"
+      "price": "US$700/user/year (31 Dec 2026)"
     },
     {
       "name": "ChemDraw Professional",
       "level": "paid",
-      "price": "US$1,355/user/year (2026-11-06)"
+      "price": "US$1,355/user/year (31 Dec 2026)"
     },
     {
       "name": "Signals ChemDraw",
       "level": "paid",
-      "price": "US$1,415/user/year (2026-11-06)"
+      "price": "US$1,415/user/year (31 Dec 2026)"
     }
   ],
   "renderer": {

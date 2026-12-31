@@ -1,0 +1,816 @@
+{
+  "p02": {
+    "url": "https://github.com/Ameyanagi/ReShiki",
+    "stars": 246,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-09-16",
+    "commits": 7629,
+    "contributors": 6,
+    "pushedAt": "2026-12-31T01:56:30Z",
+    "archived": false
+  },
+  "p11": {
+    "url": "https://github.com/Paivel/reactio-draw",
+    "stars": 66,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-10-18",
+    "commits": 351,
+    "contributors": 1,
+    "pushedAt": "2026-12-30T10:56:41Z",
+    "archived": false
+  },
+  "p12": {
+    "url": "https://github.com/electrosenpai/kendraw",
+    "stars": 7,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-04-11",
+    "commits": 256,
+    "contributors": 1,
+    "pushedAt": "2026-06-29T21:59:28Z",
+    "archived": false
+  },
+  "p13": {
+    "url": "https://github.com/epam/ketcher",
+    "stars": 970,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2010-11-04",
+    "commits": 8327,
+    "contributors": 271,
+    "pushedAt": "2026-12-31T04:01:37Z",
+    "archived": false
+  },
+  "p18": {
+    "url": "https://github.com/molview/molview",
+    "stars": 243,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2014-07-05",
+    "commits": 230,
+    "contributors": 5,
+    "pushedAt": "2026-07-06T00:19:27Z",
+    "archived": false
+  },
+  "p20": {
+    "url": "https://github.com/hvennekate/Molsketch",
+    "stars": 20,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2009-07-07",
+    "commits": 1217,
+    "contributors": 9,
+    "pushedAt": "2026-12-27T08:47:08Z",
+    "archived": false
+  },
+  "p21": {
+    "url": "https://github.com/JChemPaint/jchempaint",
+    "stars": 152,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2008-03-21",
+    "commits": 1641,
+    "contributors": 18,
+    "pushedAt": "2026-12-15T16:02:50Z",
+    "archived": false
+  },
+  "p22": {
+    "url": "https://github.com/bryanherger/xdrawchem",
+    "stars": 59,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2016-11-25",
+    "commits": 342,
+    "contributors": 12,
+    "pushedAt": "2026-12-06T20:32:55Z",
+    "archived": false
+  },
+  "p25": {
+    "url": "https://github.com/Chem4Word/Version3-3",
+    "stars": 17,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2022-08-19",
+    "commits": 177,
+    "contributors": 2,
+    "pushedAt": "2026-11-05T09:39:56Z",
+    "archived": false
+  },
+  "p26": {
+    "url": "https://github.com/jsme-editor/jsme-editor.github.io",
+    "stars": 111,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2020-12-06",
+    "commits": 63,
+    "contributors": 5,
+    "pushedAt": "2025-03-09T10:34:50Z",
+    "archived": false
+  },
+  "p27": {
+    "url": "https://github.com/cheminfo/openchemlib-js",
+    "stars": 94,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2014-08-26",
+    "commits": 843,
+    "contributors": 15,
+    "pushedAt": "2026-12-01T06:34:43Z",
+    "archived": false
+  },
+  "p28": {
+    "url": "https://github.com/partridgejiang/Kekule.js",
+    "stars": 281,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2015-02-01",
+    "commits": 2768,
+    "contributors": 9,
+    "pushedAt": "2026-12-02T15:04:59Z",
+    "archived": false
+  },
+  "p33": {
+    "url": "https://github.com/aclarkxyz/web_molkit",
+    "stars": 38,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2016-08-07",
+    "commits": 660,
+    "contributors": 1,
+    "pushedAt": "2026-12-19T15:56:57Z",
+    "archived": false
+  },
+  "p36": {
+    "url": "https://github.com/rdkit/rdkit",
+    "stars": 3767,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2006-05-06",
+    "commits": 8868,
+    "contributors": 321,
+    "pushedAt": "2026-12-31T06:15:17Z",
+    "archived": false
+  },
+  "p37": {
+    "url": "https://github.com/openbabel/openbabel",
+    "stars": 1425,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2001-11-27",
+    "commits": 6625,
+    "contributors": 186,
+    "pushedAt": "2026-09-14T13:06:15Z",
+    "archived": false
+  },
+  "p38": {
+    "url": "https://github.com/OpenChemistry/avogadroapp",
+    "stars": 280,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2012-02-08",
+    "commits": 2411,
+    "contributors": 188,
+    "pushedAt": "2026-12-30T19:08:31Z",
+    "archived": false
+  },
+  "p41": {
+    "url": "https://github.com/Ashif3hq/molCanvas",
+    "stars": 6,
+    "checkedOn": "2026-11-06",
+    "firstCommit": "2026-10-23",
+    "commits": 47,
+    "contributors": 3,
+    "pushedAt": "2026-11-04T07:48:19Z",
+    "archived": false,
+    "unavailableOn": "2026-12-31"
+  },
+  "p42": {
+    "url": "https://github.com/jgassens/ChemDraft",
+    "stars": 111,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-05-29",
+    "commits": 5621,
+    "contributors": 15,
+    "pushedAt": "2026-12-31T03:20:55Z",
+    "archived": false
+  },
+  "p43": {
+    "url": "https://github.com/SamChemMan/Octet-Draw",
+    "stars": 78,
+    "checkedOn": "2026-11-06",
+    "firstCommit": "2026-10-14",
+    "commits": 781,
+    "contributors": 2,
+    "pushedAt": "2026-11-04T14:13:50Z",
+    "archived": false,
+    "unavailableOn": "2026-12-31"
+  },
+  "p46": {
+    "url": "https://github.com/JamesOBrien2/penzene",
+    "stars": 6,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-09-23",
+    "commits": 745,
+    "contributors": 1,
+    "pushedAt": "2026-12-29T04:12:45Z",
+    "archived": false
+  },
+  "p47": {
+    "url": "https://github.com/schrodinger/sketcher",
+    "stars": 44,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2009-09-22",
+    "commits": 2489,
+    "contributors": 65,
+    "pushedAt": "2026-12-31T04:22:20Z",
+    "archived": false
+  },
+  "p48": {
+    "url": "https://github.com/ksharindam/chemcanvas",
+    "stars": 61,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2021-07-21",
+    "commits": 512,
+    "contributors": 2,
+    "pushedAt": "2026-12-30T04:03:34Z",
+    "archived": false
+  },
+  "p49": {
+    "url": "https://github.com/thisThisYoung/ChemThisTry",
+    "stars": 19,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-01",
+    "commits": 100,
+    "contributors": 2,
+    "pushedAt": "2026-12-31T06:29:44Z",
+    "archived": false
+  },
+  "p50": {
+    "url": "https://github.com/AllexSpectra/Elk_Draw_RDKit",
+    "stars": 1,
+    "checkedOn": "2026-11-06",
+    "firstCommit": "2026-10-20",
+    "commits": 7,
+    "contributors": 2,
+    "pushedAt": "2026-10-24T13:59:44Z",
+    "archived": false,
+    "unavailableOn": "2026-12-31"
+  },
+  "p51": {
+    "url": "https://github.com/Grimlock5310/BondForge",
+    "stars": 1,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-04-07",
+    "commits": 24,
+    "contributors": 2,
+    "pushedAt": "2026-04-11T22:17:59Z",
+    "archived": false
+  },
+  "p52": {
+    "url": "https://github.com/vosslab/ferrum-chemical-forge",
+    "stars": 2,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-08-03",
+    "commits": 101,
+    "contributors": 1,
+    "pushedAt": "2026-12-29T00:01:58Z",
+    "archived": false
+  },
+  "p53": {
+    "url": "https://github.com/GSmithOfficial/Ketchdraw",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2025-12-24",
+    "commits": 18,
+    "contributors": 2,
+    "pushedAt": "2026-03-28T21:22:43Z",
+    "archived": false
+  },
+  "p54": {
+    "url": "https://github.com/GSmithBoltz/BoltzDraw",
+    "stars": 0,
+    "checkedOn": "2026-11-06",
+    "firstCommit": "2025-12-24",
+    "commits": 57,
+    "contributors": 4,
+    "pushedAt": "2026-11-05T17:23:52Z",
+    "archived": false,
+    "unavailableOn": "2026-12-31"
+  },
+  "p55": {
+    "url": "https://github.com/EBjerrum/rdeditor",
+    "stars": 181,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2018-09-13",
+    "commits": 167,
+    "contributors": 8,
+    "pushedAt": "2026-05-03T18:26:26Z",
+    "archived": false
+  },
+  "p56": {
+    "url": "https://github.com/eizemazal/butlerov",
+    "stars": 13,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2022-06-20",
+    "commits": 151,
+    "contributors": 7,
+    "pushedAt": "2026-04-03T15:16:34Z",
+    "archived": false
+  },
+  "p57": {
+    "url": "https://github.com/spalax-dev/chemistry_draw",
+    "stars": 6,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-06-12",
+    "commits": 201,
+    "contributors": 2,
+    "pushedAt": "2026-12-23T15:41:31Z",
+    "archived": false
+  },
+  "p58": {
+    "url": "https://github.com/MALeitch/live-ketcher-mcp",
+    "stars": 4,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-08-04",
+    "commits": 8,
+    "contributors": 1,
+    "pushedAt": "2026-08-06T13:08:46Z",
+    "archived": false
+  },
+  "p59": {
+    "url": "https://github.com/MALeitch/live-chemdraw-mcp",
+    "stars": 3,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-07-13",
+    "commits": 71,
+    "contributors": 1,
+    "pushedAt": "2026-08-04T16:49:20Z",
+    "archived": false
+  },
+  "p60": {
+    "url": "https://github.com/chemistry/molpad",
+    "stars": 8,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2020-12-27",
+    "commits": 140,
+    "contributors": 4,
+    "pushedAt": "2026-12-28T01:16:37Z",
+    "archived": false
+  },
+  "p61": {
+    "url": "https://github.com/joe-glass/glass",
+    "stars": 1,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2021-11-01",
+    "commits": 13,
+    "contributors": 1,
+    "pushedAt": "2022-02-18T21:39:43Z",
+    "archived": false
+  },
+  "p62": {
+    "url": "https://github.com/vijaymasand/PyChem-Pro",
+    "stars": 412,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-03-18",
+    "commits": 294,
+    "contributors": 4,
+    "pushedAt": "2026-11-17T04:41:45Z",
+    "archived": false
+  },
+  "p63": {
+    "url": "https://github.com/davidil98/chemfig_editor",
+    "stars": 1,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-05-22",
+    "commits": 3,
+    "contributors": 1,
+    "pushedAt": "2026-05-22T00:22:27Z",
+    "archived": false
+  },
+  "p64": {
+    "url": "https://github.com/stefan-hoeck/idris2-cyby-draw",
+    "stars": 10,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2024-08-22",
+    "commits": 184,
+    "contributors": 6,
+    "pushedAt": "2026-12-19T19:47:02Z",
+    "archived": false
+  },
+  "p65": {
+    "url": "https://github.com/Wasserthal/lhendraw",
+    "stars": 2,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2013-05-02",
+    "commits": 581,
+    "contributors": 5,
+    "pushedAt": "2025-03-30T12:46:07Z",
+    "archived": false
+  },
+  "p67": {
+    "url": "https://github.com/nathanohare/Chemweave",
+    "stars": 12,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-10-12",
+    "commits": 3048,
+    "contributors": 6,
+    "pushedAt": "2026-12-31T06:45:00Z",
+    "archived": false
+  },
+  "p68": {
+    "url": "https://github.com/EunhakChoi/chemifree",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-10-26",
+    "commits": 1052,
+    "contributors": 1,
+    "pushedAt": "2026-12-14T19:30:51Z",
+    "archived": false
+  },
+  "p69": {
+    "url": "https://github.com/dhsohn/Chemvas",
+    "stars": 1,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-01-03",
+    "commits": 753,
+    "contributors": 3,
+    "pushedAt": "2026-12-29T13:53:37Z",
+    "archived": false
+  },
+  "p70": {
+    "url": "https://github.com/HiroYokoyama/python_molecular_editor",
+    "stars": 14,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2025-09-30",
+    "commits": 2490,
+    "contributors": 6,
+    "pushedAt": "2026-12-30T15:14:04Z",
+    "archived": false
+  },
+  "p71": {
+    "url": "https://github.com/kent-tokyo/chematic-draw",
+    "stars": 3,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-06-06",
+    "commits": 467,
+    "contributors": 3,
+    "pushedAt": "2026-12-27T00:59:43Z",
+    "archived": false
+  },
+  "p72": {
+    "url": "https://github.com/nathantallen/ErezDraw",
+    "stars": 5,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-10-12",
+    "commits": 25,
+    "contributors": 1,
+    "pushedAt": "2026-10-29T12:48:31Z",
+    "archived": false
+  },
+  "p74": {
+    "url": "https://github.com/usman-vb/MolGenDraw",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-07-27",
+    "commits": 17,
+    "contributors": 1,
+    "pushedAt": "2026-10-30T03:59:29Z",
+    "archived": false
+  },
+  "p75": {
+    "url": "https://github.com/JCox06/MolGLideX",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-08-11",
+    "commits": 90,
+    "contributors": 1,
+    "pushedAt": "2026-10-03T17:40:39Z",
+    "archived": false
+  },
+  "p76": {
+    "url": "https://github.com/shute2004/ChemMD",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-09-10",
+    "commits": 8,
+    "contributors": 1,
+    "pushedAt": "2026-09-10T09:02:44Z",
+    "archived": false
+  },
+  "p77": {
+    "url": "https://github.com/dreamlovesu32/chemsema",
+    "stars": 6,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-06-15",
+    "commits": 615,
+    "contributors": 2,
+    "pushedAt": "2026-12-30T11:04:34Z",
+    "archived": false
+  },
+  "p78": {
+    "url": "https://github.com/OvOHongYu/molecule-builder",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-09-13",
+    "commits": 4,
+    "contributors": 1,
+    "pushedAt": "2026-09-18T13:10:21Z",
+    "archived": false
+  },
+  "p79": {
+    "url": "https://github.com/joreitz/chemable",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2025-11-29",
+    "commits": 150,
+    "contributors": 4,
+    "pushedAt": "2026-12-29T08:37:22Z",
+    "archived": false
+  },
+  "p80": {
+    "url": "https://github.com/CharlesEdmonds/chem-cad",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-08-05",
+    "commits": 56,
+    "contributors": 1,
+    "pushedAt": "2026-08-25T17:45:51Z",
+    "archived": false
+  },
+  "p81": {
+    "url": "https://github.com/grebenyyk/schematic",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-08-04",
+    "commits": 57,
+    "contributors": 1,
+    "pushedAt": "2026-08-08T13:21:05Z",
+    "archived": false
+  },
+  "p84": {
+    "url": "https://github.com/SergiiDudkin/ChemicalStructureEditor",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2022-01-10",
+    "commits": 260,
+    "contributors": 4,
+    "pushedAt": "2026-05-24T14:51:10Z",
+    "archived": false
+  },
+  "p85": {
+    "url": "https://github.com/vijaymasand/BKChem_python_3",
+    "stars": 222,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-04-15",
+    "commits": 9,
+    "contributors": 1,
+    "pushedAt": "2026-04-23T08:38:01Z",
+    "archived": false
+  },
+  "p86": {
+    "url": "https://github.com/GTeninbaum/RadSketch",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-04-12",
+    "commits": 1,
+    "contributors": 1,
+    "pushedAt": "2026-04-12T23:58:03Z",
+    "archived": false
+  },
+  "p87": {
+    "url": "https://github.com/Ruibin-Liu/molecule-clipboard",
+    "stars": 3,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2025-12-28",
+    "commits": 27,
+    "contributors": 2,
+    "pushedAt": "2026-01-04T15:04:06Z",
+    "archived": false
+  },
+  "p88": {
+    "url": "https://github.com/hessammehr/molsketch-cljs",
+    "stars": 4,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2015-11-27",
+    "commits": 1397,
+    "contributors": 1,
+    "pushedAt": "2026-12-23T13:46:46Z",
+    "archived": false
+  },
+  "p89": {
+    "url": "https://github.com/wxyhgk/structura",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-09-25",
+    "commits": 325,
+    "contributors": 1,
+    "pushedAt": "2026-12-08T16:19:33Z",
+    "archived": false
+  },
+  "p95": {
+    "url": "https://github.com/dleidert/gnome-chemistry-utils",
+    "stars": 1,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2002-11-11",
+    "commits": 1421,
+    "contributors": 4,
+    "pushedAt": "2020-11-02T19:04:43Z",
+    "archived": false
+  },
+  "p103": {
+    "url": "https://github.com/aclarkxyz/web_sketchel2",
+    "stars": 10,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2017-01-01",
+    "commits": 31,
+    "contributors": 1,
+    "pushedAt": "2022-12-12T14:17:35Z",
+    "archived": false
+  },
+  "p104": {
+    "url": "https://github.com/itayYaakov/SketChem",
+    "stars": 19,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2022-01-30",
+    "commits": 138,
+    "contributors": 3,
+    "pushedAt": "2022-07-31T13:22:25Z",
+    "archived": false
+  },
+  "p106": {
+    "url": "https://github.com/tomkel/moled",
+    "stars": 4,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2014-11-23",
+    "commits": 17,
+    "contributors": 2,
+    "pushedAt": "2018-05-03T22:31:23Z",
+    "archived": false
+  },
+  "p111": {
+    "url": "https://github.com/yoeluk/ChemCanvasJS",
+    "stars": 10,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2013-12-25",
+    "commits": 11,
+    "contributors": 2,
+    "pushedAt": "2013-12-27T15:49:31Z",
+    "archived": false
+  },
+  "p112": {
+    "url": "https://github.com/kemia/kemia",
+    "stars": 14,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2010-03-18",
+    "commits": 721,
+    "contributors": 10,
+    "pushedAt": "2011-06-13T20:19:57Z",
+    "archived": false
+  },
+  "p113": {
+    "url": "https://github.com/CubicZnS/ai-chemical-drawing",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-10-15",
+    "commits": 1,
+    "contributors": 1,
+    "pushedAt": "2026-10-15T07:52:01Z",
+    "archived": false
+  },
+  "p117": {
+    "url": "https://github.com/ruzx/obsidian-chemedit",
+    "stars": 4,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-08-05",
+    "commits": 103,
+    "contributors": 1,
+    "pushedAt": "2026-12-29T10:17:20Z",
+    "archived": false
+  },
+  "p133": {
+    "url": "https://github.com/saparicioubu/sketchscape",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-08-07",
+    "commits": 1,
+    "contributors": 1,
+    "pushedAt": "2026-08-07T23:35:05Z",
+    "archived": false
+  },
+  "p139": {
+    "url": "https://github.com/ComPlat/ketcher-rails",
+    "stars": 3,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2016-05-18",
+    "commits": 164,
+    "contributors": 9,
+    "pushedAt": "2024-08-06T03:42:13Z",
+    "archived": false
+  },
+  "p142": {
+    "url": "https://github.com/jan-salomon/olomol",
+    "stars": 2,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-11-20",
+    "commits": 33,
+    "contributors": 1,
+    "pushedAt": "2026-12-09T13:15:28Z",
+    "archived": false
+  },
+  "p143": {
+    "url": "https://github.com/jameshyojaelee/BondSmith",
+    "stars": 17,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-20",
+    "commits": 112,
+    "contributors": 2,
+    "pushedAt": "2026-12-30T17:25:45Z",
+    "archived": false
+  },
+  "p144": {
+    "url": "https://github.com/opendraw-dev/opendraw",
+    "stars": 2,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-16",
+    "commits": 11,
+    "contributors": 2,
+    "pushedAt": "2026-12-30T09:11:30Z",
+    "archived": false
+  },
+  "p145": {
+    "url": "https://github.com/sbtimlee-git/molply",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-13",
+    "commits": 3,
+    "contributors": 1,
+    "pushedAt": "2026-12-24T03:15:55Z",
+    "archived": false
+  },
+  "p147": {
+    "url": "https://github.com/nodemode-dev/formchem",
+    "stars": 7,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-02",
+    "commits": 2406,
+    "contributors": 2,
+    "pushedAt": "2026-12-30T21:43:38Z",
+    "archived": false
+  },
+  "p148": {
+    "url": "https://github.com/ppaivaa/mechdraw",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-23",
+    "commits": 14,
+    "contributors": 1,
+    "pushedAt": "2026-12-28T23:42:29Z",
+    "archived": false
+  },
+  "p149": {
+    "url": "https://github.com/JimmyChen-chem/JChemDraft",
+    "stars": 37,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-05",
+    "commits": 29,
+    "contributors": 1,
+    "pushedAt": "2026-12-30T12:21:09Z",
+    "archived": false
+  },
+  "p150": {
+    "url": "https://github.com/Hooooooooonza/molboard",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-28",
+    "commits": 9,
+    "contributors": 1,
+    "pushedAt": "2026-12-30T11:02:55Z",
+    "archived": false
+  },
+  "p151": {
+    "url": "https://github.com/nosidak/chiralcraft",
+    "stars": 2,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-11-26",
+    "commits": 22,
+    "contributors": 1,
+    "pushedAt": "2026-12-21T08:56:24Z",
+    "archived": false
+  },
+  "p152": {
+    "url": "https://github.com/Nanamiwww/OpenDraw",
+    "stars": 3,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-11-03",
+    "commits": 20,
+    "contributors": 1,
+    "pushedAt": "2026-12-28T10:57:52Z",
+    "archived": false
+  },
+  "p153": {
+    "url": "https://github.com/xaerogonzo/OpenChem-Studio",
+    "stars": 3,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-07-29",
+    "commits": 2102,
+    "contributors": 3,
+    "pushedAt": "2026-12-31T06:19:18Z",
+    "archived": false
+  },
+  "p154": {
+    "url": "https://github.com/AllexSpectra/Elk_Draw",
+    "stars": 3,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-10-20",
+    "commits": 12,
+    "contributors": 2,
+    "pushedAt": "2026-12-30T08:52:14Z",
+    "archived": false
+  }
+}

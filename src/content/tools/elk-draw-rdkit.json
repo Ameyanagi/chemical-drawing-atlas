@@ -460,7 +460,8 @@
     "commits": 7,
     "contributors": 2,
     "pushedAt": "2026-10-24T13:59:44Z",
-    "archived": false
+    "archived": false,
+    "unavailableOn": "2026-12-31"
   },
   "hands": null,
   "perf": null,

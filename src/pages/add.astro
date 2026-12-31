@@ -2,7 +2,6 @@
 import Layout from '../layouts/Layout.astro';
 
 const issueUrl = 'https://github.com/Ameyanagi/chemical-drawing-atlas/issues/new';
-const defaultComment = 'Please add this tool to the comparison.\n\nWhat it does:\n\nDo you work on this tool? Yes / No\n';
 ---
 <Layout title="Add a tool" description="Suggest chemical drawing software for this comparison. A website or GitHub link is all we need.">
   <section class="page py-10">
@@ -11,12 +10,11 @@ const defaultComment = 'Please add this tool to the comparison.\n\nWhat it does:
     <form class="mt-6 flex max-w-xl flex-wrap gap-2" action={issueUrl} method="get">
       <input type="hidden" name="template" value="add-tool.yml" />
       <input type="hidden" id="issue-title" name="title" value="Add tool" />
-      <input type="hidden" name="notes" value={defaultComment} />
       <label class="sr-only" for="url">Website or GitHub link</label>
       <input class="border-line min-w-64 flex-1 rounded-md border px-3 py-2" id="url" name="url" type="url" required placeholder="https://github.com/you/your-tool" />
       <button class="button" type="submit">Continue on GitHub</button>
     </form>
-    <p class="text-muted mt-3">This opens a short GitHub issue with your link in the title and a short comment to complete. You will need a free GitHub account. If you work on the tool, please say so in the notes.</p>
+    <p class="text-muted mt-3">This opens a GitHub issue with your link already filled in, in the title and the link field. You will need a free GitHub account. The notes box starts empty and is optional. If you work on the tool, please say so there.</p>
   </section>
 </Layout>
 <script>

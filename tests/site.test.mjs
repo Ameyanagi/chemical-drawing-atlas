@@ -104,6 +104,46 @@ test('The comparison table starts with the chosen tools', async () => {
   assert.deepEqual(checked, ['chemdraft', 'chemdraw', 'ketcher', 'marvin-js', 'moldraw', 'octet-draw', 'reshiki']);
 });
 
+test('The comparison distinguishes checked releases, earlier runs and unavailable repositories', async () => {
+  const compare = await fs.readFile(path.join(root, 'compare/index.html'), 'utf8');
+  const repositories = JSON.parse(await fs.readFile('evidence/repositories.json', 'utf8'));
+  const published = Object.fromEntries(tools.filter((tool) => tool.github).map((tool) => [tool.id, tool.github]));
+  assert.deepEqual(published, repositories);
+  assert.match(compare, />Version<\/th>/);
+  assert.match(compare, /Drawn with 26\.1\.0\.6801 on 31 Dec 2026/);
+  assert.match(compare, /Could not test 1\.1\.0 on 5 Nov 2026/);
+  assert.match(compare, /last counted on 6 Nov 2026, repository unavailable on 31 Dec 2026/);
+  assert.match(compare, /measured with 1\.1\.0 on 5 Nov 2026/);
+  assert.match(compare, /measured with the hosted 3\.18\.0 demo on 31 Dec 2026/);
+  const ketcher = tools.find((tool) => tool.slug === 'ketcher');
+  assert.equal(ketcher.hands.testedVersion, '3.21.0');
+  assert.equal(ketcher.hands.measuredVersion, undefined);
+  assert.equal(ketcher.hands.memory.runs, 3);
+  for (const slug of ['chemdraw', 'chemdraft', 'reshiki', 'ketcher', 'moldraw']) {
+    const { hands } = tools.find((tool) => tool.slug === slug);
+    assert.equal(hands.memory.runs, 3, slug);
+    assert.equal(hands.measuredVersion, undefined, slug);
+  }
+  const marvin = tools.find((tool) => tool.slug === 'marvin-js');
+  assert.equal(marvin.hands.ran, false);
+  assert.equal(marvin.hands.testedOn, '2026-12-31');
+  assert.equal(marvin.perf, null);
+  const reshiki = tools.find((tool) => tool.slug === 'reshiki');
+  assert.equal(reshiki.hands.measuredVersion, undefined);
+  assert.equal(reshiki.github.checkedOn, reshiki.version.checkedOn);
+  assert(compare.includes(`${reshiki.github.stars} stars`));
+});
+
+test('Tool suggestions leave optional notes empty', async () => {
+  const page = await fs.readFile(path.join(root, 'add/index.html'), 'utf8');
+  assert.match(page, /name="template" value="add-tool.yml"/);
+  assert.doesNotMatch(page, /name="notes"/);
+  const template = await fs.readFile('.github/ISSUE_TEMPLATE/add-tool.yml', 'utf8');
+  const notes = template.split('id: notes')[1];
+  assert.match(notes, /placeholder:/);
+  assert.doesNotMatch(notes, /^\s*value:/m);
+});
+
 test('Ported code is never listed as a linked library', () => {
   const reshiki = tools.find((tool) => tool.slug === 'reshiki').builtOn;
   assert.deepEqual(reshiki.libraries, ['COSMolKit', 'nazuchem', 'axtb']);

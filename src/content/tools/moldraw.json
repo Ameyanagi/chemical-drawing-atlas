@@ -17,7 +17,7 @@
     "source": "https://www.moldraw.com/blog/moldraw-vs-ketcher.html"
   },
   "price": {
-    "text": "Free tier; Pro US$99/year including tax (2026-11-05; country pricing varies).",
+    "text": "Free. Pro launch offer of US$12/month or US$99/year including tax (31 Dec 2026). Prices vary by country.",
     "source": "https://www.moldraw.com/pricing"
   },
   "platforms": {
@@ -787,15 +787,15 @@
     "canvasDark": "evidence/moldraw/canvas-dark.webp",
     "themes": null,
     "memory": {
-      "idleMb": 825.9,
-      "paclitaxelMb": 787.28,
-      "baselineMb": 350.65,
-      "rssIdleMb": 1892.12,
-      "rssPaclitaxelMb": 1930.35,
+      "idleMb": 333.21,
+      "paclitaxelMb": 367.66,
+      "baselineMb": 45.49,
+      "rssIdleMb": 389.83,
+      "rssPaclitaxelMb": 348.81,
       "runs": 3,
-      "processes": 11,
-      "method": "Headed Chrome process-tree physical footprint; canvas Cmd+V; medians of three.",
-      "note": "Transient Chrome updater processes were included in idle measurements."
+      "processes": 4,
+      "method": "Fresh headless Chromium, summed macOS physical footprints after ten seconds, median of three runs.",
+      "note": "The published SMILES link displayed paclitaxel in 2D and 3D."
     },
     "observations": [
       "Used Paste SMILES on a cleared canvas for each structure.",
@@ -805,15 +805,14 @@
     ],
     "canvasFromRun": {
       "dark": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
-    },
-    "measuredVersion": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+    }
   },
   "perf": {
     "kind": "web",
     "launchMs": null,
     "idleMb": null,
-    "loadMs": 1098,
-    "transferBytes": 3524896
+    "loadMs": 5101,
+    "transferBytes": 5164547
   },
   "downloadBytes": null,
   "references": [
@@ -856,17 +855,17 @@
     {
       "name": "Free",
       "level": "free",
-      "price": "US$0 (2026-11-06)"
+      "price": "US$0"
     },
     {
       "name": "Free account",
       "level": "account",
-      "price": "US$0 (2026-11-06)"
+      "price": "US$0 with sign-in"
     },
     {
       "name": "Pro",
       "level": "paid",
-      "price": "US$12/month or US$99/year, tax included (2026-11-06)"
+      "price": "US$12/month or US$99/year during the launch offer. Regular price US$19/month or US$299/year (31 Dec 2026)."
     }
   ],
   "renderer": {

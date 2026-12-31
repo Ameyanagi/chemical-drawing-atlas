@@ -547,11 +547,11 @@
   "github": {
     "url": "https://github.com/kent-tokyo/chematic-draw",
     "stars": 3,
-    "checkedOn": "2026-11-06",
+    "checkedOn": "2026-12-31",
     "firstCommit": "2026-06-06",
-    "commits": 352,
-    "contributors": 1,
-    "pushedAt": "2026-10-08T12:54:51Z",
+    "commits": 467,
+    "contributors": 3,
+    "pushedAt": "2026-12-27T00:59:43Z",
     "archived": false
   },
   "hands": {

@@ -30,7 +30,33 @@
         "status": "partial",
         "note": "Not in Prime. Add-ins SDK in Signals only."
       }
-    }
+    },
+    "price": {
+      "text": "Prime costs US$700 per named user per year (31 Dec 2026).",
+      "source": "https://shop.revvitysignals.com/product/chemdraw-prime-named-user-subscription-includes-support-and-maintenance/01tHs000009rOuFIAU"
+    },
+    "plans": [
+      {
+        "name": "ChemDraw Prime",
+        "level": "paid",
+        "price": "US$700/user/year (31 Dec 2026)"
+      },
+      {
+        "name": "ChemDraw Professional",
+        "level": "paid",
+        "price": "US$1,355/user/year (31 Dec 2026)"
+      },
+      {
+        "name": "Signals ChemDraw",
+        "level": "paid",
+        "price": "US$1,415/user/year (31 Dec 2026)"
+      }
+    ],
+    "references": [
+      "https://revvitysignals.com/products/research/signals-chemdraw",
+      "https://shop.revvitysignals.com/product/signals-chemdraw-named-user-includes-chemdraw-desktop-chemdraw-chemdraw-collections-helm-curation-chemdraw-applications-signals-std-tenant-subscription-includes-support-maintenance/01tQk000003YPzxIAG",
+      "https://shop.revvitysignals.com/product/chemdraw-professional-named-user-subscription-includes-support-and-maintenance/01tHs000009rOzeIAE"
+    ]
   },
   "p116": {
     "name": "ChemDraft (元素智研)"
@@ -284,7 +310,28 @@
         "plan": "Free account",
         "planLevel": "account"
       }
-    }
+    },
+    "price": {
+      "text": "Free. Pro launch offer of US$12/month or US$99/year including tax (31 Dec 2026). Prices vary by country.",
+      "source": "https://www.moldraw.com/pricing"
+    },
+    "plans": [
+      {
+        "name": "Free",
+        "level": "free",
+        "price": "US$0"
+      },
+      {
+        "name": "Free account",
+        "level": "account",
+        "price": "US$0 with sign-in"
+      },
+      {
+        "name": "Pro",
+        "level": "paid",
+        "price": "US$12/month or US$99/year during the launch offer. Regular price US$19/month or US$299/year (31 Dec 2026)."
+      }
+    ]
   },
   "p62": {
     "builtOn": {
@@ -434,16 +481,6 @@
     "website": "https://nathanohare.github.io/Chemweave/",
     "repo": "https://github.com/nathanohare/Chemweave",
     "docs": "https://github.com/nathanohare/Chemweave/tree/v0.1.388/docs",
-    "github": {
-      "url": "https://github.com/nathanohare/Chemweave",
-      "stars": 12,
-      "checkedOn": "2026-12-31",
-      "firstCommit": "2026-10-12",
-      "commits": 2880,
-      "contributors": 6,
-      "pushedAt": "2026-12-31T02:45:49Z",
-      "archived": false
-    },
     "references": [
       "https://nathanohare.github.io/Chemweave/",
       "https://github.com/nathanohare/Chemweave",
@@ -868,6 +905,44 @@
         "note": "The chemifree-mcp adapter connects local clients to the running API over stdio.",
         "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/README.md#L170-L176"
       }
+    }
+  },
+  "p30": {
+    "price": {
+      "text": "No public price found. New licence sales end on 31 Dec 2026.",
+      "source": "https://www.certara.com/announcement/marvin-js-end-of-life-and-transition-notice/"
+    },
+    "plans": [
+      {
+        "name": "Marvin JS",
+        "level": "paid",
+        "price": "Support for existing licences ends on 31 Dec 2027."
+      }
+    ],
+    "caveats": [
+      "Certara’s notice sets 31 December 2026 as the last day to buy a new licence. Support ends on 31 December 2027. Existing perpetual licences continue to work.",
+      "Cleanup, stereochemical calculations and extra file formats require configured web services; naming requires additional licenses.",
+      "Marvin JS is the legacy embeddable editor, separate from the newer Marvin product."
+    ],
+    "attempt": {
+      "testedVersion": null,
+      "testedOn": "2026-12-31",
+      "platform": "macOS 27.0.1 arm64",
+      "route": "hosted",
+      "artifact": "https://marvinjs-demo.chemaxon.com/latest/demo.html",
+      "ran": false,
+      "failure": "On 31 December the public demo redirected to Certara’s retirement notice. No editor loaded.",
+      "downloadBytes": null,
+      "installedBytes": null,
+      "captures": [],
+      "canvas": null,
+      "canvasLight": null,
+      "canvasDark": null,
+      "themes": null,
+      "memory": null,
+      "observations": [
+        "The demonstration address led to the vendor’s announcement. We could not measure the editor."
+      ]
     }
   }
 }
