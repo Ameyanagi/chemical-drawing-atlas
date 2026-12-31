@@ -2,7 +2,7 @@
   "id": "p76",
   "slug": "chemmd",
   "name": "ChemMD",
-  "rank": 66,
+  "rank": 73,
   "tier": "alternative",
   "tierReason": "Manual geometry, skeletal preview and vector SVG export support simple publication figures, although this remains an unreleased prototype.",
   "summary": "Text-first browser editor for creating 2D chemical structures and exporting SVG or PNG drawings.",
@@ -32,7 +32,8 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://github.com/shute2004/ChemMD/releases"
+    "source": "https://github.com/shute2004/ChemMD/releases",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Custom SVG renderer; HTML canvas rasterizes PNG exports",
@@ -53,20 +54,24 @@
       "note": "Text creates single, double, and triple bonds.",
       "shot": {
         "image": "evidence/chemmd/f-bonds-core.webp",
-        "caption": "Structure with single, double, and triple bonds beside bond definitions."
-      }
+        "caption": "Structure with single, double, and triple bonds beside bond definitions.",
+        "fromRun": "0.1.0 (2768408) on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.0 (2768408) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/shute2004/ChemMD/blob/276840869dc1f054333fad0b34eff8ff585dfd3a/src/chemmd.js#L36-L42",
-      "note": "Wedge-like bond syntax rejected; no stereo control."
+      "note": "Wedge-like bond syntax rejected; no stereo control.",
+      "testedVersion": "0.1.0 (2768408) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/shute2004/ChemMD/blob/276840869dc1f054333fad0b34eff8ff585dfd3a/src/chemmd.js#L36-L42",
-      "note": "Dotted bond accepted; no dative control seen."
+      "note": "Dotted bond accepted; no dative control seen.",
+      "testedVersion": "0.1.0 (2768408) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "double-bond-side": {
       "status": "no",
@@ -78,7 +83,8 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Ring connectivity in text; no dedicated ring tool."
+      "note": "Ring connectivity in text; no dedicated ring tool.",
+      "testedVersion": "0.1.0 (2768408) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "unknown",
@@ -96,7 +102,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No template library or command visible."
+      "note": "No template library or command visible.",
+      "testedVersion": "0.1.0 (2768408) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "custom-templates": {
       "status": "unknown",
@@ -114,7 +121,8 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/shute2004/ChemMD/blob/276840869dc1f054333fad0b34eff8ff585dfd3a/src/chemmd.js#L36-L42",
-      "note": "C+ label accepted; 13C atom syntax rejected."
+      "note": "C+ label accepted; 13C atom syntax rejected.",
+      "testedVersion": "0.1.0 (2768408) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "radicals": {
       "status": "unknown",
@@ -144,13 +152,15 @@
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/shute2004/ChemMD/blob/276840869dc1f054333fad0b34eff8ff585dfd3a/src/renderer.js",
-      "note": "Arrow-like bond syntax rejected; no arrow control."
+      "note": "Arrow-like bond syntax rejected; no arrow control.",
+      "testedVersion": "0.1.0 (2768408) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "mechanism-arrows": {
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/shute2004/ChemMD/blob/276840869dc1f054333fad0b34eff8ff585dfd3a/src/renderer.js",
-      "note": "Arrow-like syntax rejected; no curved-arrow control."
+      "note": "Arrow-like syntax rejected; no curved-arrow control.",
+      "testedVersion": "0.1.0 (2768408) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "unknown",
@@ -202,7 +212,8 @@
       "engine": {
         "library": "In-house (JavaScript automatic coordinate layout)",
         "source": "https://github.com/shute2004/ChemMD/blob/276840869dc1f054333fad0b34eff8ff585dfd3a/src/chemmd.js#L212-L248"
-      }
+      },
+      "testedVersion": "0.1.0 (2768408) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "journal-styles": {
       "status": "unknown",
@@ -244,10 +255,10 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/shute2004/ChemMD/blob/276840869dc1f054333fad0b34eff8ff585dfd3a/src/valence.js#L1-L27",
-      "note": "Warnings flag overbonded and underbonded atoms.",
+      "note": "Flagged three bonds on a ring carbon.",
       "shot": {
         "image": "evidence/chemmd/f-valence-check.webp",
-        "caption": "Warnings list atoms with fewer bonds than expected."
+        "caption": "ChemMD flags a ring carbon with three drawn bonds."
       },
       "engine": {
         "library": "In-house (JavaScript fixed-valence and explicit-bond checks)",
@@ -267,12 +278,14 @@
       "note": "Counts explicit atoms; no mass or implicit hydrogens.",
       "shot": {
         "image": "evidence/chemmd/f-formula-mass.webp",
-        "caption": "Formula C8N4O2 with atom and bond counts."
+        "caption": "Formula C8N4O2 with atom and bond counts.",
+        "fromRun": "0.1.0 (2768408) on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (JavaScript explicit-atom formula calculation only; no mass calculation)",
         "source": "https://github.com/shute2004/ChemMD/blob/276840869dc1f054333fad0b34eff8ff585dfd3a/src/chemmd.js#L172-L188"
-      }
+      },
+      "testedVersion": "0.1.0 (2768408) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "properties": {
       "status": "unknown",
@@ -284,13 +297,15 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Pasting caffeine as a name produces an error."
+      "note": "Pasting caffeine as a name produces an error.",
+      "testedVersion": "0.1.0 (2768408) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No structure-to-name command visible."
+      "note": "No structure-to-name command visible.",
+      "testedVersion": "0.1.0 (2768408) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -332,7 +347,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No 3D viewport or control visible."
+      "note": "No 3D viewport or control visible.",
+      "testedVersion": "0.1.0 (2768408) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "crystals": {
       "status": "unknown",
@@ -344,7 +360,8 @@
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/shute2004/ChemMD/blob/276840869dc1f054333fad0b34eff8ff585dfd3a/src/export-handler.js#L24-L40",
-      "note": "Pasted CDXML text rejected; no import control."
+      "note": "Pasted CDXML text rejected; no import control.",
+      "testedVersion": "0.1.0 (2768408) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "no",
@@ -356,13 +373,14 @@
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/shute2004/ChemMD/blob/276840869dc1f054333fad0b34eff8ff585dfd3a/src/export-handler.js#L24-L40",
-      "note": "Pasted MOL text rejected; no import or export control."
+      "note": "Pasted MOL text rejected; no import or export control.",
+      "testedVersion": "0.1.0 (2768408) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "smiles": {
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/shute2004/ChemMD/blob/276840869dc1f054333fad0b34eff8ff585dfd3a/src/export-handler.js#L24-L40",
-      "note": "Pasted caffeine and paclitaxel SMILES rejected."
+      "note": "The source editor rejected both SMILES."
     },
     "inchi": {
       "status": "unknown",
@@ -380,13 +398,14 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/shute2004/ChemMD/blob/276840869dc1f054333fad0b34eff8ff585dfd3a/README.md#features",
-      "note": "SVG button saved a vector file."
+      "note": "Saved both SVGs in Preview mode."
     },
     "pdf-export": {
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/shute2004/ChemMD/blob/276840869dc1f054333fad0b34eff8ff585dfd3a/src/export-handler.js#L24-L40",
-      "note": "Browser print previews entire page; no PDF export command."
+      "note": "Browser print previews entire page; no PDF export command.",
+      "testedVersion": "0.1.0 (2768408) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "png-export": {
       "status": "partial",
@@ -395,8 +414,10 @@
       "note": "PNG saved at 1800 × 1240; no DPI control.",
       "shot": {
         "image": "evidence/chemmd/f-png-export.webp",
-        "caption": "PNG output showing a structure with labeled atoms and bonds."
-      }
+        "caption": "PNG output showing a structure with labeled atoms and bonds.",
+        "fromRun": "0.1.0 (2768408) on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.0 (2768408) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -476,49 +497,44 @@
   },
   "hands": {
     "testedVersion": "0.1.0 (2768408)",
-    "testedOn": "2026-11-05",
-    "platform": "macOS 27.0.1 arm64",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium",
     "route": "source",
-    "artifact": "https://github.com/shute2004/ChemMD",
+    "artifact": "https://codeload.github.com/shute2004/ChemMD/tar.gz/276840869dc1f054333fad0b34eff8ff585dfd3a",
     "ran": true,
     "failure": null,
-    "downloadBytes": null,
-    "installedBytes": 229376,
+    "downloadBytes": 14347,
+    "installedBytes": 90112,
     "captures": [
       {
         "fixture": "simple",
-        "result": "failed",
-        "input": "mol",
-        "image": null,
-        "note": "MOL connectivity transcribed; implicit hydrogens omitted and layout overlaps.",
+        "result": "ok",
+        "input": "chemmd",
+        "image": "evidence/chemmd/simple.svg",
+        "note": "Used MOL positions and methyl labels. The editor warned about one ring carbon.",
         "structure": null
       },
       {
         "fixture": "complex",
-        "result": "failed",
-        "input": "mol",
-        "image": null,
-        "note": "MOL connectivity transcribed; stereochemistry omitted and layout overlaps.",
+        "result": "ok",
+        "input": "chemmd",
+        "image": "evidence/chemmd/complex.svg",
+        "note": "MOL coordinates transcribed into ChemMD. No stereochemistry appears in the drawing.",
         "structure": null
       },
       {
         "fixture": "threed",
         "result": "unsupported",
-        "input": "smiles",
+        "input": null,
         "image": null,
-        "note": "No 3D view available.",
+        "note": "No rotatable model view was visible.",
         "structure": null
       }
     ],
     "canvas": "evidence/chemmd/canvas.webp",
-    "canvasLight": "evidence/chemmd/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": "Fixed light appearance; MOL-derived connectivity omits stereochemistry."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 492.57,
       "paclitaxelMb": 547.12,
@@ -531,15 +547,16 @@
       "note": "Published MOL-derived text omits stereochemistry and implicit hydrogens."
     },
     "observations": [
-      "Native text format required; pasted SMILES and MOL were rejected.",
-      "Fixture images show MOL connectivity translated into ChemMD text, not direct imports.",
-      "The complex translation omits stereochemistry; both omit implicit hydrogens.",
-      "Automatic layouts overlap bonds; explicit-atom formula and valence warnings omit implicit hydrogens.",
-      "Git clone transfer size unavailable; matching downloaded source archive is 14,347 bytes."
-    ]
+      "Plain SMILES raised a syntax error. The editor requires ChemMD source.",
+      "Translated MOL bonds and positions into the documented syntax with condensed terminal labels.",
+      "The formula was supplied in the source. Valence warnings appeared for carbons with implicit hydrogen.",
+      "Preview and Fit framed the native SVG downloads. Neither drawing was rearranged.",
+      "Graph checks cover the transcription only. No independent MOL or SMILES export was available."
+    ],
+    "measuredVersion": "0.1.0 (2768408) on 5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": null,
-  "downloadBytes": null,
+  "downloadBytes": 14347,
   "references": [
     "https://github.com/shute2004/ChemMD",
     "https://github.com/shute2004/ChemMD/blob/main/README.md"

@@ -2,13 +2,13 @@
   "id": "p66",
   "slug": "bondcraft",
   "name": "BondCraft",
-  "rank": 45,
+  "rank": 3,
   "tier": "alternative",
   "tierReason": "It creates editable 2D structures and reaction schemes with journal styles and vector exports for publication figures.",
-  "summary": "Browser-based editor for drawing chemical structures, reaction mechanisms, and publication figures, with stereochemistry checks and SMILES conversion.",
+  "summary": "Browser editor for chemical structures, reactions and orbitals, with stereochemistry checks and a 3D viewer for molecules and crystals.",
   "website": "https://www.bondcraft.net/",
   "repo": null,
-  "docs": "https://www.bondcraft.net/#manual",
+  "docs": "https://doi.org/10.5281/zenodo.18520070",
   "vendor": "Dr. Marcel Heinz",
   "license": {
     "kind": "free",
@@ -17,8 +17,8 @@
     "source": "https://www.bondcraft.net/"
   },
   "price": {
-    "text": "Free for academic and personal use (2026-11-05)",
-    "source": "https://www.bondcraft.net/#citation"
+    "text": "Free for academic and personal use",
+    "source": "https://www.bondcraft.net/"
   },
   "platforms": {
     "macos": false,
@@ -30,15 +30,16 @@
     "offline": false
   },
   "version": {
-    "name": "0.2.1",
-    "date": "2026-08-15",
-    "source": "https://www.bondcraft.net/"
+    "name": "0.2.9",
+    "date": "2026-12-30",
+    "source": "https://www.bondcraft.net/changelog/",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
-    "rendering": "HTML Canvas 2D for screen and PNG; custom SVG and PostScript EPS exporters",
-    "chemistry": "In-house valence, CIP and SMILES engine; RDKit with CoordGen for SMILES import",
+    "rendering": "HTML Canvas 2D with SVG, PDF and EPS export",
+    "chemistry": "RDKit and CoordGen for imported SMILES, with a fallback to the RDKit layout engine",
     "ui": "React",
-    "source": "https://www.bondcraft.net/assets/index-Pb2z6oOc.js"
+    "source": "https://www.bondcraft.net/#manual-rules"
   },
   "languages": [
     "TypeScript"
@@ -47,212 +48,308 @@
     "bonds-core": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://www.bondcraft.net/assets/index-Pb2z6oOc.js",
-      "note": "Drew a bond and cycled single, double, and triple.",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Drew a single bond, cycled it to a double and then a triple bond, and checked the resulting SMILES.",
       "shot": {
         "image": "evidence/bondcraft/f-bonds-core.webp",
-        "caption": "A triple bond drawn on the canvas."
+        "caption": "A triple bond in the side chain drawn onto benzene."
       }
     },
     "stereo-bonds": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://www.bondcraft.net/stereochemistry-drawing-tool",
-      "note": "Bond cycling produced solid wedge and hashed wedge.",
+      "note": "Changed three successive bonds to a solid wedge, a wavy bond and a hashed wedge.",
       "shot": {
         "image": "evidence/bondcraft/f-stereo-bonds.webp",
-        "caption": "Structure on the canvas with solid and hashed wedge bonds."
+        "caption": "A solid wedge, a wavy bond and a hashed wedge drawn in sequence."
       }
     },
     "special-bonds": {
-      "status": "partial",
-      "evidence": "source",
-      "source": "https://www.bondcraft.net/assets/index-Pb2z6oOc.js",
-      "note": "Dative and dashed bonds; no dedicated hydrogen or quadruple bond types."
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Changed single bonds to dative, quadruple and dashed bonds in the Bond Type dialog.",
+      "shot": {
+        "image": "evidence/bondcraft/f-special-bonds.webp",
+        "caption": "The Bond Type palette includes dative, quadruple and dashed bonds."
+      }
     },
     "double-bond-side": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Double-clicked a double bond and changed its second line from Auto to Above.",
+      "shot": {
+        "image": "evidence/bondcraft/f-double-bond-side.webp",
+        "caption": "The second line can sit above, below or in the centre."
+      }
     },
     "rings": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://www.bondcraft.net/assets/index-Pb2z6oOc.js",
-      "note": "Placed benzene ring from the template selector.",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Placed the benzene ring from the Rings tab. The editor reported C₆H₆ and c1ccccc1.",
       "shot": {
         "image": "evidence/bondcraft/f-rings.webp",
-        "caption": "Structure selector with benzene and other ring templates."
+        "caption": "The Rings tab includes benzene and a chair form of cyclohexane."
       }
     },
     "conformers": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://www.bondcraft.net/#manual",
-      "note": "Cyclohexane chair template."
+      "note": "Placed a cyclohexane chair from the Rings tab and checked its SMILES.",
+      "shot": {
+        "image": "evidence/bondcraft/f-conformers.webp",
+        "caption": "A placed cyclohexane chair."
+      }
     },
     "chains": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Dragging the carbon chain tool drew an eleven-carbon zigzag.",
+      "shot": {
+        "image": "evidence/bondcraft/f-chains.webp",
+        "caption": "An eleven-carbon chain made with one drag."
+      }
     },
     "templates": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://www.bondcraft.net/#manual",
-      "note": "Benzene template placed and generated aromatic SMILES.",
+      "note": "Placed a cubane template and verified C12C3C4C1C5C2C3C45 in the generated SMILES.",
       "shot": {
         "image": "evidence/bondcraft/f-templates.webp",
-        "caption": "Structure selector with cubane, adamantane, fullerene, and porphyrin templates."
+        "caption": "Cubane placed from the structure templates."
       }
     },
     "custom-templates": {
       "status": "yes",
       "evidence": "source",
-      "source": "https://www.bondcraft.net/assets/index-Pb2z6oOc.js",
+      "source": "https://www.bondcraft.net/assets/main-dTGFL_w5.js",
       "note": "Saved JSON/SVG projects can be reimported as movable placement templates."
     },
     "abbreviations": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "The OMe label on a two-atom drawing gave C₂H₆O, 46.07 g/mol and COC.",
+      "shot": {
+        "image": "evidence/bondcraft/f-abbreviations.webp",
+        "caption": "The OMe abbreviation contributes to the formula and mass."
+      }
     },
     "atom-labels": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://www.bondcraft.net/#manual",
-      "note": "Atom properties set custom symbols, formal charges and isotopes."
+      "note": "Changed a ring carbon to nitrogen-15 with a +1 charge. The exported SMILES contained [15nH+].",
+      "shot": {
+        "image": "evidence/bondcraft/f-atom-labels.webp",
+        "caption": "Nitrogen with a charge of +1 and an isotope mass of 15."
+      }
     },
     "radicals": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://www.bondcraft.net/#manual",
-      "note": "Single radicals, paired dots and lone-pair bars."
+      "note": "Applied a radical dot to a terminal carbon. The generated SMILES changed from C to [CH2] at that end.",
+      "shot": {
+        "image": "evidence/bondcraft/f-radicals.webp",
+        "caption": "A radical dot on the terminal carbon at the right."
+      }
     },
     "keyboard-drawing": {
       "status": "yes",
-      "evidence": "source",
-      "source": "https://www.bondcraft.net/assets/index-Pb2z6oOc.js",
-      "note": "Number keys change hovered bonds; plus/minus changes hovered atom charges."
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/assets/main-dTGFL_w5.js",
+      "note": "Pointed to a triple bond and pressed 1 to make it single, then 2 to make it double.",
+      "shot": {
+        "image": "evidence/bondcraft/f-keyboard-drawing.webp",
+        "caption": "The side-chain bond changed to a double bond with the 2 key."
+      }
     },
     "selection-tools": {
-      "status": "partial",
-      "evidence": "source",
-      "source": "https://www.bondcraft.net/assets/index-Pb2z6oOc.js",
-      "note": "Lasso, rotation and flipping; bracket resizing, without whole-structure scaling."
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Dragged a corner to resize the whole caffeine structure, then flipped it horizontally. Its InChIKey was unchanged.",
+      "shot": {
+        "image": "evidence/bondcraft/f-selection-tools.webp",
+        "caption": "The resized caffeine selection, with corner handles and a rotation control."
+      }
     },
     "perspective": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Applied a forward tilt with the perspective controls.",
+      "shot": {
+        "image": "evidence/bondcraft/f-perspective.webp",
+        "caption": "Tilting paracetamol with the perspective slider."
+      }
     },
     "reaction-arrows": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://www.bondcraft.net/#manual",
-      "note": "Placed a straight reaction arrow by dragging.",
+      "note": "Pasted a reaction with a forward arrow. The arrow palette also offers equilibrium, resonance and retrosynthesis.",
       "shot": {
         "image": "evidence/bondcraft/f-reaction-arrows.webp",
-        "caption": "Arrow selector with reaction, equilibrium, resonance, and retrosynthesis options."
+        "caption": "The arrow palette includes reaction, equilibrium and resonance arrows."
       }
     },
     "mechanism-arrows": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
       "source": "https://www.bondcraft.net/#manual",
-      "note": "Curved-arrow option available; drag and clicks produced no visible arrow.",
+      "note": "Drew a curved two-electron arrow by dragging. Its control points remained editable.",
       "shot": {
         "image": "evidence/bondcraft/f-mechanism-arrows.webp",
-        "caption": "Arrow selector with one- and two-electron mechanism options."
+        "caption": "A curved two-electron arrow with its control points visible."
       }
     },
     "reaction-data": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Pasted reaction SMILES, checked the reactant and product assignments and copied a mapped reaction string.",
+      "shot": {
+        "image": "evidence/bondcraft/f-reaction-data.webp",
+        "caption": "BondCraft identifies the reactant and product and shows mapped reaction SMILES."
+      }
     },
     "atom-mapping": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Matched three pairs of atoms by hand. The same map numbers appeared in the copied reaction SMILES.",
+      "shot": {
+        "image": "evidence/bondcraft/f-atom-mapping.webp",
+        "caption": "Three atom pairs mapped by hand across the reaction."
+      }
     },
     "orbitals": {
       "status": "yes",
-      "evidence": "source",
-      "source": "https://www.bondcraft.net/assets/index-Pb2z6oOc.js",
-      "note": "Chemical text symbols include reaction arrows, Å and Greek letters."
+      "evidence": "ui",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "The orbital palette offers atomic, hybrid and molecular orbitals.",
+      "shot": {
+        "image": "evidence/bondcraft/f-orbitals.webp",
+        "caption": "Atomic and hybrid orbital drawing tools."
+      }
     },
     "rich-text": {
       "status": "yes",
-      "evidence": "source",
-      "source": "https://www.bondcraft.net/assets/index-Pb2z6oOc.js",
-      "note": "Mixed fonts, bold, italic, subscripts and superscripts in canvas text."
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/assets/main-dTGFL_w5.js",
+      "note": "Used the text editor’s subscript control for the 2 in H₂O, then placed the caption on the canvas.",
+      "shot": {
+        "image": "evidence/bondcraft/f-rich-text.webp",
+        "caption": "Subscript formatting applied to the 2 in H₂O."
+      }
     },
     "shapes": {
-      "status": "partial",
-      "evidence": "source",
-      "source": "https://www.bondcraft.net/assets/index-Pb2z6oOc.js",
-      "note": "Editable brackets and curved arrows; no general shape objects."
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Drew a rectangle around an existing structure.",
+      "shot": {
+        "image": "evidence/bondcraft/f-shapes.webp",
+        "caption": "Line, arc, curve and shape tools."
+      }
     },
     "align": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://www.bondcraft.net/#manual",
-      "note": "Selected objects align left, center, right, top, middle or bottom."
+      "note": "Distributed three structures and a caption horizontally with equal spacing.",
+      "shot": {
+        "image": "evidence/bondcraft/f-align.webp",
+        "caption": "Horizontal and vertical distribution by centre or spacing."
+      }
     },
     "groups": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://www.bondcraft.net/#manual",
-      "note": "Grouped objects move together; grouping and ungrouping are supported."
+      "note": "Grouped three structures and a caption. Clicking the cubane selected the whole group, which could then be ungrouped.",
+      "shot": {
+        "image": "evidence/bondcraft/f-groups.webp",
+        "caption": "Group and Ungroup in the Object menu."
+      }
     },
     "cleanup": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Ran Clean Up (Keep Layout) on the structure generated for paracetamol.",
+      "shot": {
+        "image": "evidence/bondcraft/f-cleanup.webp",
+        "caption": "Two layout commands in the Structure menu."
+      }
     },
     "journal-styles": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://www.bondcraft.net/acs-style-chemical-editor",
-      "note": "ACS, Nature, Beilstein and Royal Society of Chemistry presets."
+      "note": "Applied ACS Style to the test structures and then restored BondCraft Style.",
+      "shot": {
+        "image": "evidence/bondcraft/f-journal-styles.webp",
+        "caption": "ACS Style selected in the Style menu."
+      }
     },
     "custom-styles": {
-      "status": "partial",
-      "evidence": "source",
-      "source": "https://www.bondcraft.net/assets/index-Pb2z6oOc.js",
-      "note": "Custom bond/font settings are session-only, omitted from saved projects."
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Saved a named style and selected it from the Style menu in the same browser.",
+      "shot": {
+        "image": "evidence/bondcraft/f-custom-styles.webp",
+        "caption": "The saved Atlas test style appears in the Style menu."
+      }
     },
     "color": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://www.bondcraft.net/#manual",
-      "note": "Individually color atoms, bonds, arrows and text."
+      "note": "Changed the atoms, bonds and caption in a selection to blue.",
+      "shot": {
+        "image": "evidence/bondcraft/f-color.webp",
+        "caption": "The selected structures and caption after applying blue."
+      }
     },
     "pages": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "yes",
+      "evidence": "ui",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Page Setup offers A-series and US paper sizes and describes multipage PDF output.",
+      "shot": {
+        "image": "evidence/bondcraft/f-pages.webp",
+        "caption": "Page Setup controls the paper size of PDF pages."
+      }
     },
     "pictures": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Pasted a PNG and placed it on the canvas as a resizable picture.",
+      "shot": {
+        "image": "evidence/bondcraft/f-pictures.webp",
+        "caption": "A PNG placed as a single resizable picture."
+      }
     },
     "tlc-tables": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Inserted a TLC plate with three lanes and editable spots.",
+      "shot": {
+        "image": "evidence/bondcraft/f-tlc-tables.webp",
+        "caption": "An inserted TLC plate with three lanes."
+      }
     },
     "valence-check": {
       "status": "yes",
@@ -261,186 +358,242 @@
       "note": "Octet violations receive red wavy halos.",
       "engine": {
         "library": "In-house",
-        "source": "https://www.bondcraft.net/assets/index-Pb2z6oOc.js"
+        "source": "https://www.bondcraft.net/assets/main-dTGFL_w5.js"
       }
     },
     "stereo-perception": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://www.bondcraft.net/stereochemistry-drawing-tool",
-      "note": "Automatic R/S labels; alkene geometry encoded in isomeric SMILES.",
+      "note": "The paclitaxel drawing shows R and S labels automatically. A double bond drawn in a separate test generated E/Z information in SMILES.",
       "engine": {
         "library": "In-house",
-        "source": "https://www.bondcraft.net/assets/index-Pb2z6oOc.js"
+        "source": "https://www.bondcraft.net/assets/main-dTGFL_w5.js"
+      },
+      "shot": {
+        "image": "evidence/bondcraft/f-stereo-perception.webp",
+        "caption": "Automatic R and S assignments on paclitaxel."
       }
     },
     "formula-mass": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://www.bondcraft.net/assets/index-Pb2z6oOc.js",
-      "note": "Caffeine displayed C8H10N4O2 and mass 194.19.",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Caffeine showed C₈H₁₀N₄O₂ and 194.19 g/mol.",
       "shot": {
         "image": "evidence/bondcraft/f-formula-mass.webp",
-        "caption": "Caffeine structure with its molecular formula and mass."
+        "caption": "Formula and molecular mass calculated for caffeine."
       },
       "engine": {
         "library": "In-house",
-        "source": "https://www.bondcraft.net/assets/index-Pb2z6oOc.js"
+        "source": "https://www.bondcraft.net/assets/main-dTGFL_w5.js"
       }
     },
     "properties": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "The editor reported calculated logP and topological polar surface area for caffeine.",
+      "shot": {
+        "image": "evidence/bondcraft/f-properties.webp",
+        "caption": "Calculated logP and topological polar surface area for caffeine."
+      }
     },
     "name-to-structure": {
-      "status": "no",
-      "evidence": "ui",
-      "source": null,
-      "note": "No name import command found in editor controls."
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Entering paracetamol produced CC(=O)Nc1ccc(cc1)O.",
+      "shot": {
+        "image": "evidence/bondcraft/f-name-to-structure.webp",
+        "caption": "The structure BondCraft placed after entering paracetamol."
+      }
     },
     "structure-to-name": {
-      "status": "no",
-      "evidence": "ui",
-      "source": null,
-      "note": "No name generation command found in editor controls."
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Copy As generated 1,3,7-trimethyl-3,7-dihydro-1H-purine-2,6-dione for caffeine.",
+      "shot": {
+        "image": "evidence/bondcraft/f-structure-to-name.webp",
+        "caption": "The copied IUPAC name above the caffeine structure."
+      }
     },
     "nmr-prediction": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/issues/10",
+      "note": "The developer reports that 0.2.9 does not support NMR prediction."
     },
     "markush": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Assigned OMe and Cl as alternatives for an R label in the R Groups dialog.",
+      "shot": {
+        "image": "evidence/bondcraft/f-markush.webp",
+        "caption": "An R label with methoxy and chlorine as alternatives."
+      }
     },
     "polymers": {
       "status": "yes",
       "evidence": "source",
-      "source": "https://www.bondcraft.net/assets/index-Pb2z6oOc.js",
+      "source": "https://www.bondcraft.net/assets/main-dTGFL_w5.js",
       "note": "Numeric repeats expand formula, mass and SMILES beyond graphical brackets.",
       "shot": {
         "image": "evidence/bondcraft/f-polymers.webp",
-        "caption": "Bracket templates include brackets marked with a repeating-unit n."
+        "caption": "Three repeat-unit bracket templates are marked with n."
       }
     },
     "biomolecules": {
       "status": "yes",
-      "evidence": "source",
-      "source": "https://www.bondcraft.net/assets/index-Pb2z6oOc.js",
-      "note": "Amino-acid and DNA/RNA monomer templates provide directional connection anchors."
+      "evidence": "ui",
+      "source": "https://www.bondcraft.net/assets/main-dTGFL_w5.js",
+      "note": "The Amino Acids tab offers individual residues and a sequence entry field for up to 30 amino acids.",
+      "shot": {
+        "image": "evidence/bondcraft/f-biomolecules.webp",
+        "caption": "The sequence entry panel and amino acid templates."
+      }
     },
     "image-to-structure": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/issues/10",
+      "note": "The developer reports that 0.2.9 does not support structure recognition from images."
     },
     "database-lookup": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/issues/10",
+      "note": "The developer reports that 0.2.9 does not support online structure lookup."
     },
     "model-3d": {
-      "status": "no",
-      "evidence": "ui",
-      "source": null,
-      "note": "No 3D view found in menus or toolbars."
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Loaded cholesterol into BondCraft 3D, rotated it and saved a 74-atom SDF with 3D coordinates.",
+      "shot": {
+        "image": "evidence/bondcraft/f-model-3d.webp",
+        "caption": "Cholesterol after rotating the model in depth."
+      }
     },
     "crystals": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Opened a rock-salt CIF and rotated the crystal. The viewer recognized space group F m -3 m.",
+      "shot": {
+        "image": "evidence/bondcraft/f-crystals.webp",
+        "caption": "A rock-salt unit cell loaded from a CIF."
+      }
     },
     "cdxml": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://www.bondcraft.net/cdxml-viewer",
-      "note": "Exported and reimported caffeine CDXML; formula and SMILES matched.",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Opened the exported CDXML text as a file and checked the caffeine InChIKey.",
       "shot": {
         "image": "evidence/bondcraft/f-cdxml.webp",
-        "caption": "ChemDraw panel with CDXML export and import options."
+        "caption": "Copy As returns CDXML as plain text."
       },
       "engine": {
         "library": "In-house",
-        "source": "https://www.bondcraft.net/assets/index-Pb2z6oOc.js"
+        "source": "https://www.bondcraft.net/assets/main-dTGFL_w5.js"
       }
     },
     "cdx": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Exported binary CDX and reopened the file. Caffeine retained its full InChIKey.",
+      "shot": {
+        "image": "evidence/bondcraft/f-cdx.webp",
+        "caption": "ChemDraw CDX among the structure exports."
+      }
     },
     "mol-sdf": {
-      "status": "no",
+      "status": "yes",
       "evidence": "tested",
-      "source": null,
-      "note": "Project opener rejected MOL; picker accepts JSON and SVG."
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Exported MOL and SDF, reopened each and verified caffeine’s full InChIKey.",
+      "shot": {
+        "image": "evidence/bondcraft/f-mol-sdf.webp",
+        "caption": "The caffeine InChIKey after reopening an exported SDF."
+      }
     },
     "smiles": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://www.bondcraft.net/smiles-to-structure",
-      "note": "Imported and copied both fixture SMILES.",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "All three fixture SMILES produced structures that matched the full PubChem InChIKeys.",
       "shot": {
         "image": "evidence/bondcraft/f-smiles.webp",
-        "caption": "Benzene on the canvas with its SMILES string."
+        "caption": "The default paclitaxel drawing and the editor’s stereochemical labels."
       },
       "engine": {
         "library": "RDKit.js (WebAssembly, import, with CoordGen layout); In-house (export)",
-        "source": "https://www.bondcraft.net/assets/index-Pb2z6oOc.js"
+        "source": "https://www.bondcraft.net/assets/main-dTGFL_w5.js"
       }
     },
     "inchi": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Copied caffeine as InChI and InChIKey. Importing the InChI restored caffeine.",
+      "shot": {
+        "image": "evidence/bondcraft/f-inchi.webp",
+        "caption": "The InChIKey returned for caffeine."
+      }
     },
     "rxn": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Exported a mapped reaction as RXN V2000, then reopened it with the mapping intact.",
+      "shot": {
+        "image": "evidence/bondcraft/f-rxn.webp",
+        "caption": "A reopened RXN file with the atom mapping preserved."
+      }
     },
     "svg-export": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://www.bondcraft.net/chemical-structure-export",
-      "note": "Downloaded SVGs for both 2D fixtures.",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Saved caffeine and paclitaxel as SVG. The export also preserved highlighting in a separate test.",
       "shot": {
         "image": "evidence/bondcraft/f-svg-export.webp",
-        "caption": "Image export panel listing SVG, PNG, and EPS options."
+        "caption": "Scalable Vector (.svg) in the image export menu."
       }
     },
     "pdf-export": {
-      "status": "no",
-      "evidence": "ui",
-      "source": null,
-      "note": "Image export offers PNG, SVG, and EPS."
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Exported a one-page PDF. Its bonds were vector paths and its atom labels were text.",
+      "shot": {
+        "image": "evidence/bondcraft/f-pdf-export.webp",
+        "caption": "PDF appears alongside SVG, EPS and PNG."
+      }
     },
     "png-export": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://www.bondcraft.net/chemical-structure-export",
-      "note": "Downloaded caffeine PNG from export dialog.",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Saved a 1,079 × 1,072 pixel PNG of caffeine. The export menu also specifies at least 600 dpi for Publication PNG.",
       "shot": {
         "image": "evidence/bondcraft/f-png-export.webp",
-        "caption": "Image export panel listing PNG, SVG, and EPS options."
+        "caption": "The Publication PNG option specifies at least 600 dpi at print size."
       }
     },
     "clipboard-chemdraw": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Copy As → Other Formats → CDXML, then Paste Special → CDXML Text in ChemDraw Prime 26.1. Pasting the returned CDXML into BondCraft also preserved editable caffeine.",
+      "shot": {
+        "image": "evidence/bondcraft/f-clipboard-chemdraw.webp",
+        "caption": "Editable caffeine after pasting ChemDraw’s CDXML text back into BondCraft."
+      }
     },
     "office": {
       "status": "unknown",
@@ -449,22 +602,22 @@
       "note": null
     },
     "python-api": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/issues/10",
+      "note": "The developer reports that 0.2.9 does not support a Python API."
     },
     "ts-api": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/issues/10",
+      "note": "The developer reports that 0.2.9 does not support a JavaScript API."
     },
     "cli": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/issues/10",
+      "note": "The developer reports that 0.2.9 does not support a command line."
     },
     "mcp-agents": {
       "status": "unknown",
@@ -473,42 +626,52 @@
       "note": null
     },
     "plugins": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/issues/10",
+      "note": "The developer reports that 0.2.9 does not support plugins."
     },
     "embed": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": "https://www.bondcraft.net/",
-      "note": "No embed documentation found; framing headers absent, functionality unconfirmed."
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/issues/10",
+      "note": "The developer reports that 0.2.9 does not support embedding in other sites."
     },
     "ai-assistant": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/issues/10",
+      "note": "The developer reports that 0.2.9 does not support a built-in assistant."
     },
     "color-highlight": {
-      "status": "partial",
-      "evidence": "docs",
-      "source": "https://www.bondcraft.net/assets/index-Pb2z6oOc.js",
-      "note": "Blue atom backgrounds and bond halos indicate selection; exports omit them."
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Applied a yellow highlight to selected atoms and bonds. The exported SVG contained the same yellow fill.",
+      "shot": {
+        "image": "evidence/bondcraft/f-color-highlight.webp",
+        "caption": "The selected structure with a yellow highlight."
+      }
+    },
+    "office-ole": {
+      "status": "no",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/issues/10",
+      "note": "The developer reports that 0.2.9 does not support editable Office OLE objects.",
+      "evidence": "docs"
     }
   },
   "caveats": [
-    "Free usage terms specify academic and personal use.",
-    "CDXML exchange may omit unsupported graphical elements.",
-    "Custom drawing styles are not included in saved project files."
+    "Free use is limited to academic and personal work.",
+    "For editable transfer to ChemDraw on macOS, copy CDXML text and choose Paste Special → CDXML Text in ChemDraw.",
+    "Custom styles stay in the current browser."
   ],
   "github": null,
   "hands": {
-    "testedVersion": "0.2.1",
-    "testedOn": "2026-11-05",
-    "platform": "macOS 27.0.1 arm64",
+    "testedVersion": "0.2.9",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium",
     "route": "hosted",
-    "artifact": "https://www.bondcraft.net/#editor",
+    "artifact": "https://www.bondcraft.net/",
     "ran": true,
     "failure": null,
     "downloadBytes": null,
@@ -519,7 +682,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/bondcraft/simple.svg",
-        "note": "Imported current SMILES and placed the generated structure on the canvas.",
+        "note": null,
         "structure": "match"
       },
       {
@@ -527,16 +690,16 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/bondcraft/complex.svg",
-        "note": "Imported current SMILES and placed the generated structure on the canvas.",
+        "note": "The default style labels the stereocentres.",
         "structure": "match"
       },
       {
         "fixture": "threed",
-        "result": "unsupported",
-        "input": null,
-        "image": null,
-        "note": "No 3D view found in the editor controls.",
-        "structure": null
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/bondcraft/threed.png",
+        "note": "Built from SMILES. The 3D SDF retained the full cholesterol InChIKey.",
+        "structure": "match"
       }
     ],
     "canvas": "evidence/bondcraft/canvas.webp",
@@ -546,7 +709,7 @@
       "light": true,
       "dark": true,
       "how": "in-app setting",
-      "note": "Dark mode changes the interface; the canvas remains white."
+      "note": "The dark theme changes the interface while keeping the drawing surface white."
     },
     "memory": {
       "idleMb": 751.57,
@@ -560,11 +723,12 @@
       "note": null
     },
     "observations": [
-      "Default caffeine formula and mass displayed as C8H10N4O2 and 194.19.",
-      "Paclitaxel appeared with wedge bonds and stereochemical labels.",
-      "Copied SMILES matched both fixtures by RDKit isomeric canonicalization.",
-      "SMILES import required a click to place each generated structure."
-    ]
+      "Imported each SMILES into a new canvas and placed the preview with one click.",
+      "All three exported MOL files and the 74-atom cholesterol SDF retained the reference InChIKeys.",
+      "In ChemDraw Prime 26.1.0.6801, Paste Special → CDXML Text produced an editable molecule. Pasting the returned CDXML text into BondCraft preserved the full caffeine InChIKey.",
+      "The mapped reaction retained all three atom pairs when reopened from RXN. The drawing examples use the original style, before any style tests."
+    ],
+    "measuredVersion": "0.2.1 on 5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": {
     "kind": "web",
@@ -576,19 +740,19 @@
   "downloadBytes": null,
   "references": [
     "https://www.bondcraft.net/",
-    "https://www.linkedin.com/posts/marcel-heinz_chemistry-organicchemistry-cheminformatics-activity-7460337969649053697-qoEf",
-    "https://www.biophys.mpg.de/2205691/marcel-heinz"
+    "https://www.bondcraft.net/changelog/",
+    "https://doi.org/10.5281/zenodo.18520070",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/issues/10"
   ],
   "builtOn": {
-    "id": "p66",
     "relation": "original",
     "editor": null,
     "libraries": [
       "RDKit",
       "CoordGen"
     ],
-    "source": "https://zenodo.org/records/21078713/files/BondCraft_Manual_v0.2.0.pdf#page=31",
-    "note": "Custom canvas; RDKit and CoordGen provide SMILES parsing and imported coordinates."
+    "source": "https://www.bondcraft.net/#manual-rules",
+    "note": "Imported SMILES use CoordGen, with the classic RDKit layout as a fallback."
   },
   "appKind": {
     "desktop": false,
@@ -597,16 +761,16 @@
   "embedding": {
     "methods": [],
     "package": null,
-    "limit": "Free academic/personal use; proprietary.",
-    "how": "No embed documentation found; framing headers absent, functionality unconfirmed."
+    "limit": null,
+    "how": "The developer reports that BondCraft cannot be embedded in other sites."
   },
   "video": null,
   "plans": [],
   "renderer": {
     "origin": "original",
-    "name": "BondCraft Canvas, SVG and EPS renderer",
+    "name": "BondCraft Canvas, SVG, PDF and EPS renderer",
     "language": "JavaScript",
-    "source": "https://www.bondcraft.net/assets/index-Pb2z6oOc.js"
+    "source": "https://www.bondcraft.net/#manual"
   },
   "otherLanguages": [
     {
@@ -617,8 +781,8 @@
   "enginesChecked": true,
   "languageNote": "JavaScript is generated; WebAssembly belongs to third-party chemistry libraries.",
   "thirdParty": {
-    "summary": "BSD-3-Clause (RDKit/CoordGen); Apache-2.0 (bundled Arimo/Tinos fonts).",
-    "source": "https://zenodo.org/records/21078713/files/BondCraft_Manual_v0.2.0.pdf#page=31",
+    "summary": "BondCraft uses RDKit and CoordGen for SMILES layout and the Arimo and Tinos fonts for text.",
+    "source": "https://www.bondcraft.net/#manual",
     "notice": null,
     "libraries": [
       {

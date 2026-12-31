@@ -2,7 +2,7 @@
   "id": "p84",
   "slug": "chemical-structure-editor",
   "name": "Chemical Structure Editor (CSE)",
-  "rank": 70,
+  "rank": 79,
   "tier": "alternative",
   "tierReason": "Implements standalone 2D structure and reaction drawing with geometric editing and vector SVG export.",
   "summary": "Browser editor for drawing chemical structures, reaction schemes and geometric figures for publication.",
@@ -32,7 +32,8 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://github.com/SergiiDudkin/ChemicalStructureEditor/releases"
+    "source": "https://github.com/SergiiDudkin/ChemicalStructureEditor/releases",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Native SVG DOM for on-screen drawing and SVG export",
@@ -48,13 +49,15 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/SergiiDudkin/ChemicalStructureEditor/blob/c1570babac17b5bc200357c603e4fe0d46f87a1d/README.md#L96-L104",
-      "note": "Drew single and double; cycled single to triple."
+      "note": "Drew single and double; cycled single to triple.",
+      "testedVersion": "c1570bab on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/SergiiDudkin/ChemicalStructureEditor/blob/c1570babac17b5bc200357c603e4fe0d46f87a1d/src/scripts/ChemBond.js#L59-L104",
-      "note": "Solid and hashed wedges work; no wavy tool found."
+      "note": "Solid and hashed wedges work; no wavy tool found.",
+      "testedVersion": "c1570bab on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "unknown",
@@ -75,8 +78,10 @@
       "note": "Drew benzene; five-, six-, seven-membered ring tools visible.",
       "shot": {
         "image": "evidence/chemical-structure-editor/f-rings.webp",
-        "caption": "Aromatic ring tool selected beside an oversized, clipped ring."
-      }
+        "caption": "Aromatic ring tool selected beside an oversized, clipped ring.",
+        "fromRun": "c1570bab on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "c1570bab on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "unknown",
@@ -142,13 +147,15 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/SergiiDudkin/ChemicalStructureEditor/blob/c1570babac17b5bc200357c603e4fe0d46f87a1d/README.md#L149-L159",
-      "note": "Drew forward and equilibrium arrows."
+      "note": "Drew forward and equilibrium arrows.",
+      "testedVersion": "c1570bab on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "mechanism-arrows": {
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Curve tool draws plain curves without arrowheads."
+      "note": "Curve tool draws plain curves without arrowheads.",
+      "testedVersion": "c1570bab on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "unknown",
@@ -178,7 +185,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/SergiiDudkin/ChemicalStructureEditor/blob/c1570babac17b5bc200357c603e4fe0d46f87a1d/README.md#L161-L179",
-      "note": "Drew a curve; line, ellipse and rectangle tools visible."
+      "note": "Drew a curve; line, ellipse and rectangle tools visible.",
+      "testedVersion": "c1570bab on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "align": {
       "status": "unknown",
@@ -254,7 +262,8 @@
       "engine": {
         "library": "In-house",
         "source": "https://github.com/SergiiDudkin/ChemicalStructureEditor/blob/c1570babac17b5bc200357c603e4fe0d46f87a1d/src/scripts/Selection.js#L508-L532"
-      }
+      },
+      "testedVersion": "c1570bab on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "properties": {
       "status": "unknown",
@@ -266,13 +275,15 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No name conversion command found."
+      "note": "No name conversion command found.",
+      "testedVersion": "c1570bab on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No naming command found."
+      "note": "No naming command found.",
+      "testedVersion": "c1570bab on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -314,7 +325,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No 3D view command found."
+      "note": "No 3D view command found.",
+      "testedVersion": "c1570bab on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "crystals": {
       "status": "unknown",
@@ -326,7 +338,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No CDXML import or export command found."
+      "note": "No CDXML import or export command found.",
+      "testedVersion": "c1570bab on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "unknown",
@@ -338,13 +351,15 @@
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/SergiiDudkin/ChemicalStructureEditor/blob/c1570babac17b5bc200357c603e4fe0d46f87a1d/src/scripts/main.js#L26-L68",
-      "note": "MOL import failed; Save as MOL did nothing."
+      "note": "MOL import failed; Save as MOL did nothing.",
+      "testedVersion": "c1570bab on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "smiles": {
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "SMILES paste produced no drawing; no SMILES export found."
+      "note": "SMILES paste produced no drawing; no SMILES export found.",
+      "testedVersion": "c1570bab on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "inchi": {
       "status": "unknown",
@@ -362,19 +377,22 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/SergiiDudkin/ChemicalStructureEditor/blob/c1570babac17b5bc200357c603e4fe0d46f87a1d/README.md#L189-L190",
-      "note": "Save as SVG downloaded a vector file."
+      "note": "Save as SVG downloaded a vector file.",
+      "testedVersion": "c1570bab on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "pdf-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No PDF export command found."
+      "note": "No PDF export command found.",
+      "testedVersion": "c1570bab on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "png-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No PNG export command found."
+      "note": "No PNG export command found.",
+      "testedVersion": "c1570bab on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "clipboard-chemdraw": {
       "status": "no",
@@ -454,7 +472,7 @@
   },
   "hands": {
     "testedVersion": "c1570bab",
-    "testedOn": "2026-11-05",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "hosted",
     "artifact": "https://sergiidudkin.github.io/ChemicalStructureEditor/",
@@ -468,7 +486,7 @@
         "result": "failed",
         "input": "mol",
         "image": null,
-        "note": "SMILES paste did nothing; MOL opened as invalid JSON.",
+        "note": "No drawing from SMILES or MOL paste. Open accepts CSE project JSON only.",
         "structure": null
       },
       {
@@ -476,7 +494,7 @@
         "result": "failed",
         "input": "mol",
         "image": null,
-        "note": "SMILES paste did nothing; MOL did not load through JSON picker.",
+        "note": "No drawing from SMILES or MOL paste. Open accepts CSE project JSON only.",
         "structure": null
       },
       {
@@ -484,19 +502,14 @@
         "result": "unsupported",
         "input": "smiles",
         "image": null,
-        "note": "No 3D viewport found; fixture skipped.",
+        "note": "No 3D viewer found.",
         "structure": null
       }
     ],
-    "canvas": null,
-    "canvasLight": "evidence/chemical-structure-editor/canvas-light.webp",
+    "canvas": "evidence/chemical-structure-editor/canvas.webp",
+    "canvasLight": null,
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": "MOL import failed; paclitaxel loaded from externally converted native JSON."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 388.0,
       "paclitaxelMb": null,
@@ -509,11 +522,11 @@
       "note": "Published MOL import failed; no paclitaxel drawing."
     },
     "observations": [
-      "The JSON picker reported a parse error for the caffeine MOL file.",
-      "The SVG export retained the full canvas dimensions.",
-      "The formula and mass result was available through the browser console.",
-      "The aromatic ring tool produced oversized geometry during placement."
-    ]
+      "SMILES and MOL paste produced no drawing. File Open accepts CSE project JSON only.",
+      "The deployed scripts/main.js matches source commit c1570bab byte for byte.",
+      "Save as .mol has no registered click handler in main.js."
+    ],
+    "measuredVersion": "c1570bab on 5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": {
     "kind": "web",

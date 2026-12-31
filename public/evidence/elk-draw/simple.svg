@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="1.61 -0.99 173.82 228.94">
+<metadata id="elk-draw-structure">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</metadata>
+<metadata id="elk-draw-molfile" type="chemical/x-mdl-molfile"><![CDATA[
+  Chem.IO12312612482D
+
+ 14 15  0  0  0  0  0  0  0  0999 V2000
+    0.1830    3.5577    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0
+   -0.6987    2.3442    0.0000 N   0  0  0  0  0  0  0  0  0  0  0  0
+   -2.1987    2.3442    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0
+   -2.6622    0.9176    0.0000 N   0  0  0  0  0  0  0  0  0  0  0  0
+   -1.4487    0.0359    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0
+   -0.2352    0.9176    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0
+    1.1351    0.3075    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0
+    2.3487    1.1892    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0
+    1.2919   -1.1843    0.0000 N   0  0  0  0  0  0  0  0  0  0  0  0
+    0.0784   -2.0659    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0
+    0.2352   -3.5577    0.0000 O   0  0  0  0  0  0  0  0  0  0  0  0
+   -1.2919   -1.4558    0.0000 N   0  0  0  0  0  0  0  0  0  0  0  0
+   -2.5054   -2.3375    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0
+    2.6622   -1.7944    0.0000 C   0  0  0  0  0  0  0  0  0  0  0  0
+  1  2  1  0  0  0  0
+  2  3  1  0  0  0  0
+  3  4  2  0  0  0  0
+  4  5  1  0  0  0  0
+  5  6  2  0  0  0  0
+  2  6  1  0  0  0  0
+  6  7  1  0  0  0  0
+  7  8  2  0  0  0  0
+  7  9  1  0  0  0  0
+  9 10  1  0  0  0  0
+ 10 11  2  0  0  0  0
+ 10 12  1  0  0  0  0
+  5 12  1  0  0  0  0
+ 12 13  1  0  0  0  0
+  9 14  1  0  0  0  0
+M  END
+]]></metadata>
+<g stroke="black" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<rect x="0" y="0" width="174.5" height="227.61" fill="#ffffff" stroke="none"/>
+<line x1="95.77" y1="4.35" x2="75.01" y2="32.93" stroke="#1b2635"/>
+<line x1="60.91" y1="40.76" x2="24.32" y2="40.76" stroke="#1b2635"/>
+<line x1="24.32" y1="40.76" x2="13.1" y2="75.3" stroke="#1b2635"/>
+<line x1="27.98" y1="47.29" x2="19.9" y2="72.16" stroke="#1b2635"/>
+<line x1="18.26" y1="89.25" x2="46.82" y2="110" stroke="#1b2635"/>
+<line x1="46.82" y1="110" x2="83.23" y2="83.55" stroke="#1b2635"/>
+<line x1="48.68" y1="101.85" x2="74.9" y2="82.81" stroke="#1b2635"/>
+<line x1="72" y1="49.01" x2="83.23" y2="83.55" stroke="#1b2635"/>
+<line x1="83.23" y1="83.55" x2="124.34" y2="101.86" stroke="#1b2635"/>
+<line x1="126.69" y1="105.09" x2="154.83" y2="84.64" stroke="#1b2635"/>
+<line x1="121.98" y1="98.62" x2="150.13" y2="78.17" stroke="#1b2635"/>
+<line x1="124.34" y1="101.86" x2="128.16" y2="138.23" stroke="#1b2635"/>
+<line x1="121.2" y1="152.31" x2="92.63" y2="173.06" stroke="#1b2635"/>
+<line x1="88.66" y1="173.48" x2="92.48" y2="209.85" stroke="#1b2635"/>
+<line x1="96.61" y1="172.64" x2="100.43" y2="209.01" stroke="#1b2635"/>
+<line x1="92.63" y1="173.06" x2="59.68" y2="158.39" stroke="#1b2635"/>
+<line x1="46.82" y1="110" x2="50.64" y2="146.37" stroke="#1b2635"/>
+<line x1="43.68" y1="160.45" x2="15.12" y2="181.21" stroke="#1b2635"/>
+<line x1="137.2" y1="150.24" x2="170.15" y2="164.91" stroke="#1b2635"/>
+<rect x="62.41" y="34.46" width="13.83" height="12.6" fill="#ffffff" stroke="none"/>
+<text x="63.91" y="46.16" font-family="Inter, Helvetica, sans-serif" font-size="15" fill="#3050f8" stroke="none">N</text>
+<rect x="3.5" y="77.25" width="13.83" height="12.6" fill="#ffffff" stroke="none"/>
+<text x="5" y="88.95" font-family="Inter, Helvetica, sans-serif" font-size="15" fill="#3050f8" stroke="none">N</text>
+<rect x="153.41" y="69.11" width="14.67" height="12.6" fill="#ffffff" stroke="none"/>
+<text x="154.91" y="80.81" font-family="Inter, Helvetica, sans-serif" font-size="15" fill="#e01a0e" stroke="none">O</text>
+<rect x="122.12" y="140.31" width="13.83" height="12.6" fill="#ffffff" stroke="none"/>
+<text x="123.62" y="152.01" font-family="Inter, Helvetica, sans-serif" font-size="15" fill="#3050f8" stroke="none">N</text>
+<rect x="90" y="211.51" width="14.67" height="12.6" fill="#ffffff" stroke="none"/>
+<text x="91.5" y="223.21" font-family="Inter, Helvetica, sans-serif" font-size="15" fill="#e01a0e" stroke="none">O</text>
+<rect x="44.61" y="148.46" width="13.83" height="12.6" fill="#ffffff" stroke="none"/>
+<text x="46.11" y="160.16" font-family="Inter, Helvetica, sans-serif" font-size="15" fill="#3050f8" stroke="none">N</text>
+</g>
+</svg>

@@ -2,7 +2,7 @@
   "id": "p80",
   "slug": "chemcad",
   "name": "ChemCAD",
-  "rank": 105,
+  "rank": 91,
   "tier": "alternative",
   "tierReason": "Its standalone 2D editor saves editable molecular projects and exports vector SVG drawings, although figure composition is limited.",
   "summary": "A desktop application for sketching chemical structures, translating names, planning reactions and exploring solvent workflows.",
@@ -32,7 +32,8 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://github.com/CharlesEdmonds/chem-cad/releases"
+    "source": "https://github.com/CharlesEdmonds/chem-cad/releases",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Custom Dear ImGui ImDrawList drawing via OpenGL; RDKit MolDraw2DSVG for SVG; framebuffer capture for PNG",
@@ -253,9 +254,9 @@
     },
     "formula-mass": {
       "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/CharlesEdmonds/chem-cad/blob/ead4420a62fdc34a9b17f0b47d51f66e8a65c90d/README.md#what-it-is",
-      "note": "Formula and exact molecular mass computed through RDKit.",
+      "evidence": "tested",
+      "source": "https://github.com/CharlesEdmonds/chem-cad/blob/ead4420a62fdc34a9b17f0b47d51f66e8a65c90d/src/chem/bridge.cpp",
+      "note": "The library calculated formulae and exact masses for all three molecules, including 194.08 Da for caffeine.",
       "engine": {
         "library": "RDKit (native C++ Descriptors::calcMolFormula and calcExactMW)",
         "source": "https://github.com/CharlesEdmonds/chem-cad/blob/ead4420a62fdc34a9b17f0b47d51f66e8a65c90d/src/chem/bridge.cpp#L330-L345"
@@ -360,20 +361,20 @@
       "note": null
     },
     "mol-sdf": {
-      "status": "yes",
-      "evidence": "source",
-      "source": "https://github.com/CharlesEdmonds/chem-cad/blob/ead4420a62fdc34a9b17f0b47d51f66e8a65c90d/src/app/main.cpp#L229-L248",
-      "note": "MOL read/write; SDF import uses a single MolBlock parser.",
+      "status": "partial",
+      "evidence": "tested",
+      "source": "https://github.com/CharlesEdmonds/chem-cad/blob/ead4420a62fdc34a9b17f0b47d51f66e8a65c90d/src/chem/bridge.cpp",
+      "note": "Library MOL export lost stereochemistry. SDF not tested.",
       "engine": {
         "library": "RDKit (native C++ MolBlockToMol/MolToMolBlock, MOL import/export; no SDF writer)",
         "source": "https://github.com/CharlesEdmonds/chem-cad/blob/ead4420a62fdc34a9b17f0b47d51f66e8a65c90d/src/chem/bridge.cpp#L256-L276"
       }
     },
     "smiles": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/CharlesEdmonds/chem-cad/blob/ead4420a62fdc34a9b17f0b47d51f66e8a65c90d/README.md#sketching",
-      "note": "Canonical SMILES copy and editable structure paste.",
+      "status": "partial",
+      "evidence": "tested",
+      "source": "https://github.com/CharlesEdmonds/chem-cad/blob/ead4420a62fdc34a9b17f0b47d51f66e8a65c90d/src/chem/bridge.cpp",
+      "note": "The library read and wrote caffeine correctly. Paclitaxel and cholesterol lost their specified stereocentres.",
       "engine": {
         "library": "RDKit (native C++ SmilesToMol parser and MolToSmiles writer)",
         "source": "https://github.com/CharlesEdmonds/chem-cad/blob/ead4420a62fdc34a9b17f0b47d51f66e8a65c90d/src/chem/bridge.cpp#L219-L253"
@@ -393,9 +394,9 @@
     },
     "svg-export": {
       "status": "yes",
-      "evidence": "source",
-      "source": "https://github.com/CharlesEdmonds/chem-cad/blob/ead4420a62fdc34a9b17f0b47d51f66e8a65c90d/src/app/main.cpp#L221-L227",
-      "note": "RDKit vector export; omitted from README I/O summary."
+      "evidence": "tested",
+      "source": "https://github.com/CharlesEdmonds/chem-cad/blob/ead4420a62fdc34a9b17f0b47d51f66e8a65c90d/src/chem/bridge.cpp",
+      "note": "Used ChemCAD’s own library exporter at 900 × 700."
     },
     "pdf-export": {
       "status": "unknown",
@@ -473,7 +474,8 @@
   "caveats": [
     "No tagged releases or prebuilt installers; documented builds target Linux and Windows.",
     "Documents store molecules, without a general figure or page composition model.",
-    "PNG captures the screen canvas; SVG uses a separate RDKit depiction."
+    "PNG captures the screen canvas; SVG uses a separate RDKit depiction.",
+    "Only the chemistry library was run on macOS. Its SVG exporter drew both 2D fixtures, but the paclitaxel drawing lost all eleven stereocentres."
   ],
   "github": {
     "url": "https://github.com/CharlesEdmonds/chem-cad",
@@ -486,30 +488,56 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": null,
-    "testedOn": "2026-11-05",
+    "testedVersion": "commit ead4420a",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "source",
-    "artifact": "https://codeload.github.com/CharlesEdmonds/chem-cad/tar.gz/refs/heads/main",
-    "ran": false,
-    "failure": "Unmodified source build failed: src/app/screenshot.cpp:18:10: fatal error: 'GL/gl.h' file not found. macOS SDK provides OpenGL/gl.h. See build.log.",
-    "downloadBytes": 1942432,
+    "artifact": "https://codeload.github.com/CharlesEdmonds/chem-cad/tar.gz/ead4420a62fdc34a9b17f0b47d51f66e8a65c90d",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 1943022,
     "installedBytes": null,
-    "captures": [],
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/chemcad/simple.svg",
+        "note": "ChemCAD library output. Exported MOL and SMILES matched caffeine.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "failed",
+        "input": "smiles",
+        "image": "evidence/chemcad/complex.svg",
+        "note": "ChemCAD library exports retained connectivity but lost all eleven specified stereocenters.",
+        "structure": "stereo"
+      },
+      {
+        "fixture": "threed",
+        "result": "failed",
+        "input": "smiles",
+        "image": null,
+        "note": "Library generated 74 positions. No viewer capture. Both exports lost eight stereocenters.",
+        "structure": "stereo"
+      }
+    ],
     "canvas": null,
     "canvasLight": null,
     "canvasDark": null,
     "themes": null,
     "memory": null,
     "observations": [
-      "No application executable was produced; molecule and feature checks were not performed.",
-      "Source commit: ead4420a62fdc34a9b17f0b47d51f66e8a65c90d.",
-      "The project declares 0.1.0; no running application version could be checked.",
-      "All 196 source files match the downloaded archive."
+      "A command-line harness called ChemCAD’s unmodified chemistry library. The desktop application was not launched.",
+      "All 196 source files matched the archive. CMake declares 0.1.0 with no published release.",
+      "Each fixture used fromSmiles once. The exporter used the application’s default 900 × 700 dimensions.",
+      "Caffeine matched. Paclitaxel and cholesterol lost stereochemistry in both MOL and SMILES.",
+      "embed3D generated cholesterol coordinates. No rotatable viewer was tested."
     ]
   },
   "perf": null,
-  "downloadBytes": 1942432,
+  "downloadBytes": 1943022,
   "references": [
     "https://github.com/CharlesEdmonds/chem-cad"
   ],

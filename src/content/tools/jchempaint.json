@@ -2,7 +2,7 @@
   "id": "p21",
   "slug": "jchempaint",
   "name": "JChemPaint",
-  "rank": 46,
+  "rank": 45,
   "tier": "alternative",
   "tierReason": "The standalone editor creates 2D structures and reactions with vector SVG and PDF export for publication figures.",
   "summary": "A Java desktop editor for drawing and exporting two-dimensional chemical structures and reactions.",
@@ -32,7 +32,9 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://github.com/JChemPaint/jchempaint/releases"
+    "source": "https://github.com/JChemPaint/jchempaint/releases",
+    "note": "The source tree identifies a 3.4 development snapshot.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "CDK rendering via Java2D/AWT; CDK DepictionGenerator for SVG and PDF",
@@ -51,8 +53,10 @@
       "note": "Drew single, double, and triple bonds by clicking atoms.",
       "shot": {
         "image": "evidence/jchempaint/f-bonds-core.webp",
-        "caption": "Single, double, and triple bonds on the drawing canvas."
-      }
+        "caption": "Single, double, and triple bonds on the drawing canvas.",
+        "fromRun": "3.2.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "3.2.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -61,8 +65,10 @@
       "note": "Solid wedge, hashed wedge, and wavy bonds drawn successfully.",
       "shot": {
         "image": "evidence/jchempaint/f-stereo-bonds.webp",
-        "caption": "Solid wedge, hashed wedge, and wavy bonds on the canvas."
-      }
+        "caption": "Solid wedge, hashed wedge, and wavy bonds on the canvas.",
+        "fromRun": "3.2.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "3.2.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "partial",
@@ -83,8 +89,10 @@
       "note": "Inserted benzene using the dedicated ring tool.",
       "shot": {
         "image": "evidence/jchempaint/f-rings.webp",
-        "caption": "A benzene ring on the canvas beside the ring toolbar."
-      }
+        "caption": "A benzene ring on the canvas beside the ring toolbar.",
+        "fromRun": "3.2.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "3.2.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "unknown",
@@ -102,7 +110,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/JChemPaint/jchempaint/wiki/Templates",
-      "note": "Inserted Morphine from the built-in template library."
+      "note": "Inserted Morphine from the built-in template library.",
+      "testedVersion": "3.2.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "custom-templates": {
       "status": "unknown",
@@ -153,20 +162,24 @@
       "note": "Forward reaction arrow worked; no alternative arrow styles found.",
       "shot": {
         "image": "evidence/jchempaint/f-reaction-arrows.webp",
-        "caption": "A forward reaction arrow on the canvas."
-      }
+        "caption": "A forward reaction arrow on the canvas.",
+        "fromRun": "3.2.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "3.2.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "mechanism-arrows": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No curved electron-pushing tool found in menus or toolbars."
+      "note": "No curved electron-pushing tool found in menus or toolbars.",
+      "testedVersion": "3.2.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/JChemPaint/jchempaint/blob/1494ae4f90316e4fa215e7a125f9ffa7406c74e1/core/src/main/resources/org/openscience/jchempaint/resources/userhelp_jcp/en_US/contain/reactions.html",
-      "note": "Reaction tool assigned reactants and products while drawing forward arrow."
+      "note": "Reaction tool assigned reactants and products while drawing forward arrow.",
+      "testedVersion": "3.2.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "atom-mapping": {
       "status": "unknown",
@@ -230,7 +243,8 @@
       "status": "partial",
       "evidence": "ui",
       "source": null,
-      "note": "Element coloring and background color controls visible; individual colors unverified."
+      "note": "Element coloring and background color controls visible; individual colors unverified.",
+      "testedVersion": "3.2.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "pages": {
       "status": "unknown",
@@ -269,8 +283,10 @@
       "note": "Formula displayed in status bar; no mass command found.",
       "shot": {
         "image": "evidence/jchempaint/f-formula-mass.webp",
-        "caption": "A molecular structure and its formula in the status bar."
-      }
+        "caption": "A molecular structure and its formula in the status bar.",
+        "fromRun": "3.2.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "3.2.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "properties": {
       "status": "unknown",
@@ -282,13 +298,15 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "Direct entry lists CAS, SMILES, InChI; no name command."
+      "note": "Direct entry lists CAS, SMILES, InChI; no name command.",
+      "testedVersion": "3.2.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "Tools offers SMILES/InChI generation; no naming command found."
+      "note": "Tools offers SMILES/InChI generation; no naming command found.",
+      "testedVersion": "3.2.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -334,7 +352,8 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "3D SDF rejected: cannot display without 2D coordinates."
+      "note": "3D SDF rejected: cannot display without 2D coordinates.",
+      "testedVersion": "3.2.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "crystals": {
       "status": "unknown",
@@ -346,7 +365,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "Absent from inspected Open and Save As format lists."
+      "note": "Absent from inspected Open and Save As format lists.",
+      "testedVersion": "3.2.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "unknown",
@@ -355,10 +375,10 @@
       "note": null
     },
     "mol-sdf": {
-      "status": "yes",
+      "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/JChemPaint/jchempaint/blob/1494ae4f90316e4fa215e7a125f9ffa7406c74e1/core/src/main/resources/org/openscience/jchempaint/resources/userhelp_jcp/en_US/contain/whatIs.html",
-      "note": "MOL round-trip succeeded; SDF parser requested 2D layout.",
+      "note": "Paclitaxel retained connectivity but differed in stereochemistry.",
       "engine": {
         "library": "CDK MDLV2000Reader and MDLV2000Writer (Java; general SDF import only)",
         "source": "https://github.com/JChemPaint/jchempaint/blob/1494ae4f90316e4fa215e7a125f9ffa7406c74e1/core/src/main/java/org/openscience/jchempaint/io/FileHandler.java#L101"
@@ -368,7 +388,7 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/JChemPaint/jchempaint/wiki#jchempaint-editor-applet",
-      "note": "Caffeine paste and generation worked; paclitaxel file autodetection failed.",
+      "note": "Import tested. Paclitaxel export differed in stereochemistry.",
       "engine": {
         "library": "CDK SmilesParser, SMILESReader, SmilesGenerator and SMILESWriter (Java)",
         "source": "https://github.com/JChemPaint/jchempaint/blob/1494ae4f90316e4fa215e7a125f9ffa7406c74e1/core/src/main/java/org/openscience/jchempaint/action/SaveAsAction.java#L417"
@@ -391,22 +411,24 @@
       "note": "Reads and writes MDL RXN reaction files."
     },
     "svg-export": {
-      "status": "yes",
-      "evidence": "docs",
+      "status": "partial",
+      "evidence": "tested",
       "source": "https://github.com/JChemPaint/jchempaint/blob/1494ae4f90316e4fa215e7a125f9ffa7406c74e1/core/src/main/resources/org/openscience/jchempaint/resources/userhelp_jcp/en_US/contain/menuFile.html",
-      "note": null
+      "note": "SVG omits atom labels."
     },
     "pdf-export": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/JChemPaint/jchempaint/blob/1494ae4f90316e4fa215e7a125f9ffa7406c74e1/core/src/main/java/org/openscience/jchempaint/RenderPanel.java#L374",
-      "note": "Print-to-PDF succeeded; default A4 output clipped the rightmost structure."
+      "note": "Print-to-PDF succeeded; default A4 output clipped the rightmost structure.",
+      "testedVersion": "3.2.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "png-export": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/JChemPaint/jchempaint/blob/1494ae4f90316e4fa215e7a125f9ffa7406c74e1/core/src/main/java/org/openscience/jchempaint/RenderPanel.java#L392",
-      "note": "Image-save attempt failed: no file type chosen; automation limitation."
+      "note": "Image-save attempt failed: no file type chosen; automation limitation.",
+      "testedVersion": "3.2.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -486,21 +508,21 @@
   },
   "hands": {
     "testedVersion": "3.2.0",
-    "testedOn": "2026-11-05",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "jar",
     "artifact": "https://downloads.sourceforge.net/project/cdk/JChemPaint/3.2.0/jchempaint-3.2.0.jar",
     "ran": true,
-    "failure": "Latest historical stable 3.3-1210 JAR returned 404; available archived stable 3.2.0 tested. GUI automation could not commit PNG/SVG format selection.",
+    "failure": null,
     "downloadBytes": 6563317,
-    "installedBytes": 6717440,
+    "installedBytes": 7368704,
     "captures": [
       {
         "fixture": "simple",
         "result": "ok",
         "input": "smiles",
         "image": "evidence/jchempaint/simple.png",
-        "note": "Kekule SMILES imported; default layout retained; cropped canvas, native SVG and MOL saved.",
+        "note": null,
         "structure": "match"
       },
       {
@@ -508,27 +530,22 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/jchempaint/complex.png",
-        "note": "Kekule SMILES imported; overlapping auto-layout retained; cropped canvas, native SVG and MOL saved.",
+        "note": "Aromatic rings overlap substituents. The exported MOL lacks stereochemistry.",
         "structure": "stereo"
       },
       {
         "fixture": "threed",
         "result": "unsupported",
-        "input": "sdf",
+        "input": "smiles",
         "image": null,
-        "note": "3D SDF requires 2D coordinates; no rotatable 3D view.",
+        "note": "No rotatable 3D view in the tested editor.",
         "structure": null
       }
     ],
     "canvas": "evidence/jchempaint/canvas.webp",
-    "canvasLight": "evidence/jchempaint/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "follows system",
-      "note": "Dark chrome observed; molecule entry failed, so dark capture remains unverified."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 165.58,
       "paclitaxelMb": 397.06,
@@ -541,16 +558,13 @@
       "note": "One manual GUI run; Direct Entry SMILES; focus workaround opened dialogs; MiB."
     },
     "observations": [
-      "Caffeine paste auto-layout shows aromatic ring bonds as single lines.",
-      "Default heteroatoms are colored; hydrogens are largely implicit.",
-      "Paclitaxel MOL displays wedge and hashed stereo bonds.",
-      "Default PDF printing clips the rightmost template at the page boundary.",
-      "The app explicitly requires 2D coordinates to display cholesterol.",
-      "Current Kekule SMILES imported successfully for both caffeine and paclitaxel through Direct Entry.",
-      "Paclitaxel SMILES auto-layout contains overlapping bonds and labels; no cleanup or repositioning was applied.",
-      "Native SVG and MOL saving succeeded after keyboard format selection was committed with Enter.",
-      "Generating SMILES from imported paclitaxel failed: Comparison method violates its general contract!"
-    ]
+      "The project’s nightly JAR returned HTTP 404. The archived SourceForge release ran offscreen.",
+      "InsertTextPanel parsed SMILES and JChemPaint.generateModel produced the default layout in JChemPaintPanel.",
+      "RenderPanel.toSVG omitted atom labels. RenderPanel.takeSnapshot preserved them in the PNG.",
+      "SaveAsAction wrote both MOL files before failing to update the absent desktop window title.",
+      "Caffeine matched its full InChIKey. Paclitaxel retained connectivity but lost stereochemistry."
+    ],
+    "measuredVersion": "3.2.0 on 5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": null,
   "downloadBytes": 6563317,

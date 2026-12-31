@@ -2,14 +2,10 @@
 import Layout from '../layouts/Layout.astro';
 import Mark from '../components/Mark.astro';
 import { href } from '../lib/paths';
-import { downloadSize, featureOf, installedSize, loadTools, measuredNote, memoryUse, mainLanguage, otherLanguages, portedLabel, proofOf, reliesOn, testedVersion, type Tool } from '../lib/tools';
+import { downloadSize, featureOf, installedSize, loadTools, measuredNote, memoryUse, mainLanguage, otherLanguages, portedLabel, priorMeasuredVersion, proofOf, reliesOn, startupTime, testedVersion, type Tool } from '../lib/tools';
 
 const tools = (await loadTools()).filter((tool) => tool.tier !== 'related');
 const notPublished = 'Not published';
-const startup = (tool: Tool) => {
-  const ms = tool.perf?.launchMs ?? tool.perf?.loadMs;
-  return ms ? `${(ms / 1000).toFixed(1)} s` : 'Not measured';
-};
 const apis = [['python-api', 'Python'], ['ts-api', 'JS or TS'], ['cli', 'CLI'], ['mcp-agents', 'AI agents']];
 const extending = [['plugins', 'Plugins'], ['office', 'Editable in Office']];
 const unknown = tools.filter((tool) => reliesOn(tool) === 'Not established').length;
@@ -69,9 +65,9 @@ const views = [['built', 'Built with'], ['size', 'Size and speed'], ['api', 'API
               <td class="min-w-28" data-in="built">{mainLanguage(tool)}</td>
               <td class="min-w-36" data-in="built">{otherLanguages(tool)}</td>
               <td class="min-w-44" data-in="built">{tool.engine.rendering ?? notPublished}</td>
-              <td class="whitespace-nowrap" data-in="size">{downloadSize(tool)}</td>
+              <td class:list={[tool.perf?.transferBytes && priorMeasuredVersion(tool) ? 'min-w-32' : 'whitespace-nowrap']} data-in="size">{downloadSize(tool)}</td>
               <td class="whitespace-nowrap" data-in="size">{installedSize(tool)}</td>
-              <td class="whitespace-nowrap" data-in="size">{startup(tool)}</td>
+              <td class:list={[(tool.perf?.launchMs ?? tool.perf?.loadMs) && priorMeasuredVersion(tool) ? 'min-w-32' : 'whitespace-nowrap']} data-in="size">{startupTime(tool)}</td>
               <td class="min-w-32" data-in="size">{memoryUse(tool, 'idleMb')}</td>
               <td class="min-w-32" data-in="size">{memoryUse(tool, 'paclitaxelMb')}</td>
               {apis.map(([id]) => <td data-in="api"><Mark feature={featureOf(tool, id)} proof={proofOf(tool, id)} reason thumb /></td>)}

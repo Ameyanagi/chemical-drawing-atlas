@@ -4,7 +4,9 @@
 # ///
 """Merge research records, hands-on manifests and timings into src/content/tools/*.json.
 
-Usage: uv run scripts/evidence/merge.py <research-dir>
+Full rebuild: uv run scripts/evidence/merge.py <research-dir>
+Refresh existing records from the version audit and selected raw runs:
+    uv run scripts/evidence/merge.py --refresh p02 p66
 Hands-on results win over documentation. `ui` sightings only fill gaps.
 Exports, drawing-area crops and one app window per tool are published. The ChemDraw EULA bars republishing its own images, so it has no window.
 """
@@ -14,6 +16,7 @@ import json
 import re
 import shutil
 import sys
+from datetime import date
 from pathlib import Path
 
 from PIL import Image, ImageChops
@@ -22,6 +25,10 @@ from rdkit import Chem, RDLogger
 
 RDLogger.DisableLog("rdApp.*")
 repo = Path(__file__).resolve().parents[2]
+if len(sys.argv) < 2 or (sys.argv[1] != "--refresh" and len(sys.argv) > 2):
+    sys.exit("Usage: merge.py <research-dir> | --refresh [tool-id ...]")
+refresh = sys.argv[1] == "--refresh"
+selected = set(sys.argv[2:])
 research = Path(sys.argv[1])
 raw = repo / "evidence/raw"
 content = repo / "src/content/tools"
@@ -32,6 +39,8 @@ fixtures = json.loads((repo / "evidence/fixtures/index.json").read_text())
 overrides = json.loads((repo / "scripts/evidence/overrides.json").read_text())
 perf = json.loads(p.read_text()) if (p := repo / "evidence/perf.json").exists() else {}
 tiers = json.loads((repo / "scripts/evidence/tiers.json").read_text())
+versions = json.loads((repo / "evidence/versions.json").read_text())
+additions = json.loads((repo / "scripts/evidence/additions.json").read_text())
 tier_of = {tool: tier for tier, tools in tiers.items() for tool in tools}
 license_file = research / "library-licenses.json"
 library_licenses = {
@@ -68,7 +77,7 @@ def trim(source: Path, target: Path) -> None:
 
 
 def clean_version(text: str | None) -> str | None:
-    if not text or not re.search(r"\d", text):
+    if not text:
         return None
     text = re.sub(r"^(\S+) \(\1\)$", r"\1", text.strip())
     if re.fullmatch(r"[0-9a-f]{40}", text):
@@ -83,7 +92,8 @@ def svg_attr(tag: str, name: str) -> str | None:
 
 def fit_svg(page, source: Path, target: Path) -> None:
     """Set the viewBox to the inked area so the molecule fills its tile, whatever canvas the tool exported."""
-    text = source.read_text(errors="ignore")
+    # Qt sometimes ends an attribute line with spaces. Keep text nodes intact.
+    text = re.sub(r'(?<=")[ \t]+\n|^[ \t]+\n', '\n', source.read_text(), flags=re.MULTILINE)
     root = re.search(r"<svg\b[^>]*>", text)[0]
     if box := svg_attr(root, "viewBox"):
         x, y, width, height = map(float, re.split(r"[\s,]+", box.strip()))
@@ -93,7 +103,7 @@ def fit_svg(page, source: Path, target: Path) -> None:
             shutil.copyfile(source, target)
             return
         x, y, (width, height) = 0.0, 0.0, [float(size[1]) * UNITS.get(size[2], 1) for size in sizes]
-    bare = re.sub(r"""\s(?:width|height|viewBox)\s*=\s*["'][^"']*["']""", "", root)[:-1].rstrip("/ ")
+    bare = re.sub(r"""\s+(?:width|height|viewBox)\s*=\s*["'][^"']*["']""", "", root)[:-1].rstrip("/ ")
     scale = 1400 / max(width, height)
     sized = text.replace(root, f'{bare} viewBox="{x} {y} {width} {height}" width="{width * scale}" height="{height * scale}">', 1)
     encoded = base64.b64encode(sized.encode()).decode()
@@ -112,24 +122,33 @@ def fit_svg(page, source: Path, target: Path) -> None:
 
 
 def structure_check(folder: Path, fixture: str) -> str | None:
-    for name in (f"{fixture}-out.mol", f"{fixture}-out.smi"):
+    for suffix in ("mol", "sdf", "smi", "cdxml"):
+        name = f"{fixture}-out.{suffix}"
         path = folder / name
         if not path.exists():
             continue
-        mol = Chem.MolFromMolFile(str(path)) if name.endswith(".mol") else Chem.MolFromSmiles(path.read_text().split()[0])
+        if suffix == "smi":
+            mol = Chem.MolFromSmiles(path.read_text().split()[0])
+        elif suffix == "cdxml":
+            records = Chem.MolsFromCDXMLFile(str(path))
+            mol = records[0] if len(records) == 1 else None
+        else:
+            mol = Chem.MolFromMolFile(str(path))
+            # Some writers omit trailing spaces in fixed-width atom records.
+            if mol is None:
+                mol = Chem.MolFromMolFile(str(path), strictParsing=False)
         if mol is None:
-            return "mismatch"
+            return None  # No key to compare. Describe unreadable files in the capture note.
         key, wanted = Chem.MolToInchiKey(mol), fixtures[fixture]["inchiKey"]
         return "match" if key == wanted else "stereo" if key[:14] == wanted[:14] else "mismatch"
     return None
 
 
-def publish_feature_shots(tool_id: str, slug: str, features: dict, folder: Path) -> None:
+def publish_feature_shots(tool_id: str, slug: str, features: dict, folder: Path, shots: dict, run: str) -> None:
     """Attach the chosen screenshot to each confirmed feature. ChemDraw's interface is never published."""
-    index = folder / "feature-shots.json"
-    if tool_id == "p01" or not index.exists():
+    if tool_id == "p01":
         return
-    for key, shot in json.loads(index.read_text()).items():
+    for key, shot in shots.items():
         source = folder / shot["file"]
         if key not in features or features[key]["status"] not in ("yes", "partial") or not source.exists():
             continue
@@ -139,6 +158,8 @@ def publish_feature_shots(tool_id: str, slug: str, features: dict, folder: Path)
         image.thumbnail((900, 900))
         image.save(target, quality=72, method=6)
         features[key]["shot"] = {"image": str(target.relative_to(repo / "public")), "caption": shot["caption"]}
+        if features[key].get("testedVersion"):
+            features[key]["shot"]["fromRun"] = run
 
 
 def publish_canvas(tool_id: str, slug: str, captures: list[dict], folder: Path) -> str | None:
@@ -174,7 +195,7 @@ def publish_capture(page, slug: str, capture: dict, folder: Path) -> dict:
     name = "threed-view.png" if fixture == "threed" else capture.get("export")
     source = folder / name if name else None
     image = None
-    if (capture["result"] == "ok" or structure) and source and source.exists():
+    if capture["result"] != "unsupported" and source and source.exists():
         target_dir = public / slug
         target_dir.mkdir(parents=True, exist_ok=True)
         target = target_dir / f"{fixture}{source.suffix}"
@@ -186,12 +207,140 @@ def publish_capture(page, slug: str, capture: dict, folder: Path) -> dict:
     }
 
 
-shutil.rmtree(public, ignore_errors=True)  # Rebuilt in full each run, so a removed capture cannot linger.
-playwright = sync_playwright().start()
-browser = playwright.chromium.launch()
-svg_page = browser.new_page()
-records = []
-for path in sorted((research / "out").glob("p*.json")):
+def run_label(run: dict) -> str:
+    day = date.fromisoformat(run["testedOn"]).strftime("%-d %b %Y")
+    version = clean_version(run.get("testedVersion"))
+    return f"{version + ' on ' if version else ''}{day}, {run['platform']}"
+
+
+def capture_run(tool_id: str, slug: str, features: dict, previous: dict | None) -> dict | None:
+    folder = raw / tool_id
+    path = folder / "manifest.json"
+    if not path.exists() and not refresh:
+        return None
+    manifest = json.loads(path.read_text())
+    version = clean_version(manifest.get("testedVersion"))
+    # A new drawing run does not repeat prior feature or performance measurements.
+    previous = previous or {}
+    old = previous.get("testedVersion")
+    label = run_label(manifest)
+    if previous.get("ran"):
+        from_run = run_label(previous)
+        if from_run != label:
+            if not old or old == version or previous["platform"] != manifest["platform"]:
+                old = from_run
+            for value in features.values():
+                if value.get("shot"):
+                    value["shot"].setdefault("fromRun", from_run)
+                if value["evidence"] in ("tested", "ui"):
+                    value.setdefault("testedVersion", old)
+    shots = json.loads(p.read_text()) if (p := folder / "feature-shots.json").exists() else {}
+    for key, seen in manifest.get("features", {}).items():
+        if key not in feature_ids:
+            continue
+        base = features.get(key, {"status": "unknown", "source": None})
+        pictured = (key in shots and seen["evidence"] == "ui" and seen["status"] == base["status"]
+                    and base.get("evidence") in ("source", "docs"))
+        if seen["evidence"] == "tested" or base["status"] == "unknown" or base.get("evidence") == "ui" or pictured:
+            value = {**base, "note": None, **seen}
+            value.pop("testedVersion", None)
+            if value["status"] not in ("yes", "partial"):
+                value.pop("shot", None)
+            features[key] = value
+    publish_feature_shots(tool_id, slug, features, folder, shots, label)
+    captures = manifest.get("captures", [])
+    memory = manifest.get("memory", previous.get("memory"))
+    if not refresh and (folder / "memory.json").exists():
+        memory = json.loads((folder / "memory.json").read_text())
+    hands = {
+        "testedVersion": version, "testedOn": manifest["testedOn"], "platform": manifest["platform"],
+        "route": manifest["route"] or "not installed", "artifact": manifest.get("artifact"), "ran": manifest["ran"] and bool(captures),
+        "failure": manifest.get("failure"),
+        "downloadBytes": manifest.get("downloadBytes"), "installedBytes": manifest.get("installedBytes"),
+        "captures": [publish_capture(svg_page, slug, c, folder) for c in captures],
+        "canvas": publish_canvas(tool_id, slug, captures, folder),
+        "canvasLight": publish_theme(tool_id, slug, "light", folder),
+        "canvasDark": publish_theme(tool_id, slug, "dark", folder),
+        "themes": json.loads(p.read_text()) if (p := folder / "themes.json").exists() else None,
+        "memory": memory,
+        "observations": manifest.get("observations", []),
+    }
+    # A fresh window takes priority. A CLI-only run can keep earlier windows
+    # with their original attribution, but cannot report a new theme check.
+    if previous.get("ran") and not hands["themes"] and tool_id != "p01":
+        labels = previous.get("canvasFromRun", {})
+        for mode in ("light", "dark"):
+            key = "canvas" + mode.title()
+            prior = previous.get(key) or (previous.get("canvas") if mode == "light" else None)
+            if prior and not hands[key] and not (mode == "light" and hands["canvas"]):
+                hands[key] = prior
+                hands.setdefault("canvasFromRun", {})[mode] = labels.get(mode, from_run)
+    if refresh and "memory" not in manifest and (hands["memory"] or tool_id in perf) and (old or previous.get("measuredVersion")):
+        measured = previous.get("measuredVersion") or old
+        if measured != version:
+            hands["measuredVersion"] = measured
+    return hands
+
+
+def apply_overrides(tool: dict) -> None:
+    extra = overrides.get(tool["id"], {})
+    for key, patch in extra.get("features", {}).items():
+        tool["features"][key].update(patch)
+    tool["thirdParty"].update(extra.get("thirdParty", {}))
+    if "embed" in extra and tool.get("embedding"):
+        tool["embedding"]["limit"] = extra["embed"]["limit"]
+        if "source" in extra["embed"]:
+            tool["features"]["embed"]["source"] = extra["embed"]["source"]
+    tool.update({k: v for k, v in extra.items() if k not in ("features", "embed", "thirdParty")})
+
+
+def published_files(tools: list[dict]) -> set[str]:
+    files = set()
+    for tool in tools:
+        hands = tool.get("hands") or {}
+        files.update(hands.get(key) for key in ("canvas", "canvasLight", "canvasDark"))
+        files.update(c.get("image") for c in hands.get("captures", []))
+        files.update(f["shot"]["image"] for f in tool["features"].values() if f.get("shot"))
+    return {name for name in files if name and name.startswith("evidence/")}
+
+
+# Validate the whole requested batch before replacing the first published drawing.
+existing = [json.loads(p.read_text()) for p in sorted(content.glob("*.json"))]
+old_files = published_files(existing)
+paths = [] if refresh else sorted((research / "out").glob("p*.json"))
+if refresh:
+    known = {t["id"] for t in existing + additions}
+    for tool_id in sorted(selected):
+        if tool_id not in known:
+            sys.exit(f"Unknown tool: {tool_id}")
+        folder = raw / tool_id
+        path = folder / "manifest.json"
+        if not path.is_file():
+            sys.exit(f"Missing run manifest: {path}")
+        run = json.loads(path.read_text())
+        captures = run.get("captures", [])
+        if run["id"] != tool_id or not run["ran"] or sorted(c["fixture"] for c in captures) != sorted(fixtures):
+            sys.exit(f"{path}: expected one complete run for {tool_id}")
+        for capture in captures:
+            name = "threed-view.png" if capture["fixture"] == "threed" else capture.get("export")
+            if capture["result"] == "ok" and (not name or not (folder / name).is_file()):
+                sys.exit(f"{path}: missing export for {capture['fixture']}")
+else:
+    if not paths:
+        sys.exit(f"No research records in {research / 'out'}")
+    missing = {t["id"] for t in existing} - {p.stem for p in paths} - {t["id"] for t in additions}
+    if missing:
+        sys.exit(f"Incomplete research archive. Missing {', '.join(sorted(missing))}")
+    missing_runs = [t["id"] for t in existing if (t.get("hands") or {}).get("ran")
+                    and not (raw / t["id"] / "manifest.json").is_file()]
+    if missing_runs:
+        sys.exit(f"Missing raw runs for {', '.join(sorted(missing_runs))}. Use --refresh for a partial update.")
+if paths or selected:
+    playwright = sync_playwright().start()
+    browser = playwright.chromium.launch()
+    svg_page = browser.new_page()
+records = existing if refresh else []
+for path in paths:
     record = json.loads(path.read_text())
     tool_id = record["id"]
     meta_path = research / "meta" / f"{tool_id}.json"
@@ -211,30 +360,7 @@ for path in sorted((research / "out").glob("p*.json")):
     record["price"] = {"text": record["price"].get("text") or "Not published", "source": record["price"].get("source")}
     record["license"]["kind"] = record["license"].get("kind") or "unclear"
     record["license"]["text"] = record["license"].get("text") or "Not established"
-    manifest_path = raw / tool_id / "manifest.json"
-    hands = None
-    if manifest_path.exists():
-        manifest = json.loads(manifest_path.read_text())
-        for key, seen in manifest.get("features", {}).items():
-            if key not in feature_ids:
-                continue
-            base = features.get(key, {"status": "unknown", "evidence": "none", "source": None, "note": None})
-            if seen["evidence"] == "tested" or base["status"] == "unknown":
-                features[key] = {**base, "status": seen["status"], "evidence": seen["evidence"], "note": seen.get("note") or base["note"]}
-        publish_feature_shots(tool_id, slug, features, raw / tool_id)
-        hands = {
-            "testedVersion": clean_version(manifest.get("testedVersion")), "testedOn": manifest["testedOn"], "platform": manifest["platform"],
-            "route": manifest["route"] or "not installed", "artifact": manifest.get("artifact"), "ran": manifest["ran"] and bool(manifest.get("captures")),
-            "failure": manifest.get("failure"),
-            "downloadBytes": manifest.get("downloadBytes"), "installedBytes": manifest.get("installedBytes"),
-            "captures": [publish_capture(svg_page, slug, c, raw / tool_id) for c in manifest.get("captures", [])],
-            "canvas": publish_canvas(tool_id, slug, manifest.get("captures", []), raw / tool_id),
-            "canvasLight": publish_theme(tool_id, slug, "light", raw / tool_id),
-            "canvasDark": publish_theme(tool_id, slug, "dark", raw / tool_id),
-            "themes": json.loads(p.read_text()) if (p := raw / tool_id / "themes.json").exists() else None,
-            "memory": json.loads(p.read_text()) if (p := raw / tool_id / "memory.json").exists() else None,
-            "observations": manifest.get("observations", []),
-        }
+    hands = capture_run(tool_id, slug, features, None)
     installs = record.get("install", [])
     web_app = bool((record.get("hosted") or {}).get("url")) or record["platforms"]["web"]
     native = any(record["platforms"][key] for key in ("macos", "windows", "linux"))
@@ -304,11 +430,36 @@ for path in sorted((research / "out").glob("p*.json")):
             "libraries": list({item["name"]: item for name in linked if (item := library_licenses.get(name))}.values()),
         },
     }
-    for key, patch in extra.get("features", {}).items():
-        tool["features"][key].update(patch)
-    records.append({**tool, **{k: v for k, v in extra.items() if k not in ("features", "embed")}, "thirdParty": {**tool["thirdParty"], **extra.get("thirdParty", {})}})
-browser.close()
-playwright.stop()
+    records.append(tool)
+
+by_id = {tool["id"]: tool for tool in records}
+for entry in additions:
+    tool_id = entry["id"]
+    tool = by_id.get(tool_id)
+    if tool is None:
+        tool = {"id": tool_id, "rank": 999, "features": {}, "hands": None, "perf": None, "downloadBytes": None}
+        records.append(tool)
+        by_id[tool_id] = tool
+    tool.update({k: v for k, v in entry.items() if k != "features"})
+    confirmed = {k: v for k, v in tool["features"].items() if v["evidence"] in ("tested", "ui")}
+    tool["features"] = {**entry.get("features", {}), **confirmed}
+    tool["tier"] = tier_of[tool_id]
+    if not refresh:
+        tool["hands"] = capture_run(tool_id, tool["slug"], tool["features"], None)
+        tool["downloadBytes"] = (tool["hands"] or {}).get("downloadBytes") or tool["downloadBytes"]
+
+for tool_id in sorted(selected):
+    tool = by_id[tool_id]
+    tool["hands"] = capture_run(tool_id, tool["slug"], tool["features"], tool["hands"])
+    tool["downloadBytes"] = tool["hands"]["downloadBytes"] or tool["downloadBytes"]
+
+for tool in records:
+    if version := versions["tools"].get(tool["id"]):
+        tool["version"] = {**version, "checkedOn": versions["checkedOn"]}
+    apply_overrides(tool)
+if paths or selected:
+    browser.close()
+    playwright.stop()
 
 
 def order(tool: dict) -> tuple:
@@ -319,8 +470,12 @@ def order(tool: dict) -> tuple:
 
 
 content.mkdir(parents=True, exist_ok=True)
-for stale in content.glob("*.json"):
-    stale.unlink()
+slugs = {tool["slug"] for tool in records}
+assert len(records) == len(slugs) == len(by_id), "duplicate slugs or ids"
+if not refresh:
+    for stale in content.glob("*.json"):
+        if stale.stem not in slugs:
+            stale.unlink()
 ranked = sorted(records, key=order)
 # The maintainer's choice, stated on How we test.
 octet = next(tool for tool in ranked if tool["slug"] == "octet-draw")
@@ -329,6 +484,6 @@ ranked.insert(next(i for i, tool in enumerate(ranked) if tool["slug"] == "chemdr
 for rank, tool in enumerate(ranked, start=1):
     tool["rank"] = rank
     (content / f"{tool['slug']}.json").write_text(json.dumps(tool, indent=2, ensure_ascii=False) + "\n")
-slugs = [tool["slug"] for tool in records]
-assert len(slugs) == len(set(slugs)), "duplicate slugs"
+for name in old_files - published_files(records):
+    (repo / "public" / name).unlink(missing_ok=True)
 print(len(records), "tools written;", sum(bool(t["hands"]) for t in records), "with hands-on results")

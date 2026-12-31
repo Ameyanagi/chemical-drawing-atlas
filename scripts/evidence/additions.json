@@ -1,0 +1,1137 @@
+[
+  {
+    "id": "p140",
+    "slug": "athanor",
+    "name": "Athanor",
+    "tierReason": null,
+    "summary": "A general-purpose editor for structures and reaction schemes, with a 3D viewer, calculated properties and predicted NMR spectra.",
+    "website": "https://getathanor.app/",
+    "repo": null,
+    "docs": "https://getathanor.app/docs",
+    "vendor": "arbastro",
+    "license": {
+      "kind": "free",
+      "spdx": null,
+      "text": "Proprietary. The publisher permits personal and commercial use.",
+      "source": "https://getathanor.app/terms"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://getathanor.app/industry"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": true,
+      "linux": true,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": "RDKit 2026.9.1",
+      "ui": null,
+      "source": "https://getathanor.app/app/"
+    },
+    "languages": [],
+    "caveats": [
+      "The browser editor works without signing in. Its AI assistant prompts for an account."
+    ],
+    "github": null,
+    "references": [
+      "https://getathanor.app/industry",
+      "https://getathanor.app/terms",
+      "https://getathanor.app/docs",
+      "https://getathanor.app/app/",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/issues/4"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": true,
+      "web": true
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p141",
+    "slug": "symyx-draw",
+    "name": "Symyx Draw",
+    "tierReason": null,
+    "summary": "A historical Windows editor for molecular structures, reaction schemes and biological sequences. Accelrys later released it as Accelrys Draw.",
+    "website": "https://www.rdworldonline.com/accelrys-draw-4-0/",
+    "repo": null,
+    "docs": null,
+    "vendor": "Symyx Technologies",
+    "license": {
+      "kind": "unclear",
+      "spdx": null,
+      "text": "Historical proprietary product. Current licensing and availability are unconfirmed.",
+      "source": "https://www.rdworldonline.com/accelrys-draw-4-0/"
+    },
+    "price": {
+      "text": "No current price published",
+      "source": "https://www.rdworldonline.com/accelrys-draw-4-0/"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": true,
+      "linux": false,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": null,
+      "ui": null,
+      "source": null
+    },
+    "languages": [],
+    "caveats": [
+      "This entry covers the historical Symyx-branded editor. See BIOVIA Draw for the current product line."
+    ],
+    "github": null,
+    "references": [
+      "https://www.rdworldonline.com/accelrys-draw-4-0/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4180535/",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/issues/3"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    },
+    "features": {}
+  },
+  {
+    "id": "p142",
+    "slug": "olomol",
+    "name": "olomol",
+    "tierReason": null,
+    "summary": "A browser editor for molecular structures, reactions, stereochemical projections and curved arrows anchored to atoms and bonds.",
+    "website": "https://olomol.org/",
+    "repo": "https://github.com/jan-salomon/olomol",
+    "docs": "https://github.com/jan-salomon/olomol/blob/v0.8.0/README.md",
+    "vendor": "Jan Salomon",
+    "license": {
+      "kind": "open-source",
+      "spdx": "MIT",
+      "text": "MIT",
+      "source": "https://github.com/jan-salomon/olomol/blob/v0.8.0/LICENSE"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/jan-salomon/olomol/blob/v0.8.0/README.md"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": false,
+      "linux": false,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": null,
+      "ui": null,
+      "source": null
+    },
+    "languages": [
+      "JavaScript"
+    ],
+    "caveats": [],
+    "github": {
+      "url": "https://github.com/jan-salomon/olomol",
+      "stars": 2,
+      "checkedOn": "2026-12-31",
+      "firstCommit": "2026-11-20",
+      "commits": 33,
+      "contributors": 1,
+      "pushedAt": "2026-12-09T13:15:28Z",
+      "archived": false
+    },
+    "references": [
+      "https://github.com/jan-salomon/olomol/blob/v0.8.0/README.md",
+      "https://github.com/jan-salomon/olomol/commit/37243be14a66110408a84c2f60667e9e59c5bbc1"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": false,
+      "web": true
+    },
+    "embedding": {
+      "methods": [
+        "iframe"
+      ],
+      "package": null,
+      "limit": "The host page chooses which tools are available.",
+      "how": "Choose Embed in a page to create an iframe pointing to embed.html."
+    },
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p143",
+    "slug": "bondsmith",
+    "name": "BondSmith",
+    "tierReason": null,
+    "summary": "A structure and reaction editor with journal styles, templates and a workspace for NMR spectra.",
+    "website": "https://jameshyojaelee.github.io/BondSmith/app/",
+    "repo": "https://github.com/jameshyojaelee/BondSmith",
+    "docs": "https://jameshyojaelee.github.io/BondSmith/guide/",
+    "vendor": null,
+    "license": {
+      "kind": "open-source",
+      "spdx": "MIT",
+      "text": "MIT",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/LICENSE"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://jameshyojaelee.github.io/BondSmith/guide/"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": true,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": null,
+      "ui": null,
+      "source": null
+    },
+    "languages": [
+      "Rust"
+    ],
+    "caveats": [
+      "The developer documents additional chemistry features for the desktop app. We used the browser edition."
+    ],
+    "github": {
+      "url": "https://github.com/jameshyojaelee/BondSmith",
+      "stars": 17,
+      "checkedOn": "2026-12-31",
+      "firstCommit": "2026-12-20",
+      "commits": 112,
+      "contributors": 2,
+      "pushedAt": "2026-12-30T17:25:45Z",
+      "archived": false
+    },
+    "references": [
+      "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/README.md",
+      "https://jameshyojaelee.github.io/BondSmith/guide/",
+      "https://github.com/jameshyojaelee/BondSmith/commit/657335c1449c71f249d138b2472a187e1ec94c0e"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": true,
+      "web": true
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p144",
+    "slug": "opendraw-dev",
+    "name": "OpenDraw (opendraw-dev)",
+    "tierReason": null,
+    "summary": "A structure editor with RDKit chemistry, desktop and browser versions, a command line and an embeddable web package.",
+    "website": "https://github.com/opendraw-dev/opendraw",
+    "repo": "https://github.com/opendraw-dev/opendraw",
+    "docs": "https://github.com/opendraw-dev/opendraw/blob/v4.7.3/README.md",
+    "vendor": null,
+    "license": {
+      "kind": "open-source",
+      "spdx": "MIT",
+      "text": "MIT",
+      "source": "https://github.com/opendraw-dev/opendraw/blob/v4.7.3/LICENSE"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/opendraw-dev/opendraw/blob/v4.7.3/README.md"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": false,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": "RDKit",
+      "ui": "Electron for the desktop version",
+      "source": "https://github.com/opendraw-dev/opendraw/blob/v4.7.3/README.md"
+    },
+    "languages": [
+      "HTML"
+    ],
+    "caveats": [],
+    "github": {
+      "url": "https://github.com/opendraw-dev/opendraw",
+      "stars": 2,
+      "checkedOn": "2026-12-31",
+      "firstCommit": "2026-12-16",
+      "commits": 11,
+      "contributors": 2,
+      "pushedAt": "2026-12-30T09:11:30Z",
+      "archived": false
+    },
+    "references": [
+      "https://github.com/opendraw-dev/opendraw/blob/v4.7.3/README.md",
+      "https://github.com/opendraw-dev/opendraw/blob/v4.7.3/cli/README.md",
+      "https://github.com/opendraw-dev/opendraw/commit/d127a650a260f902460eb820c1620307e3e3d723"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": true,
+      "web": true
+    },
+    "embedding": {
+      "methods": [
+        "iframe",
+        "script tag"
+      ],
+      "package": null,
+      "limit": "Serve the web distribution with its bundled assets.",
+      "how": "Load opendraw-embed.js and call OpenDraw.embed with a container and the editor URL."
+    },
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    },
+    "features": {
+      "cli": {
+        "status": "yes",
+        "evidence": "docs",
+        "source": "https://github.com/opendraw-dev/opendraw/blob/v4.7.3/cli/README.md",
+        "note": "The Node.js command line converts structures to images."
+      }
+    }
+  },
+  {
+    "id": "p145",
+    "slug": "molply",
+    "name": "MolPly",
+    "tierReason": null,
+    "summary": "A bilingual 2D editor with stereobonds, scaffold templates, reaction arrows and a vector clipboard on Windows.",
+    "website": "https://sbtimlee-git.github.io/molply/",
+    "repo": "https://github.com/sbtimlee-git/molply",
+    "docs": "https://github.com/sbtimlee-git/molply/blob/main/README.md",
+    "vendor": null,
+    "license": {
+      "kind": "open-source",
+      "spdx": "MIT",
+      "text": "MIT",
+      "source": "https://github.com/sbtimlee-git/molply/blob/main/LICENSE"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/sbtimlee-git/molply/blob/main/README.md"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": false,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": null,
+      "ui": null,
+      "source": null
+    },
+    "languages": [],
+    "caveats": [],
+    "github": {
+      "url": "https://github.com/sbtimlee-git/molply",
+      "stars": 0,
+      "checkedOn": "2026-12-31",
+      "firstCommit": "2026-12-13",
+      "commits": 3,
+      "contributors": 1,
+      "pushedAt": "2026-12-24T03:15:55Z",
+      "archived": false
+    },
+    "references": [
+      "https://github.com/sbtimlee-git/molply/blob/main/README.md",
+      "https://sbtimlee-git.github.io/molply/assets/index-DjAb0VTS.js",
+      "https://github.com/sbtimlee-git/molply/releases/tag/macos-latest",
+      "https://github.com/sbtimlee-git/molply/releases/tag/windows-latest",
+      "https://github.com/sbtimlee-git/molply/commit/26750fc37825b0f25aad47edee2b52d42ebd7f7e"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": true,
+      "web": true
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p146",
+    "slug": "kozo-shiki-maker",
+    "name": "構造式メーカー（Web版）",
+    "tierReason": null,
+    "summary": "A Japanese touch-friendly structure editor with ring and chain tools, stereobonds and local document storage.",
+    "website": "https://entropy.jp/structure/",
+    "repo": null,
+    "docs": "https://entropy.jp/structure/",
+    "vendor": null,
+    "license": {
+      "kind": "free",
+      "spdx": null,
+      "text": "Free to use online. The site does not specify a software license.",
+      "source": "https://entropy.jp/structure/"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://entropy.jp/structure/"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": false,
+      "linux": false,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": false
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": null,
+      "ui": null,
+      "source": null
+    },
+    "languages": [],
+    "caveats": [
+      "The editor uses PubChem lookups when importing a name or SMILES."
+    ],
+    "github": null,
+    "references": [
+      "https://entropy.jp/structure/"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": false,
+      "web": true
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p147",
+    "slug": "formchem",
+    "name": "FormChem",
+    "tierReason": null,
+    "summary": "Draws structures and reaction schemes, calculates stoichiometry and stores drawings in notebooks.",
+    "website": "https://formai.tools/download/",
+    "repo": "https://github.com/nodemode-dev/formchem",
+    "docs": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/README.md",
+    "vendor": null,
+    "license": {
+      "kind": "open-source",
+      "spdx": "Apache-2.0",
+      "text": "Apache-2.0",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/LICENSE"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/README.md"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": true,
+      "web": true,
+      "ios": false,
+      "android": true,
+      "offline": true
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": "RDKit and Indigo",
+      "ui": null,
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/README.md"
+    },
+    "languages": [
+      "TypeScript"
+    ],
+    "caveats": [
+      "The browser interface runs locally."
+    ],
+    "github": {
+      "url": "https://github.com/nodemode-dev/formchem",
+      "stars": 7,
+      "checkedOn": "2026-12-31",
+      "firstCommit": "2026-12-02",
+      "commits": 2406,
+      "contributors": 2,
+      "pushedAt": "2026-12-30T21:43:38Z",
+      "archived": false
+    },
+    "references": [
+      "https://github.com/nodemode-dev/formchem/blob/v0.19.1/README.md",
+      "https://github.com/nodemode-dev/formchem/commit/16ad47ab5eb0f8dcd6b29ef9db8afe3a22eb858e"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": true,
+      "web": true
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p148",
+    "slug": "mechdraw",
+    "name": "mechdraw",
+    "tierReason": null,
+    "summary": "A desktop editor for reaction mechanisms, with curved arrows, orbital shapes and valence checks.",
+    "website": "https://github.com/ppaivaa/mechdraw",
+    "repo": "https://github.com/ppaivaa/mechdraw",
+    "docs": "https://github.com/ppaivaa/mechdraw/blob/v0.4-1/README.md",
+    "vendor": null,
+    "license": {
+      "kind": "open-source",
+      "spdx": "MIT",
+      "text": "MIT",
+      "source": "https://github.com/ppaivaa/mechdraw/blob/v0.4-1/LICENSE"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/ppaivaa/mechdraw/blob/v0.4-1/README.md"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": true,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": null,
+      "ui": null,
+      "source": null
+    },
+    "languages": [
+      "TypeScript"
+    ],
+    "caveats": [],
+    "github": {
+      "url": "https://github.com/ppaivaa/mechdraw",
+      "stars": 0,
+      "checkedOn": "2026-12-31",
+      "firstCommit": "2026-12-23",
+      "commits": 14,
+      "contributors": 1,
+      "pushedAt": "2026-12-28T23:42:29Z",
+      "archived": false
+    },
+    "references": [
+      "https://github.com/ppaivaa/mechdraw/blob/v0.4-1/README.md",
+      "https://github.com/ppaivaa/mechdraw/commit/13ed46c7fc658f1faf4118da5716a9a797f7b63d"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p149",
+    "slug": "jchemdraft",
+    "name": "JChemDraft",
+    "tierReason": null,
+    "summary": "A C++ desktop editor for 2D structures, reaction mechanisms and 3D models.",
+    "website": "https://www.hajimmy.top/jchemdraft",
+    "repo": "https://github.com/JimmyChen-chem/JChemDraft",
+    "docs": "https://github.com/JimmyChen-chem/JChemDraft/blob/v2.0.0/README.md",
+    "vendor": null,
+    "license": {
+      "kind": "open-source",
+      "spdx": "GPL-3.0-or-later",
+      "text": "GPL-3.0-or-later",
+      "source": "https://github.com/JimmyChen-chem/JChemDraft/blob/v2.0.0/LICENSE"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/JimmyChen-chem/JChemDraft/blob/v2.0.0/README.md"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": true,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": "Open Babel for SMILES import",
+      "ui": "Vulkan",
+      "source": "https://github.com/JimmyChen-chem/JChemDraft/blob/v2.0.0/README.md"
+    },
+    "languages": [
+      "C++"
+    ],
+    "caveats": [
+      "SMILES import uses the Open Babel command-line program."
+    ],
+    "github": {
+      "url": "https://github.com/JimmyChen-chem/JChemDraft",
+      "stars": 37,
+      "checkedOn": "2026-12-31",
+      "firstCommit": "2026-12-05",
+      "commits": 29,
+      "contributors": 1,
+      "pushedAt": "2026-12-30T12:21:09Z",
+      "archived": false
+    },
+    "references": [
+      "https://github.com/JimmyChen-chem/JChemDraft/blob/v2.0.0/README.md",
+      "https://github.com/JimmyChen-chem/JChemDraft/commit/f6736c61b52c549e71e55f0f2a8bfe9c4e74918e"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p150",
+    "slug": "molboard",
+    "name": "MolBoard",
+    "tierReason": null,
+    "summary": "A Java editor for multipage drawings, curved arrows, reaction calculations and 3D inspection.",
+    "website": "https://github.com/Hooooooooonza/molboard",
+    "repo": "https://github.com/Hooooooooonza/molboard",
+    "docs": "https://github.com/Hooooooooonza/molboard/blob/v1.3.2/README.md",
+    "vendor": null,
+    "license": {
+      "kind": "open-source",
+      "spdx": "MIT",
+      "text": "MIT",
+      "source": "https://github.com/Hooooooooonza/molboard/blob/v1.3.2/LICENSE"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/Hooooooooonza/molboard/blob/v1.3.2/README.md"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": true,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": null,
+      "ui": null,
+      "source": null
+    },
+    "languages": [
+      "Java"
+    ],
+    "caveats": [
+      "The publisher provides desktop bundles for Windows and Linux. The standalone JAR rendered all three examples offline on macOS through its Java classes."
+    ],
+    "github": {
+      "url": "https://github.com/Hooooooooonza/molboard",
+      "stars": 0,
+      "checkedOn": "2026-12-31",
+      "firstCommit": "2026-12-28",
+      "commits": 9,
+      "contributors": 1,
+      "pushedAt": "2026-12-30T11:02:55Z",
+      "archived": false
+    },
+    "references": [
+      "https://github.com/Hooooooooonza/molboard/blob/v1.3.2/README.md",
+      "https://github.com/Hooooooooonza/molboard/commit/f9f11203e5373343f2a6d1e980a202965c495d4a"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p151",
+    "slug": "chiralcraft",
+    "name": "ChiralCraft",
+    "tierReason": null,
+    "summary": "A desktop editor for structures and reactions, with chemical document comparison and vector export.",
+    "website": "https://github.com/nosidak/chiralcraft",
+    "repo": "https://github.com/nosidak/chiralcraft",
+    "docs": "https://github.com/nosidak/chiralcraft/blob/v1.2.1/README.md",
+    "vendor": null,
+    "license": {
+      "kind": "open-source",
+      "spdx": "AGPL-3.0-or-later",
+      "text": "AGPL-3.0-or-later",
+      "source": "https://github.com/nosidak/chiralcraft/blob/v1.2.1/LICENSE"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/nosidak/chiralcraft/blob/v1.2.1/README.md"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": true,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": null,
+      "ui": null,
+      "source": null
+    },
+    "languages": [
+      "Rust"
+    ],
+    "caveats": [],
+    "github": {
+      "url": "https://github.com/nosidak/chiralcraft",
+      "stars": 2,
+      "checkedOn": "2026-12-31",
+      "firstCommit": "2026-11-26",
+      "commits": 22,
+      "contributors": 1,
+      "pushedAt": "2026-12-21T08:56:24Z",
+      "archived": false
+    },
+    "references": [
+      "https://github.com/nosidak/chiralcraft/blob/v1.2.1/README.md",
+      "https://github.com/nosidak/chiralcraft/commit/f84b108afee30b0786d4fb1bb90efdf3422de965"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p152",
+    "slug": "opendraw-nanamiwww",
+    "name": "OpenDraw (Nanamiwww)",
+    "tierReason": "The Windows editor handles structures, reaction schemes and editable Office objects.",
+    "summary": "A Windows chemistry editor that generates Chinese and English names offline and can reopen structures embedded in Word and PowerPoint.",
+    "website": "https://nanamiwww.github.io/OpenDraw/index-en.html#download",
+    "repo": "https://github.com/Nanamiwww/OpenDraw",
+    "docs": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+    "vendor": null,
+    "license": {
+      "kind": "open-source",
+      "spdx": "MIT",
+      "text": "MIT",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/LICENSE"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": true,
+      "linux": false,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": "RDKit 2023.09.2, as shown in About",
+      "ui": "Microsoft Edge WebView2",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/THIRD_PARTY_LICENSES.txt"
+    },
+    "languages": [
+      "JavaScript",
+      "Go"
+    ],
+    "caveats": [
+      "Requires Windows 10 or 11 x64 and WebView2. The desktop and MCP packages are separate downloads.",
+      "Opening the cholesterol SDF produced a flat projection.",
+      "The tests used the stable portable build, with its Chinese interface."
+    ],
+    "github": {
+      "url": "https://github.com/Nanamiwww/OpenDraw",
+      "stars": 3,
+      "checkedOn": "2026-12-31",
+      "firstCommit": "2026-11-03",
+      "commits": 20,
+      "contributors": 1,
+      "pushedAt": "2026-12-28T10:57:52Z",
+      "archived": false
+    },
+    "references": [
+      "https://nanamiwww.github.io/OpenDraw/index-en.html#download",
+      "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "https://github.com/Nanamiwww/OpenDraw/releases/tag/v1.0.43",
+      "https://github.com/Nanamiwww/OpenDraw/releases/tag/v2.0.0-rc.16g3",
+      "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/THIRD_PARTY_LICENSES.txt"
+    ],
+    "builtOn": {
+      "relation": null,
+      "editor": null,
+      "libraries": [
+        "RDKit"
+      ],
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/THIRD_PARTY_LICENSES.txt",
+      "note": "The desktop app reports RDKit 2023.09.2."
+    },
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "plans": [],
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": [],
+      "notice": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/THIRD_PARTY_LICENSES.txt"
+    },
+    "features": {
+      "formula-mass": {
+        "status": "yes",
+        "evidence": "docs",
+        "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+        "note": "The naming workbench shows formula and monoisotopic mass."
+      },
+      "structure-to-name": {
+        "status": "yes",
+        "evidence": "docs",
+        "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+        "note": "Ctrl+K opens the bilingual naming workbench."
+      },
+      "database-lookup": {
+        "status": "yes",
+        "evidence": "docs",
+        "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+        "note": "PubChem searches send the query to PubChem."
+      },
+      "cdxml": {
+        "status": "partial",
+        "evidence": "docs",
+        "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+        "note": "The manual documents CDXML export. Import is unconfirmed."
+      },
+      "mol-sdf": {
+        "status": "partial",
+        "evidence": "docs",
+        "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+        "note": "Imports MOL and single- or multi-record SDF files. Export is unconfirmed."
+      },
+      "svg-export": {
+        "status": "yes",
+        "evidence": "docs",
+        "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+        "note": null
+      },
+      "png-export": {
+        "status": "yes",
+        "evidence": "docs",
+        "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+        "note": null
+      },
+      "office": {
+        "status": "yes",
+        "evidence": "docs",
+        "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+        "note": "Double-click editing reopens the object in OpenDraw and updates the Office document."
+      },
+      "office-ole": {
+        "status": "yes",
+        "evidence": "docs",
+        "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+        "note": "The Windows integration registers editable objects for Word and PowerPoint."
+      },
+      "mcp-agents": {
+        "status": "yes",
+        "evidence": "docs",
+        "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+        "note": "The optional MCP package includes a local server and a portable Node.js runtime."
+      }
+    },
+    "drawingStyle": "ACS Document 1996"
+  },
+  {
+    "id": "p153",
+    "slug": "openchem-studio",
+    "name": "OpenChem Studio",
+    "website": "https://github.com/xaerogonzo/OpenChem-Studio",
+    "repo": "https://github.com/xaerogonzo/OpenChem-Studio",
+    "docs": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md",
+    "vendor": null,
+    "github": {
+      "url": "https://github.com/xaerogonzo/OpenChem-Studio",
+      "stars": 3,
+      "checkedOn": "2026-12-31",
+      "firstCommit": "2026-07-29",
+      "commits": 2100,
+      "contributors": 2,
+      "pushedAt": "2026-12-31T04:07:59Z",
+      "archived": false
+    },
+    "platforms": {
+      "macos": false,
+      "windows": true,
+      "linux": false,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "plans": [],
+    "features": {},
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    },
+    "references": [
+      "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md",
+      "https://github.com/xaerogonzo/OpenChem-Studio/releases/tag/v0.12.0",
+      "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/LICENSE",
+      "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/docs/QUICKSTART.md"
+    ],
+    "summary": "Windows chemistry workbench with a Ketcher editor, interactive molecular models and property calculators.",
+    "tierReason": "Its integrated editor creates and exports 2D structures independently of the calculation tools.",
+    "license": {
+      "kind": "open-source",
+      "spdx": "GPL-3.0-or-later",
+      "text": "GNU GPL version 3 or later",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md"
+    },
+    "engine": {
+      "rendering": "Ketcher for 2D, 3Dmol and Mol* for molecular views",
+      "chemistry": "RDKit with optional Open Babel bindings",
+      "ui": "PySide6 and Qt WebEngine",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md"
+    },
+    "languages": [
+      "Python"
+    ],
+    "builtOn": {
+      "relation": "wrapper",
+      "editor": "Ketcher",
+      "libraries": [
+        "RDKit",
+        "3Dmol.js",
+        "Mol*"
+      ],
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md",
+      "note": "Embeds Ketcher and connects the editor to 3D viewers and property calculations."
+    },
+    "caveats": [
+      "The Windows release runs offline.",
+      "The PNG copied from the editor labels some paclitaxel atoms differently from the on-screen canvas."
+    ]
+  },
+  {
+    "id": "p154",
+    "slug": "elk-draw",
+    "name": "Elk_Draw",
+    "website": "https://github.com/AllexSpectra/Elk_Draw",
+    "repo": "https://github.com/AllexSpectra/Elk_Draw",
+    "docs": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+    "vendor": null,
+    "github": {
+      "url": "https://github.com/AllexSpectra/Elk_Draw",
+      "stars": 3,
+      "checkedOn": "2026-12-31",
+      "firstCommit": "2026-10-20",
+      "commits": 12,
+      "contributors": 1,
+      "pushedAt": "2026-12-30T08:52:14Z",
+      "archived": false
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": true,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "plans": [],
+    "features": {},
+    "enginesChecked": false,
+    "thirdParty": {
+      "notice": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/THIRD-PARTY-NOTICES.md",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/THIRD-PARTY-NOTICES.md",
+      "summary": "The distribution includes Avalonia, SkiaSharp and the RDKit C library.",
+      "libraries": [
+        {
+          "name": "RDKit",
+          "license": "BSD-3-Clause",
+          "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/THIRD-PARTY-NOTICES.md"
+        },
+        {
+          "name": "RingDecomposerLib",
+          "license": "BSD-3-Clause",
+          "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/THIRD-PARTY-NOTICES.md"
+        }
+      ]
+    },
+    "references": [
+      "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "https://github.com/AllexSpectra/Elk_Draw/releases/tag/v1.1.3",
+      "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/LICENSE.txt",
+      "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/THIRD-PARTY-NOTICES.md"
+    ],
+    "summary": "Desktop editor for molecular structures and reactions with a fragment library, 3D viewing and descriptor calculations.",
+    "tierReason": "Creates editable molecular diagrams and reaction schemes and exports SVG figures.",
+    "license": {
+      "kind": "free",
+      "spdx": null,
+      "text": "Proprietary. Free for private use, teaching and non-commercial academic research.",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/LICENSE.txt"
+    },
+    "price": {
+      "text": "Free for non-commercial academic and personal use. Commercial use requires permission.",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/LICENSE.txt"
+    },
+    "engine": {
+      "rendering": "SkiaSharp",
+      "chemistry": "RDKit for descriptors and QSAR",
+      "ui": "Avalonia",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/THIRD-PARTY-NOTICES.md"
+    },
+    "languages": [
+      "C#"
+    ],
+    "builtOn": {
+      "relation": "original",
+      "editor": null,
+      "libraries": [
+        "RDKit",
+        "RingDecomposerLib"
+      ],
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/THIRD-PARTY-NOTICES.md",
+      "note": "The editor uses the RDKit C library for descriptors. Its author describes the drawing code as original."
+    },
+    "caveats": [
+      "Through 0.9.7 this edition was called Elk_Draw ELG. The former Elk_Draw RDKit edition has a separate entry.",
+      "The drawing tests used the portable Windows build and its Japanese interface."
+    ]
+  }
+]

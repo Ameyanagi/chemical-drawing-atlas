@@ -2,7 +2,7 @@
   "id": "p51",
   "slug": "bondforge",
   "name": "BondForge",
-  "rank": 26,
+  "rank": 28,
   "tier": "alternative",
   "tierReason": "It creates standalone 2D drawing documents with structures, reaction arrows, captions and vector exports.",
   "summary": "BondForge is a desktop application for drawing chemical structures, reaction schemes, and annotated figures.",
@@ -32,7 +32,9 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://github.com/Grimlock5310/BondForge/releases"
+    "source": "https://github.com/Grimlock5310/BondForge/blob/b68de221eba1d9870f3d86e95c6970f9fc48f0f7/src/bondforge/__init__.py",
+    "note": "The source identifies itself as 0.7.0. No tagged release was available.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Qt QGraphicsView/QGraphicsScene with QPainter; QSvgGenerator and QPdfWriter for vector exports",
@@ -48,7 +50,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/Grimlock5310/BondForge/blob/b68de221eba1d9870f3d86e95c6970f9fc48f0f7/README.md#status",
-      "note": "Single, double, triple tools produced ethane, ethene, and ethyne."
+      "note": "Single, double, triple tools produced ethane, ethene, and ethyne.",
+      "testedVersion": "commit b68de22"
     },
     "stereo-bonds": {
       "status": "partial",
@@ -57,8 +60,10 @@
       "note": "Solid and hashed wedges export correctly; no wavy tool visible.",
       "shot": {
         "image": "evidence/bondforge/f-stereo-bonds.webp",
-        "caption": "Exported solid and hashed wedge bonds."
-      }
+        "caption": "Exported solid and hashed wedge bonds.",
+        "fromRun": "commit b68de22 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "commit b68de22"
     },
     "special-bonds": {
       "status": "no",
@@ -79,8 +84,10 @@
       "note": "Aromatic six-membered ring inserted; sizes three through eight visible.",
       "shot": {
         "image": "evidence/bondforge/f-rings.webp",
-        "caption": "Exported six-membered aromatic ring."
-      }
+        "caption": "Exported six-membered aromatic ring.",
+        "fromRun": "commit b68de22 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "commit b68de22"
     },
     "conformers": {
       "status": "unknown",
@@ -98,7 +105,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/Grimlock5310/BondForge/blob/b68de221eba1d9870f3d86e95c6970f9fc48f0f7/bondforge/core/model/templates.py",
-      "note": "Inserted built-in IgG antibody template and exported SVG."
+      "note": "Inserted built-in IgG antibody template and exported SVG.",
+      "testedVersion": "commit b68de22"
     },
     "custom-templates": {
       "status": "unknown",
@@ -149,8 +157,10 @@
       "note": "Forward and equilibrium arrows drawn and exported distinctly.",
       "shot": {
         "image": "evidence/bondforge/f-reaction-arrows.webp",
-        "caption": "Exported forward and equilibrium arrows."
-      }
+        "caption": "Exported forward and equilibrium arrows.",
+        "fromRun": "commit b68de22 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "commit b68de22"
     },
     "mechanism-arrows": {
       "status": "partial",
@@ -159,8 +169,10 @@
       "note": "Pair/radical curves export; no curvature editing controls found.",
       "shot": {
         "image": "evidence/bondforge/f-mechanism-arrows.webp",
-        "caption": "Exported curved pair and radical arrows."
-      }
+        "caption": "Exported curved pair and radical arrows.",
+        "fromRun": "commit b68de22 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "commit b68de22"
     },
     "reaction-data": {
       "status": "yes",
@@ -273,12 +285,14 @@
       "note": "Fixture imports update molecular formula, molecular weight, and exact mass.",
       "shot": {
         "image": "evidence/bondforge/f-formula-mass.webp",
-        "caption": "Properties panel showing molecular formula, molecular weight, and exact mass."
+        "caption": "Properties panel showing molecular formula, molecular weight, and exact mass.",
+        "fromRun": "commit b68de22 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit (Python)",
         "source": "https://github.com/Grimlock5310/BondForge/blob/b68de221eba1d9870f3d86e95c6970f9fc48f0f7/bondforge/engine/properties.py#L55"
-      }
+      },
+      "testedVersion": "commit b68de22"
     },
     "properties": {
       "status": "yes",
@@ -287,18 +301,21 @@
       "note": "Imported structures show logP, TPSA, hydrogen bonding, and ring counts.",
       "shot": {
         "image": "evidence/bondforge/f-properties.webp",
-        "caption": "Properties panel showing logP, TPSA, and other molecular values."
+        "caption": "Properties panel showing logP, TPSA, and other molecular values.",
+        "fromRun": "commit b68de22 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit (Python)",
         "source": "https://github.com/Grimlock5310/BondForge/blob/b68de221eba1d9870f3d86e95c6970f9fc48f0f7/bondforge/engine/properties.py#L58"
-      }
+      },
+      "testedVersion": "commit b68de22"
     },
     "name-to-structure": {
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/Grimlock5310/BondForge/blob/b68de221eba1d9870f3d86e95c6970f9fc48f0f7/bondforge/engine/naming/opsin_client.py",
-      "note": "Ethanol fails: OPSIN unavailable; optional dependency version cannot resolve."
+      "note": "Ethanol fails: OPSIN unavailable; optional dependency version cannot resolve.",
+      "testedVersion": "commit b68de22"
     },
     "structure-to-name": {
       "status": "no",
@@ -332,7 +349,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/Grimlock5310/BondForge/blob/b68de221eba1d9870f3d86e95c6970f9fc48f0f7/README.md#status",
-      "note": "IgG inserted; Sequence Editor and HELM export commands visible."
+      "note": "IgG inserted; Sequence Editor and HELM export commands visible.",
+      "testedVersion": "commit b68de22"
     },
     "image-to-structure": {
       "status": "unknown",
@@ -347,13 +365,14 @@
       "note": "PubChem search is listed for future v1.0."
     },
     "model-3d": {
-      "status": "yes",
+      "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/Grimlock5310/BondForge/blob/b68de221eba1d9870f3d86e95c6970f9fc48f0f7/bondforge/ui/viewers/viewer_3d.py",
-      "note": "Cholesterol generated from SMILES; zoom and drag rotation work.",
+      "note": "Rotatable cholesterol model required zooming out and differed in stereochemistry.",
       "shot": {
         "image": "evidence/bondforge/f-model-3d.webp",
-        "caption": "BondForge 3D viewer displaying a molecular model."
+        "caption": "BondForge 3D viewer displaying a molecular model.",
+        "fromRun": "commit b68de22 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (Python viewer); RDKit (Python conformer generation)",
@@ -370,7 +389,8 @@
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/Grimlock5310/BondForge/blob/b68de221eba1d9870f3d86e95c6970f9fc48f0f7/README.md#known-parity-gaps",
-      "note": "CDXML import reports: Failed to parse MOL block."
+      "note": "CDXML import reports: Failed to parse MOL block.",
+      "testedVersion": "commit b68de22"
     },
     "cdx": {
       "status": "no",
@@ -382,7 +402,7 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/Grimlock5310/BondForge/blob/b68de221eba1d9870f3d86e95c6970f9fc48f0f7/bondforge/core/io/mol.py",
-      "note": "MOL read/write; SDF opens via All files; stereochemistry lost.",
+      "note": "Paclitaxel lost assigned stereochemistry.",
       "engine": {
         "library": "RDKit (Python MOL reader/writer; no SDF workflow)",
         "source": "https://github.com/Grimlock5310/BondForge/blob/b68de221eba1d9870f3d86e95c6970f9fc48f0f7/bondforge/core/io/mol.py#L18"
@@ -392,7 +412,7 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/Grimlock5310/BondForge/blob/b68de221eba1d9870f3d86e95c6970f9fc48f0f7/README.md#status",
-      "note": "Import/export works; cholesterol loses all eight assigned stereocenters.",
+      "note": "Paclitaxel and cholesterol lost assigned stereochemistry.",
       "engine": {
         "library": "RDKit (Python)",
         "source": "https://github.com/Grimlock5310/BondForge/blob/b68de221eba1d9870f3d86e95c6970f9fc48f0f7/bondforge/core/io/smiles.py#L16"
@@ -411,26 +431,29 @@
       "note": "Export only; README's read/write claim exceeds implemented support."
     },
     "svg-export": {
-      "status": "yes",
+      "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/Grimlock5310/BondForge/blob/b68de221eba1d9870f3d86e95c6970f9fc48f0f7/README.md#status",
-      "note": "SVG files written; fixture depictions overlap at default scale.",
+      "note": "Both exported drawings collapsed into overlapping labels.",
       "shot": {
         "image": "evidence/bondforge/f-svg-export.webp",
-        "caption": "SVG exports showing solid and hashed wedge bonds."
+        "caption": "SVG exports showing solid and hashed wedge bonds.",
+        "fromRun": "commit b68de22 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "pdf-export": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/Grimlock5310/BondForge/blob/b68de221eba1d9870f3d86e95c6970f9fc48f0f7/bondforge/canvas/export.py",
-      "note": "Default PDF written as one US Letter page."
+      "note": "Default PDF written as one US Letter page.",
+      "testedVersion": "commit b68de22"
     },
     "png-export": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/Grimlock5310/BondForge/blob/b68de221eba1d9870f3d86e95c6970f9fc48f0f7/bondforge/canvas/export.py",
-      "note": "PNG writes at 72 dpi; no resolution control shown."
+      "note": "PNG writes at 72 dpi; no resolution control shown.",
+      "testedVersion": "commit b68de22"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -509,30 +532,30 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": "commit b68de22",
-    "testedOn": "2026-11-05",
+    "testedVersion": "0.7.0",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "source",
-    "artifact": "https://github.com/Grimlock5310/BondForge.git",
+    "artifact": "https://codeload.github.com/Grimlock5310/BondForge/tar.gz/b68de221eba1d9870f3d86e95c6970f9fc48f0f7",
     "ran": true,
     "failure": null,
-    "downloadBytes": 144265,
-    "installedBytes": 1444904960,
+    "downloadBytes": 115819,
+    "installedBytes": 675840,
     "captures": [
       {
         "fixture": "simple",
         "result": "failed",
-        "input": "mol",
+        "input": "smiles",
         "image": "evidence/bondforge/simple.svg",
-        "note": "SMILES and MOL produce collapsed, overlapping labels; default drawing is unreadable.",
+        "note": "SMILES imported, but the entire structure collapsed into overlapping atom labels.",
         "structure": "match"
       },
       {
         "fixture": "complex",
         "result": "failed",
-        "input": "mol",
+        "input": "smiles",
         "image": "evidence/bondforge/complex.svg",
-        "note": "SMILES and MOL produce collapsed, overlapping labels; default drawing is unreadable.",
+        "note": "The default drawing collapsed into overlapping labels. The MOL and SMILES lost stereochemistry.",
         "structure": "stereo"
       },
       {
@@ -540,19 +563,14 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/bondforge/threed.png",
-        "note": "Rotatable 3D model from SMILES; default style; zoomed to fit; stereochemistry not preserved.",
+        "note": "Rotatable after zooming out. The PDB preserved connectivity but differed in stereochemistry.",
         "structure": "stereo"
       }
     ],
     "canvas": "evidence/bondforge/canvas.webp",
-    "canvasLight": "evidence/bondforge/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": "evidence/bondforge/canvas-dark.webp",
-    "themes": {
-      "light": true,
-      "dark": true,
-      "how": "follows system",
-      "note": "Default MOL import collapses into overlapping labels in both appearances."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 129.33,
       "paclitaxelMb": 192.95,
@@ -565,16 +583,19 @@
       "note": "Native Qt; baseline inapplicable. Paclitaxel loads with the published collapsed depiction."
     },
     "observations": [
-      "Default SMILES imports collapse to overlapping labels in canvas and SVG.",
-      "Default dark canvas has very low contrast black bonds.",
-      "Paclitaxel and cholesterol outputs retain connectivity but lose assigned tetrahedral stereochemistry.",
-      "Cholesterol 3D model rotates; initial view requires zooming out.",
-      "Cholesterol PNG defaults to 158 by 142 pixels at 72 dpi.",
-      "MOL fallback also produces collapsed, overlapping labels for caffeine and paclitaxel."
-    ]
+      "BondForge 0.7.0 at b68de22 ran in the offscreen Qt platform with its native editor widgets.",
+      "The SMILES reader produced collapsed drawings for both 2D fixtures. No coordinate cleanup was applied.",
+      "MOL and SMILES matched caffeine. Paclitaxel exports retained connectivity but lost assigned stereochemistry.",
+      "The initial cholesterol view clipped the model. Zooming out fitted it for the rotation check.",
+      "The generated 3D PDB and the scene SMILES both differed from the cholesterol fixture in stereochemistry."
+    ],
+    "canvasFromRun": {
+      "dark": "commit b68de22 on 5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "commit b68de22"
   },
   "perf": null,
-  "downloadBytes": 144265,
+  "downloadBytes": 115819,
   "references": [
     "https://github.com/Grimlock5310/BondForge",
     "https://github.com/Grimlock5310/BondForge/blob/b68de221eba1d9870f3d86e95c6970f9fc48f0f7/README.md"

@@ -2,7 +2,7 @@
   "id": "p54",
   "slug": "boltzdraw",
   "name": "BoltzDraw",
-  "rank": 21,
+  "rank": 23,
   "tier": "embeddable",
   "tierReason": "It is a Ketcher-based web structure editor centered on molecular input, analysis panels, and structure exports.",
   "summary": "A browser-based molecular editor combining Ketcher drawing, property calculations, peptide building, and protein–ligand visualization.",
@@ -32,7 +32,9 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://github.com/GSmithBoltz/BoltzDraw/releases"
+    "source": "https://github.com/GSmithBoltz/BoltzDraw/releases",
+    "note": "The original repository is no longer publicly accessible.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "SVG through Ketcher/Raphael; Indigo generates PNG/SVG exports; RDKit generates SVG molecule previews.",

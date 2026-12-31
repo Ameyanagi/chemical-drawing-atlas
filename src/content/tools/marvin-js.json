@@ -2,7 +2,7 @@
   "id": "p30",
   "slug": "marvin-js",
   "name": "Marvin JS",
-  "rank": 88,
+  "rank": 114,
   "tier": "embeddable",
   "tierReason": "Primarily a licensed web component for chemical structure input inside other applications.",
   "summary": "A commercial web editor for drawing chemical structures and reactions inside other applications.",
@@ -32,7 +32,8 @@
   "version": {
     "name": "25.3.0",
     "date": "2025-09-12",
-    "source": "https://docs.chemaxon.com/latest/marvin-js_history-of-changes.html"
+    "source": "https://docs.chemaxon.com/latest/marvin-js_history-of-changes.html",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "HTML5 canvas",

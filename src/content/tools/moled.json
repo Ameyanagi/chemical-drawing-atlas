@@ -2,7 +2,7 @@
   "id": "p106",
   "slug": "moled",
   "name": "moled",
-  "rank": 126,
+  "rank": 106,
   "tier": "alternative",
   "tierReason": "Its basic browser editing code is suited to integration, but does not establish a usable publication-grade drawing document workflow.",
   "summary": "A legacy JavaScript browser editor for drawing molecular structures.",
@@ -32,7 +32,8 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://github.com/tomkel/moled/releases"
+    "source": "https://github.com/tomkel/moled/releases",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "SVG elements created and updated by D3.js v3.",
@@ -334,9 +335,9 @@
     },
     "smiles": {
       "status": "partial",
-      "evidence": "source",
+      "evidence": "tested",
       "source": "https://github.com/tomkel/moled/blob/15103f344b8fcf6c02ea93a9bd534c2ca19b7d03/moled.js#L136-L156",
-      "note": "Source parser only; editor input hardcoded, export unverified.",
+      "note": "A host supplied the demo parser input. Complex links were duplicated.",
       "engine": {
         "library": "Smidge (JavaScript)",
         "source": "https://github.com/tomkel/moled/blob/15103f344b8fcf6c02ea93a9bd534c2ca19b7d03/smiles.js#L1-L25"
@@ -450,29 +451,55 @@
   },
   "hands": {
     "testedVersion": "3.0.0",
-    "testedOn": "2026-11-05",
-    "platform": "macOS 27.0.1 arm64",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium",
     "route": "source",
-    "artifact": "https://github.com/tomkel/moled/tree/15103f3",
-    "ran": false,
-    "failure": "The checked-in moled.html showed static controls but no drawing canvas in WebKit or Chromium; the editor did not initialize. The checked-in JavaScript uses CommonJS require without a browser module loader.",
-    "downloadBytes": null,
-    "installedBytes": 413696,
-    "captures": [],
-    "canvas": null,
+    "artifact": "https://codeload.github.com/tomkel/moled/tar.gz/15103f344b8fcf6c02ea93a9bd534c2ca19b7d03",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 23707,
+    "installedBytes": 1982464,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/moled/simple.png",
+        "note": "The parser produced the expected caffeine graph. The layout crosses a bond.",
+        "structure": null
+      },
+      {
+        "fixture": "complex",
+        "result": "failed",
+        "input": "smiles",
+        "image": "evidence/moled/complex.png",
+        "note": "The parser created duplicate links and the default canvas clipped the molecule.",
+        "structure": null
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": null,
+        "image": null,
+        "note": "No rotatable model view was visible.",
+        "structure": null
+      }
+    ],
+    "canvas": "evidence/moled/canvas.webp",
     "canvasLight": null,
     "canvasDark": null,
     "themes": null,
     "memory": null,
     "observations": [
-      "Package metadata reports version 3.0.0; source commit is 15103f3.",
-      "Clicking the element button and dragging on the page produced no editor response.",
-      "Startup screenshots are startup-failure.png and chromium-startup-failure.png.",
-      "Molecule and feature tests could not be performed because the editor failed to initialize."
+      "The 15103f3 source demo ran in a CommonJS host with D3 3.5.17.",
+      "The demo hard-codes its starting molecule. The host passed each fixture to its existing SMILES parser.",
+      "The application used its default force layout and showed explicit hydrogen atoms.",
+      "The caffeine parser graph matched. Paclitaxel yielded 72 links instead of 68, including duplicates.",
+      "Images are canvas crops. The complex view was zoomed out after the original frame clipped the drawing."
     ]
   },
   "perf": null,
-  "downloadBytes": null,
+  "downloadBytes": 23707,
   "references": [
     "https://github.com/tomkel/moled",
     "https://tomkel.github.io/moled/",

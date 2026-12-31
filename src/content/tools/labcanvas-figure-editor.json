@@ -2,7 +2,7 @@
   "id": "p73",
   "slug": "labcanvas-figure-editor",
   "name": "LabCanvas Figure Editor / MolDraw",
-  "rank": 84,
+  "rank": 110,
   "tier": "alternative",
   "tierReason": "Implemented molecular drawing and editable figure integration support publication-oriented 2D documents, with paid exports and documented vector output.",
   "summary": "Browser-based molecule and reaction drawing integrated with editable scientific figures.",
@@ -32,7 +32,8 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://www.labcanvas.com/moldraw"
+    "source": "https://www.labcanvas.com/moldraw",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "HTML canvas 2D and a custom SVG serializer in MolDraw",

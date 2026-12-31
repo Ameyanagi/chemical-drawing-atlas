@@ -2,7 +2,7 @@
   "id": "p59",
   "slug": "live-chemdraw-mcp",
   "name": "live-chemdraw-mcp",
-  "rank": 132,
+  "rank": 150,
   "tier": "related",
   "tierReason": "It automates an existing licensed ChemDraw installation rather than providing an independent chemical drawing application.",
   "summary": "An MCP server lets AI assistants draw and edit structures in a licensed ChemDraw window on Windows.",
@@ -32,7 +32,8 @@
   "version": {
     "name": "v1.0.0",
     "date": "2026-07-31",
-    "source": "https://github.com/MALeitch/live-chemdraw-mcp/releases/tag/v1.0.0"
+    "source": "https://github.com/MALeitch/live-chemdraw-mcp/releases/tag/v1.0.0",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "ChemDraw via Windows COM automation",

@@ -2,7 +2,7 @@
   "id": "p49",
   "slug": "chemthistry",
   "name": "ChemThisTry",
-  "rank": 12,
+  "rank": 14,
   "tier": "alternative",
   "tierReason": "Its chemical structure editor and editable vector canvas can compose publication-grade chemical figures.",
   "summary": "A desktop and browser workspace for drawing chemical structures, viewing molecules, plotting data, and composing scientific figures.",
@@ -30,9 +30,10 @@
     "offline": true
   },
   "version": {
-    "name": "v0.1.6",
-    "date": "2026-10-18",
-    "source": "https://github.com/thisThisYoung/ChemThisTry/releases/tag/v0.1.6"
+    "name": "v0.2.0",
+    "date": "2026-12-12",
+    "source": "https://github.com/thisThisYoung/ChemThisTry/releases/tag/v0.2.0",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "SVG through Ketcher/Raphaël; Fabric.js canvas for figure composition",
@@ -52,8 +53,10 @@
       "note": "Drew single, double, triple bonds; changed an existing bond order.",
       "shot": {
         "image": "evidence/chemthistry/f-bonds-core.webp",
-        "caption": "Single, double and triple bonds on the sketcher canvas."
-      }
+        "caption": "Single, double and triple bonds on the sketcher canvas.",
+        "fromRun": "0.1.6 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.6"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -62,8 +65,10 @@
       "note": "Drew solid wedge, hashed wedge, and wavy bonds.",
       "shot": {
         "image": "evidence/chemthistry/f-stereo-bonds.webp",
-        "caption": "Solid wedge, hashed wedge and wavy bonds on the canvas."
-      }
+        "caption": "Solid wedge, hashed wedge and wavy bonds on the canvas.",
+        "fromRun": "0.1.6 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.6"
     },
     "special-bonds": {
       "status": "yes",
@@ -72,8 +77,10 @@
       "note": "Dative and hydrogen bond samples drawn successfully.",
       "shot": {
         "image": "evidence/chemthistry/f-special-bonds.webp",
-        "caption": "Dative and dotted bonds alongside other bond types."
-      }
+        "caption": "Dative and dotted bonds alongside other bond types.",
+        "fromRun": "0.1.6 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.6"
     },
     "double-bond-side": {
       "status": "unknown",
@@ -85,7 +92,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://app.chemthistry.com/assets/index.js",
-      "note": "Placed benzene using the aromatic ring tool."
+      "note": "Placed benzene using the aromatic ring tool.",
+      "testedVersion": "0.1.6"
     },
     "conformers": {
       "status": "yes",
@@ -103,7 +111,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://app.chemthistry.com/assets/Sketcher.js",
-      "note": "Placed iron-pentacarbonyl from the built-in structure library."
+      "note": "Placed iron-pentacarbonyl from the built-in structure library.",
+      "testedVersion": "0.1.6"
     },
     "custom-templates": {
       "status": "unknown",
@@ -154,8 +163,10 @@
       "note": "Forward works; Canvas start arrowhead points inward.",
       "shot": {
         "image": "evidence/chemthistry/f-reaction-arrows.webp",
-        "caption": "Straight and curved arrows on the canvas."
-      }
+        "caption": "Straight and curved arrows on the canvas.",
+        "fromRun": "0.1.6 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.6"
     },
     "mechanism-arrows": {
       "status": "yes",
@@ -164,8 +175,10 @@
       "note": "Created editable curved Canvas arc with a full arrowhead.",
       "shot": {
         "image": "evidence/chemthistry/f-mechanism-arrows.webp",
-        "caption": "A curved arrow selected on the canvas."
-      }
+        "caption": "A curved arrow selected on the canvas.",
+        "fromRun": "0.1.6 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.6"
     },
     "reaction-data": {
       "status": "yes",
@@ -198,8 +211,10 @@
       "note": "Canvas arcs, paths, and arrows created and edited.",
       "shot": {
         "image": "evidence/chemthistry/f-shapes.webp",
-        "caption": "A selected curved arc and straight arrows on the canvas."
-      }
+        "caption": "A selected curved arc and straight arrows on the canvas.",
+        "fromRun": "0.1.6 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.6"
     },
     "align": {
       "status": "yes",
@@ -282,11 +297,11 @@
     "formula-mass": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://app.chemthistry.com/assets/Sketcher.js",
-      "note": "Caffeine formula, molecular weight, isotope masses, and composition calculated.",
+      "source": "https://github.com/thisThisYoung/ChemThisTry/releases/tag/v0.2.0",
+      "note": "The properties panel showed C₈H₁₀N₄O₂ and a molecular weight of 194.193 for caffeine.",
       "shot": {
         "image": "evidence/chemthistry/f-formula-mass.webp",
-        "caption": "Calculated molecular weight, isotope masses, composition and formula."
+        "caption": "Formula, molecular weight and atom count for caffeine."
       },
       "engine": {
         "library": "Indigo (WebAssembly via ketcher-standalone)",
@@ -306,14 +321,17 @@
       "note": "Entering benzene into the input field generated benzene.",
       "shot": {
         "image": "evidence/chemthistry/f-name-to-structure.webp",
-        "caption": "Benzene entered in the input field with its structure displayed."
-      }
+        "caption": "Benzene entered in the input field with its structure displayed.",
+        "fromRun": "0.1.6 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.6"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No naming output found in menus, context actions, or Extra Info."
+      "note": "No naming output found in menus, context actions, or Extra Info.",
+      "testedVersion": "0.1.6"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -354,11 +372,11 @@
     "model-3d": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://app.chemthistry.com/assets/index.js",
-      "note": "Cholesterol generated from SMILES; Spin visibly rotated the model.",
+      "source": "https://github.com/thisThisYoung/ChemThisTry/releases/tag/v0.2.0",
+      "note": "Sent cholesterol to Moleculer and verified rotation using Spin. The PDB contained 74 atom positions.",
       "shot": {
         "image": "evidence/chemthistry/f-model-3d.webp",
-        "caption": "A ball-and-stick cholesterol model in the molecular viewer."
+        "caption": "Cholesterol turned in depth with the Spin control."
       },
       "engine": {
         "library": "3Dmol.js (browser library)",
@@ -378,12 +396,14 @@
       "note": "Ethanol CDXML import works; no export command found.",
       "shot": {
         "image": "evidence/chemthistry/f-cdxml.webp",
-        "caption": "Ethanol structure and a CDXML import message."
+        "caption": "Ethanol structure and a CDXML import message.",
+        "fromRun": "0.1.6 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Indigo (WebAssembly CDXML import via ketcher-standalone)",
         "source": "https://app.chemthistry.com/assets/Sketcher.js"
-      }
+      },
+      "testedVersion": "0.1.6"
     },
     "cdx": {
       "status": "partial",
@@ -402,21 +422,23 @@
       "note": "MOL read/write and cholesterol SDF import succeeded.",
       "shot": {
         "image": "evidence/chemthistry/f-mol-sdf.webp",
-        "caption": "A molecular model with SDF shown as its format."
+        "caption": "A molecular model with SDF shown as its format.",
+        "fromRun": "0.1.6 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Ketcher (TypeScript/JavaScript MOL V2000 serializer) and Indigo (WebAssembly MOL V3000/SDF conversion)",
         "source": "https://app.chemthistry.com/assets/Sketcher.js"
-      }
+      },
+      "testedVersion": "0.1.6"
     },
     "smiles": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://app.chemthistry.com/assets/index.js",
-      "note": "SMILES import and Extra Info clipboard output verified.",
+      "source": "https://github.com/thisThisYoung/ChemThisTry/releases/tag/v0.2.0",
+      "note": "Loaded all three SMILES into the sketch editor. The exported MOL records retained the full InChIKeys.",
       "shot": {
         "image": "evidence/chemthistry/f-smiles.webp",
-        "caption": "A caffeine structure and its loaded SMILES string."
+        "caption": "Paclitaxel and the molecular formula after loading the SMILES."
       },
       "engine": {
         "library": "Indigo (WebAssembly via ketcher-standalone)",
@@ -442,14 +464,14 @@
     "svg-export": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/thisThisYoung/ChemThisTry/blob/83c75d6ec69f2e857aea87e19b3ef5bd7ee59972/README.md#L26-L29",
-      "note": "Caffeine and paclitaxel SVG exports saved with default settings."
+      "source": "https://github.com/thisThisYoung/ChemThisTry/releases/tag/v0.2.0",
+      "note": "Saved the native SVG of each 2D drawing."
     },
     "pdf-export": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/thisThisYoung/ChemThisTry/blob/83c75d6ec69f2e857aea87e19b3ef5bd7ee59972/docs/AGENT_GUIDE.md#L215-L225",
-      "note": "Valid vector PDF saved after write EPIPE alert."
+      "source": "https://github.com/thisThisYoung/ChemThisTry/releases/tag/v0.2.0",
+      "note": "The caffeine PDF contains vector bonds and text labels. The export completed with the Python helper connected."
     },
     "png-export": {
       "status": "partial",
@@ -458,8 +480,10 @@
       "note": "PNG works; Canvas default 300 DPI lacks embedded DPI metadata.",
       "shot": {
         "image": "evidence/chemthistry/f-png-export.webp",
-        "caption": "A ball-and-stick molecular model in the PNG output."
-      }
+        "caption": "A ball-and-stick molecular model in the PNG output.",
+        "fromRun": "0.1.6 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.6"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -544,22 +568,22 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": "0.1.6",
-    "testedOn": "2026-11-05",
+    "testedVersion": "0.2.0",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "dmg",
-    "artifact": "ChemThisTry-0.1.6-arm64.dmg",
+    "artifact": "https://github.com/thisThisYoung/ChemThisTry/releases/download/v0.2.0/ChemThisTry-0.2.0-arm64.dmg",
     "ran": true,
     "failure": null,
-    "downloadBytes": 281393462,
-    "installedBytes": 912351232,
+    "downloadBytes": 281453774,
+    "installedBytes": 912568320,
     "captures": [
       {
         "fixture": "simple",
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chemthistry/simple.svg",
-        "note": "Current Kekulé SMILES loaded; automatic geometry and default SVG retained.",
+        "note": null,
         "structure": "match"
       },
       {
@@ -567,7 +591,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chemthistry/complex.svg",
-        "note": "Current Kekulé SMILES loaded; automatic geometry, wedge/hash bonds, and stereochemistry labels retained.",
+        "note": null,
         "structure": "match"
       },
       {
@@ -575,19 +599,14 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chemthistry/threed.png",
-        "note": "SMILES generated ball-and-stick 3D model; default PNG cropped to remove transparent margins.",
-        "structure": null
+        "note": "Sent the sketch to Moleculer. The MOL check covers the linked 2D structure.",
+        "structure": "match"
       }
     ],
     "canvas": "evidence/chemthistry/canvas.webp",
-    "canvasLight": "evidence/chemthistry/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": "evidence/chemthistry/canvas-dark.webp",
-    "themes": {
-      "light": true,
-      "dark": true,
-      "how": "in-app setting",
-      "note": null
-    },
+    "themes": null,
     "memory": {
       "idleMb": 1558.16,
       "paclitaxelMb": 1582.32,
@@ -600,14 +619,14 @@
       "note": null
     },
     "observations": [
-      "Default 2D drawings color nitrogen blue and oxygen red.",
-      "SMILES layouts use aromatic circles and display abs stereochemistry labels.",
-      "Cholesterol generated a ball-and-stick 3D model with explicit hydrogens.",
-      "RDKit sidecar reported missing numpy; editing and 3D generation still worked.",
-      "PDF export raised write EPIPE before saving a valid vector PDF.",
-      "Current Kekulé SMILES produce explicit double bonds in caffeine and paclitaxel drawings.",
-      "Moleculer exposes no MOL or SMILES export; removed the previous 2D threed-out.mol from this capture set."
-    ]
+      "Loaded each SMILES into a separate Ketcher sketch. The three copied MOL records matched the reference keys.",
+      "Used the documented CHEMTHIS_PYTHON option with an isolated Python 3.12 environment, NumPy and RDKit 2026.09.3. Without it the bundled helper reported missing NumPy.",
+      "The 3D viewer rotated cholesterol. Its PDB output contained 74 atom positions and an extra .mlcl filename extension."
+    ],
+    "canvasFromRun": {
+      "dark": "0.1.6 on 5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "0.1.6"
   },
   "perf": {
     "kind": "desktop",
@@ -616,7 +635,7 @@
     "loadMs": null,
     "transferBytes": null
   },
-  "downloadBytes": 281393462,
+  "downloadBytes": 281453774,
   "references": [
     "https://github.com/thisThisYoung/ChemThisTry",
     "https://github.com/thisThisYoung/ChemThisTry/blob/83c75d6ec69f2e857aea87e19b3ef5bd7ee59972/README.md"

@@ -2,7 +2,7 @@
   "id": "p07",
   "slug": "kingdraw",
   "name": "KingDraw",
-  "rank": 95,
+  "rank": 120,
   "tier": "alternative",
   "tierReason": "Standalone drawing tools, reaction schemes, ACS styling, vector SVG export and editable Office objects support publication figures.",
   "summary": "Desktop and mobile chemical drawing software for preparing molecular structures, reaction schemes, and scientific figures.",
@@ -31,8 +31,10 @@
   },
   "version": {
     "name": "5.0",
-    "date": null,
-    "source": "https://www.kingdraw.com/index?name=download"
+    "date": "2023-03-15",
+    "source": "https://www.kingdraw.com/js/public.js",
+    "note": "Windows Pro. The Personal and mobile editions have separate version numbers.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": null,

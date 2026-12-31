@@ -2,7 +2,7 @@
   "id": "p116",
   "slug": "chemdraft-yuansu",
   "name": "ChemDraft (元素智研)",
-  "rank": 86,
+  "rank": 112,
   "tier": "alternative",
   "tierReason": "It supports complete 2D drawing documents with reaction schemes, publication styles, editable annotations and export for publication.",
   "summary": "Chemical drawing software for molecular structures, reaction schemes, publication figures, and editable Office documents.",
@@ -30,9 +30,11 @@
     "offline": true
   },
   "version": {
-    "name": "0.9.43",
+    "name": "0.9.59",
     "date": null,
-    "source": "https://en.chemdraft.com/api/download/windows"
+    "source": "https://en.chemdraft.com/api/download/windows",
+    "note": "The Windows installer is a beta. The Mac installer is 0.9.48 beta.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": null,

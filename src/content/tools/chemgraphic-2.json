@@ -2,7 +2,7 @@
   "id": "p91",
   "slug": "chemgraphic-2",
   "name": "ChemGraphic 2",
-  "rank": 111,
+  "rank": 134,
   "tier": "alternative",
   "tierReason": "Its standalone document canvas, chemical drawing tools, journal styles, and image export support preparing scientific figures.",
   "summary": "A chemical structure editor for preparing scientific figures and predicting IR and NMR spectra.",
@@ -30,9 +30,10 @@
     "offline": false
   },
   "version": {
-    "name": "1.0.3",
-    "date": "2026-10-28",
-    "source": "https://apps.apple.com/au/app/chemgraphic-2-chemistry-app/id6761987765"
+    "name": "1.0.4",
+    "date": "2026-12-24",
+    "source": "https://itunes.apple.com/lookup?id=6761987765&country=au",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": null,

@@ -2,7 +2,7 @@
   "id": "p138",
   "slug": "bonddraw",
   "name": "BondDraw",
-  "rank": 110,
+  "rank": 133,
   "tier": "alternative",
   "tierReason": "A standalone native editor draws editable 2D molecular structures and reaction figures, with limited export and layout.",
   "summary": "A native HarmonyOS editor for drawing two-dimensional molecular structures and reaction diagrams.",
@@ -32,7 +32,9 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://gitcode.com/weixin_52908342/ohos_JChemPaint/releases"
+    "source": "https://gitcode.com/weixin_52908342/ohos_JChemPaint/releases",
+    "note": "The source manifest says 1.0.0. The project has no published releases or tags.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "ArkUI CanvasRenderingContext2D; PNG export captures the canvas",

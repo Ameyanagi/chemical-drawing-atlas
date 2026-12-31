@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="32.81 36.47 114.70 152.64">
+<g>
+<g fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="78.12" y1="40" x2="90.1" y2="53.3"/>
+<line x1="106.3" y1="61.44" x2="128.03" y2="59.16"/>
+<line x1="130.04" y1="58.26" x2="137.57" y2="75.16"/>
+<line x1="126.02" y1="60.05" x2="132.75" y2="75.16"/>
+<line x1="132.14" y1="93.86" x2="117.94" y2="106.64"/>
+<line x1="116.84" y1="108.54" x2="90.86" y2="93.54"/>
+<line x1="119.04" y1="104.73" x2="93.06" y2="89.73"/>
+<line x1="95.78" y1="73.69" x2="91.96" y2="91.64"/>
+<line x1="91.96" y1="91.64" x2="65.98" y2="106.64"/>
+<line x1="64.88" y1="108.54" x2="48.28" y2="98.96"/>
+<line x1="67.08" y1="104.73" x2="48.28" y2="93.88"/>
+<line x1="65.98" y1="106.64" x2="65.98" y2="125.24"/>
+<line x1="74.08" y1="141.32" x2="91.96" y2="151.64"/>
+<line x1="94.16" y1="151.64" x2="94.16" y2="170.24"/>
+<line x1="89.76" y1="151.64" x2="89.76" y2="170.24"/>
+<line x1="91.96" y1="151.64" x2="109.84" y2="141.32"/>
+<line x1="117.94" y1="106.64" x2="117.94" y2="125.24"/>
+<line x1="126.04" y1="141.32" x2="143.92" y2="151.64"/>
+<line x1="57.88" y1="141.32" x2="40" y2="151.64"/>
+</g>
+<g fill="#000000" font-family="sans-serif">
+<text x="98.2" y="62.29" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">N</tspan></text>
+<text x="140.24" y="86.56" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">N</tspan></text>
+<text x="40" y="91.64" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">O</tspan></text>
+<text x="65.98" y="136.64" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">N</tspan></text>
+<text x="91.96" y="181.64" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">O</tspan></text>
+<text x="117.94" y="136.64" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">N</tspan></text>
+</g>
+</g>
+</svg>

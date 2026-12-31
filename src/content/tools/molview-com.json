@@ -2,7 +2,7 @@
   "id": "p19",
   "slug": "molview-com",
   "name": "MolView.com",
-  "rank": 31,
+  "rank": 35,
   "tier": "alternative",
   "tierReason": "Its standalone web app draws molecular and reaction diagrams and exports publication-quality SVG figures on paid plans.",
   "summary": "Web application for drawing small molecules and reaction mechanisms, viewing 3D models, and exporting chemical figures.",
@@ -32,7 +32,9 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://molview.com/updates/"
+    "source": "https://app.molview.com/asset/global-DKYRNtGM.js",
+    "note": "The web app identifies its build as 805e072e from 24 December 2026.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "In-house vector-outline rendering algorithms (vendor statement)",
@@ -544,6 +546,7 @@
     }
   },
   "caveats": [
+    "The December build required acceptance of its terms before the editor would open. These drawings are from the earlier November run.",
     "Free cannot save diagrams; Student excludes custom styling and SVG/SDF/XYZ export.",
     "Standard allows 10 SVG exports monthly; for-profit content creation requires Publisher.",
     "New MolView.com excludes legacy crystal-lattice and protein viewers."

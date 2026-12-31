@@ -2,7 +2,7 @@
   "id": "p107",
   "slug": "sketchel",
   "name": "SketchEl",
-  "rank": 59,
+  "rank": 64,
   "tier": "alternative",
   "tierReason": "The complete standalone editor produces 2D molecular drawings and vector SVG/ODG exports suitable for publication workflows.",
   "summary": "A standalone Java editor for drawing 2D molecular structures and editing molecular datasheets.",
@@ -32,7 +32,8 @@
   "version": {
     "name": "1.62",
     "date": "2015-03-06",
-    "source": "https://sourceforge.net/projects/sketchel/files/"
+    "source": "https://sourceforge.net/projects/sketchel/files/",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Java2D Graphics2D for screen and PNG; custom SVG and OpenDocument vector exporters",
@@ -51,8 +52,10 @@
       "note": "Drew three bond orders; changed an existing single to double.",
       "shot": {
         "image": "evidence/sketchel/f-bonds-core.webp",
-        "caption": "Bond tools and drawn double and triple bonds on the canvas."
-      }
+        "caption": "Bond tools and drawn double and triple bonds on the canvas.",
+        "fromRun": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -61,8 +64,10 @@
       "note": "Applied solid wedge, hashed wedge and wavy styles to existing bonds.",
       "shot": {
         "image": "evidence/sketchel/f-stereo-bonds.webp",
-        "caption": "Solid wedge, hashed wedge and wavy bonds on the canvas."
-      }
+        "caption": "Solid wedge, hashed wedge and wavy bonds on the canvas.",
+        "fromRun": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "yes",
@@ -83,8 +88,10 @@
       "note": "Chooser shows common rings; automated placement did not complete.",
       "shot": {
         "image": "evidence/sketchel/f-rings.webp",
-        "caption": "Ring chooser with common ring sizes and an aromatic ring."
-      }
+        "caption": "Ring chooser with common ring sizes and an aromatic ring.",
+        "fromRun": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "yes",
@@ -93,7 +100,8 @@
       "note": "Includes cyclohexane chair and boat templates.",
       "shot": {
         "image": "evidence/sketchel/f-conformers.webp",
-        "caption": "Ring chooser includes chair and boat cyclohexane templates."
+        "caption": "Ring chooser includes chair and boat cyclohexane templates.",
+        "fromRun": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "chains": {
@@ -109,8 +117,10 @@
       "note": "Chooser shows fused rings and heterocycles; automated placement did not complete.",
       "shot": {
         "image": "evidence/sketchel/f-templates.webp",
-        "caption": "Template chooser with fused rings and heterocycles."
-      }
+        "caption": "Template chooser with fused rings and heterocycles.",
+        "fromRun": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "custom-templates": {
       "status": "partial",
@@ -122,7 +132,8 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://sourceforge.net/projects/sketchel/files/SketchEl-1.62-src.tar.gz/download",
-      "note": "Whole-molecule abbreviation rejected: Must select a terminal fragment."
+      "note": "Whole-molecule abbreviation rejected: Must select a terminal fragment.",
+      "testedVersion": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "atom-labels": {
       "status": "yes",
@@ -131,7 +142,8 @@
       "note": "Arbitrary labels, ionic charges and isotope masses.",
       "shot": {
         "image": "evidence/sketchel/f-atom-labels.webp",
-        "caption": "Edit Molecule table with element, charge and isotope columns."
+        "caption": "Edit Molecule table with element, charge and isotope columns.",
+        "fromRun": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "radicals": {
@@ -141,7 +153,8 @@
       "note": "Unpaired-electron counts represent radicals.",
       "shot": {
         "image": "evidence/sketchel/f-radicals.webp",
-        "caption": "Edit Molecule table includes an Unpaired column."
+        "caption": "Edit Molecule table includes an Unpaired column.",
+        "fromRun": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "keyboard-drawing": {
@@ -166,13 +179,15 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No arrow tool found in menus, toolbar or template chooser."
+      "note": "No arrow tool found in menus, toolbar or template chooser.",
+      "testedVersion": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "mechanism-arrows": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No curved electron-pushing tool found in inspected controls."
+      "note": "No curved electron-pushing tool found in inspected controls.",
+      "testedVersion": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "unknown",
@@ -187,7 +202,8 @@
       "note": "Editable atom map numbers; reaction-level mapping workflow unverified.",
       "shot": {
         "image": "evidence/sketchel/f-atom-mapping.webp",
-        "caption": "Edit Molecule table includes a MapNum column."
+        "caption": "Edit Molecule table includes a MapNum column.",
+        "fromRun": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "orbitals": {
@@ -243,7 +259,8 @@
       "note": "ConfigData.java saves named font, bond and scale policies.",
       "shot": {
         "image": "evidence/sketchel/f-custom-styles.webp",
-        "caption": "Rendering policies with font, line and bond settings."
+        "caption": "Rendering policies with font, line and bond settings.",
+        "fromRun": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "color": {
@@ -253,7 +270,8 @@
       "note": "Colors apply by element type, rather than individual atoms.",
       "shot": {
         "image": "evidence/sketchel/f-color.webp",
-        "caption": "Rendering policy includes foreground and atom colour settings."
+        "caption": "Rendering policy includes foreground and atom colour settings.",
+        "fromRun": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "pages": {
@@ -275,8 +293,10 @@
       "note": "SDF opened in a molecular datasheet with an editable molecule cell.",
       "shot": {
         "image": "evidence/sketchel/f-tlc-tables.webp",
-        "caption": "DataSheet with a selected molecule cell."
-      }
+        "caption": "DataSheet with a selected molecule cell.",
+        "fromRun": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "valence-check": {
       "status": "partial",
@@ -318,13 +338,15 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No name import command found in inspected menus or dialogs."
+      "note": "No name import command found in inspected menus or dialogs.",
+      "testedVersion": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No structure naming command found in inspected menus or dialogs."
+      "note": "No structure naming command found in inspected menus or dialogs.",
+      "testedVersion": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -366,7 +388,8 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Cholesterol SDF opened as a flat drawing without a 3D viewport."
+      "note": "Cholesterol SDF opened as a flat drawing without a 3D viewport.",
+      "testedVersion": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "crystals": {
       "status": "unknown",
@@ -378,7 +401,8 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "CDXML startup import produced Invalid MDL MOL file errors."
+      "note": "CDXML startup import produced Invalid MDL MOL file errors.",
+      "testedVersion": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "unknown",
@@ -387,13 +411,14 @@
       "note": null
     },
     "mol-sdf": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
       "source": "https://sketchel.sourceforge.net/",
-      "note": "MOL/SDF loaded; MOL export dialog opened, but filename entry failed.",
+      "note": null,
       "shot": {
         "image": "evidence/sketchel/f-mol-sdf.webp",
-        "caption": "Export as MDL MOL dialog with MOL file format selected."
+        "caption": "Export as MDL MOL dialog with MOL file format selected.",
+        "fromRun": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house",
@@ -404,7 +429,7 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "SMILES file import failed; paste also failed to produce a structure."
+      "note": "The file reader rejected both one-line SMILES inputs."
     },
     "inchi": {
       "status": "unknown",
@@ -419,13 +444,14 @@
       "note": null
     },
     "svg-export": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
       "source": "https://sketchel.sourceforge.net/",
-      "note": "Export dialog opened; filename input failed, so no SVG was saved.",
+      "note": null,
       "shot": {
         "image": "evidence/sketchel/f-svg-export.webp",
-        "caption": "Export as SVG dialog with SVG file format selected."
+        "caption": "Export as SVG dialog with SVG file format selected.",
+        "fromRun": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "pdf-export": {
@@ -441,8 +467,10 @@
       "note": "PNG preview rendered; filename entry failed; default size 149×124 pixels.",
       "shot": {
         "image": "evidence/sketchel/f-png-export.webp",
-        "caption": "PNG export dialog showing a structure preview and dimensions."
-      }
+        "caption": "PNG export dialog showing a structure preview and dimensions.",
+        "fromRun": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -513,21 +541,21 @@
   "github": null,
   "hands": {
     "testedVersion": "1.62",
-    "testedOn": "2026-11-05",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "jar",
-    "artifact": "SketchEl-1.62.jar",
+    "artifact": "https://downloads.sourceforge.net/project/sketchel/SketchEl-1.62.jar",
     "ran": true,
-    "failure": "Native image and structure exports could not be completed: automated filename entry did not reach the Java dialogs.",
+    "failure": null,
     "downloadBytes": 496047,
-    "installedBytes": 110776320,
+    "installedBytes": 499712,
     "captures": [
       {
         "fixture": "simple",
         "result": "ok",
         "input": "mol",
         "image": "evidence/sketchel/simple.svg",
-        "note": "SMILES produced no drawing; MOL fallback rendered correctly; native SVG and MOL saved.",
+        "note": "SMILES gave no drawing. MOL supplied coordinates.",
         "structure": "match"
       },
       {
@@ -535,27 +563,22 @@
         "result": "ok",
         "input": "mol",
         "image": "evidence/sketchel/complex.svg",
-        "note": "SMILES produced no drawing; MOL fallback rendered correctly; native SVG and MOL saved.",
+        "note": "SMILES gave no drawing. MOL supplied coordinates.",
         "structure": "match"
       },
       {
         "fixture": "threed",
         "result": "unsupported",
-        "input": "sdf",
+        "input": "smiles",
         "image": null,
-        "note": "Opens the 3D file as a flat drawing",
-        "structure": "match"
+        "note": "No rotatable 3D view in the tested editor.",
+        "structure": null
       }
     ],
     "canvas": "evidence/sketchel/canvas.webp",
-    "canvasLight": "evidence/sketchel/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": "Fixed light interface and gray canvas; dark override has no effect."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 113.45,
       "paclitaxelMb": 117.6,
@@ -568,14 +591,12 @@
       "note": "Separate empty/loaded launches preserve published MOL-argument route."
     },
     "observations": [
-      "Default drawings use black strokes and atom labels on a gray canvas.",
-      "MOL coordinates were preserved; only viewport zoom was adjusted.",
-      "Paclitaxel retained visible solid and hashed stereobonds.",
-      "Cholesterol SDF projection displays explicit hydrogens and red overlap markers.",
-      "Native exports remain unverified; supplemental canvas crops are screenshots.",
-      "Redraw: current Kekule SMILES paste returned No molecule data available for caffeine and paclitaxel; MOL fallback used.",
-      "Redraw: native SVG and MDL MOL exports succeeded using keyboard filename entry; retained failure and earlier export observations describe the initial pass."
-    ]
+      "MoleculeReader.readUnknown rejected both SMILES files and accepted the MOL fixtures.",
+      "The default RenderPolicy and SVGBuilder produced black-and-white drawings. Both MOL exports matched.",
+      "The editor images show the embedded MainPanel in applet mode, captured offscreen.",
+      "The panel needed its Java version cache initialized to 21 because its legacy parser rejects 21.0.13.1."
+    ],
+    "measuredVersion": "1.62 on 5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": null,
   "downloadBytes": 496047,

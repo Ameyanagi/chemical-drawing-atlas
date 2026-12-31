@@ -2,7 +2,7 @@
   "id": "p63",
   "slug": "chemfig-editor",
   "name": "ChemFig Editor",
-  "rank": 130,
+  "rank": 108,
   "tier": "related",
   "tierReason": "It compiles and previews user-written ChemFig/LaTeX source without providing a ChemDraw-style graphical drawing-document workflow.",
   "summary": "Browser interface for writing ChemFig/LaTeX code and compiling chemical structure images.",
@@ -32,7 +32,8 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://github.com/davidil98/chemfig_editor/releases"
+    "source": "https://github.com/davidil98/chemfig_editor/releases",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "ChemFig/TikZ via pdfLaTeX; Poppler pdftoppm converts PDF to 300 dpi PNG for preview and export",
@@ -43,7 +44,14 @@
   "languages": [
     "Python"
   ],
-  "features": {},
+  "features": {
+    "png-export": {
+      "status": "yes",
+      "source": null,
+      "note": "The editor exported both PNGs at 300 dpi.",
+      "evidence": "tested"
+    }
+  },
   "caveats": [
     "UI exports PNG and .tex; the intermediate PDF is deleted.",
     "Conda instructions name environment.yml; the repository file is eviroment.yml.",
@@ -59,9 +67,56 @@
     "pushedAt": "2026-05-22T00:22:27Z",
     "archived": false
   },
-  "hands": null,
+  "hands": {
+    "testedVersion": "320b563",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64",
+    "route": "source",
+    "artifact": "https://codeload.github.com/davidil98/chemfig_editor/tar.gz/320b563bd3bf6acc99255d20cc176f777d7c8533",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 203050,
+    "installedBytes": 290816,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "mol2chemfig TeX",
+        "image": "evidence/chemfig-editor/simple.png",
+        "note": "mol2chemfig converted SMILES to TeX. The editor compiled the unchanged code.",
+        "structure": null
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "mol2chemfig TeX",
+        "image": "evidence/chemfig-editor/complex.png",
+        "note": "The default mol2chemfig conversion placed central oxygen labels close together.",
+        "structure": null
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": null,
+        "image": null,
+        "note": "No rotatable 3D viewer. Cholesterol was not loaded.",
+        "structure": null
+      }
+    ],
+    "canvas": null,
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "ChemFig Editor at 320b563 accepts TeX. mol2chemfig 1.6.1 converted the fixture SMILES externally.",
+      "The editor’s compile_latex function applied its unchanged header and compiled each file twice with pdfLaTeX.",
+      "The native export used ChemFig 1.9 and Poppler at 300 dpi. No editor window was opened.",
+      "The external converter supplied the layout. No MOL or SMILES export was available for structure checks."
+    ]
+  },
   "perf": null,
-  "downloadBytes": null,
+  "downloadBytes": 203050,
   "references": [
     "https://github.com/davidil98/chemfig_editor",
     "https://github.com/davidil98/chemfig_editor/blob/320b563bd3bf6acc99255d20cc176f777d7c8533/README.md"

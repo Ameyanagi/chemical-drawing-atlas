@@ -2,7 +2,7 @@
   "id": "p27",
   "slug": "openchemlib-js-editor",
   "name": "OpenChemLib JS editor",
-  "rank": 53,
+  "rank": 48,
   "tier": "embeddable",
   "tierReason": "It is primarily an embeddable browser structure and reaction editor with a documented JavaScript API.",
   "summary": "Embeddable browser editor for drawing molecular structures and reactions using the OpenChemLib chemistry library.",
@@ -30,9 +30,10 @@
     "offline": true
   },
   "version": {
-    "name": "v9.25.2",
-    "date": "2026-10-27",
-    "source": "https://github.com/cheminfo/openchemlib-js/releases/tag/v9.25.2"
+    "name": "v9.26.0",
+    "date": "2026-11-11",
+    "source": "https://github.com/cheminfo/openchemlib-js/releases/tag/v9.26.0",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "HTML canvas 2D on screen; OpenChemLib SVG rendering for vector output",
@@ -52,8 +53,10 @@
       "note": "Drew single bond; keyboard changed it to double and triple.",
       "shot": {
         "image": "evidence/openchemlib-js-editor/f-bonds-core.webp",
-        "caption": "A triple bond on the editor canvas."
-      }
+        "caption": "A triple bond on the editor canvas.",
+        "fromRun": "v9.25.2 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "v9.25.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "partial",
@@ -62,8 +65,10 @@
       "note": "Drew solid and hashed wedges; no wavy tool visible.",
       "shot": {
         "image": "evidence/openchemlib-js-editor/f-stereo-bonds.webp",
-        "caption": "Solid and hashed wedge bonds in a molecular structure."
-      }
+        "caption": "Solid and hashed wedge bonds in a molecular structure.",
+        "fromRun": "v9.25.2 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "v9.25.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "yes",
@@ -84,8 +89,10 @@
       "note": "Benzene tool drew a ring; several ring tools visible.",
       "shot": {
         "image": "evidence/openchemlib-js-editor/f-rings.webp",
-        "caption": "A benzene ring with ring tools visible."
-      }
+        "caption": "A benzene ring with ring tools visible.",
+        "fromRun": "v9.25.2 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "v9.25.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "unknown",
@@ -100,14 +107,17 @@
       "note": "Dragging chain tool created six carbons.",
       "shot": {
         "image": "evidence/openchemlib-js-editor/f-chains.webp",
-        "caption": "A zigzag carbon chain with the chain tool selected."
-      }
+        "caption": "A zigzag carbon chain with the chain tool selected.",
+        "fromRun": "v9.25.2 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "v9.25.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "templates": {
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/cheminfo/openchemlib-js/blob/cda8d580ec7ddee23e0c22f5c3a6a6176670b636/help.html#L146-L168",
-      "note": "Typing Ph produced no template; no template library visible."
+      "note": "Typing Ph produced no template; no template library visible.",
+      "testedVersion": "v9.25.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "custom-templates": {
       "status": "unknown",
@@ -128,7 +138,8 @@
       "note": "Atom tools set elements, charges, isotope masses and custom labels.",
       "shot": {
         "image": "evidence/openchemlib-js-editor/f-atom-labels.webp",
-        "caption": "A positively charged carbon on the editor canvas."
+        "caption": "A positively charged carbon on the editor canvas.",
+        "fromRun": "v9.25.2 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "radicals": {
@@ -141,7 +152,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/cheminfo/openchemlib-js/blob/cda8d580ec7ddee23e0c22f5c3a6a6176670b636/help.html#L48-L54",
-      "note": "Keys 2 and 3 changed the hovered bond order."
+      "note": "Keys 2 and 3 changed the hovered bond order.",
+      "testedVersion": "v9.25.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "selection-tools": {
       "status": "yes",
@@ -162,14 +174,17 @@
       "note": "Loaded example shows forward arrow; other arrow types not visible.",
       "shot": {
         "image": "evidence/openchemlib-js-editor/f-reaction-arrows.webp",
-        "caption": "Reactants and product separated by a forward reaction arrow."
-      }
+        "caption": "Reactants and product separated by a forward reaction arrow.",
+        "fromRun": "v9.25.2 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "v9.25.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "mechanism-arrows": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No curved arrow control visible."
+      "note": "No curved arrow control visible.",
+      "testedVersion": "v9.25.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "yes",
@@ -178,8 +193,10 @@
       "note": "Loaded example outputs reaction SMILES and RXN.",
       "shot": {
         "image": "evidence/openchemlib-js-editor/f-reaction-data.webp",
-        "caption": "A reaction alongside reaction SMILES and RXN output."
-      }
+        "caption": "A reaction alongside reaction SMILES and RXN output.",
+        "fromRun": "v9.25.2 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "v9.25.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "atom-mapping": {
       "status": "yes",
@@ -274,13 +291,13 @@
       }
     },
     "stereo-perception": {
-      "status": "yes",
+      "status": "partial",
       "evidence": "tested",
       "source": "https://cheminfo.github.io/openchemlib-js/classes/Molecule.html#getatomcipparity",
-      "note": "Pasted complex structure displayed R and S annotations.",
+      "note": "Paclitaxel showed R/S and absolute labels. E/Z was not tested.",
       "shot": {
         "image": "evidence/openchemlib-js-editor/f-stereo-perception.webp",
-        "caption": "A molecular structure with R and S annotations."
+        "caption": "Red absolute stereochemistry labels on the paclitaxel canvas."
       },
       "engine": {
         "library": "Ported from OpenChemLib StereoMolecule / Canonizer (Java compiled to JavaScript with GWT)",
@@ -311,13 +328,15 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No chemical name input visible."
+      "note": "No chemical name input visible.",
+      "testedVersion": "v9.25.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No name generation control visible."
+      "note": "No name generation control visible.",
+      "testedVersion": "v9.25.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -359,7 +378,7 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No 3D model view control visible."
+      "note": "The CanvasEditor demo exposed no 3D view."
     },
     "crystals": {
       "status": "unknown",
@@ -371,7 +390,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No CDXML import or export control visible."
+      "note": "No CDXML import or export control visible.",
+      "testedVersion": "v9.25.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "unknown",
@@ -383,10 +403,11 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://cheminfo.github.io/openchemlib-js/classes/Molecule.html#frommolfile",
-      "note": "Pasted MOL text and copied MOL output; SDF untested.",
+      "note": "The demo displayed MOL output in V2000 and V3000 formats.",
       "shot": {
         "image": "evidence/openchemlib-js-editor/f-mol-sdf.webp",
-        "caption": "A caffeine structure alongside molfile output."
+        "caption": "A caffeine structure alongside molfile output.",
+        "fromRun": "v9.25.2 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Ported from OpenChemLib MolfileParser, MolfileCreator, MolfileV3Creator and SDFileParser (Java compiled to JavaScript with GWT; MOL read/write and SDF reading)",
@@ -397,10 +418,10 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://cheminfo.github.io/openchemlib-js/classes/Molecule.html#fromsmiles",
-      "note": "Pasted SMILES and copied generated SMILES.",
+      "note": "Pasted each SMILES and read the generated SMILES output.",
       "shot": {
         "image": "evidence/openchemlib-js-editor/f-smiles.webp",
-        "caption": "A caffeine structure alongside its SMILES output."
+        "caption": "Caffeine on the canvas beside its SMILES and MOL output."
       },
       "engine": {
         "library": "Ported from OpenChemLib SmilesParser and IsomericSmilesCreator (Java compiled to JavaScript with GWT)",
@@ -421,21 +442,23 @@
     },
     "svg-export": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://cheminfo.github.io/openchemlib-js/classes/Molecule.html#tosvg",
-      "note": "API returns vector SVG at specified dimensions."
+      "note": "The bundled Molecule.toSVG rendered the demo's live MOL output."
     },
     "pdf-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No PDF export control visible."
+      "note": "No PDF export control visible.",
+      "testedVersion": "v9.25.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "png-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No PNG export control visible."
+      "note": "No PNG export control visible.",
+      "testedVersion": "v9.25.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -457,9 +480,9 @@
     },
     "ts-api": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://cheminfo.github.io/openchemlib-js/classes/CanvasEditor.html",
-      "note": "Typed JavaScript API controls molecules, reactions and editor events."
+      "note": "Used Molecule.fromMolfile and Molecule.toSVG from the hosted editor bundle."
     },
     "cli": {
       "status": "unknown",
@@ -514,9 +537,9 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": "v9.25.2",
-    "testedOn": "2026-11-05",
-    "platform": "macOS 27.0.1 arm64",
+    "testedVersion": "9.26.0",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium",
     "route": "hosted",
     "artifact": "https://openchemlib-js.pages.dev/examples/generic_editor/demo",
     "ran": true,
@@ -528,16 +551,16 @@
         "fixture": "simple",
         "result": "ok",
         "input": "smiles",
-        "image": "evidence/openchemlib-js-editor/simple.png",
-        "note": "Pasted current SMILES; canvas screenshot after zooming.",
+        "image": "evidence/openchemlib-js-editor/simple.svg",
+        "note": null,
         "structure": "match"
       },
       {
         "fixture": "complex",
         "result": "ok",
         "input": "smiles",
-        "image": "evidence/openchemlib-js-editor/complex.png",
-        "note": "Pasted current SMILES; canvas screenshot after zooming.",
+        "image": "evidence/openchemlib-js-editor/complex.svg",
+        "note": "Red stereo descriptors overlap parts of the drawing.",
         "structure": "match"
       },
       {
@@ -545,19 +568,14 @@
         "result": "unsupported",
         "input": null,
         "image": null,
-        "note": "No rotatable 3D viewer in the hosted editor.",
+        "note": "No rotatable viewer in the hosted CanvasEditor demo.",
         "structure": null
       }
     ],
     "canvas": "evidence/openchemlib-js-editor/canvas.webp",
-    "canvasLight": "evidence/openchemlib-js-editor/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": "Light and dark browser preferences produce identical appearance."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 92.79,
       "paclitaxelMb": 104.18,
@@ -570,13 +588,13 @@
       "note": null
     },
     "observations": [
-      "Pasted SMILES are automatically laid out in the 2D canvas.",
-      "Default complex drawing displays red stereochemical annotations.",
-      "The demo displays live SMILES and MOL output rather than download buttons.",
-      "MOL outputs matched both input structures in an RDKit round-trip comparison.",
-      "Version comes from research metadata; the demo displayed no version.",
-      "The served OpenChemLib bundle reports version 9.25.2."
-    ]
+      "The hosted ocl-BVKHx5y0.js bundle identifies OpenChemLib 9.26.0.",
+      "Each pasted SMILES generated a live MOL file in the editor.",
+      "The same bundle’s Molecule.toSVG API rendered each unmodified MOL at the canvas dimensions.",
+      "Separate screenshots show the editor canvas after zooming.",
+      "The demo has no visible rotatable model viewer."
+    ],
+    "measuredVersion": "v9.25.2 on 5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": {
     "kind": "web",

@@ -2,7 +2,7 @@
   "id": "p85",
   "slug": "bkchem-python-3-modernized",
   "name": "BKChem Python 3 Modernized",
-  "rank": 82,
+  "rank": 100,
   "tier": "alternative",
   "tierReason": "A substantial standalone editor implements 2D chemical documents and vector exports, although source inspection reveals incomplete Python 3 modernization.",
   "summary": "A Python 3 fork of BKChem for drawing 2D molecular structures, reactions, and vector chemical figures.",
@@ -30,9 +30,11 @@
     "offline": true
   },
   "version": {
-    "name": null,
-    "date": null,
-    "source": "https://github.com/vijaymasand/BKChem_python_3/releases"
+    "name": "1.0.4",
+    "date": "2026-04-18",
+    "source": "https://pypi.org/project/bkchem-py3/1.0.4/",
+    "note": "Latest published wheel. The repository lists 1.0.5 in pyproject.toml without a tagged release.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Tkinter Canvas; custom SVG writer; Cairo and Piddle export backends",
@@ -365,10 +367,10 @@
       }
     },
     "smiles": {
-      "status": "yes",
-      "evidence": "source",
-      "source": "https://github.com/vijaymasand/BKChem_python_3/blob/f30798c8c3c33e198bfdc1ad4a8ec7bf73714876/bkchem/oasa_bridge.py#L38",
-      "note": "Read/write implemented; legacy UI warnings conflict with bundled parser capabilities.",
+      "status": "partial",
+      "evidence": "tested",
+      "source": "https://pypi.org/project/bkchem-py3/1.0.4/",
+      "note": "Read and wrote all three SMILES with the included OASA module. The two chiral structures lost their stereocentres.",
       "engine": {
         "library": "OASA (bundled Python SMILES parser and writer)",
         "source": "https://github.com/vijaymasand/BKChem_python_3/blob/f30798c8c3c33e198bfdc1ad4a8ec7bf73714876/bkchem/oasa_bridge.py#L38-L48"
@@ -392,9 +394,9 @@
     },
     "svg-export": {
       "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/vijaymasand/BKChem_python_3/blob/f30798c8c3c33e198bfdc1ad4a8ec7bf73714876/doc/html/c112.html",
-      "note": "Exports plain SVG and editable CDML embedded in SVG."
+      "evidence": "tested",
+      "source": "https://pypi.org/project/bkchem-py3/1.0.4/",
+      "note": "The batch SVG writer exported vector bonds and atom labels for both 2D drawings."
     },
     "pdf-export": {
       "status": "yes",
@@ -470,9 +472,8 @@
     }
   },
   "caveats": [
-    "Source distribution only; no tagged releases or binary installers. Runtime was not tested.",
-    "The full Python 3 port claim conflicts with incompatible validation, style, CDXML, batch and legacy-plugin code.",
-    "Legacy manual export lists and SMILES warnings disagree with current code; scripting examples retain Python 2 syntax."
+    "The installed wheel and source checkout have different version numbers. This test used the wheel.",
+    "Invoking the batch methods directly avoided a Python 3 argument decoding error in the command-line launcher."
   ],
   "github": {
     "url": "https://github.com/vijaymasand/BKChem_python_3",
@@ -485,31 +486,53 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": null,
-    "testedOn": "2026-11-05",
+    "testedVersion": "1.0.4",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
-    "route": "source",
-    "artifact": "BKChem_python_3-main.zip",
-    "ran": false,
-    "failure": "GUI launched, but computer-use mouse actions did not open Tk menus or draw bonds. Stopped after about ten minutes; fixture imports and export checks could not be completed. This does not establish that those features are unsupported. --version also failed with TypeError: decoding str is not supported.",
-    "downloadBytes": 3142789,
-    "installedBytes": 28999680,
-    "captures": [],
+    "route": "PyPI wheel",
+    "artifact": "https://files.pythonhosted.org/packages/8d/5f/65bbddabd07418d1503ebf8d90054a2ac6f4dc6a6c358363cab06a013fc4/bkchem_py3-1.0.4-py3-none-any.whl",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 720813,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/bkchem-python-3-modernized/simple.svg",
+        "note": null,
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/bkchem-python-3-modernized/complex.svg",
+        "note": "Several bonds overlap near the centre of the drawing. The returned SMILES omitted the stereocentres.",
+        "structure": "stereo"
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": "smiles",
+        "image": null,
+        "note": "The batch reader produced a flat sketch only.",
+        "structure": "stereo"
+      }
+    ],
     "canvas": null,
     "canvasLight": null,
     "canvasDark": null,
     "themes": null,
     "memory": null,
     "observations": [
-      "Default startup shows a blank white canvas with two toolbar rows.",
-      "No fixture structure was imported; startup-window.png records the test blocker.",
-      "Mouse actions did not open Tk menus under either attempted runtime.",
-      "The version command failed before printing a version.",
-      "Source metadata says 1.0.5; its About-version constant says 0.14.0-pre2."
+      "Used the published Python wheel. Called the app’s batch initializer, SMILES reader and SVG writer directly for each fixture.",
+      "Caffeine matched. The returned SMILES for both chiral structures lost stereochemistry. No interactive 3D viewer was tested."
     ]
   },
   "perf": null,
-  "downloadBytes": 3142789,
+  "downloadBytes": 720813,
   "references": [
     "https://github.com/vijaymasand/BKChem_python_3",
     "https://github.com/vijaymasand/BKChem_python_3/blob/main/README.md"

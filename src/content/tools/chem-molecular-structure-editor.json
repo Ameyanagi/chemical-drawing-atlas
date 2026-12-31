@@ -2,7 +2,7 @@
   "id": "p82",
   "slug": "chem-molecular-structure-editor",
   "name": "Chem+ Molecular Structure Editor",
-  "rank": 117,
+  "rank": 139,
   "tier": "alternative",
   "tierReason": "Official tutorials describe composing 2D structures into publication figures and exporting SVG, although live functionality remains unverified.",
   "summary": "A browser-based molecular drawing editor within Chem+ for creating structures and exporting publication figures.",
@@ -32,7 +32,9 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://chemplus.com.tr/blog/chemdraw-launches-in-chemplus"
+    "source": "https://chemplus.com.tr/dashboard/chemdraw",
+    "note": "The drawing page requires sign-in.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": null,

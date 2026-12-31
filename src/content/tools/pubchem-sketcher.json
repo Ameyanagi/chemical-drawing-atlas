@@ -2,7 +2,7 @@
   "id": "p40",
   "slug": "pubchem-sketcher",
   "name": "PubChem Sketcher",
-  "rank": 138,
+  "rank": 102,
   "tier": "related",
   "tierReason": "Its documented workflow creates PubChem query structures and exports them for further publication cleanup in ChemDraw, rather than authoring complete drawing documents.",
   "summary": "A browser editor for drawing chemical structures as PubChem search queries and exporting structure files or images.",
@@ -32,7 +32,8 @@
   "version": {
     "name": "V2.4",
     "date": null,
-    "source": "https://pubchem.ncbi.nlm.nih.gov/edit3/index.html"
+    "source": "https://pubchem.ncbi.nlm.nih.gov/edit3/index.html",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Server-side CACTVS depiction and export; GD renders PNG/GIF images displayed in the browser.",
@@ -43,14 +44,138 @@
   "languages": [
     "JavaScript"
   ],
-  "features": {},
+  "features": {
+    "bonds-core": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "rings": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "abbreviations": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "atom-labels": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "inchi": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "cdxml": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "cdx": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "png-export": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "pdf-export": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "smiles": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "tested"
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "tested"
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "tested"
+    }
+  },
   "caveats": [
     "Editing and rendering require a connection to PubChem servers.",
     "The manual documents only one undoable operation.",
     "Self-hosting requires a proprietary CACTVS interpreter in addition to the public-domain scripts."
   ],
   "github": null,
-  "hands": null,
+  "hands": {
+    "testedVersion": "V2.4",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64",
+    "route": "hosted",
+    "artifact": "https://pubchem.ncbi.nlm.nih.gov/edit/",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/pubchem-sketcher/simple.svg",
+        "note": "Automatic SMILES layout.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/pubchem-sketcher/complex.svg",
+        "note": "Automatic SMILES layout.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": "smiles",
+        "image": null,
+        "note": "No 3D viewer found.",
+        "structure": null
+      }
+    ],
+    "canvas": "evidence/pubchem-sketcher/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "PubChem Sketcher rendered both SMILES via the top input and offered image and chemical exports.",
+      "The MDL Molfile command returned single-record SDF files. The exported MOL blocks were retained verbatim."
+    ]
+  },
   "perf": null,
   "downloadBytes": null,
   "references": [

@@ -30,15 +30,16 @@
     "offline": true
   },
   "version": {
-    "name": "v0.14.0",
-    "date": "2026-11-08",
-    "source": "https://github.com/Ameyanagi/ReShiki/releases/tag/v0.14.0"
+    "name": "v0.19.0",
+    "date": "2026-12-29",
+    "source": "https://github.com/Ameyanagi/ReShiki/releases/tag/v0.19.0",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Iced Canvas and a shared vector scene for SVG, vector PDF and raster PNG",
-    "chemistry": "In-house Rust engine with native InChI and a Rust OPSIN port",
+    "chemistry": "Rust with COSMolKit for 2D coordinates, nazuchem for naming and native InChI support.",
     "ui": "Iced 0.14",
-    "source": "https://reshiki.com/developer/architecture/"
+    "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/NOTICE"
   },
   "languages": [
     "Rust"
@@ -48,82 +49,90 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://reshiki.com/guide/first-molecule/#change-a-bond",
-      "note": "Drew three bond orders; changed an existing bond and undid it.",
+      "note": "Drew single, double and triple bonds on a blank canvas.",
       "shot": {
         "image": "evidence/reshiki/f-bonds-core.webp",
-        "caption": "Single, double and triple bonds on the canvas."
+        "caption": "Single, double and triple bonds drawn by hand."
       }
     },
     "stereo-bonds": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://reshiki.com/developer/bond-tools/",
-      "note": "Drew solid wedge, hashed wedge, and wavy bonds.",
+      "note": "Drew a solid wedge, a hashed wedge and a wavy bond.",
       "shot": {
         "image": "evidence/reshiki/f-stereo-bonds.webp",
-        "caption": "Solid wedge, hashed wedge and wavy bonds on the canvas."
+        "caption": "A solid wedge, a hashed wedge and a wavy bond."
       }
     },
     "special-bonds": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/developer/bond-tools/",
-      "note": "Dative, hydrogen and quadruple bonds; molecular interchange has limits."
+      "note": "Drew both a dative arrow and a quadruple bond with the bond tools.",
+      "shot": {
+        "image": "evidence/reshiki/f-special-bonds.webp",
+        "caption": "A dative bond and a quadruple bond."
+      }
     },
     "double-bond-side": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/developer/bond-tools/#workflow",
-      "note": "Automatic, centered, left and right placement.",
+      "note": "Applied left, right and centered placement to the same double bond.",
       "shot": {
         "image": "evidence/reshiki/f-double-bond-side.webp",
-        "caption": "Double-bond placement menu with automatic, centered, left and right options."
+        "caption": "Automatic, centered, left and right placement for the second line."
       }
     },
     "rings": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://reshiki.com/developer/ring-presets/#ring-workflow",
-      "note": "Inserted pentagon and benzene using ring tools.",
+      "note": "Placed a five-membered ring and benzene from the ring palette.",
       "shot": {
         "image": "evidence/reshiki/f-rings.webp",
-        "caption": "Pentagon and benzene rings beside the template library."
+        "caption": "A five-membered ring and benzene."
       }
     },
     "conformers": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://reshiki.com/developer/ring-presets/#ring-workflow",
-      "note": "Inserted Chair A from the ring menu.",
+      "note": "Inserted Chair A from the ring palette.",
       "shot": {
         "image": "evidence/reshiki/f-conformers.webp",
-        "caption": "A chair ring on the canvas and the template categories."
+        "caption": "A cyclohexane chair from the ring palette."
       }
     },
     "chains": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/developer/chain-tools/#drawing-workflow",
-      "note": "Drag zigzag chains with atom-count previews and exact length control."
+      "note": "Dragged the straight-chain tool across the canvas to draw a six-carbon zig-zag.",
+      "shot": {
+        "image": "evidence/reshiki/f-chains.webp",
+        "caption": "A six-carbon chain created in one drag."
+      }
     },
     "templates": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://reshiki.com/guide/templates/#macrocycles-and-ligands",
-      "note": "Placed built-in L-alanine template on canvas.",
+      "note": "Placed the built-in L-alanine template with its hashed stereobond.",
       "shot": {
         "image": "evidence/reshiki/f-templates.webp",
-        "caption": "L-alanine template selected on the canvas and in the library."
+        "caption": "L-alanine on the canvas beside its built-in template."
       }
     },
     "custom-templates": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/guide/templates/#keep-a-fragment-for-later",
-      "note": "Save selected drawing objects as reusable local templates.",
+      "note": "Saved a group of three rings to My templates and placed it in a new document.",
       "shot": {
         "image": "evidence/reshiki/f-custom-templates.webp",
-        "caption": "The template library includes Save selection as template."
+        "caption": "Three saved rings placed in a second document."
       }
     },
     "abbreviations": {
@@ -134,40 +143,52 @@
     },
     "atom-labels": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/guide/labels/#number-atoms",
-      "note": "Charges, isotopes, elements and literal atom labels."
+      "note": "Changed carbon to nitrogen, applied mass number 15 and set a positive charge.",
+      "shot": {
+        "image": "evidence/reshiki/f-atom-labels.webp",
+        "caption": "Nitrogen-15 with a positive charge."
+      }
     },
     "radicals": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/developer/scientific-symbols/#add-a-mark-to-an-atom",
-      "note": "Atom-owned radical dots and positioned lone pairs."
+      "note": "Set an alkene carbon to one radical electron. The dot appeared next to the carbon label.",
+      "shot": {
+        "image": "evidence/reshiki/f-radicals.webp",
+        "caption": "A radical dot on a double-bonded carbon."
+      }
     },
     "keyboard-drawing": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/guide/shortcuts/#at-a-bond",
-      "note": "Hover targets support atom labels and bond-order shortcuts."
+      "note": "Selected a carbon endpoint and pressed N. The label changed to NH₂.",
+      "shot": {
+        "image": "evidence/reshiki/f-keyboard-drawing.webp",
+        "caption": "A nitrogen label entered with the N key."
+      }
     },
     "selection-tools": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/guide/editing/#select-what-to-change",
-      "note": "Lasso selection, rotation, flips and resizing.",
+      "note": "Selected L-alanine, resized it, rotated it by 30° and flipped it horizontally. The toolbar also offers a lasso.",
       "shot": {
         "image": "evidence/reshiki/f-selection-tools.webp",
-        "caption": "Selected L-alanine with resize and rotation handles beside the selection tools."
+        "caption": "Selected L-alanine with resize handles and numerical transforms."
       }
     },
     "perspective": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/guide/editing/#tilt-a-drawing",
-      "note": "X/Y tilt retains depth without changing chemical stereochemistry.",
+      "note": "Dragged with the 3D tilt tool to change the perspective of a structure on the drawing canvas.",
       "shot": {
         "image": "evidence/reshiki/f-perspective.webp",
-        "caption": "Structure preview with tilt, roll and depth controls."
+        "caption": "Tilted L-alanine beside the 3D appearance controls."
       }
     },
     "reaction-arrows": {
@@ -177,79 +198,87 @@
       "note": "Drew forward and equilibrium arrows.",
       "shot": {
         "image": "evidence/reshiki/f-reaction-arrows.webp",
-        "caption": "Equilibrium and forward reaction arrows on the canvas."
+        "caption": "Forward and equilibrium reaction arrows."
       }
     },
     "mechanism-arrows": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://reshiki.com/developer/arrows/#bend-and-aim-an-arrow",
-      "note": "Drew full and half-head curves; dragged bend handle.",
+      "note": "Drew electron-pair and single-electron arrows, then dragged the bend handle of the second arrow.",
       "shot": {
         "image": "evidence/reshiki/f-mechanism-arrows.webp",
-        "caption": "Selected curved electron arrow with bend handles and its properties."
+        "caption": "Full-head and single-electron arrows with editable bend handles."
       }
     },
     "reaction-data": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/developer/reactions/#import-and-export",
-      "note": "Explicit participant roles persist through native files, RXN and reaction SMILES.",
+      "note": "Opened the reaction of ethanol to acetaldehyde, verified the assigned roles and recovered both participants from the exported RXN file.",
       "shot": {
         "image": "evidence/reshiki/f-reaction-data.webp",
-        "caption": "Reaction roles panel with RXN V3000 and reaction SMILES options."
+        "caption": "Reaction preview showing reactant, arrow and product roles."
       }
     },
     "atom-mapping": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/developer/reactions/#use-atom-maps",
-      "note": "Manual maps and bounded, reviewed automatic mapping.",
+      "note": "Auto-map proposed three pairs for ethanol and acetaldehyde. Applied the mapping and verified all three numbers in the exported RXN file.",
       "shot": {
         "image": "evidence/reshiki/f-atom-mapping.webp",
-        "caption": "Atom maps panel with manual and automatic mapping controls."
+        "caption": "Three matched pairs, with atom numbers on both structures."
       }
     },
     "orbitals": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/developer/scientific-symbols/#draw-an-orbital",
-      "note": "Editable orbital shapes and chemical symbols."
+      "note": "Dragged a p orbital onto the canvas and inspected its phase and opacity controls.",
+      "shot": {
+        "image": "evidence/reshiki/f-orbitals.webp",
+        "caption": "An adjustable p orbital with shaded and unshaded lobes."
+      }
     },
     "rich-text": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/guide/labels/#write-a-caption",
-      "note": "Fonts and scripts supported; complex caret layout uses separate preview.",
+      "note": "Formatted the 2 in H₂O and the charge in Na⁺ individually in a free caption.",
       "shot": {
         "image": "evidence/reshiki/f-rich-text.webp",
-        "caption": "Text formatting controls and an ethanol caption on the canvas."
+        "caption": "The preview shows a subscript and a superscript."
       }
     },
     "shapes": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/developer/graphics/#draw-a-shape",
-      "note": "Editable shapes, brackets, Bézier curves and pen paths.",
+      "note": "Drew a rectangle around three structures and placed brackets around an arrow.",
       "shot": {
         "image": "evidence/reshiki/f-shapes.webp",
-        "caption": "Drawing toolbar includes rectangle, ellipse and bracket tools."
+        "caption": "A rectangle around three rings and brackets around an arrow."
       }
     },
     "align": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/developer/selection-and-groups/#workflow",
-      "note": "Align edges or centers; distribute groups and connected components."
+      "note": "The Row with even gutters command distributed three selected rings horizontally.",
+      "shot": {
+        "image": "evidence/reshiki/f-align.webp",
+        "caption": "Three rings arranged in a row with equal gaps."
+      }
     },
     "groups": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/developer/selection-and-groups/#workflow",
-      "note": "Nested groups retain complete molecules and captions.",
+      "note": "The row layout grouped three drawings. Dragging one moved all three together.",
       "shot": {
         "image": "evidence/reshiki/f-groups.webp",
-        "caption": "Group command above a selected structure."
+        "caption": "Three ring drawings selected as a single group."
       }
     },
     "cleanup": {
@@ -264,12 +293,12 @@
     },
     "journal-styles": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/guide/figures/",
-      "note": "JACS/ACS, Nature and RSC drawing presets; complete stationery remains unsupported.",
+      "note": "Applied Nature to a separate toluene drawing, then returned to JACS. The fixture exports used the default JACS Publication style.",
       "shot": {
         "image": "evidence/reshiki/f-journal-styles.webp",
-        "caption": "Drawing style panel shows the JACS / ACS preset."
+        "caption": "JACS, ACS Document 1996, Nature, RSC and other presets."
       }
     },
     "custom-styles": {
@@ -280,48 +309,56 @@
     },
     "color": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/developer/typography/#editing-workflow",
-      "note": "Color selected labels, bonds, captions, arrows and graphics independently.",
+      "note": "Colored one selected electron arrow blue while leaving the other black.",
       "shot": {
         "image": "evidence/reshiki/f-color.webp",
-        "caption": "Bond properties include a color field and Apply button."
+        "caption": "A blue single-electron arrow beside a black electron-pair arrow."
       }
     },
     "pages": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/developer/publication-pages/",
-      "note": "Standard/custom paper and page grids; uniform sizes, no automatic pagination.",
+      "note": "Applied a two-column A4 layout and verified that the exported PDF contains two pages.",
       "shot": {
         "image": "evidence/reshiki/f-pages.webp",
-        "caption": "Publication page settings show A4 dimensions, margins and page grid."
+        "caption": "Two A4 pages next to the page controls."
       }
     },
     "pictures": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/developer/pictures/",
-      "note": "Embedded PNG, JPEG, TIFF and WebP pictures; no cropping.",
+      "note": "Inserted a plain PNG as a picture. A separate PNG containing editable ReShiki data reopened as a molecule.",
       "shot": {
         "image": "evidence/reshiki/f-pictures.webp",
-        "caption": "Structure import panel offers Choose file and Paste picture."
+        "caption": "An embedded cholesterol image with its pixel dimensions and size controls."
       }
     },
     "tlc-tables": {
-      "status": "no",
-      "evidence": "docs",
-      "source": "https://reshiki.com/developer/feature-status/#arrows-graphics-and-document-composition",
-      "note": "No TLC, gel or editable table objects."
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://reshiki.com/guide/",
+      "note": "Inserted a table with two rows and three columns and edited a cell.",
+      "shot": {
+        "image": "evidence/reshiki/f-tlc-tables.webp",
+        "caption": "A table with “Caffeine” entered in the first cell."
+      }
     },
     "valence-check": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/developer/feature-status/#chemistry-reactions-and-specialist-workflows",
-      "note": "Chemistry errors appear in Properties/Labels; no per-atom warning overlays.",
+      "note": "Changed a three-bonded nitrogen to neutral oxygen in a test copy. Check Drawing flagged the oxygen valence.",
       "engine": {
         "library": "Ported from RDKit (Rust)",
         "source": "https://github.com/Ameyanagi/ReShiki/blob/39a21e7d9c99e3cab8bbd71d42a3a47ad72203b0/crates/chemistry/src/graph.rs#L1"
+      },
+      "shot": {
+        "image": "evidence/reshiki/f-valence-check.webp",
+        "caption": "The checker flags oxygen with an explicit valence of three."
       }
     },
     "stereo-perception": {
@@ -338,10 +375,10 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://reshiki.com/developer/feature-status/#chemistry-reactions-and-specialist-workflows",
-      "note": "Caffeine: C8H10N4O2, 194.194 g/mol.",
+      "note": "The inspector reported C₈H₁₀N₄O₂ and 194.194 g/mol for caffeine.",
       "shot": {
         "image": "evidence/reshiki/f-formula-mass.webp",
-        "caption": "Molecular properties show C27H46O and 386.664 g/mol."
+        "caption": "The molecular formula and average mass of caffeine."
       },
       "engine": {
         "library": "Ported from RDKit (Rust)",
@@ -352,48 +389,52 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://reshiki.com/developer/feature-status/#chemistry-reactions-and-specialist-workflows",
-      "note": "Ethanol: cLogP -0.00; TPSA 20.23 square angstroms.",
+      "note": "The inspector reported a cLogP of −1.03 and a topological polar surface area of 61.82 Å² for caffeine.",
       "engine": {
         "library": "Ported from RDKit (Rust descriptors)",
         "source": "https://github.com/Ameyanagi/ReShiki/blob/39a21e7d9c99e3cab8bbd71d42a3a47ad72203b0/crates/chemistry/src/descriptors.rs#L1"
+      },
+      "shot": {
+        "image": "evidence/reshiki/f-properties.webp",
+        "caption": "Caffeine’s exact mass, cLogP, polar surface area and hydrogen-bond counts."
       }
     },
     "name-to-structure": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://reshiki.com/guide/names/#what-is-supported",
-      "note": "Ethanol name inserted an editable structure and default caption.",
+      "note": "Entering paracetamol produced the structure of acetaminophen.",
       "shot": {
         "image": "evidence/reshiki/f-name-to-structure.webp",
-        "caption": "Ethanol name import and the resulting structure on the canvas."
+        "caption": "The structure generated for paracetamol."
       },
       "engine": {
-        "library": "Ported from OPSIN (Rust); PubChem web service (optional remote lookup)",
-        "source": "https://github.com/Ameyanagi/ReShiki/blob/39a21e7d9c99e3cab8bbd71d42a3a47ad72203b0/docs/chemical-naming-rust.md"
+        "library": "nazuchem (Rust port of OPSIN) with optional PubChem lookup",
+        "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/NOTICE"
       }
     },
     "structure-to-name": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://reshiki.com/guide/names/#what-is-supported",
-      "note": "Alanine generated (2S)-2-aminopropanoic acid using local subset rules.",
+      "note": "Generated 1,3,7-trimethyl-3,7-dihydro-1H-purine-2,6-dione from caffeine and inserted it as a caption.",
       "shot": {
         "image": "evidence/reshiki/f-structure-to-name.webp",
-        "caption": "Selected L-alanine and its generated name, marked Preferred IUPAC name."
+        "caption": "Caffeine with its generated systematic name inserted as a caption."
       },
       "engine": {
-        "library": "Ported from openclatura (Rust)",
-        "source": "https://github.com/Ameyanagi/ReShiki/blob/39a21e7d9c99e3cab8bbd71d42a3a47ad72203b0/src/naming/openclatura/mod.rs#L1"
+        "library": "nazuchem (derived from openclatura 0.4.3)",
+        "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/NOTICE"
       }
     },
     "nmr-prediction": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://reshiki.com/guide/nmr/#what-the-numbers-mean",
-      "note": "Ethanol methyl: 1.050 ppm; two other sites withheld.",
+      "note": "The desktop app and Python API returned numerical carbon-13 shifts for all seven carbons in toluene. Caffeine had eight listed sites and no supported shifts.",
       "shot": {
         "image": "evidence/reshiki/f-nmr-prediction.webp",
-        "caption": "Ethanol structure and its predicted proton NMR shifts."
+        "caption": "Carbon-13 assignments and predicted shifts for toluene."
       },
       "engine": {
         "library": "In-house (Rust HOSE predictor; bundled nmrshiftdb2 data)",
@@ -422,10 +463,10 @@
       "status": "yes",
       "evidence": "docs",
       "source": "https://reshiki.com/guide/assistant/#draw-from-an-image",
-      "note": "Desktop Codex assistant reconstructs images into editable previews; requires internet.",
+      "note": "The desktop assistant accepts image input and requires sign-in. Recognition of a plain image was not tested.",
       "shot": {
         "image": "evidence/reshiki/f-image-to-structure.webp",
-        "caption": "Assistant prompt accepts a description or a pasted image."
+        "caption": "The assistant prompt offers to accept a pasted image."
       },
       "engine": {
         "library": "OpenAI Codex (remote model via local app-server); In-house (Rust drawing reconstruction)",
@@ -435,21 +476,21 @@
     "database-lookup": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/Ameyanagi/ReShiki/releases/tag/v0.14.0",
-      "note": "Look up online… returned caffeine, PubChem CID 2519, after the query was confirmed.",
+      "source": "https://pypi.org/project/reshiki/0.19.0/",
+      "note": "The Python package resolved caffeine online to the PubChem InChIKey. The desktop importer asks before sending a name.",
       "shot": {
         "image": "evidence/reshiki/f-database-lookup.webp",
-        "caption": "PubChem lookup returned caffeine, CID 2519, for the name caffeine."
+        "caption": "The PubChem lookup prompt and local caffeine preview."
       }
     },
     "model-3d": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://reshiki.com/guide/editing/#show-a-molecule-as-a-3d-model",
-      "note": "Built cholesterol from SMILES; rotated ball-and-stick model by dragging.",
+      "note": "Built a model of cholesterol from SMILES and rotated it in depth.",
       "shot": {
         "image": "evidence/reshiki/f-model-3d.webp",
-        "caption": "Ball-and-stick 3D model of cholesterol on the canvas."
+        "caption": "Cholesterol in the ball-and-stick view."
       },
       "engine": {
         "library": "In-house (Rust viewer); COSMolKit (Rust conformer generation)",
@@ -466,10 +507,10 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://reshiki.com/developer/feature-status/#files-clipboard-automation-and-application-behavior",
-      "note": "Exported cholesterol CDXML and reopened the drawing.",
+      "note": "Exported caffeine as CDXML and pasted an editable CDXML copy back from ChemDraw. Both retained the full InChIKey.",
       "shot": {
         "image": "evidence/reshiki/f-cdxml.webp",
-        "caption": "Structure export menu offers a CDXML drawing."
+        "caption": "CDXML selected as the structure format, beside Copy and Export."
       },
       "engine": {
         "library": "Ported from RDKit External/ChemDraw and Glysade/chemdraw (Rust reader); In-house (Rust writer)",
@@ -478,12 +519,12 @@
     },
     "cdx": {
       "status": "partial",
-      "evidence": "docs",
-      "source": "https://reshiki.com/developer/clipboard/#boundaries",
-      "note": "Bounded subset: Open and Copy as offer CDX; structure export does not.",
+      "evidence": "tested",
+      "source": "https://reshiki.com/guide/sharing/",
+      "note": "Wrote a binary CDX file and reopened it with the same caffeine InChIKey. Only a subset of CDX is supported.",
       "shot": {
         "image": "evidence/reshiki/f-cdx.webp",
-        "caption": "Copy as menu includes CDXML and CDX."
+        "caption": "Caffeine reopened from the binary CDX file exported by ReShiki."
       },
       "engine": {
         "library": "In-house (Rust CDX codec); Ported from RDKit External/ChemDraw and Glysade/chemdraw (Rust molecular reader)",
@@ -491,27 +532,27 @@
       }
     },
     "mol-sdf": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
-      "source": "https://reshiki.com/guide/sharing/#choose-an-export",
-      "note": "MOL import/export worked; opening SDF reported Invalid SMILES at byte 1.",
+      "source": "https://reshiki.com/guide/sharing/",
+      "note": "Opened caffeine from both MOL and SDF, verified its InChIKey and saved both formats.",
       "shot": {
         "image": "evidence/reshiki/f-mol-sdf.webp",
-        "caption": "Structure export panel has MOL selected."
+        "caption": "Caffeine opened from an SDF with its identity shown in the inspector."
       },
       "engine": {
-        "library": "Ported from RDKit (Rust MOL reader/writer; no SDF)",
-        "source": "https://github.com/Ameyanagi/ReShiki/blob/39a21e7d9c99e3cab8bbd71d42a3a47ad72203b0/crates/io/src/chemistry/molfile.rs#L1"
+        "library": "Rust MOL and SDF reader and writer",
+        "source": "https://github.com/Ameyanagi/ReShiki/tree/v0.19.0"
       }
     },
     "smiles": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://reshiki.com/guide/sharing/#choose-an-export",
-      "note": "Imported fixture SMILES; exported cholesterol SMILES text.",
+      "note": "Inserted each PubChem SMILES from the Add panel. All three structures retained their full InChIKeys.",
       "shot": {
         "image": "evidence/reshiki/f-smiles.webp",
-        "caption": "Structure export menu offers SMILES text."
+        "caption": "Paclitaxel SMILES entered in the Add panel."
       },
       "engine": {
         "library": "Ported from RDKit (Rust parser and writer)",
@@ -520,12 +561,12 @@
     },
     "inchi": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/guide/sharing/#what-paste-uses",
-      "note": "InChI paste/import and explicit identifier copying.",
+      "note": "The Properties panel gave caffeine’s InChI and InChIKey.",
       "shot": {
         "image": "evidence/reshiki/f-inchi.webp",
-        "caption": "Structure export menu offers an InChI identifier."
+        "caption": "The InChI and InChIKey calculated for caffeine."
       },
       "engine": {
         "library": "Ported from InChI and RDKit (Rust, cosmolkit-inchi)",
@@ -534,52 +575,52 @@
     },
     "rxn": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/developer/reactions/#import-and-export",
-      "note": "RXN import/export uses explicitly defined reaction roles.",
+      "note": "Opened a V3000 RXN file, exported the mapped reaction from the desktop app and read it back with the 0.19.0 Python package.",
       "shot": {
         "image": "evidence/reshiki/f-rxn.webp",
-        "caption": "Reaction roles panel includes an RXN V3000 export option."
+        "caption": "Assigned roles and the RXN V3000 and reaction SMILES exports."
       }
     },
     "svg-export": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://reshiki.com/developer/figure-export/",
-      "note": "Exported all fixtures as SVG; files contain vector paths.",
+      "note": "Exported caffeine and paclitaxel as SVG with embedded ReShiki drawing data.",
       "shot": {
         "image": "evidence/reshiki/f-svg-export.webp",
-        "caption": "Figure export panel offers vector SVG export."
+        "caption": "The default paclitaxel layout and the SVG export controls."
       }
     },
     "pdf-export": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://reshiki.com/developer/figure-export/",
-      "note": "Default figure format PDF; exported caffeine and paclitaxel.",
+      "note": "The desktop app produced a two-page PDF. The Python package also exported a vector PDF of caffeine.",
       "shot": {
         "image": "evidence/reshiki/f-pdf-export.webp",
-        "caption": "Figure export panel offers vector PDF export."
+        "caption": "The PDF export command for a two-page A4 document."
       }
     },
     "png-export": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://reshiki.com/developer/figure-export/#large-png-drawings",
-      "note": "Default model PNG: 2973×1198 pixels, 1200 dpi metadata.",
+      "note": "Saved a 1198 × 1190 pixel caffeine PNG. The file reports 1200 dpi on both axes.",
       "shot": {
         "image": "evidence/reshiki/f-png-export.webp",
-        "caption": "Figure export set to PNG, up to 1200 dpi."
+        "caption": "Resolution choices and the 1200 dpi caffeine export dimensions."
       }
     },
     "clipboard-chemdraw": {
       "status": "partial",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://reshiki.com/developer/clipboard/#boundaries",
-      "note": "Editable desktop subset; unsupported objects may become pictures or simplified copies.",
+      "note": "Copied CDXML into ChemDraw Prime 26.1 via Paste Special, then pasted CDXML Text back into ReShiki. The 14 atoms, 15 bonds and full caffeine InChIKey matched. Complex document objects were not tested.",
       "shot": {
         "image": "evidence/reshiki/f-clipboard-chemdraw.webp",
-        "caption": "Copy as menu includes CDXML and CDX."
+        "caption": "Editable caffeine after its return from ChemDraw."
       }
     },
     "office": {
@@ -591,14 +632,14 @@
     "python-api": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://pypi.org/project/reshiki/",
-      "note": "reshiki 0.14.0 from PyPI drew, converted and analysed caffeine."
+      "source": "https://pypi.org/project/reshiki/0.19.0/",
+      "note": "The 0.19.0 Python package generated all three structures and exported caffeine in six formats."
     },
     "ts-api": {
       "status": "yes",
       "evidence": "docs",
-      "source": "https://reshiki.com/developer/changes-0.13/#the-editor-in-a-web-browser",
-      "note": "Published npm API supports loading, saving, rendering and change callbacks."
+      "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/packages/editor/README.md",
+      "note": "The editor package provides mount and embed. A separate headless package handles conversion and rendering."
     },
     "cli": {
       "status": "yes",
@@ -621,17 +662,17 @@
     "embed": {
       "status": "yes",
       "evidence": "docs",
-      "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.14.0/packages/editor/README.md",
-      "note": "Call mount(element); alternatively use <reshiki-editor> or embed() iframe."
+      "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/packages/editor/README.md",
+      "note": "Mount the editor, use the web component or embed it in an iframe."
     },
     "ai-assistant": {
       "status": "yes",
       "evidence": "docs",
       "source": "https://reshiki.com/guide/assistant/",
-      "note": "Desktop only; requires local Codex sign-in and internet.",
+      "note": "The desktop assistant requests a Codex sign-in. The signed-out screen was inspected. No prompt was sent.",
       "shot": {
         "image": "evidence/reshiki/f-ai-assistant.webp",
-        "caption": "Assistant panel with a prompt field and a Codex sign-in card."
+        "caption": "The assistant requests a Codex sign-in."
       }
     },
     "office-ole": {
@@ -648,9 +689,9 @@
     }
   },
   "caveats": [
-    "CDX/CDXML interchange covers a subset; CDX can be opened and copied, but not exported as a file.",
-    "Editable Office objects require Windows; the browser omits Office integration, printing and the assistant.",
-    "Some drawings saved by 0.14.0, such as ones with a 3D model made in 0.14.0, cannot be opened in 0.13.1."
+    "CDX and CDXML support covers a subset of ChemDraw objects. Caffeine survived a binary CDX export and reopen.",
+    "Editable Office objects require Windows. The browser can print a page PDF, while the assistant requires the desktop app.",
+    "Documents using format versions 60 to 65 require ReShiki 0.19.0."
   ],
   "github": {
     "url": "https://github.com/Ameyanagi/ReShiki",
@@ -663,22 +704,22 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": "0.14.0",
-    "testedOn": "2026-11-08",
+    "testedVersion": "0.19.0",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "dmg",
-    "artifact": "reshiki-0.14.0-macos-arm64.dmg",
+    "artifact": "reshiki-0.19.0-macos-arm64.dmg",
     "ran": true,
     "failure": null,
-    "downloadBytes": 40166267,
-    "installedBytes": 100282368,
+    "downloadBytes": 43567460,
+    "installedBytes": 155701248,
     "captures": [
       {
         "fixture": "simple",
         "result": "ok",
         "input": "smiles",
         "image": "evidence/reshiki/simple.svg",
-        "note": "Current Kekule SMILES; automatic layout retained; fitted without cleanup.",
+        "note": null,
         "structure": "match"
       },
       {
@@ -686,7 +727,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/reshiki/complex.svg",
-        "note": "Current Kekule SMILES; automatic stereochemical layout retained; fitted without cleanup.",
+        "note": null,
         "structure": "match"
       },
       {
@@ -694,7 +735,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/reshiki/threed.png",
-        "note": "SMILES-built ball-and-stick model; depth rotation verified; viewport crop shows default orientation.",
+        "note": "The model rotates in depth. The MOL file describes the linked 2D structure.",
         "structure": "match"
       }
     ],
@@ -705,7 +746,7 @@
       "light": true,
       "dark": true,
       "how": "in-app setting",
-      "note": "Original light appearance restored before quitting."
+      "note": "Changed the appearance in ReShiki and restored the light theme."
     },
     "memory": {
       "idleMb": 206.42,
@@ -719,12 +760,13 @@
       "note": "Paclitaxel on the canvas with the Import panel closed; 225 MB with it open."
     },
     "observations": [
-      "Default JACS/ACS style: Arial 10 pt, 14.4 pt bonds, 0.6 pt lines.",
-      "Caffeine and paclitaxel received automatic SMILES layouts without cleanup.",
-      "Paclitaxel’s default layout included wedge and hashed bonds, and explicit H on two ring-fusion carbons.",
-      "Cholesterol built a rotatable ball-and-stick model from SMILES.",
-      "Default figure format was PDF; PNG export is listed as up to 1200 dpi."
-    ]
+      "Imported each SMILES into a blank drawing. Kept the default JACS Publication style and exported SVG.",
+      "Show as 3D model built cholesterol from SMILES. The linked structure retained all eight stereocentres.",
+      "Exported caffeine as binary CDX, reopened the file and checked the full InChIKey.",
+      "The CDXML clipboard test used ChemDraw Prime 26.1.0.6801. ReShiki exported the returned caffeine as MOL with the original InChIKey.",
+      "The assistant screenshots show the signed-out interface. Image recognition and assistant-generated edits were not run."
+    ],
+    "measuredVersion": "0.14.0"
   },
   "perf": {
     "kind": "desktop",
@@ -733,7 +775,7 @@
     "loadMs": null,
     "transferBytes": null
   },
-  "downloadBytes": 40166267,
+  "downloadBytes": 43567460,
   "references": [
     "https://github.com/Ameyanagi/ReShiki",
     "https://reshiki.com/developer/clipboard/"
@@ -742,10 +784,12 @@
     "relation": "original",
     "editor": null,
     "libraries": [
-      "COSMolKit (Rust port of RDKit)"
+      "COSMolKit",
+      "nazuchem",
+      "axtb"
     ],
-    "source": "https://github.com/Ameyanagi/ReShiki/blob/main/NOTICE",
-    "note": "Own Rust canvas. All chemistry is Rust: code ported with custom changes, plus a pinned fork of COSMolKit, a Rust port of RDKit.",
+    "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/NOTICE",
+    "note": "The Rust canvas uses the COSMolKit port of CoordGen for 2D coordinates. nazuchem provides naming, and the full desktop edition includes axtb for xTB calculations.",
     "ported": [
       "RDKit",
       "OPSIN",
@@ -766,17 +810,17 @@
       "script tag"
     ],
     "package": "@ameyanagi/reshiki",
-    "limit": "Browser preview. One editor per page, or use iframes. Printing, assistant and Office need the desktop app.",
-    "how": "Call mount(element); alternatively use <reshiki-editor> or embed() iframe."
+    "limit": "One directly mounted editor per page. Use frames for multiple editors. Office integration and the assistant require the desktop app.",
+    "how": "Mount the editor, use the web component or embed it in an iframe."
   },
   "video": {
-    "provider": "file",
+    "provider": "link",
     "url": "https://reshiki.com/media/reshiki-promo.mp4?v=0.13.1",
     "embed": null,
-    "title": "ReShiki full tour",
+    "title": "ReShiki full tour (earlier version, 0.13.1)",
     "author": null,
     "linkedFrom": "https://reshiki.com/",
-    "poster": "https://reshiki.com/media/reshiki-promo-poster.png?v=0.13.1"
+    "poster": null
   },
   "plans": [],
   "renderer": {
@@ -798,9 +842,9 @@
   "enginesChecked": true,
   "languageNote": "Python and TypeScript are for bindings and tests.",
   "thirdParty": {
-    "summary": "MIT or Apache compatible code. Bundled NMR data is share-alike, ChEBI aliases are CC BY 4.0, and fonts are OFL-1.1 and Bitstream Vera.",
-    "source": "https://github.com/Ameyanagi/ReShiki/blob/main/NOTICE",
-    "notice": "https://github.com/Ameyanagi/ReShiki/blob/main/NOTICE",
+    "summary": "COSMolKit includes the CoordGen port. The full edition includes axtb under LGPL-3.0-or-later. NMR data, aliases and fonts have separate terms.",
+    "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/NOTICE",
+    "notice": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/NOTICE",
     "libraries": [
       {
         "name": "RDKit",
@@ -831,7 +875,13 @@
         "name": "Centres",
         "license": "BSD-2-Clause",
         "source": "https://github.com/SiMolecule/centres/blob/develop/LICENSE"
+      },
+      {
+        "name": "axtb",
+        "license": "LGPL-3.0-or-later",
+        "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/NOTICE"
       }
     ]
-  }
+  },
+  "drawingStyle": "JACS Publication"
 }

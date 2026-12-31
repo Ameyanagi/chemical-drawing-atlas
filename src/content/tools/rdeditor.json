@@ -2,7 +2,7 @@
   "id": "p55",
   "slug": "rdeditor",
   "name": "rdEditor",
-  "rank": 68,
+  "rank": 77,
   "tier": "alternative",
   "tierReason": "Its reusable PySide molecule-editing widgets and automatic RDKit layout target structure input rather than publication drawing documents.",
   "summary": "A desktop molecule editor and reusable Python widget for editing RDKit structures.",
@@ -32,7 +32,8 @@
   "version": {
     "name": "0.5.1",
     "date": "2025-01-10",
-    "source": "https://github.com/EBjerrum/rdeditor/releases/tag/0.5.1"
+    "source": "https://github.com/EBjerrum/rdeditor/releases/tag/0.5.1",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "RDKit MolDraw2DSVG generates SVG, displayed by Qt QSvgWidget.",
@@ -51,8 +52,10 @@
       "note": "Drew single bonds and changed them to double and triple.",
       "shot": {
         "image": "evidence/rdeditor/f-bonds-core.webp",
-        "caption": "Triple bond on the canvas, with bond tools at left."
-      }
+        "caption": "Triple bond on the canvas, with bond tools at left.",
+        "fromRun": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "partial",
@@ -61,8 +64,10 @@
       "note": "R/S toggle creates wedge/hash; no wavy drawing tool found.",
       "shot": {
         "image": "evidence/rdeditor/f-stereo-bonds.webp",
-        "caption": "Molecule with solid and hashed wedge bonds."
-      }
+        "caption": "Molecule with solid and hashed wedge bonds.",
+        "fromRun": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "yes",
@@ -83,8 +88,10 @@
       "note": "Placed benzene and cyclohexane from toolbar.",
       "shot": {
         "image": "evidence/rdeditor/f-rings.webp",
-        "caption": "Benzene and cyclohexane rings on the canvas."
-      }
+        "caption": "Benzene and cyclohexane rings on the canvas.",
+        "fromRun": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "unknown",
@@ -105,8 +112,10 @@
       "note": "Placed built-in carboxylic acid template.",
       "shot": {
         "image": "evidence/rdeditor/f-templates.webp",
-        "caption": "Carboxylic acid structure with its template selected."
-      }
+        "caption": "Carboxylic acid structure with its template selected.",
+        "fromRun": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "custom-templates": {
       "status": "unknown",
@@ -127,7 +136,8 @@
       "note": "Charges and elements editable; no exposed isotope setter.",
       "shot": {
         "image": "evidence/rdeditor/f-atom-labels.webp",
-        "caption": "Caffeine with nitrogen and oxygen labels and element tools."
+        "caption": "Caffeine with nitrogen and oxygen labels and element tools.",
+        "fromRun": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "radicals": {
@@ -158,13 +168,15 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No reaction-arrow command in menus or toolbars."
+      "note": "No reaction-arrow command in menus or toolbars.",
+      "testedVersion": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "mechanism-arrows": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No curved-arrow command in menus or toolbars."
+      "note": "No curved-arrow command in menus or toolbars.",
+      "testedVersion": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "unknown",
@@ -261,7 +273,8 @@
       "note": "Sanitization failures appear in the status bar.",
       "shot": {
         "image": "evidence/rdeditor/f-valence-check.webp",
-        "caption": "Caffeine structure with Sanitizable status shown."
+        "caption": "Caffeine structure with Sanitizable status shown.",
+        "fromRun": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit (Python)",
@@ -275,18 +288,21 @@
       "note": "R/S labels changed when stereocenter was toggled.",
       "shot": {
         "image": "evidence/rdeditor/f-stereo-perception.webp",
-        "caption": "Molecule with R and S stereochemical labels."
+        "caption": "Molecule with R and S stereochemical labels.",
+        "fromRun": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit (Python)",
         "source": "https://github.com/EBjerrum/rdeditor/blob/02f28391f773ba891e349e97c9d320adaad624e8/rdeditor/molViewWidget.py#L300-L310"
-      }
+      },
+      "testedVersion": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "formula-mass": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No molecular formula or mass command found."
+      "note": "No molecular formula or mass command found.",
+      "testedVersion": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "properties": {
       "status": "unknown",
@@ -298,13 +314,15 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Pasting caffeine produced no structure; no naming command found."
+      "note": "Pasting caffeine produced no structure; no naming command found.",
+      "testedVersion": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No structure-naming command found in menus."
+      "note": "No structure-naming command found in menus.",
+      "testedVersion": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -346,7 +364,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No 3D view command in menus or toolbars."
+      "note": "No 3D view command in menus or toolbars.",
+      "testedVersion": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "crystals": {
       "status": "unknown",
@@ -358,7 +377,8 @@
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/EBjerrum/rdeditor/blob/02f28391f773ba891e349e97c9d320adaad624e8/rdeditor/rdEditor.py#L355",
-      "note": "CDXML import left blank canvas despite opened status."
+      "note": "CDXML import left blank canvas despite opened status.",
+      "testedVersion": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "no",
@@ -370,10 +390,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/EBjerrum/rdeditor/blob/02f28391f773ba891e349e97c9d320adaad624e8/rdeditor/rdEditor.py#L332",
-      "note": "MOL read/write; supplied single-record SDF opened. No SDF export option.",
+      "note": null,
       "shot": {
         "image": "evidence/rdeditor/f-mol-sdf.webp",
-        "caption": "Caffeine structure opened from a MOL file."
+        "caption": "Caffeine structure opened from a MOL file.",
+        "fromRun": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit (Python; MOL only)",
@@ -384,7 +405,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/EBjerrum/rdeditor/blob/02f28391f773ba891e349e97c9d320adaad624e8/rdeditor/rdEditor.py#L332",
-      "note": "Pasted fixtures and saved caffeine SMILES successfully.",
+      "note": null,
       "engine": {
         "library": "RDKit (Python)",
         "source": "https://github.com/EBjerrum/rdeditor/blob/02f28391f773ba891e349e97c9d320adaad624e8/rdeditor/rdEditor.py#L332-L409"
@@ -406,19 +427,22 @@
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/EBjerrum/rdeditor/blob/02f28391f773ba891e349e97c9d320adaad624e8/rdeditor/molViewWidget.py#L345",
-      "note": "Save As Any File returned Invalid file format."
+      "note": "Save As Any File returned Invalid file format.",
+      "testedVersion": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "pdf-export": {
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/EBjerrum/rdeditor/blob/02f28391f773ba891e349e97c9d320adaad624e8/rdeditor/rdEditor.py#L376",
-      "note": "Save As Any File returned Invalid file format."
+      "note": "Save As Any File returned Invalid file format.",
+      "testedVersion": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "png-export": {
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/EBjerrum/rdeditor/blob/02f28391f773ba891e349e97c9d320adaad624e8/rdeditor/rdEditor.py#L376",
-      "note": "Save As Any File returned Invalid file format."
+      "note": "Save As Any File returned Invalid file format.",
+      "testedVersion": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -498,49 +522,44 @@
   },
   "hands": {
     "testedVersion": "0.5.1",
-    "testedOn": "2026-11-05",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "pypi",
     "artifact": "https://files.pythonhosted.org/packages/34/86/165363fa09a32f2c5c38b15c7d4f9b070cb477247e3b581f048f2cb4e9b3/rdeditor-0.5.1-py3-none-any.whl",
     "ran": true,
     "failure": null,
     "downloadBytes": 361781,
-    "installedBytes": 1444937728,
+    "installedBytes": 925696,
     "captures": [
       {
         "fixture": "simple",
         "result": "ok",
         "input": "smiles",
-        "image": "evidence/rdeditor/simple.png",
-        "note": "Current Kekule SMILES; default layout preserved. Drawing-area PNG crop and native MOL saved.",
+        "image": "evidence/rdeditor/simple.svg",
+        "note": null,
         "structure": "match"
       },
       {
         "fixture": "complex",
         "result": "ok",
         "input": "smiles",
-        "image": "evidence/rdeditor/complex.png",
-        "note": "Current Kekule SMILES; crossings and crowded labels preserved. Drawing-area crop and native MOL saved.",
+        "image": "evidence/rdeditor/complex.svg",
+        "note": "Stereo labels and bonds crowd the center.",
         "structure": "match"
       },
       {
         "fixture": "threed",
         "result": "unsupported",
-        "input": "sdf",
+        "input": "smiles",
         "image": null,
-        "note": "Opens the 3D file as a flat drawing",
+        "note": "No interactive 3D viewer in the tested drawing interface.",
         "structure": null
       }
     ],
     "canvas": "evidence/rdeditor/canvas.webp",
-    "canvasLight": "evidence/rdeditor/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": "evidence/rdeditor/canvas-dark.webp",
-    "themes": {
-      "light": true,
-      "dark": true,
-      "how": "in-app setting",
-      "note": "Settings > Theme: Qdt light and Qdt dark change canvas colors."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 108.95,
       "paclitaxelMb": 115.03,
@@ -553,12 +572,15 @@
       "note": "Clipboard API timed out, but paclitaxel visibly rendered. Native Qt; no helpers observed."
     },
     "observations": [
-      "Default dark canvas uses light bonds, red oxygen, and blue nitrogen.",
-      "SMILES paste generates and fits 2D coordinates automatically.",
-      "Paclitaxel shows wedges, hashes, and R/S labels by default.",
-      "Paclitaxel automatic layout contains crossing bonds and crowded labels.",
-      "No GUI image export or rotatable 3D view was found."
-    ]
+      "Opened each SMILES file through rdEditor in an offscreen Qt window with RDKit 2026.09.3.",
+      "Captured the editor widget’s own SVG. This is an internal rendering method.",
+      "Both MOL exports matched the full fixture InChIKeys.",
+      "The offscreen editor used a white background and colored heteroatoms."
+    ],
+    "canvasFromRun": {
+      "dark": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "0.5.1 on 5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": null,
   "downloadBytes": 361781,

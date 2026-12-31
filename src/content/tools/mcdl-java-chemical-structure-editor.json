@@ -2,7 +2,7 @@
   "id": "p110",
   "slug": "mcdl-java-chemical-structure-editor",
   "name": "MCDL Java Chemical Structure Editor",
-  "rank": 78,
+  "rank": 88,
   "tier": "embeddable",
   "tierReason": "It is a molecular structure input applet with JavaScript embedding examples, rather than a publication document editor.",
   "summary": "A Java applet for drawing and editing molecular structures encoded in Modular Chemical Descriptor Language.",
@@ -32,7 +32,8 @@
   "version": {
     "name": null,
     "date": "2007-07-01",
-    "source": "https://sourceforge.net/projects/mcdl/files/mcdl/MCDL%20applet/"
+    "source": "https://sourceforge.net/projects/mcdl/files/mcdl/MCDL%20applet/",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Custom DrawMolecule renderer using Java AWT Graphics; companion converter renders BufferedImage images to GIF.",
@@ -51,8 +52,10 @@
       "note": "Drew all three orders and changed an existing single bond.",
       "shot": {
         "image": "evidence/mcdl-java-chemical-structure-editor/f-bonds-core.webp",
-        "caption": "Double and triple bonds on the drawing canvas"
-      }
+        "caption": "Double and triple bonds on the drawing canvas",
+        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -61,8 +64,10 @@
       "note": "Drew solid wedge, hashed wedge, and wavy bonds.",
       "shot": {
         "image": "evidence/mcdl-java-chemical-structure-editor/f-stereo-bonds.webp",
-        "caption": "Solid and hashed wedge bonds on the drawing canvas"
-      }
+        "caption": "Solid and hashed wedge bonds on the drawing canvas",
+        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "unknown",
@@ -83,8 +88,10 @@
       "note": "Placed cyclopropane, cyclohexane, benzene, and seven-membered rings.",
       "shot": {
         "image": "evidence/mcdl-java-chemical-structure-editor/f-rings.webp",
-        "caption": "Ring tools above triangular, seven-membered, and overlapping six-membered rings"
-      }
+        "caption": "Ring tools above triangular, seven-membered, and overlapping six-membered rings",
+        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "unknown",
@@ -120,13 +127,15 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://sourceforge.net/projects/mcdl/files/mcdl/MCDL%20applet/SourceMCDL.zip/download",
-      "note": "Element placement works; isotope controls absent; charge effect unconfirmed."
+      "note": "Element placement works; isotope controls absent; charge effect unconfirmed.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "radicals": {
       "status": "no",
       "evidence": "tested",
       "source": "https://sourceforge.net/projects/mcdl/files/mcdl/MCDL%20applet/SourceMCDL.zip/download",
-      "note": "Radical button clicks produced no visible atom change."
+      "note": "Radical button clicks produced no visible atom change.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "keyboard-drawing": {
       "status": "unknown",
@@ -150,13 +159,15 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No reaction-arrow control in toolbar or application menu."
+      "note": "No reaction-arrow control in toolbar or application menu.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "mechanism-arrows": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No curved-arrow control in toolbar or application menu."
+      "note": "No curved-arrow control in toolbar or application menu.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "unknown",
@@ -278,13 +289,15 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Pasting caffeine produced no drawing; clipboard was not read."
+      "note": "Pasting caffeine produced no drawing; clipboard was not read.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No naming command exposed for the manually drawn structure."
+      "note": "No naming command exposed for the manually drawn structure.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -326,7 +339,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No rotatable model viewport or 3D command exposed."
+      "note": "No rotatable model viewport or 3D command exposed.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "crystals": {
       "status": "unknown",
@@ -338,7 +352,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No file import/export control or CDXML option exposed."
+      "note": "No file import/export control or CDXML option exposed.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "unknown",
@@ -347,16 +362,16 @@
       "note": null
     },
     "mol-sdf": {
-      "status": "no",
+      "status": "partial",
       "evidence": "tested",
       "source": "https://link.springer.com/article/10.1186/1758-2946-3-5",
-      "note": "MOL paste ignored; Open shortcut opened no dialog."
+      "note": "Imports required padding. Exported files lacked M END."
     },
     "smiles": {
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Both fixture SMILES pastes left the canvas empty."
+      "note": "Both inputs returned empty molecules."
     },
     "inchi": {
       "status": "unknown",
@@ -374,19 +389,22 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No SVG export command or output dialog exposed."
+      "note": "No SVG export command or output dialog exposed.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "pdf-export": {
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Print shortcut opened no dialog; no PDF export control."
+      "note": "Print shortcut opened no dialog; no PDF export control.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "png-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No PNG export command or output dialog exposed."
+      "note": "No PNG export command or output dialog exposed.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -457,29 +475,29 @@
   "github": null,
   "hands": {
     "testedVersion": null,
-    "testedOn": "2026-11-05",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "jar",
-    "artifact": "https://sourceforge.net/projects/mcdl/files/mcdl/MCDL%20applet/MCDL.jar/download",
+    "artifact": "https://downloads.sourceforge.net/project/mcdl/mcdl/MCDL%20applet/MCDL.jar",
     "ran": true,
     "failure": null,
     "downloadBytes": 266796,
-    "installedBytes": 173277184,
+    "installedBytes": 270336,
     "captures": [
       {
         "fixture": "simple",
-        "result": "failed",
+        "result": "ok",
         "input": "mol",
-        "image": null,
-        "note": "SMILES and MOL paste ignored; no Open dialog.",
+        "image": "evidence/mcdl-java-chemical-structure-editor/simple.png",
+        "note": "The MOL import needed padded records. The export lacks the M END terminator.",
         "structure": null
       },
       {
         "fixture": "complex",
-        "result": "failed",
-        "input": "smiles",
-        "image": null,
-        "note": "SMILES paste ignored; no MOL file-import control.",
+        "result": "ok",
+        "input": "mol",
+        "image": "evidence/mcdl-java-chemical-structure-editor/complex.png",
+        "note": "The original MOL coordinates were retained. The native export omits M END.",
         "structure": null
       },
       {
@@ -487,19 +505,14 @@
         "result": "unsupported",
         "input": "smiles",
         "image": null,
-        "note": "Skipped: no 3D viewport in standalone UI.",
+        "note": "No rotatable 3D viewport in the tested interface.",
         "structure": null
       }
     ],
-    "canvas": "evidence/mcdl-java-chemical-structure-editor/canvas.webp",
+    "canvas": null,
     "canvasLight": "evidence/mcdl-java-chemical-structure-editor/canvas-light.webp",
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": "Fixed light appearance; paclitaxel paste unsupported, leaving canvas empty."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 89.0,
       "paclitaxelMb": null,
@@ -512,12 +525,16 @@
       "note": "Paclitaxel SMILES paste ignored; canvas stayed empty."
     },
     "observations": [
-      "Default terminal carbon labels include hydrogen counts.",
-      "Atoms and bonds draw black on a white canvas.",
-      "Fixture paste attempts left empty canvases.",
-      "Standalone UI exposes drawing tools and a periodic table.",
-      "No image export or 3D viewport was found."
-    ]
+      "MCDL’s native EditedMolecule reader returned no atoms for SMILES.",
+      "MOL import required CRLF endings and blank padding for short bond lines. Fixture coordinates were unchanged.",
+      "The native displayMolecule routine drew into a memory buffer after rectResize fitted the viewport.",
+      "Both raw getMolfile exports omitted M END. Normalizing line endings and appending that terminator restored exact matches.",
+      "The JAR manifest contains no application version. No desktop window was opened."
+    ],
+    "canvasFromRun": {
+      "light": "5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": null,
   "downloadBytes": 266796,

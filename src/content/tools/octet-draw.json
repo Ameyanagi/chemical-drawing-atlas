@@ -2,7 +2,7 @@
   "id": "p43",
   "slug": "octet-draw",
   "name": "Octet Draw",
-  "rank": 5,
+  "rank": 7,
   "tier": "alternative",
   "tierReason": "It creates styled 2D chemical documents with reactions, page layout, editable ChemDraw files and vector exports.",
   "summary": "Free desktop software for drawing chemical structures, reaction schemes and publication figures.",
@@ -32,7 +32,10 @@
   "version": {
     "name": "v1.1.0",
     "date": "2026-11-04",
-    "source": "https://github.com/SamChemMan/Octet-Draw/releases/tag/v1.1.0"
+    "source": "https://github.com/SamChemMan/Octet-Draw/releases/tag/v1.1.0",
+    "current": false,
+    "note": "The project website reports that the service is unavailable.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Custom TypeScript SVG renderer; svg2pdf for PDF and resvg/tiny-skia for raster export",

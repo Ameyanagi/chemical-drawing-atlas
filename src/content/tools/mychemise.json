@@ -2,10 +2,10 @@
   "id": "p109",
   "slug": "mychemise",
   "name": "MyChemise",
-  "rank": 114,
+  "rank": 105,
   "tier": "alternative",
-  "tierReason": "The documented editor produces printable 2D chemical drawings with text and shapes, although present-day operation remains unverified.",
-  "summary": "A legacy Java applet for drawing 2D chemical structures and creating animated reaction presentations.",
+  "tierReason": "The standalone application draws chemical structures, text and shapes. Its MOL reader lost bonds in both tests.",
+  "summary": "A legacy Java editor for 2D structures and animated reaction presentations, distributed as an applet and a standalone program.",
   "website": "https://knalltundstinkt.de/englische%20Version/knalltundstinktE.html",
   "repo": null,
   "docs": "https://www.knalltundstinkt.de/MyChemise_englisch/Description.pdf",
@@ -21,7 +21,7 @@
     "source": "https://pubs.sciepub.com/wjce/4/1/1/"
   },
   "platforms": {
-    "macos": false,
+    "macos": true,
     "windows": true,
     "linux": true,
     "web": true,
@@ -30,15 +30,18 @@
     "offline": true
   },
   "version": {
-    "name": null,
+    "name": "17/01",
     "date": null,
-    "source": "https://pubs.sciepub.com/wjce/4/1/1/"
+    "source": "https://knalltundstinkt.de/Download/MyChemiSE/MyChemiSE.jnlp",
+    "current": false,
+    "note": "The standalone editor linked by the publisher reports 17/01 (April 2017). A later release could not be confirmed.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": null,
     "chemistry": null,
-    "ui": "Java applet",
-    "source": "https://link.springer.com/article/10.1186/1758-2946-3-53"
+    "ui": "Java Swing desktop application and legacy applet",
+    "source": "https://knalltundstinkt.de/Download/MyChemiSE/MyChemiSE.jnlp"
   },
   "languages": [
     "Java"
@@ -327,10 +330,10 @@
       "note": null
     },
     "mol-sdf": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://link.springer.com/article/10.1186/1758-2946-3-53",
-      "note": "MOL V2000 import and export; SDF support unverified.",
+      "status": "partial",
+      "evidence": "tested",
+      "source": "https://knalltundstinkt.de/Download/MyChemiSE/MyChemiSE.jnlp",
+      "note": "Pasted V2000 MOL data and exported both structures. The saved files lost bonds and failed valence checks.",
       "engine": {
         "library": "In-house",
         "source": "https://media.springernature.com/original/springer-static/esm/art%3A10.1186%2F1758-2946-3-53/MediaObjects/13321_2011_234_MOESM2_ESM.ZIP"
@@ -428,14 +431,60 @@
     }
   },
   "caveats": [
-    "Requires a Java browser plug-in; current Chrome and Firefox cannot run Java applets.",
-    "Current hosted-editor access and operation were not verified on 2026-11-05.",
-    "Latest release details and software licensing terms remain unverified."
+    "The browser edition requires an obsolete Java plug-in. The standalone Java build ran on macOS.",
+    "The exported PNGs show broken bonds after MOL import. Neither saved structure passed valence checks.",
+    "The latest release and licensing terms remain unconfirmed."
   ],
   "github": null,
-  "hands": null,
+  "hands": {
+    "testedVersion": "17/01",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64",
+    "route": "jar",
+    "artifact": "https://www.knalltundstinkt.de/Download/MyChemiSE/MyChemiSE.jar",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 1349496,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "failed",
+        "input": "mol",
+        "image": "evidence/mychemise/simple.png",
+        "note": "The pasted caffeine MOL lost one bond. The saved MOL had 14 bonds instead of 15 and an invalid nitrogen valence.",
+        "structure": null
+      },
+      {
+        "fixture": "complex",
+        "result": "failed",
+        "input": "mol",
+        "image": "evidence/mychemise/complex.png",
+        "note": "The pasted paclitaxel MOL lost four bonds. The saved MOL had 64 bonds instead of 68 and an invalid carbon valence.",
+        "structure": null
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": null,
+        "image": null,
+        "note": "No rotatable model viewer was found in the standalone editor.",
+        "structure": null
+      }
+    ],
+    "canvas": "evidence/mychemise/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "Ran the standalone Java editor from the publisher’s JNLP package in an isolated environment. Its Info dialog reported 17/01 (April 2017).",
+      "Pasted each supplied V2000 MOL into a blank drawing. Both native PNGs reproduce the broken structures on the canvas.",
+      "The saved MOL files have invalid valences and cannot be compared by InChIKey."
+    ]
+  },
   "perf": null,
-  "downloadBytes": null,
+  "downloadBytes": 1349496,
   "references": [
     "https://www.knalltundstinkt.de/MyChemise_englisch/Description.pdf"
   ],
@@ -448,7 +497,7 @@
     "note": "Author documents a self-developed editor; external chemistry libraries remain unconfirmed."
   },
   "appKind": {
-    "desktop": false,
+    "desktop": true,
     "web": true
   },
   "embedding": {

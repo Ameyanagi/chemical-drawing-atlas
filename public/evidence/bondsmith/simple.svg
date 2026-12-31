@@ -1,0 +1,313 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4.59 4.27 66.00 64.49">
+  <metadata><bondsmith:scene xmlns:bondsmith="https://bioforhumanity.org/bondsmith/scene/1">{
+  "atoms": [
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_1",
+      "implicit_h": 3,
+      "position": {
+        "x": 25.771546541562433,
+        "y": 25.34505855364945
+      }
+    },
+    {
+      "element": "N",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_2",
+      "implicit_h": 0,
+      "position": {
+        "x": 21.321701822563185,
+        "y": 11.64984471899924
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_3",
+      "implicit_h": 1,
+      "position": {
+        "x": 29.78580945557479,
+        "y": -4.7961634663806766e-15
+      }
+    },
+    {
+      "element": "N",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_4",
+      "implicit_h": 0,
+      "position": {
+        "x": 21.321701822563185,
+        "y": -11.649844718999248
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_5",
+      "implicit_h": 0,
+      "position": {
+        "x": 7.6264879879129674,
+        "y": -7.200000000000008
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_6",
+      "implicit_h": 0,
+      "position": {
+        "x": 7.626487987912971,
+        "y": 7.200000000000002
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_7",
+      "implicit_h": 0,
+      "position": {
+        "x": -4.844277826582948,
+        "y": 14.400000000000004
+      }
+    },
+    {
+      "element": "O",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_8",
+      "implicit_h": 0,
+      "position": {
+        "x": -4.844277826582943,
+        "y": 28.8
+      }
+    },
+    {
+      "element": "N",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_9",
+      "implicit_h": 0,
+      "position": {
+        "x": -17.315043641078866,
+        "y": 7.200000000000006
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_10",
+      "implicit_h": 0,
+      "position": {
+        "x": -17.315043641078873,
+        "y": -7.1999999999999975
+      }
+    },
+    {
+      "element": "O",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_11",
+      "implicit_h": 0,
+      "position": {
+        "x": -29.78580945557479,
+        "y": -14.39999999999999
+      }
+    },
+    {
+      "element": "N",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_12",
+      "implicit_h": 0,
+      "position": {
+        "x": -4.844277826582951,
+        "y": -14.400000000000004
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_13",
+      "implicit_h": 3,
+      "position": {
+        "x": -4.844277826582954,
+        "y": -28.8
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_14",
+      "implicit_h": 3,
+      "position": {
+        "x": -29.785809455574785,
+        "y": 14.400000000000007
+      }
+    }
+  ],
+  "bonds": [
+    {
+      "begin": "a_1",
+      "double_bond_offset": "auto",
+      "end": "a_2",
+      "id": "b_1",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_2",
+      "double_bond_offset": "auto",
+      "end": "a_3",
+      "id": "b_2",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_3",
+      "double_bond_offset": "auto",
+      "end": "a_4",
+      "id": "b_3",
+      "order": "double",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_4",
+      "double_bond_offset": "auto",
+      "end": "a_5",
+      "id": "b_4",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_5",
+      "double_bond_offset": "auto",
+      "end": "a_6",
+      "id": "b_5",
+      "order": "double",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_2",
+      "double_bond_offset": "auto",
+      "end": "a_6",
+      "id": "b_6",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_6",
+      "double_bond_offset": "auto",
+      "end": "a_7",
+      "id": "b_7",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_7",
+      "double_bond_offset": "auto",
+      "end": "a_8",
+      "id": "b_8",
+      "order": "double",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_7",
+      "double_bond_offset": "auto",
+      "end": "a_9",
+      "id": "b_9",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_9",
+      "double_bond_offset": "auto",
+      "end": "a_10",
+      "id": "b_10",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_10",
+      "double_bond_offset": "auto",
+      "end": "a_11",
+      "id": "b_11",
+      "order": "double",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_10",
+      "double_bond_offset": "auto",
+      "end": "a_12",
+      "id": "b_12",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_5",
+      "double_bond_offset": "auto",
+      "end": "a_12",
+      "id": "b_13",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_12",
+      "double_bond_offset": "auto",
+      "end": "a_13",
+      "id": "b_14",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_9",
+      "double_bond_offset": "auto",
+      "end": "a_14",
+      "id": "b_15",
+      "order": "single",
+      "stereo": "none"
+    }
+  ],
+  "schema_version": 1,
+  "style_id": "acs_journal_14_4pt",
+  "style_overrides": {},
+  "superatoms": []
+}</bondsmith:scene></metadata>
+  <g id="mol_1">
+    <line x1="64.97" y1="12.99" x2="62.16" y2="21.65" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="64.18" y1="31.73" x2="68.99" y2="38.34" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="68.99" y1="38.34" x2="64.18" y2="44.95" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="65.78" y1="38.34" x2="62.08" y2="43.43" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="56.13" y1="48.56" x2="46.83" y2="45.54" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="46.83" y1="45.54" x2="46.83" y2="31.14" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="49.42" y1="43.66" x2="49.42" y2="33.02" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="56.13" y1="28.12" x2="46.83" y2="31.14" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="46.83" y1="31.14" x2="34.36" y2="23.94" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="35.65" y1="23.94" x2="35.65" y2="14.68" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="33.06" y1="23.94" x2="33.06" y2="14.68" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="34.36" y1="23.94" x2="26.27" y2="28.61" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="21.88" y1="36.18" x2="21.88" y2="45.54" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="21.24" y1="44.42" x2="14.43" y2="48.35" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="22.53" y1="46.66" x2="14.43" y2="51.34" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="21.88" y1="45.54" x2="29.97" y2="50.21" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="46.83" y1="45.54" x2="38.74" y2="50.21" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="34.36" y1="57.78" x2="34.36" y2="67.14" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="17.50" y1="28.61" x2="9.41" y2="23.94" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <text x="56.90" y="30.13" font-family="Arimo, 'Liberation Sans', sans-serif, 'STIX Two Math'" font-size="10.00" font-weight="normal" font-style="normal" fill="#000000" stroke="none" xml:space="preserve">N</text>
+    <text x="56.90" y="53.43" font-family="Arimo, 'Liberation Sans', sans-serif, 'STIX Two Math'" font-size="10.00" font-weight="normal" font-style="normal" fill="#000000" stroke="none" xml:space="preserve">N</text>
+    <text x="30.47" y="12.98" font-family="Arimo, 'Liberation Sans', sans-serif, 'STIX Two Math'" font-size="10.00" font-weight="normal" font-style="normal" fill="#000000" stroke="none" xml:space="preserve">O</text>
+    <text x="18.27" y="34.58" font-family="Arimo, 'Liberation Sans', sans-serif, 'STIX Two Math'" font-size="10.00" font-weight="normal" font-style="normal" fill="#000000" stroke="none" xml:space="preserve">N</text>
+    <text x="5.53" y="56.18" font-family="Arimo, 'Liberation Sans', sans-serif, 'STIX Two Math'" font-size="10.00" font-weight="normal" font-style="normal" fill="#000000" stroke="none" xml:space="preserve">O</text>
+    <text x="30.74" y="56.18" font-family="Arimo, 'Liberation Sans', sans-serif, 'STIX Two Math'" font-size="10.00" font-weight="normal" font-style="normal" fill="#000000" stroke="none" xml:space="preserve">N</text>
+  </g>
+</svg>

@@ -2,7 +2,7 @@
   "id": "p05",
   "slug": "marvin-desktop-suite",
   "name": "Marvin Desktop Suite / MarvinSketch",
-  "rank": 85,
+  "rank": 111,
   "tier": "alternative",
   "tierReason": "MarvinSketch produces publication-quality 2D chemical documents with journal styles, annotations, and multipage layout.",
   "summary": "Desktop software for drawing publication-quality chemical structures, reactions, and multipage documents.",
@@ -30,9 +30,11 @@
     "offline": true
   },
   "version": {
-    "name": "26.1.4",
-    "date": "2026-10-15",
-    "source": "https://docs.chemaxon.com/latest/marvin_history-of-changes.html"
+    "name": "26.1.5",
+    "date": "2026-11-19",
+    "source": "https://docs.chemaxon.com/latest/marvin_history-of-changes.html",
+    "note": "Marvin Desktop Suite, which includes MarvinSketch.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": null,

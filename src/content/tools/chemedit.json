@@ -2,23 +2,23 @@
   "id": "p117",
   "slug": "chemedit",
   "name": "ChemEdit",
-  "rank": 10,
+  "rank": 12,
   "tier": "alternative",
   "tierReason": "End users can draw and save 2D chemical figures with SVG export and ACS styling inside Obsidian.",
   "summary": "Obsidian plugin for drawing chemical structures, editing chemistry files, and maintaining electronic lab notebooks.",
   "website": "https://github.com/ruzx/obsidian-chemedit",
   "repo": "https://github.com/ruzx/obsidian-chemedit",
-  "docs": "https://github.com/ruzx/obsidian-chemedit/blob/7390f9506420cda79a85d3ca6b55403ec8af0c13/README.md",
+  "docs": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/README.md",
   "vendor": "Ruzal Sitdikov",
   "license": {
     "kind": "open-source",
-    "spdx": "MIT",
-    "text": "MIT-licensed Obsidian plugin.",
-    "source": "https://github.com/ruzx/obsidian-chemedit/blob/7390f9506420cda79a85d3ca6b55403ec8af0c13/LICENSE"
+    "spdx": "GPL-3.0-or-later",
+    "text": "GNU GPL version 3 or later",
+    "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package.json"
   },
   "price": {
     "text": "Free",
-    "source": "https://github.com/ruzx/obsidian-chemedit/blob/7390f9506420cda79a85d3ca6b55403ec8af0c13/LICENSE"
+    "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/LICENSE"
   },
   "platforms": {
     "macos": true,
@@ -30,15 +30,16 @@
     "offline": true
   },
   "version": {
-    "name": "1.4.3",
-    "date": "2026-10-21",
-    "source": "https://github.com/ruzx/obsidian-chemedit/releases/tag/1.4.3"
+    "name": "1.8.0",
+    "date": "2026-12-29",
+    "source": "https://github.com/ruzx/obsidian-chemedit/releases/tag/1.8.0",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "SVG through Ketcher/Raphael, Indigo exports, and SmilesDrawer; optional HTML canvas previews.",
     "chemistry": "Indigo via Ketcher standalone, and OpenChemLib.",
     "ui": "React within Obsidian.",
-    "source": "https://github.com/ruzx/obsidian-chemedit/blob/7390f9506420cda79a85d3ca6b55403ec8af0c13/package-lock.json"
+    "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
   },
   "languages": [
     "TypeScript"
@@ -51,8 +52,10 @@
       "note": "Drew single, double, and triple bonds manually.",
       "shot": {
         "image": "evidence/chemedit/f-bonds-core.webp",
-        "caption": "Single, double, and triple bonds on the drawing canvas."
-      }
+        "caption": "Single, double, and triple bonds on the drawing canvas.",
+        "fromRun": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -61,8 +64,10 @@
       "note": "Drew solid wedge, hashed wedge, and wavy bonds.",
       "shot": {
         "image": "evidence/chemedit/f-stereo-bonds.webp",
-        "caption": "Solid wedge, hashed wedge, and wavy bonds on the canvas."
-      }
+        "caption": "Solid wedge, hashed wedge, and wavy bonds on the canvas.",
+        "fromRun": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "yes",
@@ -83,8 +88,10 @@
       "note": "Placed cyclopropane, cyclohexane, and benzene rings.",
       "shot": {
         "image": "evidence/chemedit/f-rings.webp",
-        "caption": "Three-membered, six-membered, and aromatic rings above the ring toolbar."
-      }
+        "caption": "The ring palette in ChemEdit’s embedded Ketcher editor.",
+        "fromRun": "1.8.0 on 31 Dec 2026, macOS 27.0.1 arm64, Chromium (minimal Obsidian modal host)"
+      },
+      "testedVersion": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "yes",
@@ -102,7 +109,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/8f4687fae67a0d741cfc6b4769eff4f94243ff52/documentation/help.md#templates-toolbar",
-      "note": "Placed L-alanine from the structure library."
+      "note": "Placed L-alanine from the structure library.",
+      "testedVersion": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "custom-templates": {
       "status": "yes",
@@ -123,7 +131,8 @@
       "note": null,
       "shot": {
         "image": "evidence/chemedit/f-atom-labels.webp",
-        "caption": "Atom Properties dialog with label, alias, charge, and isotope fields."
+        "caption": "Atom Properties dialog with label, alias, charge, and isotope fields.",
+        "fromRun": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "radicals": {
@@ -133,14 +142,16 @@
       "note": "Monoradical and diradical dots.",
       "shot": {
         "image": "evidence/chemedit/f-radicals.webp",
-        "caption": "Radical selector in the Atom Properties dialog."
+        "caption": "Radical selector in the Atom Properties dialog.",
+        "fromRun": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "keyboard-drawing": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/8f4687fae67a0d741cfc6b4769eff4f94243ff52/packages/ketcher-react/src/script/ui/state/handleHotkeysOverItem.ts#L251",
-      "note": "Number keys changed bond order during drawing."
+      "note": "Number keys changed bond order during drawing.",
+      "testedVersion": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "selection-tools": {
       "status": "partial",
@@ -161,8 +172,10 @@
       "note": "Drew forward and equilibrium arrows.",
       "shot": {
         "image": "evidence/chemedit/f-reaction-arrows.webp",
-        "caption": "Forward and equilibrium arrows on the drawing canvas."
-      }
+        "caption": "Forward and equilibrium arrows on the drawing canvas.",
+        "fromRun": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "mechanism-arrows": {
       "status": "yes",
@@ -171,8 +184,10 @@
       "note": "Drew curved arrow and moved its endpoint handle.",
       "shot": {
         "image": "evidence/chemedit/f-mechanism-arrows.webp",
-        "caption": "Curved arrow with a full arrowhead on the drawing canvas."
-      }
+        "caption": "Curved arrow with a full arrowhead on the drawing canvas.",
+        "fromRun": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "yes",
@@ -222,8 +237,8 @@
       "source": "https://github.com/epam/ketcher/blob/8f4687fae67a0d741cfc6b4769eff4f94243ff52/documentation/help.md#ketcher-molecules-mode",
       "note": null,
       "engine": {
-        "library": "Indigo 1.45.1 (C++ compiled to WebAssembly, indigo-ketcher through ketcher-standalone 3.17.2)",
-        "source": "https://github.com/epam/ketcher/blob/8f4687fae67a0d741cfc6b4769eff4f94243ff52/packages/ketcher-standalone/src/infrastructure/services/struct/indigoWorker.ts#L228"
+        "library": "Indigo 1.49.0 (C++ compiled to WebAssembly, indigo-ketcher through ketcher-standalone 3.21.0)",
+        "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
       }
     },
     "journal-styles": {
@@ -268,8 +283,8 @@
       "source": "https://github.com/epam/ketcher/blob/8f4687fae67a0d741cfc6b4769eff4f94243ff52/documentation/help.md#drawing-atoms",
       "note": "Invalid valence is underlined in red.",
       "engine": {
-        "library": "Ketcher 3.17.2 (TypeScript calcValence/badConn live warnings); Indigo 1.45.1 (WebAssembly explicit structure check)",
-        "source": "https://github.com/epam/ketcher/blob/8f4687fae67a0d741cfc6b4769eff4f94243ff52/packages/ketcher-core/src/domain/entities/struct.ts#L1120"
+        "library": "Ketcher 3.21.0 (TypeScript calcValence/badConn live warnings); Indigo 1.49.0 (WebAssembly explicit structure check)",
+        "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
       }
     },
     "stereo-perception": {
@@ -278,8 +293,8 @@
       "source": "https://github.com/epam/ketcher/blob/8f4687fae67a0d741cfc6b4769eff4f94243ff52/documentation/help.md#stereochemistry",
       "note": null,
       "engine": {
-        "library": "Indigo 1.45.1 (C++ compiled to WebAssembly, calculateCip through ketcher-standalone 3.17.2)",
-        "source": "https://github.com/epam/ketcher/blob/8f4687fae67a0d741cfc6b4769eff4f94243ff52/packages/ketcher-standalone/src/infrastructure/services/struct/indigoWorker.ts#L170"
+        "library": "Indigo 1.49.0 (C++ compiled to WebAssembly, calculateCip through ketcher-standalone 3.21.0)",
+        "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
       }
     },
     "formula-mass": {
@@ -289,12 +304,14 @@
       "note": "Caffeine: C8H10N4O2, molecular weight 194.194, exact mass 194.080.",
       "shot": {
         "image": "evidence/chemedit/f-formula-mass.webp",
-        "caption": "Calculated formula, molecular weight, exact mass, and elemental analysis."
+        "caption": "Calculated formula, molecular weight, exact mass, and elemental analysis.",
+        "fromRun": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
-        "library": "Indigo 1.45.1 (WebAssembly via Ketcher calculate); OpenChemLib JS 9.25.0 fallback; CACTUS and PubChem remote HTTP fallbacks; In-house rough estimate as final fallback",
-        "source": "https://github.com/ruzx/obsidian-chemedit/blob/7390f9506420cda79a85d3ca6b55403ec8af0c13/SharedEln.ts#L9"
-      }
+        "library": "Indigo 1.49.0 (WebAssembly via Ketcher calculate); OpenChemLib JS 9.26.0 fallback; CACTUS and PubChem remote HTTP fallbacks; In-house rough estimate as final fallback",
+        "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
+      },
+      "testedVersion": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "properties": {
       "status": "yes",
@@ -302,8 +319,8 @@
       "source": "https://github.com/ruzx/obsidian-chemedit/blob/7390f9506420cda79a85d3ca6b55403ec8af0c13/ChemDataEngine.ts#L54",
       "note": "OpenChemLib computes logP and TPSA.",
       "engine": {
-        "library": "OpenChemLib JS 9.25.0 (bundled Java-to-JavaScript library, MoleculeProperties.logP and polarSurfaceArea)",
-        "source": "https://github.com/ruzx/obsidian-chemedit/blob/7390f9506420cda79a85d3ca6b55403ec8af0c13/ChemDataEngine.ts#L35"
+        "library": "OpenChemLib JS 9.26.0 (bundled Java-to-JavaScript library, MoleculeProperties.logP and polarSurfaceArea)",
+        "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
       }
     },
     "name-to-structure": {
@@ -313,12 +330,14 @@
       "note": "Web lookup for caffeine returned a structure.",
       "shot": {
         "image": "evidence/chemedit/f-name-to-structure.webp",
-        "caption": "Web name lookup shows caffeine and its resulting structure."
+        "caption": "Web name lookup shows caffeine and its resulting structure.",
+        "fromRun": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "OPSIN, NCI/CADD Chemical Identifier Resolver (CACTUS), and PubChem PUG REST (remote HTTP services, sequential fallbacks)",
         "source": "https://github.com/ruzx/obsidian-chemedit/blob/7390f9506420cda79a85d3ca6b55403ec8af0c13/ChemNavigator.ts#L890"
-      }
+      },
+      "testedVersion": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "yes",
@@ -328,7 +347,8 @@
       "engine": {
         "library": "PubChem PUG REST (remote web service, IUPACName lookup by SMILES)",
         "source": "https://github.com/ruzx/obsidian-chemedit/blob/7390f9506420cda79a85d3ca6b55403ec8af0c13/SharedContextMenu.ts#L58"
-      }
+      },
+      "testedVersion": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "partial",
@@ -362,7 +382,8 @@
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/8f4687fae67a0d741cfc6b4769eff4f94243ff52/packages/ketcher-standalone/src/infrastructure/services/struct/standaloneStructService.ts#L720",
-      "note": "Image Recognition service unavailable; clicking did nothing."
+      "note": "Image Recognition service unavailable; clicking did nothing.",
+      "testedVersion": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "database-lookup": {
       "status": "yes",
@@ -371,21 +392,23 @@
       "note": "Web chemical-name lookup returned caffeine structure.",
       "shot": {
         "image": "evidence/chemedit/f-database-lookup.webp",
-        "caption": "Web lookup for caffeine with a structure result."
+        "caption": "Web lookup for caffeine with a structure result.",
+        "fromRun": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "PubChem PUG REST and NCI/CADD Chemical Identifier Resolver (CACTUS) (remote HTTP services)",
         "source": "https://github.com/ruzx/obsidian-chemedit/blob/7390f9506420cda79a85d3ca6b55403ec8af0c13/ChemNavigator.ts#L892"
-      }
+      },
+      "testedVersion": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "model-3d": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/8f4687fae67a0d741cfc6b4769eff4f94243ff52/documentation/help.md#3d-viewer",
-      "note": "SDF rotates in Miew; SMILES did not generate depth coordinates.",
+      "note": "Miew displayed the supplied SDF with explicit hydrogens.",
       "shot": {
         "image": "evidence/chemedit/f-model-3d.webp",
-        "caption": "Miew dialog displaying a three-dimensional molecular model."
+        "caption": "Miew displays cholesterol with the supplied 3D coordinates."
       },
       "engine": {
         "library": "Miew 0.11.1 through miew-react 0.11.0 (bundled JavaScript/Three.js WebGL viewer in Ketcher)",
@@ -405,12 +428,14 @@
       "note": "Exported caffeine and reopened CDXML in the editor.",
       "shot": {
         "image": "evidence/chemedit/f-cdxml.webp",
-        "caption": "Opened CDXML document displays a caffeine structure."
+        "caption": "Opened CDXML document displays a caffeine structure.",
+        "fromRun": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
-        "library": "Indigo 1.45.1 (C++ compiled to WebAssembly, CDXML import/export through Ketcher 3.17.2)",
-        "source": "https://github.com/epam/Indigo/blob/029211b384de1627d0bc17cb750ed7427d45db91/api/wasm/indigo-ketcher/indigo-ketcher.cpp#L193"
-      }
+        "library": "Indigo 1.49.0 (C++ compiled to WebAssembly, CDXML import/export through Ketcher 3.21.0)",
+        "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
+      },
+      "testedVersion": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "yes",
@@ -418,28 +443,28 @@
       "source": "https://github.com/epam/ketcher/blob/8f4687fae67a0d741cfc6b4769eff4f94243ff52/documentation/help.md#working-with-files",
       "note": "Use Ketcher's own file dialogs.",
       "engine": {
-        "library": "Indigo 1.45.1 (C++ compiled to WebAssembly, CDX import/export through Ketcher 3.17.2)",
-        "source": "https://github.com/epam/Indigo/blob/029211b384de1627d0bc17cb750ed7427d45db91/api/wasm/indigo-ketcher/indigo-ketcher.cpp#L197"
+        "library": "Indigo 1.49.0 (C++ compiled to WebAssembly, CDX import/export through Ketcher 3.21.0)",
+        "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
       }
     },
     "mol-sdf": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/8f4687fae67a0d741cfc6b4769eff4f94243ff52/documentation/help.md#working-with-files",
-      "note": "MOL export reopened; cholesterol 3D SDF imported successfully.",
+      "note": "Loaded cholesterol SDF and retrieved all three MOL files.",
       "engine": {
-        "library": "Ketcher 3.17.2 (TypeScript MolSerializer for ordinary MOL V2000); Indigo 1.45.1 (WebAssembly for query MOL, V3000 and SDF); OpenChemLib JS 9.25.0 (MOL parsing helpers)",
-        "source": "https://github.com/epam/ketcher/blob/8f4687fae67a0d741cfc6b4769eff4f94243ff52/packages/ketcher-core/src/application/formatters/formatterFactory.ts#L82"
+        "library": "Ketcher 3.21.0 (TypeScript MolSerializer for ordinary MOL V2000); Indigo 1.49.0 (WebAssembly for query MOL, V3000 and SDF); OpenChemLib JS 9.26.0 (MOL parsing helpers)",
+        "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
       }
     },
     "smiles": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/ruzx/obsidian-chemedit/blob/7390f9506420cda79a85d3ca6b55403ec8af0c13/README.md#2-smiles-blocks",
-      "note": "Imported fixtures and saved generated Daylight SMILES.",
+      "note": "Imported SMILES through the embedded Ketcher editor.",
       "engine": {
-        "library": "Indigo 1.45.1 (C++ compiled to WebAssembly, SMILES import/export via Ketcher); OpenChemLib JS 9.25.0 (SMILES parsing and MOL-to-SMILES helper)",
-        "source": "https://github.com/epam/Indigo/blob/029211b384de1627d0bc17cb750ed7427d45db91/api/wasm/indigo-ketcher/indigo-ketcher.cpp#L137"
+        "library": "Indigo 1.49.0 (C++ compiled to WebAssembly, SMILES import/export via Ketcher); OpenChemLib JS 9.26.0 (SMILES parsing and MOL-to-SMILES helper)",
+        "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
       }
     },
     "inchi": {
@@ -448,8 +473,8 @@
       "source": "https://github.com/ruzx/obsidian-chemedit/blob/7390f9506420cda79a85d3ca6b55403ec8af0c13/main.ts#L1078",
       "note": null,
       "engine": {
-        "library": "Indigo 1.45.1 with indigo-inchi/InChI (C/C++ compiled into indigo-ketcher WebAssembly)",
-        "source": "https://github.com/epam/Indigo/blob/029211b384de1627d0bc17cb750ed7427d45db91/api/wasm/indigo-ketcher/indigo-ketcher.cpp#L201"
+        "library": "Indigo 1.49.0 with indigo-inchi/InChI (C/C++ compiled into indigo-ketcher WebAssembly)",
+        "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
       }
     },
     "rxn": {
@@ -462,19 +487,21 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/ruzx/obsidian-chemedit/blob/7390f9506420cda79a85d3ca6b55403ec8af0c13/main.ts#L1049",
-      "note": "Saved default SVG exports for all three fixtures."
+      "note": "Save produced SVG with embedded KET data."
     },
     "pdf-export": {
       "status": "partial",
       "evidence": "tested",
       "source": null,
-      "note": "Host PDF rasterizes chemistry; white bonds lose contrast on white."
+      "note": "Host PDF rasterizes chemistry; white bonds lose contrast on white.",
+      "testedVersion": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "png-export": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/8f4687fae67a0d741cfc6b4769eff4f94243ff52/packages/ketcher-react/src/script/ui/data/schema/options-schema.ts#L38",
-      "note": "Default PNG 223×162; high-resolution setting visible but untested."
+      "note": "Default PNG 223×162; high-resolution setting visible but untested.",
+      "testedVersion": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -538,9 +565,8 @@
     }
   },
   "caveats": [
-    "Requires desktop Obsidian; the manifest excludes iOS and Android.",
-    "Complex ChemDraw formatting and proprietary CDXML objects may not round-trip.",
-    "ChemEdit's SDF save option writes MOL data; use Ketcher's own SDF exporter."
+    "The released editor dialog ran in a minimal Chromium host. We did not test integration with a running Obsidian vault.",
+    "The Ketcher editor reported Indigo 1.49.0.0. Its 3D view needed the supplied SDF coordinates."
   ],
   "github": {
     "url": "https://github.com/ruzx/obsidian-chemedit",
@@ -553,22 +579,22 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": "1.4.3",
-    "testedOn": "2026-11-05",
-    "platform": "macOS 27.0.1 arm64",
+    "testedVersion": "1.8.0",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium (minimal Obsidian modal host)",
     "route": "source",
-    "artifact": "https://github.com/ruzx/obsidian-chemedit/releases/download/1.4.3/main.js",
+    "artifact": "https://github.com/ruzx/obsidian-chemedit/releases/tag/1.8.0",
     "ran": true,
     "failure": null,
-    "downloadBytes": 276581879,
-    "installedBytes": 594735104,
+    "downloadBytes": 43962201,
+    "installedBytes": 43970560,
     "captures": [
       {
         "fixture": "simple",
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chemedit/simple.svg",
-        "note": "Automatic SMILES layout; no cleanup or repositioning.",
+        "note": null,
         "structure": "match"
       },
       {
@@ -576,7 +602,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chemedit/complex.svg",
-        "note": "Automatic layout with wedges, hashes, and ABS label; no cleanup.",
+        "note": "Methyl labels overlap near the central rings.",
         "structure": "match"
       },
       {
@@ -584,19 +610,14 @@
         "result": "ok",
         "input": "sdf",
         "image": "evidence/chemedit/threed.png",
-        "note": "SMILES planar; SDF rotates in Miew. Default viewport saved as threed-view.png.",
+        "note": "SMILES appeared planar. Miew displayed the supplied SDF with explicit hydrogens.",
         "structure": "match"
       }
     ],
     "canvas": "evidence/chemedit/canvas.webp",
-    "canvasLight": "evidence/chemedit/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": "evidence/chemedit/canvas-dark.webp",
-    "themes": {
-      "light": true,
-      "dark": true,
-      "how": "in-app setting",
-      "note": "Dark mode changes interface; drawing canvas remains white."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 851.3,
       "paclitaxelMb": 704.7,
@@ -609,19 +630,23 @@
       "note": "Includes required Obsidian host and Electron helpers."
     },
     "observations": [
-      "Default editor colors nitrogen blue and oxygen red.",
-      "Paclitaxel layout includes wedge bonds, hashed bonds, and ABS label.",
-      "Cholesterol SMILES stays planar; supplied 3D SDF rotates in Miew.",
-      "MOL/CDXML previews show black bonds on the dark host background.",
-      "Host PDF rasterizes chemistry; white bonds lose contrast on white."
-    ]
+      "Loaded the unmodified ChemEdit release in a minimal Chromium host for Obsidian dialogs.",
+      "The embedded editor reported Ketcher 3.21.0 and Indigo 1.49.0.0.",
+      "The default ACS 1996 style was unchanged. Only the view zoom changed.",
+      "Save embedded the KET document in each SVG.",
+      "The exported MOL files matched all three reference InChIKeys."
+    ],
+    "canvasFromRun": {
+      "dark": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "1.4.3 on 5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": null,
-  "downloadBytes": 276581879,
+  "downloadBytes": 43962201,
   "references": [
-    "https://github.com/ruzx/obsidian-chemedit",
-    "https://github.com/ruzx/obsidian-chemedit",
-    "https://github.com/ruzx/obsidian-chemedit/blob/main/README.md"
+    "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/LICENSE",
+    "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/README.md",
+    "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package.json"
   ],
   "builtOn": {
     "id": "p117",
@@ -634,7 +659,7 @@
       "SmilesDrawer",
       "Miew"
     ],
-    "source": "https://github.com/ruzx/obsidian-chemedit/blob/7390f9506420cda79a85d3ca6b55403ec8af0c13/KetcherReact.tsx",
+    "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json",
     "note": "Embeds packaged Ketcher; Indigo supplies chemistry, OpenChemLib properties, SmilesDrawer previews, and Miew 3D."
   },
   "appKind": {
@@ -663,7 +688,7 @@
     "origin": "borrowed",
     "name": "Ketcher/Raphaël, SmilesDrawer, and Indigo",
     "language": "TypeScript",
-    "source": "https://github.com/ruzx/obsidian-chemedit/blob/7390f9506420cda79a85d3ca6b55403ec8af0c13/main.ts#L839"
+    "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
   },
   "otherLanguages": [
     {

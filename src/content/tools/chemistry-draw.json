@@ -2,7 +2,7 @@
   "id": "p57",
   "slug": "chemistry-draw",
   "name": "Chemistry Draw",
-  "rank": 92,
+  "rank": 101,
   "tier": "alternative",
   "tierReason": "The desktop editor combines chemical drawing, captions, shapes, ACS styling and vector SVG export for publication figures.",
   "summary": "An offline desktop editor for chemical structures, reactions and biomolecules, built around Ketcher.",
@@ -30,9 +30,10 @@
     "offline": true
   },
   "version": {
-    "name": "chemistry-draw-v0.1.6",
-    "date": "2026-11-04",
-    "source": "https://github.com/spalax-dev/chemistry_draw/releases/tag/chemistry-draw-v0.1.6"
+    "name": "chemistry-draw-v0.3.4",
+    "date": "2026-12-06",
+    "source": "https://github.com/spalax-dev/chemistry_draw/releases/tag/chemistry-draw-v0.3.4",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "SVG through Raphael on screen; native Indigo Renderer for image files.",
@@ -356,10 +357,10 @@
       "note": "Native CDX export absent; native import support unverified."
     },
     "mol-sdf": {
-      "status": "yes",
-      "evidence": "source",
+      "status": "partial",
+      "evidence": "tested",
       "source": "https://github.com/spalax-dev/chemistry_draw/blob/9064819e949d3c4c7d2c2f5888a03894c12a406c/src-tauri/sidecar/src/ffi/indigo.rs",
-      "note": "MOL supported; native converter lacks SDF output.",
+      "note": "MOL export matched both fixtures. Import was not tested.",
       "engine": {
         "library": "Ketcher MolSerializer (TypeScript, MOL V2000); Indigo (native C++ via Rust FFI, other MOL conversion; no SDF output)",
         "source": "https://github.com/epam/ketcher/blob/f4f013e1855b71b0cbd37fc79d55b0cbe51c2371/packages/ketcher-core/src/application/formatters/formatterFactory.ts"
@@ -367,9 +368,9 @@
     },
     "smiles": {
       "status": "yes",
-      "evidence": "source",
+      "evidence": "tested",
       "source": "https://github.com/spalax-dev/chemistry_draw/blob/9064819e949d3c4c7d2c2f5888a03894c12a406c/src-tauri/sidecar/src/tests/convert.rs",
-      "note": "SMILES/MOL round trips and canonical SMILES output.",
+      "note": null,
       "engine": {
         "library": "Indigo (native C++ via Rust FFI; SMILES loading and canonical SMILES output)",
         "source": "https://github.com/spalax-dev/chemistry_draw/blob/9064819e949d3c4c7d2c2f5888a03894c12a406c/src-tauri/sidecar/src/ffi/indigo.rs#L82-L131"
@@ -389,7 +390,7 @@
     },
     "svg-export": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://github.com/spalax-dev/chemistry_draw/blob/9064819e949d3c4c7d2c2f5888a03894c12a406c/README.md#features",
       "note": null
     },
@@ -482,31 +483,55 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": null,
-    "testedOn": "2026-11-05",
+    "testedVersion": "0.3.4",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "source",
-    "artifact": "https://codeload.github.com/spalax-dev/chemistry_draw/tar.gz/refs/tags/chemistry-draw-v0.1.6",
-    "ran": false,
-    "failure": "No macOS arm64 release. Unmodified v0.1.6 source selects Linux x86_64 native libraries and sidecars, requires Linux .so libraries, and supplies no macOS sidecar/resource configuration. Native macOS execution requires patches, which this run forbids. Stopped before installation or launch; see source-compatibility.txt.",
-    "downloadBytes": 2056573,
+    "artifact": "https://codeload.github.com/spalax-dev/chemistry_draw/tar.gz/refs/tags/chemistry-draw-v0.3.4",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 4789848,
     "installedBytes": null,
-    "captures": [],
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/chemistry-draw/simple.svg",
+        "note": null,
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/chemistry-draw/complex.svg",
+        "note": "A Chiral label appears above the drawing. Methyl labels crowd the central ring.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": "smiles",
+        "image": null,
+        "note": "The tested service provides 2D depictions.",
+        "structure": null
+      }
+    ],
     "canvas": null,
     "canvasLight": null,
     "canvasDark": null,
     "themes": null,
     "memory": null,
     "observations": [
-      "Latest stable release inspected: chemistry-draw-v0.1.6 (9064819).",
-      "Release binaries target Linux x86_64 and Windows x64.",
-      "No app was installed or launched.",
-      "No molecule captures or hands-on feature checks were possible.",
-      "Version 0.1.6 appears in source metadata; no app version was observable."
+      "Chemistry Draw’s Rust service generated SVGs directly from SMILES using its pinned Indigo 1.49.0 libraries.",
+      "The release’s unmodified render and convert functions ran as a library on arm64 macOS.",
+      "The desktop Tauri application was not installed. No editor window was captured.",
+      "The MOL and SMILES exports matched both full fixture InChIKeys."
     ]
   },
   "perf": null,
-  "downloadBytes": 2056573,
+  "downloadBytes": 4789848,
   "references": [
     "https://github.com/spalax-dev/chemistry_draw",
     "https://github.com/spalax-dev/chemistry_draw/blob/71cf437e4363cc64eca28845516ada0021d80cec/README.md"

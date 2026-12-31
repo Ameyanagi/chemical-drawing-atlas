@@ -3,9 +3,11 @@ import Layout from '../layouts/Layout.astro';
 import Canvas from '../components/Canvas.astro';
 import Specimen from '../components/Specimen.astro';
 import { href } from '../lib/paths';
-import { inputNote, isTested, loadTools, molecules, structureNotes, testedVersion } from '../lib/tools';
+import { canvasFromRun, canvasImage, captureOf, drawingRunLabel, hasDrawingEvidence, inputNote, isTested, loadTools, molecules, structureNotes, testedVersion, type Tool } from '../lib/tools';
 
-const tools = (await loadTools()).filter((tool) => tool.tier !== 'related' && isTested(tool));
+const tools = (await loadTools()).filter((tool) => isTested(tool) && (tool.tier !== 'related' || hasDrawingEvidence(tool)));
+const canvasMode = (tool: Tool): 'light' | 'dark' => (!canvasImage(tool, 'light') && canvasImage(tool, 'dark') ? 'dark' : 'light');
+const canvasTools = tools.filter((tool) => tool.tier !== 'related' || Boolean(canvasImage(tool, 'light') || canvasImage(tool, 'dark')));
 ---
 <Layout title="Drawings" description="Caffeine, paclitaxel and cholesterol drawn by each tool with default settings, and by ChemDraw in its ACS style.">
   <section class="page py-10">
@@ -17,12 +19,18 @@ const tools = (await loadTools()).filter((tool) => tool.tier !== 'related' && is
     <h2 class="text-3xl">Main canvas</h2>
     <p class="text-muted mt-1 mb-4">The app as you see it while drawing. Select one to enlarge it.</p>
     <div class="wall">
-      {tools.map((tool) => (
-        <div class="bg-paper flex flex-col p-3">
-          <Canvas class="aspect-[4/3]" tool={tool} />
-          <a class="mt-2 font-semibold no-underline" href={href(`tools/${tool.slug}/`)}>{tool.name}</a>
-        </div>
-      ))}
+      {canvasTools.map((tool) => {
+        const mode = canvasMode(tool);
+        const fromRun = canvasFromRun(tool, mode);
+        const run = fromRun ? `Screenshot from ${fromRun}` : drawingRunLabel(tool);
+        return (
+          <div class="bg-paper flex flex-col p-3">
+            <Canvas class="aspect-[4/3]" tool={tool} mode={mode} />
+            <a class="mt-2 font-semibold no-underline" href={href(`tools/${tool.slug}/`)}>{tool.name}{tool.tier === 'related' && <span class="text-muted font-normal"> (related)</span>}</a>
+            {canvasImage(tool, mode) && run && <p class="text-muted text-[0.9rem] [overflow-wrap:anywhere]">{run}</p>}
+          </div>
+        );
+      })}
     </div>
   </section>
   {molecules.map((molecule) => (
@@ -30,17 +38,24 @@ const tools = (await loadTools()).filter((tool) => tool.tier !== 'related' && is
       <h2 class="text-3xl">{molecule.label}</h2>
       <p class="text-muted mt-1 mb-4">{molecule.detail}</p>
       <div class="wall">
-        {tools.map((tool, index) => {
-          const capture = tool.hands?.captures.find((item) => item.fixture === molecule.id);
+        {tools.filter((tool) => {
+          const capture = captureOf(tool, molecule.id);
+          return tool.tier !== 'related' || Boolean(capture?.image || capture?.structure);
+        }).map((tool, index) => {
+          const capture = captureOf(tool, molecule.id);
+          const run = drawingRunLabel(tool) ?? testedVersion(tool);
+          const meta = [
+            run,
+            capture?.image && tool.drawingStyle && `${tool.drawingStyle} style`,
+            capture?.input && inputNote(capture.input),
+          ].filter(Boolean).join(', ');
           return (
             <a class="bg-paper hover:bg-silica flex flex-col p-3 no-underline" href={href(`tools/${tool.slug}/`)}>
               <div class="aspect-[4/3] overflow-hidden"><Specimen tool={tool} fixture={molecule.id} index={index} zoom /></div>
-              <p class="mt-2 font-semibold">{tool.name}</p>
-              <p class="text-muted text-[0.9rem] [overflow-wrap:anywhere]">
-                {testedVersion(tool)}{tool.drawingStyle ? `, ${tool.drawingStyle} style` : ''}{capture?.input ? `, ${inputNote(capture.input)}` : ''}
-              </p>
+              <p class="mt-2 font-semibold">{tool.name}{tool.tier === 'related' && <span class="text-muted font-normal"> (related)</span>}</p>
+              {meta && <p class="text-muted text-[0.9rem] [overflow-wrap:anywhere]">{meta}</p>}
               {capture?.structure && <p class:list={['text-[0.9rem]', capture.structure === 'match' ? 'text-muted' : 'text-oxygen']}>{structureNotes[capture.structure]}</p>}
-              {capture?.image && capture.result === 'failed' && <p class="text-oxygen text-[0.9rem]">{capture.note}</p>}
+              {capture?.image && capture.note && <p class:list={['text-[0.9rem]', capture.result === 'failed' ? 'text-oxygen' : 'text-muted']}>{capture.note}</p>}
             </a>
           );
         })}

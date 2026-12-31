@@ -1,13 +1,15 @@
 ---
 import { href } from '../lib/paths';
-import { canvasZoom, notRunReason, type Tool } from '../lib/tools';
+import { canvasFromRun, canvasZoom, notRunReason, type Tool } from '../lib/tools';
 
 interface Props { tool: Tool; mode?: 'light' | 'dark'; class?: string }
 const { tool, mode = 'light', class: className } = Astro.props;
 const zoom = canvasZoom(tool, mode);
+// A window kept from an earlier session is marked, so it is never read as the current build.
+const fromRun = zoom ? canvasFromRun(tool, mode) : null;
 const absent = tool.hands?.themes ? `No ${mode} mode` : mode === 'dark' ? 'Not checked yet' : 'No screenshot';
 const reason = tool.id === 'p01' ? 'Its license bars showing the interface' : tool.hands?.ran ? absent : notRunReason(tool);
 ---
 {zoom
-  ? <a class:list={['hover:bg-silica block no-underline', className]} href={href(`tools/${tool.slug}/`)} {...zoom}><img class="size-full object-contain" src={zoom['data-zoom']} loading="lazy" decoding="async" alt={`${tool.name} main canvas, ${mode} mode`} /></a>
+  ? <a class:list={['hover:bg-silica block no-underline', { relative: fromRun }, className]} href={href(`tools/${tool.slug}/`)} {...zoom}><img class="size-full object-contain" src={zoom['data-zoom']} loading="lazy" decoding="async" alt={`${tool.name} main canvas, ${mode} mode${fromRun ? `, screenshot from ${fromRun.replace(/\.$/, '')}` : ''}`} />{fromRun && <span class="bg-paper text-muted absolute bottom-0 left-0 px-1 text-[0.7rem] leading-tight" title={`Screenshot from ${fromRun.replace(/\.$/, '')}`} aria-hidden="true">Earlier run</span>}</a>
   : <p class:list={['bg-silica text-muted flex items-center justify-center px-2 text-center text-[0.8rem] leading-tight', className]}>{reason}</p>}

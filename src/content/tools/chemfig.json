@@ -2,7 +2,7 @@
   "id": "p39",
   "slug": "chemfig",
   "name": "chemfig",
-  "rank": 36,
+  "rank": 40,
   "tier": "alternative",
   "tierReason": "Its TeX workflow produces publication-grade 2D structures and reaction documents.",
   "summary": "A TeX package for typesetting 2D chemical structures, reaction schemes, and mechanisms in publication documents.",
@@ -30,9 +30,11 @@
     "offline": true
   },
   "version": {
-    "name": "1.82",
-    "date": "2026-09-19",
-    "source": "https://www.ctan.org/pkg/chemfig"
+    "name": "1.9",
+    "date": "2026-12-28",
+    "source": "https://ctan.org/json/2.0/pkg/chemfig",
+    "note": "Version and date from the CTAN package metadata.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "TikZ/PGF vector graphics through TeX",
@@ -51,8 +53,10 @@
       "note": "Single, double and triple bonds rendered from drawing code.",
       "shot": {
         "image": "evidence/chemfig/f-bonds-core.webp",
-        "caption": "Single, double and triple carbon bonds."
-      }
+        "caption": "Single, double and triple carbon bonds.",
+        "fromRun": "1.82 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.82"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -61,8 +65,10 @@
       "note": "Wedge, hash and TikZ-decorated wavy bonds rendered.",
       "shot": {
         "image": "evidence/chemfig/f-stereo-bonds.webp",
-        "caption": "Solid wedge, hashed wedge and wavy bonds."
-      }
+        "caption": "Solid wedge, hashed wedge and wavy bonds.",
+        "fromRun": "1.82 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.82"
     },
     "special-bonds": {
       "status": "unknown",
@@ -74,7 +80,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://tug.ctan.org/macros/generic/chemfig/chemfig-en.pdf#page=26",
-      "note": "Explicit upper, lower and centered double-bond strokes rendered."
+      "note": "Explicit upper, lower and centered double-bond strokes rendered.",
+      "testedVersion": "1.82"
     },
     "rings": {
       "status": "yes",
@@ -83,8 +90,10 @@
       "note": "Three-, five-, six-membered and aromatic circle rings rendered.",
       "shot": {
         "image": "evidence/chemfig/f-rings.webp",
-        "caption": "Three-, five-, six-membered and aromatic rings."
-      }
+        "caption": "Three-, five-, six-membered and aromatic rings.",
+        "fromRun": "1.82 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.82"
     },
     "conformers": {
       "status": "partial",
@@ -102,19 +111,22 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Undefined built-in Ph alias produced an empty page."
+      "note": "Undefined built-in Ph alias produced an empty page.",
+      "testedVersion": "1.82"
     },
     "custom-templates": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://tug.ctan.org/macros/generic/chemfig/chemfig-en.pdf#page=27",
-      "note": "Saved ester submolecule code expanded twice in different structures."
+      "note": "Saved ester submolecule code expanded twice in different structures.",
+      "testedVersion": "1.82"
     },
     "abbreviations": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://tug.ctan.org/macros/generic/chemfig/chemfig-en.pdf#page=27",
-      "note": "Custom submolecule expansion worked; built-in Ph was absent."
+      "note": "Custom submolecule expansion worked; built-in Ph was absent.",
+      "testedVersion": "1.82"
     },
     "atom-labels": {
       "status": "yes",
@@ -123,8 +135,10 @@
       "note": "Carbon isotope and positive nitrogen charge rendered.",
       "shot": {
         "image": "evidence/chemfig/f-atom-labels.webp",
-        "caption": "Carbon isotope and positively charged nitrogen labels."
-      }
+        "caption": "Carbon isotope and positively charged nitrogen labels.",
+        "fromRun": "1.82 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.82"
     },
     "radicals": {
       "status": "yes",
@@ -133,8 +147,10 @@
       "note": "Oxygen radical dot and lone pair rendered.",
       "shot": {
         "image": "evidence/chemfig/f-radicals.webp",
-        "caption": "Oxygen with a radical dot and lone pair."
-      }
+        "caption": "Oxygen with a radical dot and lone pair.",
+        "fromRun": "1.82 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.82"
     },
     "keyboard-drawing": {
       "status": "unknown",
@@ -161,8 +177,10 @@
       "note": "Forward and equilibrium reaction arrows rendered.",
       "shot": {
         "image": "evidence/chemfig/f-reaction-arrows.webp",
-        "caption": "Forward and equilibrium reaction arrows."
-      }
+        "caption": "Forward and equilibrium reaction arrows.",
+        "fromRun": "1.82 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.82"
     },
     "mechanism-arrows": {
       "status": "yes",
@@ -171,8 +189,10 @@
       "note": "Curved full-head arrow rendered through chemmove and TikZ.",
       "shot": {
         "image": "evidence/chemfig/f-mechanism-arrows.webp",
-        "caption": "Curved arrow above a carbon–oxygen double bond."
-      }
+        "caption": "Curved arrow above a carbon–oxygen double bond.",
+        "fromRun": "1.82 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.82"
     },
     "reaction-data": {
       "status": "unknown",
@@ -262,7 +282,8 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Six-bond carbon rendered without a chemical validation warning."
+      "note": "Six-bond carbon rendered without a chemical validation warning.",
+      "testedVersion": "1.82"
     },
     "stereo-perception": {
       "status": "unknown",
@@ -286,7 +307,8 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Direct caffeine input printed its name as a label."
+      "note": "Direct caffeine input printed its name as a label.",
+      "testedVersion": "1.82"
     },
     "structure-to-name": {
       "status": "unknown",
@@ -307,8 +329,10 @@
       "note": "Graphical R-group label only; query semantics were not tested.",
       "shot": {
         "image": "evidence/chemfig/f-markush.webp",
-        "caption": "Structure with a graphical R-group label."
-      }
+        "caption": "Structure with a graphical R-group label.",
+        "fromRun": "1.82 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.82"
     },
     "polymers": {
       "status": "partial",
@@ -350,7 +374,8 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Direct CDXML through TeX input failed; no native importer."
+      "note": "Direct CDXML through TeX input failed; no native importer.",
+      "testedVersion": "1.82"
     },
     "cdx": {
       "status": "unknown",
@@ -362,13 +387,15 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Direct MOL input failed; conversion required external mol2chemfig."
+      "note": "Direct MOL input failed; conversion required external mol2chemfig.",
+      "testedVersion": "1.82"
     },
     "smiles": {
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Direct SMILES produced overlapping labels; external conversion required."
+      "note": "Direct SMILES produced overlapping labels; external conversion required.",
+      "testedVersion": "1.82"
     },
     "inchi": {
       "status": "unknown",
@@ -386,23 +413,26 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Native output-format request rejected SVG."
+      "note": "Native output-format request rejected SVG.",
+      "testedVersion": "1.82"
     },
     "pdf-export": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://tug.ctan.org/macros/generic/chemfig/chemfig-en.pdf#page=6",
-      "note": "Vector PDFs compiled with Tectonic using default drawing settings.",
+      "note": "Compiled default chemfig diagrams to standalone PDF files with Tectonic.",
       "shot": {
         "image": "evidence/chemfig/f-pdf-export.webp",
-        "caption": "A rendered structure in a PDF viewer."
+        "caption": "A rendered structure in a PDF viewer.",
+        "fromRun": "1.82 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "png-export": {
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Native request rejected PNG; pdftoppm rasterization was external."
+      "note": "Native request rejected PNG; pdftoppm rasterization was external.",
+      "testedVersion": "1.82"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -432,7 +462,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://tug.ctan.org/macros/generic/chemfig/chemfig-en.pdf#page=6",
-      "note": "Rendered through a TeX compiler without an editor GUI."
+      "note": "Ran the TeX compiler from the command line."
     },
     "mcp-agents": {
       "status": "unknown",
@@ -472,22 +502,22 @@
   ],
   "github": null,
   "hands": {
-    "testedVersion": "1.82",
-    "testedOn": "2026-11-05",
+    "testedVersion": "1.9",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "tex",
     "artifact": "chemfig.zip",
     "ran": true,
     "failure": null,
-    "downloadBytes": 1733375,
-    "installedBytes": 2199552,
+    "downloadBytes": 899039,
+    "installedBytes": 1294336,
     "captures": [
       {
         "fixture": "simple",
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chemfig/simple.png",
-        "note": "SMILES converted by mol2chemfig; chemfig rendered default layout.",
+        "note": "Used the default mol2chemfig layout.",
         "structure": null
       },
       {
@@ -495,7 +525,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chemfig/complex.png",
-        "note": "SMILES converted by mol2chemfig; default layout retained, including overlapping core bonds.",
+        "note": "The default mol2chemfig layout retains overlapping central bonds.",
         "structure": null
       },
       {
@@ -503,19 +533,14 @@
         "result": "unsupported",
         "input": "sdf",
         "image": null,
-        "note": "No interactive 3D view; cholesterol not loaded.",
+        "note": "No interactive 3D viewer. Cholesterol was not loaded.",
         "structure": null
       }
     ],
-    "canvas": "evidence/chemfig/canvas.webp",
+    "canvas": null,
     "canvasLight": "evidence/chemfig/canvas-light.webp",
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": "No GUI; fixed white TeX output shown in Preview."
-    },
+    "themes": null,
     "memory": {
       "idleMb": null,
       "paclitaxelMb": null,
@@ -528,18 +553,18 @@
       "note": "Paclitaxel compiled successfully; CLI exits, so persistent idle and loaded memory are unavailable."
     },
     "observations": [
-      "No GUI; window captures show an isolated Preview viewer.",
-      "Chemfig does not read SMILES; mol2chemfig supplied drawing code and layout.",
-      "Caffeine required MOL fallback after the original SMILES conversion failed.",
-      "Paclitaxel phenyl rings became wavy through an external converter defect.",
-      "No interactive 3D view; PNGs were converted externally from TeX PDFs.",
-      "Redraw: current Kekule SMILES converted successfully for caffeine and paclitaxel; previous converter failures no longer occur.",
-      "Redraw: mol2chemfig supplied layout without manual geometry or style changes; paclitaxel central bonds overlap.",
-      "Redraw: both standalone PDFs were rasterized with pdftoppm at 300 dpi; PNGs contain only the drawings."
-    ]
+      "mol2chemfigPy3 1.6.1 converted the Kekulé SMILES and supplied both layouts.",
+      "chemfig 1.9 rendered the unedited code in standalone TeX documents.",
+      "Tectonic 0.17.0 produced PDFs. pdftoppm rasterized them at 300 dpi.",
+      "The TeX package has no application window or interactive 3D viewer."
+    ],
+    "canvasFromRun": {
+      "light": "1.82 on 5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "1.82"
   },
   "perf": null,
-  "downloadBytes": 1733375,
+  "downloadBytes": 899039,
   "references": [
     "https://www.ctan.org/pkg/chemfig"
   ],

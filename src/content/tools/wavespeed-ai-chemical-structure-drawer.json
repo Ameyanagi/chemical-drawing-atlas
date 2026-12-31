@@ -2,7 +2,7 @@
   "id": "p136",
   "slug": "wavespeed-ai-chemical-structure-drawer",
   "name": "WaveSpeed AI Chemical Structure Drawer",
-  "rank": 43,
+  "rank": 50,
   "tier": "alternative",
   "tierReason": "A standalone molecular drawing editor with documented vector SVG export for publication figures.",
   "summary": "Browser editor for drawing molecules, calculating properties, exporting images and structure files, and viewing 3D models.",
@@ -32,7 +32,8 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://wavespeed.ai/free-tools/chemical-structure-drawer"
+    "source": "https://wavespeed.ai/free-tools/chemical-structure-drawer",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": null,
@@ -49,8 +50,10 @@
       "note": "Drew all three orders and changed a single bond.",
       "shot": {
         "image": "evidence/wavespeed-ai-chemical-structure-drawer/f-bonds-core.webp",
-        "caption": "Single, double, and triple bond tools beside the drawing canvas."
-      }
+        "caption": "Single, double, and triple bond tools beside the drawing canvas.",
+        "fromRun": "cBQ3oDFlZ9g0696A_FKvj on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "cBQ3oDFlZ9g0696A_FKvj"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -59,8 +62,10 @@
       "note": "Placed wedge, hashed, and wavy bonds.",
       "shot": {
         "image": "evidence/wavespeed-ai-chemical-structure-drawer/f-stereo-bonds.webp",
-        "caption": "Wedge, hashed, and wavy bond tools beside a structure."
-      }
+        "caption": "Wedge, hashed, and wavy bond tools beside a structure.",
+        "fromRun": "cBQ3oDFlZ9g0696A_FKvj on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "cBQ3oDFlZ9g0696A_FKvj"
     },
     "special-bonds": {
       "status": "unknown",
@@ -81,8 +86,10 @@
       "note": "Placed benzene and cyclohexane.",
       "shot": {
         "image": "evidence/wavespeed-ai-chemical-structure-drawer/f-rings.webp",
-        "caption": "Aromatic and ring-size tools beside a caffeine structure."
-      }
+        "caption": "Aromatic and ring-size tools beside a caffeine structure.",
+        "fromRun": "cBQ3oDFlZ9g0696A_FKvj on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "cBQ3oDFlZ9g0696A_FKvj"
     },
     "conformers": {
       "status": "unknown",
@@ -100,7 +107,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://wavespeed.ai/free-tools/chemical-structure-drawer#structure-drawer-tool",
-      "note": "Placed carboxylic acid from functional groups."
+      "note": "Placed carboxylic acid from functional groups.",
+      "testedVersion": "cBQ3oDFlZ9g0696A_FKvj"
     },
     "custom-templates": {
       "status": "unknown",
@@ -121,7 +129,8 @@
       "note": null,
       "shot": {
         "image": "evidence/wavespeed-ai-chemical-structure-drawer/f-atom-labels.webp",
-        "caption": "Element labels and charge controls beside a caffeine structure."
+        "caption": "Element labels and charge controls beside a caffeine structure.",
+        "fromRun": "cBQ3oDFlZ9g0696A_FKvj on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "radicals": {
@@ -140,7 +149,8 @@
       "status": "partial",
       "evidence": "ui",
       "source": null,
-      "note": "Select and move tool visible."
+      "note": "Select and move tool visible.",
+      "testedVersion": "cBQ3oDFlZ9g0696A_FKvj"
     },
     "perspective": {
       "status": "unknown",
@@ -209,7 +219,8 @@
       "note": null,
       "shot": {
         "image": "evidence/wavespeed-ai-chemical-structure-drawer/f-cleanup.webp",
-        "caption": "Clean up command above the drawing canvas."
+        "caption": "Clean up command above the drawing canvas.",
+        "fromRun": "cBQ3oDFlZ9g0696A_FKvj on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit.js (WebAssembly; CoordGen 2D layout)",
@@ -269,21 +280,24 @@
       "note": "Paclitaxel stereocentres displayed R/S labels.",
       "shot": {
         "image": "evidence/wavespeed-ai-chemical-structure-drawer/f-stereo-perception.webp",
-        "caption": "Molecular structure with R and S stereochemical labels."
+        "caption": "Molecular structure with R and S stereochemical labels.",
+        "fromRun": "cBQ3oDFlZ9g0696A_FKvj on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit.js (WebAssembly)",
         "source": "https://wavespeed.ai/_next/static/chunks/80076.e761f423c867abdd.js"
-      }
+      },
+      "testedVersion": "cBQ3oDFlZ9g0696A_FKvj"
     },
     "formula-mass": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://wavespeed.ai/free-tools/chemical-structure-drawer#structure-drawer-faq",
-      "note": "Caffeine: C8H10N4O2, 194.194 g/mol.",
+      "note": null,
       "shot": {
         "image": "evidence/wavespeed-ai-chemical-structure-drawer/f-formula-mass.webp",
-        "caption": "Caffeine structure with its formula and molecular weight."
+        "caption": "Caffeine structure with its formula and molecular weight.",
+        "fromRun": "cBQ3oDFlZ9g0696A_FKvj on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit.js (WebAssembly masses and implicit hydrogens); In-house (formula assembly)",
@@ -294,10 +308,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://wavespeed.ai/free-tools/chemical-structure-drawer#structure-drawer-faq",
-      "note": "Caffeine logP and TPSA displayed.",
+      "note": null,
       "shot": {
         "image": "evidence/wavespeed-ai-chemical-structure-drawer/f-properties.webp",
-        "caption": "Caffeine structure with logP and TPSA values."
+        "caption": "Caffeine structure with logP and TPSA values.",
+        "fromRun": "cBQ3oDFlZ9g0696A_FKvj on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit.js (WebAssembly)",
@@ -308,13 +323,15 @@
       "status": "no",
       "evidence": "tested",
       "source": "https://wavespeed.ai/free-tools/chemical-structure-drawer#structure-drawer-faq",
-      "note": "Caffeine entered as text was rejected."
+      "note": "Caffeine entered as text was rejected.",
+      "testedVersion": "cBQ3oDFlZ9g0696A_FKvj"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "Name field is manually entered; no naming command found."
+      "note": "Name field is manually entered; no naming command found.",
+      "testedVersion": "cBQ3oDFlZ9g0696A_FKvj"
     },
     "nmr-prediction": {
       "status": "no",
@@ -356,10 +373,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://wavespeed.ai/free-tools/chemical-structure-drawer#structure-drawer-faq",
-      "note": "SDF displayed as rotatable ball-and-stick model.",
+      "note": null,
       "shot": {
         "image": "evidence/wavespeed-ai-chemical-structure-drawer/f-model-3d.webp",
-        "caption": "Ball-and-stick structure in the 3D viewer."
+        "caption": "Ball-and-stick structure in the 3D viewer.",
+        "fromRun": "cBQ3oDFlZ9g0696A_FKvj on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "OpenChemLib JS (JavaScript conformers and MMFF94); 3Dmol.js (JavaScript viewer)",
@@ -376,7 +394,8 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "CDXML file rejected as unsupported."
+      "note": "CDXML file rejected as unsupported.",
+      "testedVersion": "cBQ3oDFlZ9g0696A_FKvj"
     },
     "cdx": {
       "status": "unknown",
@@ -388,7 +407,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://wavespeed.ai/free-tools/chemical-structure-drawer#structure-drawer-faq",
-      "note": "Opened MOL and 3D SDF; exported MOL and SDF.",
+      "note": null,
       "engine": {
         "library": "RDKit.js (WebAssembly); In-house (MOL/SDF parsing and SDF writing)",
         "source": "https://wavespeed.ai/_next/static/chunks/77134.7ba20c5fb809f820.js"
@@ -398,7 +417,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://wavespeed.ai/free-tools/chemical-structure-drawer#structure-drawer-faq",
-      "note": "Loaded SMILES and exported canonical SMILES.",
+      "note": null,
       "engine": {
         "library": "RDKit.js (WebAssembly)",
         "source": "https://wavespeed.ai/_next/static/chunks/80076.e761f423c867abdd.js"
@@ -424,19 +443,21 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://wavespeed.ai/free-tools/chemical-structure-drawer#structure-drawer-faq",
-      "note": "Downloaded default SVG drawings."
+      "note": null
     },
     "pdf-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "Export menu has no PDF option."
+      "note": "Export menu has no PDF option.",
+      "testedVersion": "cBQ3oDFlZ9g0696A_FKvj"
     },
     "png-export": {
       "status": "partial",
       "evidence": "tested",
       "source": null,
-      "note": "PNG exported at 3×; no DPI control found."
+      "note": "PNG exported at 3×; no DPI control found.",
+      "testedVersion": "cBQ3oDFlZ9g0696A_FKvj"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -506,8 +527,8 @@
   ],
   "github": null,
   "hands": {
-    "testedVersion": "cBQ3oDFlZ9g0696A_FKvj",
-    "testedOn": "2026-11-05",
+    "testedVersion": "S38oFeUr_QTYPbDSQkkYk",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "hosted",
     "artifact": "https://wavespeed.ai/free-tools/chemical-structure-drawer",
@@ -521,7 +542,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/wavespeed-ai-chemical-structure-drawer/simple.svg",
-        "note": null,
+        "note": "Automatic SMILES layout.",
         "structure": "match"
       },
       {
@@ -529,27 +550,22 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/wavespeed-ai-chemical-structure-drawer/complex.svg",
-        "note": "Canvas shows R/S labels; default SVG export omits them.",
+        "note": "Automatic SMILES layout.",
         "structure": "match"
       },
       {
         "fixture": "threed",
         "result": "ok",
-        "input": "sdf",
+        "input": "smiles",
         "image": "evidence/wavespeed-ai-chemical-structure-drawer/threed.png",
-        "note": "SMILES build remained pending; 3D SDF opened and rotated.",
+        "note": "Default rotatable cholesterol model.",
         "structure": "match"
       }
     ],
     "canvas": "evidence/wavespeed-ai-chemical-structure-drawer/canvas.webp",
-    "canvasLight": "evidence/wavespeed-ai-chemical-structure-drawer/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": "evidence/wavespeed-ai-chemical-structure-drawer/canvas-dark.webp",
-    "themes": {
-      "light": true,
-      "dark": true,
-      "how": "in-app setting",
-      "note": null
-    },
+    "themes": null,
     "memory": {
       "idleMb": 477,
       "paclitaxelMb": 506,
@@ -562,12 +578,14 @@
       "note": null
     },
     "observations": [
-      "Hosted build identifier comes from the page's Next.js payload.",
-      "Default canvas uses a dark background and element colors.",
-      "Paclitaxel shows R/S labels on canvas, omitted from default SVG.",
-      "Cholesterol SMILES-to-3D remained pending before SDF fallback.",
-      "Default 3D view uses ball-and-stick, colored by element."
-    ]
+      "The editor loaded SMILES and exported SVG and MOL files without cleanup.",
+      "Paclitaxel displayed R/S labels in the editor.",
+      "The 3D view built a cholesterol conformer with 74 atoms and reported MMFF94 energy."
+    ],
+    "canvasFromRun": {
+      "dark": "cBQ3oDFlZ9g0696A_FKvj on 5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "cBQ3oDFlZ9g0696A_FKvj"
   },
   "perf": {
     "kind": "web",

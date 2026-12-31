@@ -2,7 +2,7 @@
   "id": "p48",
   "slug": "chemcanvas",
   "name": "ChemCanvas",
-  "rank": 30,
+  "rank": 34,
   "tier": "alternative",
   "tierReason": "Standalone drawing tools, multipage documents, rich text and vector export support publication-grade 2D chemical figures.",
   "summary": "A desktop editor for drawing 2D chemical structures, reaction schemes and mechanisms.",
@@ -30,9 +30,10 @@
     "offline": true
   },
   "version": {
-    "name": "v0.14.8",
-    "date": "2026-08-13",
-    "source": "https://github.com/ksharindam/chemcanvas/releases/tag/v0.14.8"
+    "name": "v0.15.2",
+    "date": "2026-12-07",
+    "source": "https://github.com/ksharindam/chemcanvas/releases/tag/v0.15.2",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Qt QGraphicsScene and QPainter; custom SVG serialization",
@@ -51,8 +52,10 @@
       "note": "Tools selected; computer-use drag failed with noWindowsAvailable.",
       "shot": {
         "image": "evidence/chemcanvas/f-bonds-core.webp",
-        "caption": "Single, double, and triple bond tools above a caffeine drawing."
-      }
+        "caption": "Single, double, and triple bond tools above a caffeine drawing.",
+        "fromRun": "0.14.8 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.14.8"
     },
     "stereo-bonds": {
       "status": "partial",
@@ -61,8 +64,10 @@
       "note": "Imported wedges; manual drawing blocked by computer-use drag error.",
       "shot": {
         "image": "evidence/chemcanvas/f-stereo-bonds.webp",
-        "caption": "Solid and hashed wedges in a structure and the bond toolbar."
-      }
+        "caption": "Solid and hashed wedges in a structure and the bond toolbar.",
+        "fromRun": "0.14.8 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.14.8"
     },
     "special-bonds": {
       "status": "yes",
@@ -83,8 +88,10 @@
       "note": "Placed a benzene ring from the palette.",
       "shot": {
         "image": "evidence/chemcanvas/f-rings.webp",
-        "caption": "Ring templates, including benzene, beside the canvas."
-      }
+        "caption": "Ring templates, including benzene, beside the canvas.",
+        "fromRun": "0.14.8 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.14.8"
     },
     "conformers": {
       "status": "yes",
@@ -93,7 +100,8 @@
       "note": "Built-in cyclohexane chair template.",
       "shot": {
         "image": "evidence/chemcanvas/f-conformers.webp",
-        "caption": "The template palette includes a cyclohexane chair."
+        "caption": "The template palette includes a cyclohexane chair.",
+        "fromRun": "0.14.8 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "chains": {
@@ -106,7 +114,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/ksharindam/chemcanvas/blob/2c62054be57e3d0f77ed0c980397995b1def6563/chemcanvas/template_manager.py#L37-L39",
-      "note": "Selected Alanine from the library and inserted it."
+      "note": "Selected Alanine from the library and inserted it.",
+      "testedVersion": "0.14.8"
     },
     "custom-templates": {
       "status": "yes",
@@ -121,7 +130,8 @@
       "note": "Groups including Ph, OAc and OCH3 expand into structures.",
       "shot": {
         "image": "evidence/chemcanvas/f-abbreviations.webp",
-        "caption": "Functional group palette with Ph, COOH, OEt, and other labels."
+        "caption": "Functional group palette with Ph, COOH, OEt, and other labels.",
+        "fromRun": "0.14.8 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "atom-labels": {
@@ -131,7 +141,8 @@
       "note": "Editable symbols, charges and isotope numbers.",
       "shot": {
         "image": "evidence/chemcanvas/f-atom-labels.webp",
-        "caption": "Element palette and charge controls beside the drawing canvas."
+        "caption": "Element palette and charge controls beside the drawing canvas.",
+        "fromRun": "0.14.8 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "radicals": {
@@ -162,13 +173,15 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/ksharindam/chemcanvas/blob/2c62054be57e3d0f77ed0c980397995b1def6563/chemcanvas/tools.py#L2696-L2703",
-      "note": "Arrow tools selected; computer-use drag failed with noWindowsAvailable."
+      "note": "Arrow tools selected; computer-use drag failed with noWindowsAvailable.",
+      "testedVersion": "0.14.8"
     },
     "mechanism-arrows": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/ksharindam/chemcanvas/blob/2c62054be57e3d0f77ed0c980397995b1def6563/chemcanvas/tools.py#L1685-L1737",
-      "note": "Electron Pair Shift selected; computer-use drag failed with noWindowsAvailable."
+      "note": "Electron Pair Shift selected; computer-use drag failed with noWindowsAvailable.",
+      "testedVersion": "0.14.8"
     },
     "reaction-data": {
       "status": "yes",
@@ -270,7 +283,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No formula or mass command found in inspected UI."
+      "note": "No formula or mass command found in inspected UI.",
+      "testedVersion": "0.14.8"
     },
     "properties": {
       "status": "unknown",
@@ -286,13 +300,15 @@
       "engine": {
         "library": "PubChem PUG REST web service",
         "source": "https://github.com/ksharindam/chemcanvas/blob/2c62054be57e3d0f77ed0c980397995b1def6563/chemcanvas/template_manager.py#L697-L723"
-      }
+      },
+      "testedVersion": "0.14.8"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No structure-to-name command found in inspected UI."
+      "note": "No structure-to-name command found in inspected UI.",
+      "testedVersion": "0.14.8"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -307,7 +323,8 @@
       "note": "R-group labels in the functional-group palette.",
       "shot": {
         "image": "evidence/chemcanvas/f-markush.webp",
-        "caption": "The functional group palette includes an R label."
+        "caption": "The functional group palette includes an R label.",
+        "fromRun": "0.14.8 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "polymers": {
@@ -336,13 +353,15 @@
       "engine": {
         "library": "PubChem PUG REST web service",
         "source": "https://github.com/ksharindam/chemcanvas/blob/2c62054be57e3d0f77ed0c980397995b1def6563/chemcanvas/template_manager.py#L697-L723"
-      }
+      },
+      "testedVersion": "0.14.8"
     },
     "model-3d": {
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "3D SDF opened as flat drawing; no model viewport."
+      "note": "3D SDF opened as flat drawing; no model viewport.",
+      "testedVersion": "0.14.8"
     },
     "crystals": {
       "status": "unknown",
@@ -358,22 +377,25 @@
       "engine": {
         "library": "In-house (Python CDXML reader/writer)",
         "source": "https://github.com/ksharindam/chemcanvas/blob/2c62054be57e3d0f77ed0c980397995b1def6563/chemcanvas/fileformat_cdxml.py"
-      }
+      },
+      "testedVersion": "0.14.8"
     },
     "cdx": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "CDX absent from inspected file-format lists."
+      "note": "CDX absent from inspected file-format lists.",
+      "testedVersion": "0.14.8"
     },
     "mol-sdf": {
-      "status": "yes",
+      "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/ksharindam/chemcanvas/blob/2c62054be57e3d0f77ed0c980397995b1def6563/chemcanvas/fileformat_molfile.py#L20-L22",
-      "note": "MOL exported/reopened; cholesterol SDF imported as a flat drawing.",
+      "note": "Paclitaxel MOL contains eleven zero-order bonds.",
       "shot": {
         "image": "evidence/chemcanvas/f-mol-sdf.webp",
-        "caption": "An SDF file displayed as a flat molecular drawing."
+        "caption": "An SDF file displayed as a flat molecular drawing.",
+        "fromRun": "0.14.8 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (Python V2000 MOL reader/writer; SDF reader)",
@@ -381,13 +403,14 @@
       }
     },
     "smiles": {
-      "status": "yes",
+      "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/ksharindam/chemcanvas/blob/2c62054be57e3d0f77ed0c980397995b1def6563/chemcanvas/fileformat_smiles.py",
-      "note": "SMILES files imported; Generate SMILES produced caffeine output.",
+      "note": "Both imports succeeded. Paclitaxel SMILES generation raised NameError.",
       "shot": {
         "image": "evidence/chemcanvas/f-smiles.webp",
-        "caption": "A SMILES file displayed as a caffeine drawing."
+        "caption": "A SMILES file displayed as a caffeine drawing.",
+        "fromRun": "0.14.8 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Ported from OASA (adapted Python SMILES reader/writer)",
@@ -398,31 +421,35 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "InChI absent from inspected file-format lists."
+      "note": "InChI absent from inspected file-format lists.",
+      "testedVersion": "0.14.8"
     },
     "rxn": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "RXN absent from inspected file-format lists."
+      "note": "RXN absent from inspected file-format lists.",
+      "testedVersion": "0.14.8"
     },
     "svg-export": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://ksharindam.github.io/chemcanvas/#features",
-      "note": "Saved default cropped vector SVG for both fixtures."
+      "note": null
     },
     "pdf-export": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/ksharindam/chemcanvas/blob/2c62054be57e3d0f77ed0c980397995b1def6563/chemcanvas/main.py#L851-L875",
-      "note": "Saved caffeine PDF with default settings."
+      "note": "Saved caffeine PDF with default settings.",
+      "testedVersion": "0.14.8"
     },
     "png-export": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/ksharindam/chemcanvas/blob/2c62054be57e3d0f77ed0c980397995b1def6563/chemcanvas/settings_ui.py#L280-L291",
-      "note": "Default PNG exported at 100 DPI; resolution control present."
+      "note": "Default PNG exported at 100 DPI; resolution control present.",
+      "testedVersion": "0.14.8"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -501,22 +528,22 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": "0.14.8",
-    "testedOn": "2026-11-05",
+    "testedVersion": "0.15.2",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "source",
-    "artifact": "https://github.com/ksharindam/chemcanvas/archive/refs/tags/v0.14.8.zip",
+    "artifact": "https://github.com/ksharindam/chemcanvas/archive/refs/tags/v0.15.2.zip",
     "ran": true,
     "failure": null,
-    "downloadBytes": 363881,
-    "installedBytes": 156061696,
+    "downloadBytes": 453630,
+    "installedBytes": 2203648,
     "captures": [
       {
         "fixture": "simple",
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chemcanvas/simple.svg",
-        "note": "Automatic layout retained; window zoomed to 200%.",
+        "note": null,
         "structure": "match"
       },
       {
@@ -524,27 +551,22 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chemcanvas/complex.svg",
-        "note": "Automatic layout retained, including overlapping bonds and labels.",
+        "note": "Some atom labels overlap. The exported MOL contains eleven zero-order bonds. Reading its short records permissively gave a different InChIKey.",
         "structure": "mismatch"
       },
       {
         "fixture": "threed",
         "result": "unsupported",
-        "input": "sdf",
+        "input": "smiles",
         "image": null,
-        "note": "Opens the 3D file as a flat drawing",
+        "note": "No interactive 3D viewer in the tested drawing interface.",
         "structure": null
       }
     ],
     "canvas": "evidence/chemcanvas/canvas.webp",
-    "canvasLight": "evidence/chemcanvas/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": "evidence/chemcanvas/canvas-dark.webp",
-    "themes": {
-      "light": true,
-      "dark": true,
-      "how": "follows system",
-      "note": "Dark interface; drawing canvas remains white."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 86.59,
       "paclitaxelMb": 95.91,
@@ -557,15 +579,19 @@
       "note": "SMILES File/Open; declined existing autosave restoration; no child processes."
     },
     "observations": [
-      "Caffeine SMILES import generated a complete 2D drawing.",
-      "Paclitaxel automatic layout contains overlapping bonds and labels.",
-      "Terminal carbons display CH3 labels by default.",
-      "SVG exports crop to drawing bounds.",
-      "Cholesterol SDF appears as a flat, hydrogen-labelled drawing."
-    ]
+      "Used the offscreen Qt editor with its Read SMILES importer and native SVG and MOL writers.",
+      "Only the view was fitted. Terminal methyl labels are visible.",
+      "Caffeine matched its full fixture InChIKey.",
+      "Paclitaxel MOL contains eleven zero-order bonds and yields no InChIKey.",
+      "Generate SMILES raised a NameError for paclitaxel."
+    ],
+    "canvasFromRun": {
+      "dark": "0.14.8 on 5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "0.14.8"
   },
   "perf": null,
-  "downloadBytes": 363881,
+  "downloadBytes": 453630,
   "references": [
     "https://github.com/ksharindam/chemcanvas",
     "https://github.com/ksharindam/chemcanvas/blob/7393a5bf2118889529de17eafec930ee62c53304/README.md"

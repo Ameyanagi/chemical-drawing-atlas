@@ -1,0 +1,73 @@
+{
+  "id": "p141",
+  "rank": 154,
+  "features": {},
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "symyx-draw",
+  "name": "Symyx Draw",
+  "tierReason": null,
+  "summary": "A historical Windows editor for molecular structures, reaction schemes and biological sequences. Accelrys later released it as Accelrys Draw.",
+  "website": "https://www.rdworldonline.com/accelrys-draw-4-0/",
+  "repo": null,
+  "docs": null,
+  "vendor": "Symyx Technologies",
+  "license": {
+    "kind": "unclear",
+    "spdx": null,
+    "text": "Historical proprietary product. Current licensing and availability are unconfirmed.",
+    "source": "https://www.rdworldonline.com/accelrys-draw-4-0/"
+  },
+  "price": {
+    "text": "No current price published",
+    "source": "https://www.rdworldonline.com/accelrys-draw-4-0/"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": true,
+    "linux": false,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": null,
+    "chemistry": null,
+    "ui": null,
+    "source": null
+  },
+  "languages": [],
+  "caveats": [
+    "This entry covers the historical Symyx-branded editor. See BIOVIA Draw for the current product line."
+  ],
+  "github": null,
+  "references": [
+    "https://www.rdworldonline.com/accelrys-draw-4-0/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4180535/",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/issues/3"
+  ],
+  "builtOn": null,
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "3.2",
+    "date": null,
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4180535/",
+    "current": false,
+    "note": "Researchers documented version 3.2. The product later became Accelrys Draw.",
+    "checkedOn": "2026-12-31"
+  }
+}

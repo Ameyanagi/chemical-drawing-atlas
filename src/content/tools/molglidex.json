@@ -2,7 +2,7 @@
   "id": "p75",
   "slug": "molglidex",
   "name": "MolGLideX",
-  "rank": 49,
+  "rank": 57,
   "tier": "alternative",
   "tierReason": "It draws standalone 2D chemical figures and exports vectors, but remains an explicitly unstable prototype.",
   "summary": "An experimental desktop editor for drawing 2D chemical structures and reaction mechanisms.",
@@ -32,7 +32,9 @@
   "version": {
     "name": "0.0.3",
     "date": "2026-09-16",
-    "source": "https://github.com/JCox06/MolGLideX/releases/tag/0.0.3"
+    "source": "https://github.com/JCox06/MolGLideX/releases/tag/0.0.3",
+    "note": "The Windows archive is labeled 0.0.3. Its status bar still reports ALPHA-0.0.2.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Java Graphics2D; Apache Batik SVGGraphics2D for SVG output",
@@ -48,13 +50,15 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/JCox06/MolGLideX/blob/a8de273e9c5d5405b7f865f185b8fb4f48906222/src/main/kotlin/uk/co/jcox/molglide/SwingActions.kt#L143-L267",
-      "note": "Bond change attempted; pointer targeting prevented a verified edit."
+      "note": "Bond change attempted; pointer targeting prevented a verified edit.",
+      "testedVersion": "ALPHA-0.0.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/JCox06/MolGLideX/blob/a8de273e9c5d5405b7f865f185b8fb4f48906222/src/main/kotlin/uk/co/jcox/molglide/editor/model/chemengine/MgxBond.kt#L61-L65",
-      "note": "Wedge action attempted; targeting unavailable; hash command also visible."
+      "note": "Wedge action attempted; targeting unavailable; hash command also visible.",
+      "testedVersion": "ALPHA-0.0.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "unknown",
@@ -72,10 +76,10 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/JCox06/MolGLideX/blob/a8de273e9c5d5405b7f865f185b8fb4f48906222/src/main/kotlin/uk/co/jcox/molglide/EditMode.kt#L26-L29",
-      "note": "Benzene inserted from toolbar at default style.",
+      "note": null,
       "shot": {
         "image": "evidence/molglidex/f-rings.webp",
-        "caption": "Benzene ring and ring tools, with an overlapping CH₄ label."
+        "caption": "A separate drawing test with methane, a benzene ring and a reaction arrow."
       }
     },
     "conformers": {
@@ -94,7 +98,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "Only four simple ring tools found; no broader library."
+      "note": "Only four simple ring tools found; no broader library.",
+      "testedVersion": "ALPHA-0.0.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "custom-templates": {
       "status": "unknown",
@@ -109,13 +114,13 @@
       "note": "Chemically understood custom group labels remain unfinished."
     },
     "atom-labels": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/JCox06/MolGLideX/blob/a8de273e9c5d5405b7f865f185b8fb4f48906222/src/main/kotlin/uk/co/jcox/molglide/editor/model/chemengine/MgxAtom.kt",
-      "note": "Element buttons present; carbon inserted; isotopes unverified.",
+      "note": null,
       "shot": {
         "image": "evidence/molglidex/f-atom-labels.webp",
-        "caption": "CH₄ label overlapping a benzene ring on the canvas."
+        "caption": "A separate drawing test with methane, a benzene ring and a reaction arrow."
       }
     },
     "radicals": {
@@ -128,13 +133,15 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/JCox06/MolGLideX/blob/a8de273e9c5d5405b7f865f185b8fb4f48906222/src/main/kotlin/uk/co/jcox/molglide/SwingActions.kt#L84-L255",
-      "note": "Displayed shortcuts did not respond through computer-use key input."
+      "note": "Displayed shortcuts did not respond through computer-use key input.",
+      "testedVersion": "ALPHA-0.0.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "selection-tools": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/JCox06/MolGLideX/blob/a8de273e9c5d5405b7f865f185b8fb4f48906222/src/main/kotlin/uk/co/jcox/molglide/editor/control/tool/SelectTool.kt#L39-L110",
-      "note": "Select tool clicked; drag failed in computer-use tooling."
+      "note": "Select tool clicked; drag failed in computer-use tooling.",
+      "testedVersion": "ALPHA-0.0.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "perspective": {
       "status": "unknown",
@@ -146,13 +153,18 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/JCox06/MolGLideX/blob/a8de273e9c5d5405b7f865f185b8fb4f48906222/readme.md#features-and-todo-list",
-      "note": "Arrow tool clicked; placement required dragging unavailable through computer-use."
+      "note": "Drew a straight arrow. Equilibrium arrow unverified.",
+      "shot": {
+        "image": "evidence/molglidex/f-reaction-arrows.webp",
+        "caption": "A separate drawing test with methane, a benzene ring and a reaction arrow."
+      }
     },
     "mechanism-arrows": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/JCox06/MolGLideX/blob/a8de273e9c5d5405b7f865f185b8fb4f48906222/readme.md#features-and-todo-list",
-      "note": "Arrowhead action attempted; curve dragging blocked by computer-use input."
+      "note": "Arrowhead action attempted; curve dragging blocked by computer-use input.",
+      "testedVersion": "ALPHA-0.0.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "unknown",
@@ -266,7 +278,8 @@
       "engine": {
         "library": "CDK (Java MolecularFormulaManipulator and AtomContainerManipulator)",
         "source": "https://github.com/JCox06/MolGLideX/blob/a8de273e9c5d5405b7f865f185b8fb4f48906222/src/main/kotlin/uk/co/jcox/molglide/editor/model/chemengine/CDKContainerWrapper.kt#L301-L309"
-      }
+      },
+      "testedVersion": "ALPHA-0.0.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "properties": {
       "status": "unknown",
@@ -278,13 +291,15 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No name input command found in inspected menus."
+      "note": "No name input command found in inspected menus.",
+      "testedVersion": "ALPHA-0.0.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No naming command found in inspected menus."
+      "note": "No naming command found in inspected menus.",
+      "testedVersion": "ALPHA-0.0.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -326,7 +341,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No 3D command in inspected menus or toolbar."
+      "note": "No 3D command in inspected menus or toolbar.",
+      "testedVersion": "ALPHA-0.0.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "crystals": {
       "status": "unknown",
@@ -338,7 +354,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No CDXML entry in inspected Open or Save formats."
+      "note": "No CDXML entry in inspected Open or Save formats.",
+      "testedVersion": "ALPHA-0.0.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "unknown",
@@ -350,13 +367,13 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Opening MOL fixtures left both new documents empty."
+      "note": null
     },
     "smiles": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/JCox06/MolGLideX/blob/a8de273e9c5d5405b7f865f185b8fb4f48906222/src/main/kotlin/uk/co/jcox/molglide/MainController.kt#L112-L156",
-      "note": "SMILES inputs remained empty; canonical output command produced no verified text.",
+      "note": "Text paste ignored. Copy canonical SMILES appears in Objects.",
       "engine": {
         "library": "CDK (Java SmilesGenerator, canonical output only)",
         "source": "https://github.com/JCox06/MolGLideX/blob/a8de273e9c5d5405b7f865f185b8fb4f48906222/src/main/kotlin/uk/co/jcox/molglide/editor/model/chemengine/CDKContainerWrapper.kt#L97-L100"
@@ -382,19 +399,22 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/JCox06/MolGLideX/blob/a8de273e9c5d5405b7f865f185b8fb4f48906222/readme.md#features-and-todo-list",
-      "note": "Export attempt inconclusive: computer-use could not establish a selection."
+      "note": "Export attempt inconclusive: computer-use could not establish a selection.",
+      "testedVersion": "ALPHA-0.0.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "pdf-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No PDF command in File menu or Save formats."
+      "note": "No PDF command in File menu or Save formats.",
+      "testedVersion": "ALPHA-0.0.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "png-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No PNG command in File menu or Save formats."
+      "note": "No PNG command in File menu or Save formats.",
+      "testedVersion": "ALPHA-0.0.2 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -474,21 +494,21 @@
   },
   "hands": {
     "testedVersion": "ALPHA-0.0.2",
-    "testedOn": "2026-11-05",
-    "platform": "macOS 27.0.1 arm64",
+    "testedOn": "2026-12-31",
+    "platform": "Windows 11 Pro 10.0.26300 x64",
     "route": "zip",
     "artifact": "https://github.com/JCox06/MolGLideX/releases/download/0.0.3/MolGLide-0.0.3.zip",
     "ran": true,
-    "failure": "Benchmark incomplete: SMILES and MOL file-opening attempts left empty documents. Computer-use coordinate and drag input failed, preventing reliable active-canvas selection, most edits, and exports. This is not a native-library launch failure.",
+    "failure": "SMILES paste produced no structure. Load file expected JSON for both SMI and MOL.",
     "downloadBytes": 51933317,
-    "installedBytes": 274132992,
+    "installedBytes": 56776176,
     "captures": [
       {
         "fixture": "simple",
         "result": "failed",
         "input": "mol",
         "image": null,
-        "note": "SMILES and MOL open attempts left the new document empty.",
+        "note": "Paste ignored. SMI and MOL both raised JSON decoding errors.",
         "structure": null
       },
       {
@@ -496,27 +516,22 @@
         "result": "failed",
         "input": "mol",
         "image": null,
-        "note": "SMILES and MOL open attempts left the new document empty.",
+        "note": "Paste ignored. SMI and MOL both raised JSON decoding errors.",
         "structure": null
       },
       {
         "fixture": "threed",
         "result": "unsupported",
-        "input": "sdf",
+        "input": "smiles",
         "image": null,
-        "note": "No 3D view found in inspected menus or toolbar; skipped.",
+        "note": "No rotatable model view found.",
         "structure": null
       }
     ],
-    "canvas": "evidence/molglidex/canvas.webp",
+    "canvas": null,
     "canvasLight": "evidence/molglidex/canvas-light.webp",
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": "Import failed; simple benzene ring drawn on fixed light canvas."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 340.91,
       "paclitaxelMb": null,
@@ -529,12 +544,14 @@
       "note": "Published File > Load MOL route left canvas empty; paclitaxel could not load."
     },
     "observations": [
-      "Scratch benzene has black bonds on a light gray canvas.",
-      "Default carbon insertion displays CH4.",
-      "Fixture opening attempts left empty documents.",
-      "App reports ALPHA-0.0.2; downloaded prerelease is 0.0.3.",
-      "Drawing fonts, widths, colors, and theme were unchanged."
-    ]
+      "The editor status bar differs from the 0.0.3 release tag.",
+      "A separate scratch tab displayed methane, benzene and an arrow.",
+      "Fixture windows are failure diagnostics only."
+    ],
+    "canvasFromRun": {
+      "light": "ALPHA-0.0.2 on 5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "ALPHA-0.0.2 on 5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": null,
   "downloadBytes": 51933317,

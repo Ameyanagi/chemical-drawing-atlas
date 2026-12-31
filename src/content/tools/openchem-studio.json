@@ -1,0 +1,237 @@
+{
+  "id": "p153",
+  "rank": 86,
+  "features": {
+    "smiles": {
+      "status": "partial",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md",
+      "note": "Paste verified. SMILES export shown in dialog.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/openchem-studio/f-smiles.webp",
+        "caption": "Caffeine after importing its SMILES into a blank document."
+      }
+    },
+    "mol-sdf": {
+      "status": "partial",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md",
+      "note": "MOL export verified. SDF listed in export dialog.",
+      "evidence": "tested"
+    },
+    "png-export": {
+      "status": "yes",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md",
+      "note": null,
+      "evidence": "tested"
+    },
+    "model-3d": {
+      "status": "yes",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md",
+      "note": "Generated a model of cholesterol and rotated it in the viewer.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/openchem-studio/f-model-3d.webp",
+        "caption": "The cholesterol model after rotating it in the viewer."
+      }
+    },
+    "conformers": {
+      "status": "yes",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md",
+      "note": null,
+      "evidence": "tested"
+    },
+    "rings": {
+      "status": "yes",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "templates": {
+      "status": "yes",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "selection-tools": {
+      "status": "yes",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "inchi": {
+      "status": "yes",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "cleanup": {
+      "status": "yes",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "biomolecules": {
+      "status": "yes",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "atom-labels": {
+      "status": "yes",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "chains": {
+      "status": "yes",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md",
+      "note": null,
+      "evidence": "ui"
+    }
+  },
+  "hands": {
+    "testedVersion": "0.12.0",
+    "testedOn": "2026-12-31",
+    "platform": "Windows 11 Pro 10.0.26300 x64",
+    "route": "zip",
+    "artifact": "https://github.com/xaerogonzo/OpenChem-Studio/releases/download/v0.12.0/OpenChemStudio-v0.12.0-windows-x64.zip",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 296863405,
+    "installedBytes": 728299015,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/openchem-studio/simple.png",
+        "note": null,
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/openchem-studio/complex.png",
+        "note": "The editor shows ABS. Its native clipboard image shows Chiral.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/openchem-studio/threed.png",
+        "note": "The model rotated in depth. The MOL check covers the linked structure.",
+        "structure": "match"
+      }
+    ],
+    "canvas": "evidence/openchem-studio/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "Windows x64 ZIP. About reports OpenChem Studio 0.12.0, commit f85529a.",
+      "Ketcher editor shows explicit methyl labels.",
+      "Native clipboard PNG labels differ from the editor for paclitaxel."
+    ]
+  },
+  "perf": null,
+  "downloadBytes": 296863405,
+  "slug": "openchem-studio",
+  "name": "OpenChem Studio",
+  "website": "https://github.com/xaerogonzo/OpenChem-Studio",
+  "repo": "https://github.com/xaerogonzo/OpenChem-Studio",
+  "docs": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md",
+  "vendor": null,
+  "github": {
+    "url": "https://github.com/xaerogonzo/OpenChem-Studio",
+    "stars": 3,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-07-29",
+    "commits": 2100,
+    "contributors": 2,
+    "pushedAt": "2026-12-31T04:07:59Z",
+    "archived": false
+  },
+  "platforms": {
+    "macos": false,
+    "windows": true,
+    "linux": false,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "plans": [],
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "references": [
+    "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md",
+    "https://github.com/xaerogonzo/OpenChem-Studio/releases/tag/v0.12.0",
+    "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/LICENSE",
+    "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/docs/QUICKSTART.md"
+  ],
+  "summary": "Windows chemistry workbench with a Ketcher editor, interactive molecular models and property calculators.",
+  "tierReason": "Its integrated editor creates and exports 2D structures independently of the calculation tools.",
+  "license": {
+    "kind": "open-source",
+    "spdx": "GPL-3.0-or-later",
+    "text": "GNU GPL version 3 or later",
+    "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md"
+  },
+  "engine": {
+    "rendering": "Ketcher for 2D, 3Dmol and Mol* for molecular views",
+    "chemistry": "RDKit with optional Open Babel bindings",
+    "ui": "PySide6 and Qt WebEngine",
+    "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md"
+  },
+  "languages": [
+    "Python"
+  ],
+  "builtOn": {
+    "relation": "wrapper",
+    "editor": "Ketcher",
+    "libraries": [
+      "RDKit",
+      "3Dmol.js",
+      "Mol*"
+    ],
+    "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md",
+    "note": "Embeds Ketcher and connects the editor to 3D viewers and property calculations."
+  },
+  "caveats": [
+    "The Windows release runs offline.",
+    "The PNG copied from the editor labels some paclitaxel atoms differently from the on-screen canvas."
+  ],
+  "tier": "alternative",
+  "version": {
+    "name": "v0.12.0",
+    "date": "2026-12-21",
+    "source": "https://github.com/xaerogonzo/OpenChem-Studio/releases/tag/v0.12.0",
+    "checkedOn": "2026-12-31"
+  }
+}

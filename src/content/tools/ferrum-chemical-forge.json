@@ -2,7 +2,7 @@
   "id": "p52",
   "slug": "ferrum-chemical-forge",
   "name": "Ferrum Chemical Forge",
-  "rank": 98,
+  "rank": 90,
   "tier": "alternative",
   "tierReason": "A standalone 2D chemical document editor provides structure and reaction authoring, annotations, and vector SVG/PDF export.",
   "summary": "Pre-alpha desktop editor for drawing chemical structures, composing reaction documents, and exporting vector figures.",
@@ -32,7 +32,8 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://github.com/vosslab/ferrum-chemical-forge/releases"
+    "source": "https://github.com/vosslab/ferrum-chemical-forge/releases",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Custom Rust render plans replayed by Qt QPainter; Rust SVG, tiny-skia PNG, and pdf-writer PDF export.",
@@ -382,21 +383,21 @@
     },
     "svg-export": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://github.com/vosslab/ferrum-chemical-forge/blob/349438dcb6eae37bed92a4158389b94161c92963/docs/FILE_FORMATS.md#rendered-document-artifacts",
-      "note": "Complete vector SVG document export."
+      "note": "Rendered two default SVG pages with the Rust CLI."
     },
     "pdf-export": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://github.com/vosslab/ferrum-chemical-forge/blob/349438dcb6eae37bed92a4158389b94161c92963/docs/FILE_FORMATS.md#rendered-document-artifacts",
-      "note": "Complete vector PDF document export."
+      "note": "Rendered a one-page caffeine PDF."
     },
     "png-export": {
       "status": "partial",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://github.com/vosslab/ferrum-chemical-forge/blob/349438dcb6eae37bed92a4158389b94161c92963/docs/FILE_FORMATS.md#rendered-document-artifacts",
-      "note": "PNG uses one pixel per page point, below 300 dpi."
+      "note": "Rendered two PNGs. Print resolution was not confirmed."
     },
     "clipboard-chemdraw": {
       "status": "no",
@@ -424,9 +425,9 @@
     },
     "cli": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://github.com/vosslab/ferrum-chemical-forge/blob/349438dcb6eae37bed92a4158389b94161c92963/docs/USAGE.md#common-document-tasks",
-      "note": "Inspect, validate, render, convert, and protocol commands without the GUI."
+      "note": "Opened CML, validated CDML and rendered both structures."
     },
     "mcp-agents": {
       "status": "unknown",
@@ -475,38 +476,38 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": "commit 349438d",
-    "testedOn": "2026-11-05",
-    "platform": "macOS 27.0.1 arm64",
+    "testedVersion": "26.12.0",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Rust CLI",
     "route": "source",
-    "artifact": "https://github.com/vosslab/ferrum-chemical-forge.git",
-    "ran": false,
-    "failure": "Unmodified ./build.sh exited 1 while building pinned RDKit Release_2026_03_5. With Homebrew LLVM/Clang 23.1.5 and CMake 4.4.5, RealValueVect.h lines 90, 91 and 96 report: no template named 'vector' in namespace 'std'. CMake's FileParsers target exited 2. The build removed its staging output and produced no build/current runtime or runnable GUI. See build.log and install-checks.json. No app version command could run; testedVersion records the checkout commit as requested.",
-    "downloadBytes": null,
-    "installedBytes": null,
+    "artifact": "https://codeload.github.com/vosslab/ferrum-chemical-forge/tar.gz/32b56fa043414ba58fcf0f4a42a5268d868e6637",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 23618137,
+    "installedBytes": 11624448,
     "captures": [
       {
         "fixture": "simple",
-        "result": "failed",
-        "input": "smiles",
-        "image": null,
-        "note": "Not attempted: source build failed before GUI launch.",
+        "result": "ok",
+        "input": "cml",
+        "image": "evidence/ferrum-chemical-forge/simple.svg",
+        "note": "MOL records transferred through CML. The default page shows carbon labels.",
         "structure": null
       },
       {
         "fixture": "complex",
-        "result": "failed",
-        "input": "smiles",
-        "image": null,
-        "note": "Not attempted: source build failed before GUI launch.",
+        "result": "ok",
+        "input": "cml",
+        "image": "evidence/ferrum-chemical-forge/complex.svg",
+        "note": "MOL via CML. The page orientation may reverse apparent stereochemistry despite matching CML records.",
         "structure": null
       },
       {
         "fixture": "threed",
-        "result": "failed",
-        "input": "smiles",
+        "result": "unsupported",
+        "input": null,
         "image": null,
-        "note": "Not attempted: source build failed before GUI launch.",
+        "note": "The tested command-line renderer produced static drawings only.",
         "structure": null
       }
     ],
@@ -516,13 +517,15 @@
     "themes": null,
     "memory": null,
     "observations": [
-      "No app window opened; default rendering could not be assessed.",
-      "No fixture imports or exports were attempted.",
-      "No feature statuses assigned because the GUI was unavailable."
+      "The Rust CLI built from 32b56fa and reported 26.12.0. Installed size covers this executable only.",
+      "The full engine build stopped because Homebrew was absent. SMILES and MOL conversion needed that runtime.",
+      "Transcribed the MOL atoms, coordinates, bonds and wedge directions unchanged into CML2.",
+      "Ferrum open created both CDML documents. Typed validation passed and render produced default SVG pages.",
+      "CML round trips matched both InChIKeys. Check the orientation of wedges when interpreting the paclitaxel image."
     ]
   },
   "perf": null,
-  "downloadBytes": null,
+  "downloadBytes": 23618137,
   "references": [
     "https://github.com/vosslab/ferrum-chemical-forge",
     "https://github.com/vosslab/ferrum-chemical-forge/blob/349438dcb6eae37bed92a4158389b94161c92963/README.md"

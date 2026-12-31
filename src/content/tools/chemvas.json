@@ -2,7 +2,7 @@
   "id": "p69",
   "slug": "chemvas",
   "name": "Chemvas",
-  "rank": 39,
+  "rank": 33,
   "tier": "alternative",
   "tierReason": "Its implemented desktop canvas, scheme layout, annotations and vector exports support publication-grade 2D chemical drawing documents.",
   "summary": "Desktop editor for drawing molecular structures and reaction schemes and exporting publication figures.",
@@ -30,9 +30,10 @@
     "offline": true
   },
   "version": {
-    "name": "v0.28.0",
-    "date": "2026-11-04",
-    "source": "https://github.com/dhsohn/Chemvas/releases/tag/v0.28.0"
+    "name": "v0.36.0",
+    "date": "2026-12-28",
+    "source": "https://github.com/dhsohn/Chemvas/releases/tag/v0.36.0",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Qt QPainter and QGraphicsScene; QSvgGenerator and QPdfWriter for vector export",
@@ -51,8 +52,10 @@
       "note": "Drew single, double and triple bonds manually.",
       "shot": {
         "image": "evidence/chemvas/f-bonds-core.webp",
-        "caption": "Single, double, and triple bonds on the canvas."
-      }
+        "caption": "Single, double, and triple bonds on the canvas.",
+        "fromRun": "0.28.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.28.0"
     },
     "stereo-bonds": {
       "status": "partial",
@@ -61,8 +64,10 @@
       "note": "Drew wedge and hash bonds; no wavy bond control found.",
       "shot": {
         "image": "evidence/chemvas/f-stereo-bonds.webp",
-        "caption": "Solid wedge and hashed bonds on the canvas."
-      }
+        "caption": "Solid wedge and hashed bonds on the canvas.",
+        "fromRun": "0.28.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.28.0"
     },
     "special-bonds": {
       "status": "unknown",
@@ -83,8 +88,10 @@
       "note": "Placed benzene with the ring tool.",
       "shot": {
         "image": "evidence/chemvas/f-rings.webp",
-        "caption": "A benzene ring on the canvas."
-      }
+        "caption": "A benzene ring on the canvas.",
+        "fromRun": "0.28.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.28.0"
     },
     "conformers": {
       "status": "yes",
@@ -93,8 +100,10 @@
       "note": "Placed cyclohexane chair template.",
       "shot": {
         "image": "evidence/chemvas/f-conformers.webp",
-        "caption": "A cyclohexane chair on the canvas."
-      }
+        "caption": "A cyclohexane chair on the canvas.",
+        "fromRun": "0.28.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.28.0"
     },
     "chains": {
       "status": "partial",
@@ -106,7 +115,8 @@
       "status": "partial",
       "evidence": "tested",
       "source": null,
-      "note": "Placed ring and chair templates; no broader library found."
+      "note": "Placed ring and chair templates; no broader library found.",
+      "testedVersion": "0.28.0"
     },
     "custom-templates": {
       "status": "unknown",
@@ -127,7 +137,8 @@
       "note": "Charges and arbitrary labels; molecular model lacks isotope fields.",
       "shot": {
         "image": "evidence/chemvas/f-atom-labels.webp",
-        "caption": "Nitrogen and oxygen labels in a caffeine structure."
+        "caption": "Nitrogen and oxygen labels in a caffeine structure.",
+        "fromRun": "0.28.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "radicals": {
@@ -149,7 +160,8 @@
       "note": "Marquee selection and transform handles; no freehand selection mode.",
       "shot": {
         "image": "evidence/chemvas/f-selection-tools.webp",
-        "caption": "Selection toolbar and a selected curved arrow."
+        "caption": "Selection toolbar and a selected curved arrow.",
+        "fromRun": "0.28.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "perspective": {
@@ -165,8 +177,10 @@
       "note": "Drew forward and equilibrium arrows.",
       "shot": {
         "image": "evidence/chemvas/f-reaction-arrows.webp",
-        "caption": "Forward and equilibrium arrows on the canvas."
-      }
+        "caption": "Forward and equilibrium arrows on the canvas.",
+        "fromRun": "0.28.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.28.0"
     },
     "mechanism-arrows": {
       "status": "yes",
@@ -175,8 +189,10 @@
       "note": "Drew curved arrows and selected their editing handles.",
       "shot": {
         "image": "evidence/chemvas/f-mechanism-arrows.webp",
-        "caption": "Curved arrows on the canvas, with one selected."
-      }
+        "caption": "Curved arrows on the canvas, with one selected.",
+        "fromRun": "0.28.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.28.0"
     },
     "reaction-data": {
       "status": "unknown",
@@ -215,7 +231,8 @@
       "note": "Six alignment directions and horizontal/vertical distribution.",
       "shot": {
         "image": "evidence/chemvas/f-align.webp",
-        "caption": "Alignment and distribution controls in the selection toolbar."
+        "caption": "Alignment and distribution controls in the selection toolbar.",
+        "fromRun": "0.28.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "groups": {
@@ -286,7 +303,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No formula or mass command in inspected menus or tools."
+      "note": "No formula or mass command in inspected menus or tools.",
+      "testedVersion": "0.28.0"
     },
     "properties": {
       "status": "unknown",
@@ -298,13 +316,15 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No name conversion command in inspected menus or tools."
+      "note": "No name conversion command in inspected menus or tools.",
+      "testedVersion": "0.28.0"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No structure naming command in inspected menus or tools."
+      "note": "No structure naming command in inspected menus or tools.",
+      "testedVersion": "0.28.0"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -346,7 +366,8 @@
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/dhsohn/Chemvas/blob/v0.28.0/docs/adr/0055-retire-rdkit-chemistry-provider.md#decision",
-      "note": "No model view command; cholesterol SDF opening rejected."
+      "note": "No model view command; cholesterol SDF opening rejected.",
+      "testedVersion": "0.28.0"
     },
     "crystals": {
       "status": "unknown",
@@ -358,7 +379,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/dhsohn/Chemvas/blob/v0.28.0/docs/DOCUMENT_COMPATIBILITY.md",
-      "note": "Saved caffeine CDXML, closed it, then successfully reloaded it.",
+      "note": null,
       "engine": {
         "library": "In-house (Python CDXML import and native writer using standard-library ElementTree; single-page subset)",
         "source": "https://github.com/dhsohn/Chemvas/blob/705548f397f1cc14253fed496e95821576f751f4/app/chemvas/features/cdxml_document.py#L64"
@@ -374,10 +395,11 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/dhsohn/Chemvas/blob/v0.28.0/docs/REFERENCE.md#chemistry-io",
-      "note": "MOL import/export worked; SDF opening rejected by extension warning.",
+      "note": "Export refused NH and OH labels in paclitaxel.",
       "shot": {
         "image": "evidence/chemvas/f-mol-sdf.webp",
-        "caption": "A caffeine structure displayed in the simple.mol document."
+        "caption": "A caffeine structure displayed in the simple.mol document.",
+        "fromRun": "0.28.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (Python MOL V2000 reader and writer; no SDF)",
@@ -385,10 +407,10 @@
       }
     },
     "smiles": {
-      "status": "no",
+      "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/dhsohn/Chemvas/blob/v0.28.0/docs/adr/0055-retire-rdkit-chemistry-provider.md#decision",
-      "note": "Paste timed out; canvas stayed empty; no SMILES import command."
+      "note": null
     },
     "inchi": {
       "status": "no",
@@ -406,19 +428,21 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/dhsohn/Chemvas/blob/v0.28.0/docs/REFERENCE.md#figure-export",
-      "note": "Saved both fixtures with default transparent Plain SVG settings."
+      "note": null
     },
     "pdf-export": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/dhsohn/Chemvas/blob/v0.28.0/docs/REFERENCE.md#figure-export",
-      "note": "Exported paclitaxel as vector PDF."
+      "note": "Exported paclitaxel as vector PDF.",
+      "testedVersion": "0.28.0"
     },
     "png-export": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/dhsohn/Chemvas/blob/v0.28.0/docs/AGENT_CLI.md#headless-document-rendering",
-      "note": "Exported paclitaxel PNG at default 300 DPI."
+      "note": "Exported paclitaxel PNG at default 300 DPI.",
+      "testedVersion": "0.28.0"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -446,9 +470,9 @@
     },
     "cli": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://github.com/dhsohn/Chemvas/blob/v0.28.0/docs/AGENT_CLI.md",
-      "note": "Headless document composition, inspection, patching, layout and rendering."
+      "note": null
     },
     "mcp-agents": {
       "status": "yes",
@@ -497,50 +521,45 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": "0.28.0",
-    "testedOn": "2026-11-05",
+    "testedVersion": "0.36.0",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "pypi",
-    "artifact": "https://files.pythonhosted.org/packages/d4/fa/6bc2e4b4a61298ab822fd3c0e5a065506a48013176a0ee1c46581a549569/chemvas-0.28.0-py3-none-any.whl",
+    "artifact": "https://files.pythonhosted.org/packages/e4/16/d91bf1324149bc5f373a4d8120c0de73e8b6aa4c49aa25f2aedbd06357c1/chemvas-0.36.0-py3-none-any.whl",
     "ran": true,
     "failure": null,
-    "downloadBytes": 950091,
-    "installedBytes": 268062720,
+    "downloadBytes": 1255405,
+    "installedBytes": 10473472,
     "captures": [
       {
         "fixture": "simple",
         "result": "ok",
-        "input": "mol",
+        "input": "smiles",
         "image": "evidence/chemvas/simple.svg",
-        "note": "SMILES paste inserted nothing; imported MOL without cleanup.",
+        "note": null,
         "structure": "match"
       },
       {
         "fixture": "complex",
         "result": "ok",
-        "input": "mol",
+        "input": "smiles",
         "image": "evidence/chemvas/complex.svg",
-        "note": "Preserved imported coordinates; nearby oxygen labels remain close.",
+        "note": "Labels are close together. The MOL export failed, so the structure check uses Chemvas’s own reconstruction of its CDXML.",
         "structure": "match"
       },
       {
         "fixture": "threed",
         "result": "unsupported",
-        "input": "sdf",
+        "input": "smiles",
         "image": null,
-        "note": "No 3D view; SDF opening rejected by extension warning.",
+        "note": "No interactive 3D viewer in the tested drawing interface.",
         "structure": null
       }
     ],
-    "canvas": "evidence/chemvas/canvas.webp",
+    "canvas": null,
     "canvasLight": "evidence/chemvas/canvas-light.webp",
     "canvasDark": "evidence/chemvas/canvas-dark.webp",
-    "themes": {
-      "light": true,
-      "dark": true,
-      "how": "follows system",
-      "note": "Dark native title bar; canvas and toolbar backgrounds remain light."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 114.54,
       "paclitaxelMb": 130.45,
@@ -553,15 +572,19 @@
       "note": "Qt automation wrapper included; startup warning dismissed before waiting; no child processes."
     },
     "observations": [
-      "Black bonds and atom labels on a white canvas.",
-      "Default SVG export has a transparent background and outlined labels.",
-      "MOL import preserves the supplied two-dimensional layout.",
-      "Paclitaxel has closely spaced oxygen labels.",
-      "Exported MOL atom, bond and stereo records match both fixtures."
-    ]
+      "The Chemvas compose-document CLI generated native CDXML directly from SMILES.",
+      "render-document produced the default SVG without an editor window.",
+      "Both native CDXML drawings matched their full fixture InChIKeys through the Chemvas depiction verifier.",
+      "The offscreen editor exported caffeine MOL but refused paclitaxel MOL because of NH and OH labels."
+    ],
+    "canvasFromRun": {
+      "light": "0.28.0 on 5 Nov 2026, macOS 27.0.1 arm64",
+      "dark": "0.28.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "0.28.0"
   },
   "perf": null,
-  "downloadBytes": 950091,
+  "downloadBytes": 1255405,
   "references": [
     "https://github.com/dhsohn/Chemvas",
     "https://pypi.org/project/chemvas/"

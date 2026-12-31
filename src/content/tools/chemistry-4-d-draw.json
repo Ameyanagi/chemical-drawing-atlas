@@ -2,7 +2,7 @@
   "id": "p92",
   "slug": "chemistry-4-d-draw",
   "name": "Chemistry 4-D Draw",
-  "rank": 108,
+  "rank": 131,
   "tier": "alternative",
   "tierReason": "It is a standalone 2D structure and graphics editor with publication figures, multipage documents and chemical nomenclature tools.",
   "summary": "Desktop software for drawing chemical structures, preparing publication figures, and converting between structures and IUPAC names.",
@@ -32,7 +32,10 @@
   "version": {
     "name": "9.0",
     "date": null,
-    "source": "https://www.ddmcorp.com/goods/struct/4ddraw.html"
+    "source": "https://www.ddmcorp.com/goods/struct/4ddraw.html",
+    "current": false,
+    "note": "The distributor lists 9.0 for Windows. The publisher lists 8.0.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": null,

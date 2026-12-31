@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import Legend from '../../components/Legend.astro';
 import Mark from '../../components/Mark.astro';
 import { href } from '../../lib/paths';
-import { featureOf, features, loadTools, planTag, proofOf, shotZoom, testedVersion } from '../../lib/tools';
+import { featureCheckLabel, featureOf, features, loadTools, planTag, proofOf, shotProvenance, shotZoom, testedVersion } from '../../lib/tools';
 
 export async function getStaticPaths() {
   return features.map((feature) => ({ params: { id: feature.id }, props: { feature } }));
@@ -44,7 +44,7 @@ const lists = [
           <a class="bg-paper hover:bg-silica flex flex-col p-3 no-underline" href={href(`shots/${tool.slug}/${feature.id}/`)}>
             <div class="aspect-[4/3] overflow-hidden"><img class="size-full cursor-zoom-in object-contain" {...shotZoom(tool, feature.id)} src={href(value.shot!.image)} loading="lazy" decoding="async" alt={value.shot!.caption} /></div>
             <p class="mt-2 flex items-center gap-1.5 font-semibold"><Mark feature={value} /> {tool.name}</p>
-            <p class="text-muted text-[0.9rem]">{testedVersion(tool)}</p>
+            {shotProvenance(tool, value).map((line) => <p class="text-muted text-[0.9rem]">{line}</p>)}
             {value.engine && <p class="text-[0.9rem]">Uses {value.engine.library}</p>}
             {value.status === 'partial' && <p class="text-[0.9rem]">Partly: {value.note}</p>}
             <p class="text-muted text-[0.9rem]">{value.shot!.caption}</p>
@@ -66,6 +66,9 @@ const lists = [
             <span class="text-muted col-start-2 text-[0.95rem] md:col-start-3">
               {value.engine && <span class="text-ink">Uses {value.engine.library}. </span>}
               {value.note}
+              {value.testedVersion && value.testedVersion !== testedVersion(tool) && featureCheckLabel(tool, value) && (
+                <span>{value.note ? (/[.!?]$/.test(value.note) ? ' ' : '. ') : ''}{featureCheckLabel(tool, value)}.</span>
+              )}
               {value.source?.startsWith('http') && <a class="ml-1" href={value.source}>Source</a>}
             </span>
           </li>

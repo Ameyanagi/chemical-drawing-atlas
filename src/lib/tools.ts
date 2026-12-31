@@ -27,7 +27,7 @@ export const featureOf = (tool: Tool, id: string): Feature => tool.features[id] 
 export const markLabels = {
   tested: 'Yes, tested by running it',
   seen: 'Yes, seen in the app',
-  docs: 'Yes, according to the manual',
+  docs: 'Yes, according to the manual or source code',
   partial: 'Partly',
   no: 'No',
   unknown: 'Not established',
@@ -35,6 +35,13 @@ export const markLabels = {
 
 export const markKey = (feature: Feature): keyof typeof markLabels =>
   feature.status === 'yes' ? (feature.evidence === 'tested' ? 'tested' : feature.evidence === 'ui' ? 'seen' : 'docs') : feature.status;
+
+export const featureResultLabel = (feature: Feature) =>
+  feature.status === 'yes' && feature.evidence === 'source'
+    ? 'Yes, confirmed in source code'
+    : feature.status === 'yes' && feature.evidence === 'docs'
+      ? 'Yes, according to the manual'
+      : markLabels[markKey(feature)];
 
 /** The manual page behind a claim, or the tool's general manual when no page was cited. */
 export function manualFor(tool: Tool, id: string) {
@@ -49,41 +56,69 @@ const zoomData = (image: string, title: string, caption: string, manual?: string
 
 /** Enlarges a feature screenshot in place. */
 export function shotZoom(tool: Tool, id: string) {
-  const { shot, status, note } = featureOf(tool, id);
+  const value = featureOf(tool, id);
+  const { shot, status, note } = value;
+  if (!shot) return undefined;
   const name = features.find((feature) => feature.id === id)?.name;
-  const caption = `${status === 'partial' ? `Partly: ${note} ` : ''}${shot?.caption} Tested on ${testedVersion(tool)}.`;
-  return shot && zoomData(shot.image, `${name} in ${tool.name}`, caption, manualFor(tool, id)?.url);
+  const parts = [
+    status === 'partial' && note ? `Partly: ${note}` : null,
+    shot.caption,
+    ...shotProvenance(tool, value).map((line) => `${line}.`),
+  ];
+  return zoomData(shot.image, `${name} in ${tool.name}`, parts.filter(Boolean).join(' '), manualFor(tool, id)?.url);
 }
 
-/** A MOL or SDF file carries our coordinates, so the layout shown is not the tool's own. */
-export const inputNote = (input: string) => (input === 'smiles' ? 'from SMILES' : `from ${input.toUpperCase()}, so the layout is not its own`);
+/** Describes how a molecule was supplied; coordinate files do not test the tool's own 2D layout. */
+export function inputNote(input: string) {
+  switch (input.toLowerCase()) {
+    case 'smiles': return 'from SMILES';
+    case 'mol':
+    case 'sdf': return `from ${input.toUpperCase()} (supplied coordinates, not its own layout)`;
+    case 'lookup': return 'from PubChem lookup';
+    case 'cml': return 'from CML (supplied coordinates, not its own layout)';
+    case 'chemmd': return 'from ChemMD (transcribed MOL coordinates, not its own layout)';
+    default: return `from ${input}`;
+  }
+}
 
 /** Enlarges a default drawing in place. */
 export function drawingZoom(tool: Tool, fixture: Fixture) {
   const capture = captureOf(tool, fixture);
   if (!capture?.image) return undefined;
-  const details = [
-    testedVersion(tool),
+  const summary = [
+    drawingRunLabel(tool) ?? testedVersion(tool),
     tool.drawingStyle && `${tool.drawingStyle} style`,
     capture.input && inputNote(capture.input),
     capture.structure && structureNotes[capture.structure],
-    capture.result === 'failed' && capture.note,
-  ];
+  ].filter(Boolean).join(', ');
+  const caption = capture.note ? (summary ? `${summary}. ${capture.note}` : capture.note) : summary;
   const label = molecules.find((molecule) => molecule.id === fixture)?.label;
-  return zoomData(capture.image, `${label} in ${tool.name}`, details.filter(Boolean).join(', '), tool.docs);
+  return zoomData(capture.image, `${label} in ${tool.name}`, caption, tool.docs);
 }
 
-/** The main canvas in one appearance. Before themes were checked, the plain capture stands in for light. */
+/** The main canvas in one appearance. Uses canvasLight when set, falling back to the plain capture unless light mode is absent. */
 export function canvasImage(tool: Tool, mode: 'light' | 'dark') {
   const { canvas, canvasLight, canvasDark, themes } = tool.hands ?? {};
   if (mode === 'dark') return canvasDark ?? null;
-  return canvasLight ?? (themes ? null : canvas ?? null);
+  return canvasLight ?? (themes?.light === false ? null : canvas ?? null);
 }
+
+export const canvasFromRun = (tool: Tool, mode: 'light' | 'dark' = 'light') =>
+  tool.hands?.canvasFromRun?.[mode] ?? null;
+
+export const shotFromRun = (tool: Tool, feature: string | Feature) =>
+  (typeof feature === 'string' ? featureOf(tool, feature) : feature).shot?.fromRun ?? null;
 
 /** Enlarges a main canvas screenshot in place. */
 export function canvasZoom(tool: Tool, mode: 'light' | 'dark' = 'light') {
   const image = canvasImage(tool, mode);
-  return image ? zoomData(image, `${tool.name} main canvas, ${mode} mode`, `${testedVersion(tool)}, on ${tool.hands?.platform}.`, tool.docs) : undefined;
+  if (!image) return undefined;
+  const fromRun = canvasFromRun(tool, mode);
+  const currentRun = drawingRunLabel(tool) ?? `${testedVersion(tool)}${tool.hands?.platform ? `, on ${tool.hands.platform}` : ''}`;
+  const caption = fromRun
+    ? `Screenshot from ${fromRun.replace(/\.$/, '')}.`
+    : `${currentRun}.`;
+  return zoomData(image, `${tool.name} main canvas, ${mode} mode`, caption, tool.docs);
 }
 
 /** Why a tool has no result of ours to show. */
@@ -111,13 +146,102 @@ export const captureOf = (tool: Tool, fixture: Fixture) =>
 
 export const isTested = (tool: Tool) => tool.hands?.ran === true;
 
-const seenOn = (date: string) =>
-  new Date(date).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+export const hasDrawingEvidence = (tool: Tool) =>
+  Boolean(canvasImage(tool, 'light') || canvasImage(tool, 'dark') || tool.hands?.captures.some((capture) => capture.image || capture.structure));
+
+const seenOn = (date: string) => {
+  const parsed = new Date(date);
+  return Number.isNaN(parsed.getTime()) ? date : parsed.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+};
 
 export const testedVersion = (tool: Tool) =>
-  tool.hands?.testedVersion ?? (tool.hands?.ran && tool.hands.route === 'hosted' ? `Hosted, ${seenOn(tool.hands.testedOn)}` : tool.version.name);
+  tool.hands?.testedVersion ?? (tool.hands?.ran ? (tool.hands.route === 'hosted' ? `Hosted, ${seenOn(tool.hands.testedOn)}` : seenOn(tool.hands.testedOn)) : tool.version.name);
 
-export const structureNotes = { match: 'structure verified', stereo: 'stereochemistry changed', mismatch: 'structure changed' } as const;
+/** Version, date and platform of the recorded hands-on run (without duplicating the date for hosted/unversioned runs). */
+export function drawingRunLabel(tool: Tool): string | null {
+  if (!tool.hands?.ran) return null;
+  const version = testedVersion(tool);
+  const date = tool.hands.testedOn ? seenOn(tool.hands.testedOn) : null;
+  const when = version && date && !version.includes(date) && !version.includes(tool.hands.testedOn)
+    ? `${version} on ${date}`
+    : (version ?? date);
+  return [when, tool.hands.platform].filter(Boolean).join(', ') || null;
+}
+
+/** Hands-on version only when the feature itself has tested or UI evidence from an explicit version or recorded run. */
+export function featureTestedVersion(tool: Tool, feature: string | Feature): string | null {
+  const value = typeof feature === 'string' ? featureOf(tool, feature) : feature;
+  if (!['tested', 'ui'].includes(value.evidence)) return null;
+  if (value.testedVersion) return value.testedVersion;
+  return isTested(tool) ? testedVersion(tool) : null;
+}
+
+/** Plain-English provenance for a hands-on feature claim (never labels docs, source, or UI sightings as a test). */
+export function featureCheckLabel(tool: Tool, feature: string | Feature): string | null {
+  const value = typeof feature === 'string' ? featureOf(tool, feature) : feature;
+  const version = featureTestedVersion(tool, value);
+  if (!version) return null;
+  return value.evidence === 'ui' ? `Seen in the app on ${version}` : `Tested on ${version}`;
+}
+
+/** Known run provenance of a feature screenshot: explicit fromRun first, else the current recorded run if not superseded by an older feature version. */
+export function shotContext(tool: Tool, feature: string | Feature): string | null {
+  const value = typeof feature === 'string' ? featureOf(tool, feature) : feature;
+  if (!value.shot) return null;
+  if (value.shot.fromRun) return value.shot.fromRun;
+  if (value.testedVersion && value.testedVersion !== testedVersion(tool)) return value.testedVersion;
+  return drawingRunLabel(tool);
+}
+
+const matchesVersion = (run: string, version: string) =>
+  run === version || run.startsWith(`${version} `) || run.startsWith(`${version},`);
+
+/** Concise provenance lines for a feature screenshot, preserving full run date/platform without repeating identical versions. */
+export function shotProvenance(tool: Tool, feature: string | Feature): string[] {
+  const value = typeof feature === 'string' ? featureOf(tool, feature) : feature;
+  if (!value.shot) return [];
+  const version = featureTestedVersion(tool, value);
+  const verb = value.evidence === 'ui' ? 'Seen in the app' : 'Tested';
+  const fromRun = value.shot.fromRun?.replace(/\.$/, '') ?? null;
+  const historical = Boolean(value.testedVersion && value.testedVersion !== testedVersion(tool));
+
+  if (!version) {
+    const context = fromRun ?? shotContext(tool, value)?.replace(/\.$/, '') ?? null;
+    return context ? [`Screenshot from ${context}`] : [];
+  }
+
+  if (!fromRun) {
+    const run = !historical ? drawingRunLabel(tool) ?? version : version;
+    return [`${verb}: ${run}`];
+  }
+
+  if (historical && matchesVersion(fromRun, version)) {
+    return [`${verb}: ${fromRun}`];
+  }
+
+  const checkRun = !historical ? drawingRunLabel(tool) ?? version : version;
+  return [`${verb}: ${checkRun}`, `Screenshot from ${fromRun}`];
+}
+
+export const measuredVersion = (tool: Tool) =>
+  tool.hands?.measuredVersion ?? testedVersion(tool);
+
+/** Historical version for memory, startup and browser transfer measurements when older than the current tested version. */
+export const priorMeasuredVersion = (tool: Tool) => {
+  const version = tool.hands?.measuredVersion;
+  return version && version !== testedVersion(tool) ? version : null;
+};
+
+const measuredSuffix = (tool: Tool) => {
+  const version = priorMeasuredVersion(tool);
+  return version ? ` (measured on ${version})` : '';
+};
+
+export const structureNotes = {
+  match: 'exported molecular record matched',
+  stereo: 'stereochemistry changed in export',
+  mismatch: 'structure changed in export',
+} as const;
 
 export function formatBytes(bytes: number | null | undefined): string {
   if (!bytes) return 'Not measured';
@@ -126,10 +250,15 @@ export function formatBytes(bytes: number | null | undefined): string {
 }
 
 export const downloadSize = (tool: Tool) =>
-  tool.perf?.transferBytes ? `${formatBytes(tool.perf.transferBytes)} page` : formatBytes(tool.downloadBytes);
+  tool.perf?.transferBytes ? `${formatBytes(tool.perf.transferBytes)} page${measuredSuffix(tool)}` : formatBytes(tool.downloadBytes);
 
 export const installedSize = (tool: Tool) =>
   !tool.hands?.installedBytes && tool.hands?.route === 'hosted' ? 'Runs in the browser' : formatBytes(tool.hands?.installedBytes);
+
+export function startupTime(tool: Tool) {
+  const ms = tool.perf?.launchMs ?? tool.perf?.loadMs;
+  return ms ? `${(ms / 1000).toFixed(1)} s${measuredSuffix(tool)}` : 'Not measured';
+}
 
 const reliedNames = (tool: Tool) => {
   const { editor, libraries } = tool.builtOn ?? {};
@@ -189,7 +318,7 @@ export function memoryUse(tool: Tool, key: 'idleMb' | 'paclitaxelMb') {
   if (!memory) return 'Not measured';
   const value = memory[key];
   if (value === null) return memory.note ?? 'Not measured';
-  return `${Math.round(value)} MB${memory.baselineMb ? `, of which ${Math.round(memory.baselineMb)} MB is the empty browser` : ''}`;
+  return `${Math.round(value)} MB${memory.baselineMb ? `, of which ${Math.round(memory.baselineMb)} MB is the empty browser` : ''}${measuredSuffix(tool)}`;
 }
 
 export const filterGroups: { id: string; label: string; options: [string, string][] }[] = [

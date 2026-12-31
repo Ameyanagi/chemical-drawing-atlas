@@ -2,7 +2,7 @@
   "id": "p12",
   "slug": "kendraw",
   "name": "Kendraw",
-  "rank": 20,
+  "rank": 22,
   "tier": "alternative",
   "tierReason": "It provides a standalone drawing workspace with reaction tools, text, shapes, journal settings, and publication-ready SVG export.",
   "summary": "An open-source browser application for drawing chemical structures and reactions, calculating molecular properties, and predicting NMR spectra.",
@@ -32,7 +32,8 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://github.com/electrosenpai/kendraw/releases"
+    "source": "https://github.com/electrosenpai/kendraw/releases",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "SVG through Ketcher/Raphael; Indigo generates PNG and SVG exports.",
@@ -52,8 +53,10 @@
       "note": "Drew single, double and triple bonds; MOL confirms orders.",
       "shot": {
         "image": "evidence/kendraw/f-bonds-core.webp",
-        "caption": "Single, double and triple bonds on the drawing canvas."
-      }
+        "caption": "Single, double and triple bonds on the drawing canvas.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.0"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -62,8 +65,10 @@
       "note": "Drew wedge, hashed and wavy bonds; MOL confirms types.",
       "shot": {
         "image": "evidence/kendraw/f-stereo-bonds.webp",
-        "caption": "Wedge, hashed and wavy bonds on the drawing canvas."
-      }
+        "caption": "Wedge, hashed and wavy bonds on the drawing canvas.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.0"
     },
     "special-bonds": {
       "status": "yes",
@@ -84,8 +89,10 @@
       "note": "Placed benzene and cyclohexane from ring toolbar.",
       "shot": {
         "image": "evidence/kendraw/f-rings.webp",
-        "caption": "Benzene and cyclohexane rings on the canvas."
-      }
+        "caption": "Benzene and cyclohexane rings on the canvas.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.0"
     },
     "conformers": {
       "status": "yes",
@@ -106,8 +113,10 @@
       "note": "Inserted bicyclo[1.1.1]pentane from structure library.",
       "shot": {
         "image": "evidence/kendraw/f-templates.webp",
-        "caption": "Structure Library showing bicyclic templates."
-      }
+        "caption": "Structure Library showing bicyclic templates.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.0"
     },
     "custom-templates": {
       "status": "yes",
@@ -116,7 +125,8 @@
       "note": "Save drawings into the reusable User Templates library.",
       "shot": {
         "image": "evidence/kendraw/f-custom-templates.webp",
-        "caption": "Save Structure dialog with Save to Templates button."
+        "caption": "Save Structure dialog with Save to Templates button.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "abbreviations": {
@@ -162,8 +172,10 @@
       "note": "Drew equilibrium arrow; forward and retrosynthetic tools are visible.",
       "shot": {
         "image": "evidence/kendraw/f-reaction-arrows.webp",
-        "caption": "Equilibrium arrow on the drawing canvas."
-      }
+        "caption": "Equilibrium arrow on the drawing canvas.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.0"
     },
     "mechanism-arrows": {
       "status": "yes",
@@ -172,8 +184,10 @@
       "note": "Drew an elliptical arc with a half arrowhead.",
       "shot": {
         "image": "evidence/kendraw/f-mechanism-arrows.webp",
-        "caption": "Curved arrow on the drawing canvas."
-      }
+        "caption": "Curved arrow on the drawing canvas.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.0"
     },
     "reaction-data": {
       "status": "yes",
@@ -234,7 +248,8 @@
       "note": "Built-in ACS style settings.",
       "shot": {
         "image": "evidence/kendraw/f-journal-styles.webp",
-        "caption": "Settings dialog with Set ACS Settings button."
+        "caption": "Settings dialog with Set ACS Settings button.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "custom-styles": {
@@ -274,7 +289,8 @@
       "note": "Invalid valence is underlined; structure checking is available.",
       "shot": {
         "image": "evidence/kendraw/f-valence-check.webp",
-        "caption": "Settings dialog with valence warnings enabled."
+        "caption": "Settings dialog with valence warnings enabled.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Ketcher TypeScript valence rules; Indigo WebAssembly structure checker; In-house TypeScript side-panel validation",
@@ -298,12 +314,14 @@
       "note": "Ketcher calculates caffeine correctly; surrounding panel reports incorrect values.",
       "shot": {
         "image": "evidence/kendraw/f-formula-mass.webp",
-        "caption": "Calculated Values dialog showing molecular weight and exact mass."
+        "caption": "Calculated Values dialog showing molecular weight and exact mass.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit native Python bindings (Descriptors and rdMolDescriptors); In-house TypeScript formula/MW display; Indigo WebAssembly in Ketcher's calculation dialog",
         "source": "https://github.com/electrosenpai/kendraw/blob/fabeccf810b79c6cf56e678ebbfd12bbc482fc29/backend/kendraw_chem/compute.py#L63"
-      }
+      },
+      "testedVersion": "0.1.0"
     },
     "properties": {
       "status": "partial",
@@ -312,12 +330,14 @@
       "note": "Panel computes logP and tPSA, but caffeine identifiers are incorrect.",
       "shot": {
         "image": "evidence/kendraw/f-properties.webp",
-        "caption": "Structure beside the properties panel with logP and tPSA."
+        "caption": "Structure beside the properties panel with logP and tPSA.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit native Python bindings (Descriptors, Lipinski and rdMolDescriptors)",
         "source": "https://github.com/electrosenpai/kendraw/blob/fabeccf810b79c6cf56e678ebbfd12bbc482fc29/backend/kendraw_chem/compute.py#L63"
-      }
+      },
+      "testedVersion": "0.1.0"
     },
     "name-to-structure": {
       "status": "partial",
@@ -383,10 +403,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/8eced2ca1c68e3f45b092b2ba461e26880061b90/documentation/help.md#3d-viewer",
-      "note": "SDF coordinates displayed and rotated in Miew viewer.",
+      "note": null,
       "shot": {
         "image": "evidence/kendraw/f-model-3d.webp",
-        "caption": "Molecular model in the Miew viewer."
+        "caption": "Molecular model in the Miew viewer.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Miew JavaScript/WebGL viewer through Ketcher's miew-react component",
@@ -407,7 +428,8 @@
       "engine": {
         "library": "Indigo WebAssembly through Ketcher's CDXML formatter; In-house TypeScript CDXML import/export for the alternate canvas",
         "source": "https://github.com/epam/ketcher/blob/8eced2ca1c68e3f45b092b2ba461e26880061b90/packages/ketcher-core/src/application/formatters/formatterFactory.ts#L108"
-      }
+      },
+      "testedVersion": "0.1.0"
     },
     "cdx": {
       "status": "yes",
@@ -423,10 +445,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/8eced2ca1c68e3f45b092b2ba461e26880061b90/documentation/help.md#working-with-files",
-      "note": "Opened MOL and SDF; exported MOL.",
+      "note": null,
       "shot": {
         "image": "evidence/kendraw/f-mol-sdf.webp",
-        "caption": "Save Structure format menu listing MDL Molfile and SDF."
+        "caption": "Save Structure format menu listing MDL Molfile and SDF.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Ketcher TypeScript MOL V2000 serializer and Indigo WebAssembly conversion; In-house TypeScript MOL/SDF import parser; RDKit native Python bindings for backend MOL conversion",
@@ -437,7 +460,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/8eced2ca1c68e3f45b092b2ba461e26880061b90/documentation/help.md#working-with-files",
-      "note": "Imported SMILES and exported Daylight SMILES through Ketcher.",
+      "note": null,
       "engine": {
         "library": "Indigo WebAssembly through Ketcher; RDKit native Python bindings for backend conversion; In-house TypeScript import parser",
         "source": "https://github.com/electrosenpai/kendraw/blob/fabeccf810b79c6cf56e678ebbfd12bbc482fc29/backend/kendraw_chem/convert.py#L84"
@@ -463,19 +486,21 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/8eced2ca1c68e3f45b092b2ba461e26880061b90/documentation/help.md#working-with-files",
-      "note": "Ketcher saved vector SVG for both 2D fixtures."
+      "note": null
     },
     "pdf-export": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/electrosenpai/kendraw/blob/fabeccf810b79c6cf56e678ebbfd12bbc482fc29/packages/ui/src/PropertyPanel.tsx#L118",
-      "note": "PDF export embeds a raster image, not vector drawing."
+      "note": "PDF export embeds a raster image, not vector drawing.",
+      "testedVersion": "0.1.0"
     },
     "png-export": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/8eced2ca1c68e3f45b092b2ba461e26880061b90/packages/ketcher-react/src/script/ui/data/schema/options-schema.ts#L38",
-      "note": "PNG saved; default Ketcher export measured 223 by 162 pixels."
+      "note": "PNG saved; default Ketcher export measured 223 by 162 pixels.",
+      "testedVersion": "0.1.0"
     },
     "clipboard-chemdraw": {
       "status": "partial",
@@ -554,8 +579,8 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": "0.1.0",
-    "testedOn": "2026-11-05",
+    "testedVersion": "BSjLBmHV",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "hosted",
     "artifact": "https://kendraw.fdp.expert/",
@@ -569,7 +594,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/kendraw/simple.svg",
-        "note": "Default layout; exported MOL matches caffeine.",
+        "note": "Automatic SMILES layout.",
         "structure": "match"
       },
       {
@@ -577,7 +602,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/kendraw/complex.svg",
-        "note": "Default layout; exported MOL matches paclitaxel including stereochemistry.",
+        "note": "Automatic SMILES layout.",
         "structure": "match"
       },
       {
@@ -585,19 +610,14 @@
         "result": "ok",
         "input": "sdf",
         "image": "evidence/kendraw/threed.png",
-        "note": "Rotatable Miew viewer uses supplied three-dimensional SDF coordinates.",
+        "note": "Rotatable Miew display of supplied 3D coordinates.",
         "structure": "match"
       }
     ],
     "canvas": "evidence/kendraw/canvas.webp",
-    "canvasLight": "evidence/kendraw/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": "evidence/kendraw/canvas-dark.webp",
-    "themes": {
-      "light": true,
-      "dark": true,
-      "how": "in-app setting",
-      "note": "Dark interface retains white canvas; bonds appear pale."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 828.0,
       "paclitaxelMb": 854.0,
@@ -610,13 +630,15 @@
       "note": null
     },
     "observations": [
-      "About reports Ketcher 3.12.0; no Kendraw version was displayed.",
-      "Default bonds and carbon labels appear very pale against the white canvas.",
-      "For caffeine, Ketcher calculates C8H10N4O2 and 194.194; the panel reports C8N4O2 and 184.114.",
-      "The panel's caffeine SMILES and InChI differ from Ketcher's aromatic structure.",
-      "The SMILES 3D view was flat; the supplied SDF displayed three-dimensional coordinates.",
-      "Kendraw version 0.1.0 appears in its SVG metadata and hosted About component source."
-    ]
+      "Kendraw embeds Ketcher 3.12.0 and loaded both SMILES in its Open dialog.",
+      "The side panel reported C8N4O2 and 184.114 for caffeine. The editor displayed methyl labels.",
+      "Ketcher Save As provided the primary SVG and MOL files. The panel exports were kept separately.",
+      "The planar SMILES preview was replaced with the 3D SDF in Miew."
+    ],
+    "canvasFromRun": {
+      "dark": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "0.1.0"
   },
   "perf": {
     "kind": "web",

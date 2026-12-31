@@ -40,8 +40,8 @@
   "summary": "Native ChemDraw automation builds editable molecules, reaction schemes, aligned compound tables, and consistently scaled PDF/SVG/PNG figures."
  },
  {
-  "name": "chemdraw-mcp",
-  "url": "https://github.com/jurimaxam-dotcom/chemdraw-mcp",
+  "name": "chempane",
+  "url": "https://github.com/chempane/chempane",
   "summary": "Independent MCP chemistry renderer producing structures, reaction schemes, limited mechanisms, and optional CDXML without requiring ChemDraw."
  },
  {

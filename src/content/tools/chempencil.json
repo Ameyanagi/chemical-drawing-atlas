@@ -2,7 +2,7 @@
   "id": "p93",
   "slug": "chempencil",
   "name": "ChemPencil",
-  "rank": 96,
+  "rank": 121,
   "tier": "alternative",
   "tierReason": "Released desktop editors support 2D structures, reaction schemes, and vector publication exports.",
   "summary": "A desktop editor for drawing 2D chemical structures, reaction schemes, and publication figures.",
@@ -30,9 +30,10 @@
     "offline": true
   },
   "version": {
-    "name": "2.1.0",
-    "date": "2026-10-20",
-    "source": "https://apps.apple.com/us/app/chempencil/id687559805?mt=12"
+    "name": "2.4.0",
+    "date": "2026-12-23",
+    "source": "https://itunes.apple.com/lookup?id=687559805&country=us",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": null,

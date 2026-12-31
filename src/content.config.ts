@@ -8,10 +8,11 @@ const feature = z.object({
   evidence: z.enum(['tested', 'ui', 'docs', 'source', 'none']),
   source: url,
   note: z.string().nullable(),
-  shot: z.object({ image: z.string(), caption: z.string() }).optional(),
+  shot: z.object({ image: z.string(), caption: z.string(), fromRun: z.string().optional() }).optional(),
   engine: z.object({ library: z.string(), source: url.optional() }).optional(),
   plan: z.string().optional(),
   planLevel: z.enum(['free', 'account', 'paid']).optional(),
+  testedVersion: z.string().optional(),
 });
 const capture = z.object({
   fixture: z.enum(['simple', 'complex', 'threed']),
@@ -80,7 +81,14 @@ const tools = defineCollection({
       macos: z.boolean(), windows: z.boolean(), linux: z.boolean(), web: z.boolean(),
       ios: z.boolean(), android: z.boolean(), offline: z.boolean(),
     }),
-    version: z.object({ name: z.string().nullable(), date: z.string().nullable(), source: url }),
+    version: z.object({
+      name: z.string().nullable(),
+      date: z.string().nullable(),
+      source: url,
+      checkedOn: z.string().optional(),
+      note: z.string().optional(),
+      current: z.boolean().optional(),
+    }),
     engine: z.object({ rendering: z.string().nullable(), chemistry: z.string().nullable(), ui: z.string().nullable(), source: url }),
     languages: z.array(z.string()),
     features: z.record(z.string(), feature),
@@ -88,9 +96,11 @@ const tools = defineCollection({
     github: z.object({ url: z.string(), stars: z.number().nullable(), checkedOn: z.string(), firstCommit: z.string().nullable(), commits: z.number().nullable(), contributors: z.number().nullable(), pushedAt: z.string().nullable(), archived: z.boolean().nullable() }).nullable(),
     hands: z.object({
       testedVersion: z.string().nullable(),
+      measuredVersion: z.string().optional(),
       canvas: z.string().nullable(),
       canvasLight: z.string().nullable(),
       canvasDark: z.string().nullable(),
+      canvasFromRun: z.object({ light: z.string().optional(), dark: z.string().optional() }).optional(),
       memory: z.object({
         idleMb: z.number().nullable(), paclitaxelMb: z.number().nullable(), baselineMb: z.number().nullable().optional(),
         rssIdleMb: z.number().nullable().optional(), rssPaclitaxelMb: z.number().nullable().optional(),

@@ -2,7 +2,7 @@
   "id": "p112",
   "slug": "kemia",
   "name": "Kemia",
-  "rank": 71,
+  "rank": 75,
   "tier": "embeddable",
   "tierReason": "Kemia provides a reusable browser structure and reaction editor, with incomplete document-authoring and export functionality.",
   "summary": "A JavaScript editor and chemistry toolkit for embedding 2D molecular structures and reactions in web pages.",
@@ -32,7 +32,8 @@
   "version": {
     "name": "v0.2",
     "date": "2010-12-16",
-    "source": "https://api.github.com/repos/kemia/kemia/git/tags/338852fbb59e740af64c205bd86681f3c86fd7a3"
+    "source": "https://api.github.com/repos/kemia/kemia/git/tags/338852fbb59e740af64c205bd86681f3c86fd7a3",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Google Closure goog.graphics with SVG, VML, or HTML canvas backends",
@@ -48,13 +49,15 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/kemia/kemia/blob/3151b4e98a9eb376c8b01a4b1e4105705ff08a3b/kemia/controller/plugins/bond_edit.js#L208-L252",
-      "note": "Single, double, triple update atom labels; drawings are clipped."
+      "note": "Single, double, triple update atom labels; drawings are clipped.",
+      "testedVersion": "v0.2-79-gceacc9a on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/kemia/kemia/blob/3151b4e98a9eb376c8b01a4b1e4105705ff08a3b/kemia/view/single_up_or_down_bond_renderer.js#L24-L88",
-      "note": "Up, down, and wavy tools respond; drawings are clipped."
+      "note": "Up, down, and wavy tools respond; drawings are clipped.",
+      "testedVersion": "v0.2-79-gceacc9a on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "partial",
@@ -72,7 +75,8 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/kemia/kemia/blob/3151b4e98a9eb376c8b01a4b1e4105705ff08a3b/kemia/controller/plugins/molecule_edit.js#L496-L1031",
-      "note": "Benzene tool responds; drawing is clipped."
+      "note": "Benzene tool responds; drawing is clipped.",
+      "testedVersion": "v0.2-79-gceacc9a on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "unknown",
@@ -138,13 +142,15 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/kemia/kemia/blob/3151b4e98a9eb376c8b01a4b1e4105705ff08a3b/kemia/view/arrow_renderer.js#L72-L107",
-      "note": "Forward arrow tool responds; drawing is clipped."
+      "note": "Forward arrow tool responds; drawing is clipped.",
+      "testedVersion": "v0.2-79-gceacc9a on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "mechanism-arrows": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No curved arrow control in editor."
+      "note": "No curved arrow control in editor.",
+      "testedVersion": "v0.2-79-gceacc9a on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "yes",
@@ -250,7 +256,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No formula or mass command in demo."
+      "note": "No formula or mass command in demo.",
+      "testedVersion": "v0.2-79-gceacc9a on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "properties": {
       "status": "unknown",
@@ -262,13 +269,15 @@
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/kemia/kemia.github.com/blob/b137d0109871ea1531d34da89ed80a278def4eea/demos/_posts/2011-01-17-identifier-resolver.html",
-      "note": "Aspirin resolver returned no structure."
+      "note": "Aspirin resolver returned no structure.",
+      "testedVersion": "v0.2-79-gceacc9a on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No naming command in demo."
+      "note": "No naming command in demo.",
+      "testedVersion": "v0.2-79-gceacc9a on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -280,7 +289,8 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/kemia/kemia/blob/3151b4e98a9eb376c8b01a4b1e4105705ff08a3b/kemia/query/query_atom.js#L27-L57",
-      "note": "R1 placement adds accessible label; drawing clipped."
+      "note": "R1 placement adds accessible label; drawing clipped.",
+      "testedVersion": "v0.2-79-gceacc9a on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "polymers": {
       "status": "unknown",
@@ -310,7 +320,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No 3D view control in demos."
+      "note": "No 3D view control in demos.",
+      "testedVersion": "v0.2-79-gceacc9a on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "crystals": {
       "status": "unknown",
@@ -322,7 +333,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "File menu contains only New."
+      "note": "File menu contains only New.",
+      "testedVersion": "v0.2-79-gceacc9a on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "unknown",
@@ -331,10 +343,10 @@
       "note": null
     },
     "mol-sdf": {
-      "status": "yes",
-      "evidence": "source",
+      "status": "partial",
+      "evidence": "tested",
       "source": "https://github.com/kemia/kemia/blob/3151b4e98a9eb376c8b01a4b1e4105705ff08a3b/kemia/io/mdl.js#L139-L385",
-      "note": "MOL read/write API; SDF records split manually.",
+      "note": "The RXN writer emitted short MOL records requiring permissive parsing.",
       "engine": {
         "library": "In-house",
         "source": "https://github.com/kemia/kemia/blob/3151b4e98a9eb376c8b01a4b1e4105705ff08a3b/kemia/io/mdl.js#L139-L343"
@@ -344,7 +356,7 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/kemia/kemia/blob/3151b4e98a9eb376c8b01a4b1e4105705ff08a3b/kemia/io/smiles/smiles_generator.js",
-      "note": "Separate demo accepts SMILES; no output command; drawing clipped.",
+      "note": "The published parser and layout generator drew both SMILES.",
       "engine": {
         "library": "In-house",
         "source": "https://github.com/kemia/kemia/blob/3151b4e98a9eb376c8b01a4b1e4105705ff08a3b/kemia/io/smiles/smiles_parser.js#L73-L208"
@@ -366,19 +378,22 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No image export command in demo."
+      "note": "No image export command in demo.",
+      "testedVersion": "v0.2-79-gceacc9a on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "pdf-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No PDF export command in demo."
+      "note": "No PDF export command in demo.",
+      "testedVersion": "v0.2-79-gceacc9a on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "png-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No PNG export command in demo."
+      "note": "No PNG export command in demo.",
+      "testedVersion": "v0.2-79-gceacc9a on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -458,49 +473,44 @@
   },
   "hands": {
     "testedVersion": "v0.2-79-gceacc9a",
-    "testedOn": "2026-11-05",
-    "platform": "macOS 27.0.1 arm64",
-    "route": "hosted",
-    "artifact": "https://kemia.github.io/demos/2010/08/23/reaction-editor.html",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium",
+    "route": "source",
+    "artifact": "https://kemia.github.io/js/kemia.js",
     "ran": true,
     "failure": null,
-    "downloadBytes": null,
-    "installedBytes": null,
+    "downloadBytes": 233988,
+    "installedBytes": 237568,
     "captures": [
       {
         "fixture": "simple",
-        "result": "failed",
+        "result": "ok",
         "input": "smiles",
-        "image": null,
-        "note": "SMILES produced clipped labels without visible bonds; no MOL import available.",
-        "structure": null
+        "image": "evidence/kemia/simple.png",
+        "note": "The caffeine MOL matched after allowing short atom records.",
+        "structure": "match"
       },
       {
         "fixture": "complex",
-        "result": "failed",
+        "result": "ok",
         "input": "smiles",
-        "image": null,
-        "note": "SMILES produced clipped labels without visible bonds; no MOL import available.",
-        "structure": null
+        "image": "evidence/kemia/complex.png",
+        "note": "Bond crossings and conflicting wedges. Connectivity matched but the stereochemistry differed.",
+        "structure": "stereo"
       },
       {
         "fixture": "threed",
         "result": "unsupported",
-        "input": "smiles",
+        "input": null,
         "image": null,
-        "note": "No 3D view found in the demos.",
+        "note": "No rotatable model view was visible.",
         "structure": null
       }
     ],
     "canvas": "evidence/kemia/canvas.webp",
-    "canvasLight": "evidence/kemia/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": "Paclitaxel rendering is clipped to a thin strip."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 494.24,
       "paclitaxelMb": 342.24,
@@ -513,12 +523,13 @@
       "note": "SMILES demo rendered atom labels; drawing clipped to a thin strip."
     },
     "observations": [
-      "Hosted reaction editor loaded with a preset reaction.",
-      "Drawings were clipped to a thin strip in WebKit and Chromium.",
-      "The separate SMILES demo accepted caffeine and paclitaxel.",
-      "The editor File menu offered only New.",
-      "The name resolver produced no result for aspirin."
-    ]
+      "The hosted 2011 JavaScript ran locally with the documented ReactionEditor API.",
+      "An SVG compatibility shim supplied offsetWidth and offsetHeight from the browser’s client dimensions.",
+      "The unmodified renderer drew each SMILES after CoordinateGenerator.generate. Images are viewport crops.",
+      "MOL files are the sole molecule blocks from native RXN exports. Short records require permissive parsing.",
+      "Paclitaxel kept the reference connectivity but produced a different stereochemical InChIKey."
+    ],
+    "measuredVersion": "v0.2-79-gceacc9a on 5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": {
     "kind": "web",
@@ -527,7 +538,7 @@
     "loadMs": 95,
     "transferBytes": 107960
   },
-  "downloadBytes": null,
+  "downloadBytes": 233988,
   "references": [
     "https://github.com/kemia/kemia"
   ],

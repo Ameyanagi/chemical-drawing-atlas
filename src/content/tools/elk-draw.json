@@ -1,0 +1,340 @@
+{
+  "id": "p154",
+  "rank": 60,
+  "features": {
+    "bonds-core": {
+      "status": "partial",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": "Drew single bond. Other bond orders visible.",
+      "evidence": "tested"
+    },
+    "stereo-bonds": {
+      "status": "partial",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": "Solid wedge drawn. Other styles visible.",
+      "evidence": "tested"
+    },
+    "rings": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "tested"
+    },
+    "templates": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "tested"
+    },
+    "reaction-arrows": {
+      "status": "partial",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": "Drew forward arrow. Additional arrow styles visible.",
+      "evidence": "tested"
+    },
+    "mechanism-arrows": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "tested"
+    },
+    "mol-sdf": {
+      "status": "partial",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": "MOL export verified. SDF not tested.",
+      "evidence": "tested"
+    },
+    "smiles": {
+      "status": "partial",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": "Paste or import verified. SMILES output untested.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/elk-draw/f-smiles.webp",
+        "caption": "Caffeine after importing its SMILES into a blank document."
+      }
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "tested"
+    },
+    "model-3d": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": "Generated a model of cholesterol and rotated it in the viewer.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/elk-draw/f-model-3d.webp",
+        "caption": "The cholesterol model after rotating it in the viewer."
+      }
+    },
+    "name-to-structure": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "structure-to-name": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "image-to-structure": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "pdf-export": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "png-export": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "cdxml": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "cdx": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "inchi": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "rxn": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "cleanup": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "biomolecules": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "selection-tools": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "color": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "align": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "valence-check": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "special-bonds": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "rich-text": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "shapes": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "chains": {
+      "status": "yes",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+      "note": null,
+      "evidence": "ui"
+    }
+  },
+  "hands": {
+    "testedVersion": "v1.1.3",
+    "testedOn": "2026-12-31",
+    "platform": "Windows 11 Pro 10.0.26300 x64",
+    "route": "zip",
+    "artifact": "https://github.com/AllexSpectra/Elk_Draw/releases/download/v1.1.3/Elk_Draw.zip",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 37513206,
+    "installedBytes": 91647675,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/elk-draw/simple.svg",
+        "note": null,
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/elk-draw/complex.svg",
+        "note": "Bonds overlap near the central rings. Kept the original layout.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/elk-draw/threed.png",
+        "note": "The model rotated in depth. The MOL check covers the linked structure.",
+        "structure": "match"
+      }
+    ],
+    "canvas": "evidence/elk-draw/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "About reports v1.1.3, built December 30, 2026.",
+      "Japanese UI. Native SMILES paste produced a drawing in each tab.",
+      "All three MOL exports match the fixture stereochemistry."
+    ]
+  },
+  "perf": null,
+  "downloadBytes": 37513206,
+  "slug": "elk-draw",
+  "name": "Elk_Draw",
+  "website": "https://github.com/AllexSpectra/Elk_Draw",
+  "repo": "https://github.com/AllexSpectra/Elk_Draw",
+  "docs": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+  "vendor": null,
+  "github": {
+    "url": "https://github.com/AllexSpectra/Elk_Draw",
+    "stars": 3,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-10-20",
+    "commits": 12,
+    "contributors": 1,
+    "pushedAt": "2026-12-30T08:52:14Z",
+    "archived": false
+  },
+  "platforms": {
+    "macos": true,
+    "windows": true,
+    "linux": true,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "plans": [],
+  "enginesChecked": false,
+  "thirdParty": {
+    "notice": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/THIRD-PARTY-NOTICES.md",
+    "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/THIRD-PARTY-NOTICES.md",
+    "summary": "The distribution includes Avalonia, SkiaSharp and the RDKit C library.",
+    "libraries": [
+      {
+        "name": "RDKit",
+        "license": "BSD-3-Clause",
+        "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/THIRD-PARTY-NOTICES.md"
+      },
+      {
+        "name": "RingDecomposerLib",
+        "license": "BSD-3-Clause",
+        "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/THIRD-PARTY-NOTICES.md"
+      }
+    ]
+  },
+  "references": [
+    "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
+    "https://github.com/AllexSpectra/Elk_Draw/releases/tag/v1.1.3",
+    "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/LICENSE.txt",
+    "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/THIRD-PARTY-NOTICES.md"
+  ],
+  "summary": "Desktop editor for molecular structures and reactions with a fragment library, 3D viewing and descriptor calculations.",
+  "tierReason": "Creates editable molecular diagrams and reaction schemes and exports SVG figures.",
+  "license": {
+    "kind": "free",
+    "spdx": null,
+    "text": "Proprietary. Free for private use, teaching and non-commercial academic research.",
+    "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/LICENSE.txt"
+  },
+  "price": {
+    "text": "Free for non-commercial academic and personal use. Commercial use requires permission.",
+    "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/LICENSE.txt"
+  },
+  "engine": {
+    "rendering": "SkiaSharp",
+    "chemistry": "RDKit for descriptors and QSAR",
+    "ui": "Avalonia",
+    "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/THIRD-PARTY-NOTICES.md"
+  },
+  "languages": [
+    "C#"
+  ],
+  "builtOn": {
+    "relation": "original",
+    "editor": null,
+    "libraries": [
+      "RDKit",
+      "RingDecomposerLib"
+    ],
+    "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/THIRD-PARTY-NOTICES.md",
+    "note": "The editor uses the RDKit C library for descriptors. Its author describes the drawing code as original."
+  },
+  "caveats": [
+    "Through 0.9.7 this edition was called Elk_Draw ELG. The former Elk_Draw RDKit edition has a separate entry.",
+    "The drawing tests used the portable Windows build and its Japanese interface."
+  ],
+  "tier": "alternative",
+  "version": {
+    "name": "v1.1.3",
+    "date": "2026-12-30",
+    "source": "https://github.com/AllexSpectra/Elk_Draw/releases/tag/v1.1.3",
+    "checkedOn": "2026-12-31"
+  }
+}

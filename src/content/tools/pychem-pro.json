@@ -2,7 +2,7 @@
   "id": "p62",
   "slug": "pychem-pro",
   "name": "PyChem-Pro",
-  "rank": 35,
+  "rank": 39,
   "tier": "alternative",
   "tierReason": "Its implemented 2D sketcher combines editable structures, reaction arrows, captions, and print-resolution raster export to create chemical figures.",
   "summary": "A desktop chemistry application and Python library for molecular visualization, structure sketching, geometry optimization, and cheminformatics.",
@@ -32,7 +32,8 @@
   "version": {
     "name": "v1.0.0",
     "date": "2026-07-05",
-    "source": "https://github.com/vijaymasand/PyChem-Pro/releases/tag/v1.0.0"
+    "source": "https://github.com/vijaymasand/PyChem-Pro/releases/tag/v1.0.0",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Qt QPainter for molecular views and raster exports; Qt QGraphicsScene sketcher; offline ray-tracing export.",

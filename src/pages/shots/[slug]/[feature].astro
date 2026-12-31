@@ -2,7 +2,7 @@
 import Layout from '../../../layouts/Layout.astro';
 import Mark from '../../../components/Mark.astro';
 import { href } from '../../../lib/paths';
-import { featureOf, features, loadTools, manualFor, markKey, markLabels, testedVersion, type Feature, type Tool } from '../../../lib/tools';
+import { drawingRunLabel, featureOf, featureResultLabel, featureTestedVersion, features, loadTools, manualFor, shotContext, testedVersion, type Feature, type Tool } from '../../../lib/tools';
 
 export async function getStaticPaths() {
   const tools = await loadTools();
@@ -19,6 +19,14 @@ const { tool, feature, value, shot } = Astro.props as {
   shot: NonNullable<Feature['shot']>;
 };
 const manual = manualFor(tool, feature.id);
+const sourceTerm = value.evidence === 'source' && manual?.exact ? 'Source' : 'Manual';
+const handsOnVersion = featureTestedVersion(tool, value);
+const historicalFeature = Boolean(value.testedVersion && value.testedVersion !== testedVersion(tool));
+const handsOnLabel = value.evidence === 'ui' ? 'Seen in the app' : 'Version we tested';
+const handsOnDetail = handsOnVersion
+  ? (!historicalFeature ? drawingRunLabel(tool) ?? handsOnVersion : handsOnVersion)
+  : null;
+const screenshotFrom = shot.fromRun ?? (!handsOnDetail ? shotContext(tool, value) : null);
 ---
 <Layout title={`${feature.name} in ${tool.name}`} description={shot.caption}>
   <section class="page py-10">
@@ -32,10 +40,20 @@ const manual = manualFor(tool, feature.id);
       <dt class="border-line text-muted border-b py-1.5">What we checked</dt>
       <dd class="border-line border-b py-1.5">{feature.test}</dd>
       <dt class="border-line text-muted border-b py-1.5">Result</dt>
-      <dd class="border-line border-b py-1.5"><Mark feature={value} /> {markLabels[markKey(value)]}{value.note && `. ${value.note}`}</dd>
-      <dt class="border-line text-muted border-b py-1.5">Version we tested</dt>
-      <dd class="border-line border-b py-1.5">{testedVersion(tool)}, on {tool.hands?.platform}</dd>
-      <dt class="border-line text-muted border-b py-1.5">Manual</dt>
+      <dd class="border-line border-b py-1.5"><Mark feature={value} /> {featureResultLabel(value)}{value.note && `. ${value.note}`}</dd>
+      {handsOnDetail && (
+        <>
+          <dt class="border-line text-muted border-b py-1.5">{handsOnLabel}</dt>
+          <dd class="border-line border-b py-1.5">{handsOnDetail}</dd>
+        </>
+      )}
+      {screenshotFrom && (
+        <>
+          <dt class="border-line text-muted border-b py-1.5">Screenshot from</dt>
+          <dd class="border-line border-b py-1.5">{screenshotFrom}</dd>
+        </>
+      )}
+      <dt class="border-line text-muted border-b py-1.5">{sourceTerm}</dt>
       <dd class="border-line border-b py-1.5">
         {manual
           ? <a href={manual.url}>{manual.exact ? new URL(manual.url).hostname.replace(/^www\./, '') : 'General manual'}</a>

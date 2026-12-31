@@ -2,7 +2,7 @@
   "id": "p06",
   "slug": "biovia-draw",
   "name": "BIOVIA Draw",
-  "rank": 90,
+  "rank": 116,
   "tier": "alternative",
   "tierReason": "It produces publication-quality 2D structures and reaction schemes for scientific documents and Office presentations.",
   "summary": "Windows software for drawing chemical structures, reactions, and chemically modified biological sequences for publications and informatics workflows.",
@@ -30,9 +30,11 @@
     "offline": false
   },
   "version": {
-    "name": "BIOVIA Draw 2026",
+    "name": "BIOVIA Draw 2027",
     "date": null,
-    "source": "https://www.3ds.com/support/documentation/t49-2025-notification-regarding-biovia-draw-2026"
+    "source": "https://www.3ds.com/support/documentation/t67-2026-notification-regarding-biovia-draw-2027",
+    "note": "The vendor announced this edition in November 2026.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": null,

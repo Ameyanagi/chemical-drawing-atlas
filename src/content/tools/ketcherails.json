@@ -2,7 +2,7 @@
   "id": "p139",
   "slug": "ketcherails",
   "name": "Ketcherails (ketcher-rails)",
-  "rank": 63,
+  "rank": 69,
   "tier": "embeddable",
   "tierReason": "It is a Rails engine for embedding a structure editor in applications, with host-managed templates and server chemistry services.",
   "summary": "A Rails component for embedding a 2D chemical structure editor with templates and server chemistry services.",
@@ -32,7 +32,8 @@
   "version": {
     "name": "v0.1.12",
     "date": "2021-07-13",
-    "source": "https://github.com/ComPlat/ketcher-rails/releases/tag/v0.1.12"
+    "source": "https://github.com/ComPlat/ketcher-rails/releases/tag/v0.1.12",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Raphaël SVG/VML in the browser; Open Babel SVG and Inkscape template PNG conversion.",

@@ -1,0 +1,178 @@
+{
+  "id": "p148",
+  "rank": 84,
+  "features": {
+    "svg-export": {
+      "status": "yes",
+      "source": null,
+      "note": "Saved two SVGs through File and Export.",
+      "evidence": "tested"
+    },
+    "mol-sdf": {
+      "status": "partial",
+      "source": null,
+      "note": "Saved matching 2D and 3D MOL files. SDF export was visible.",
+      "evidence": "tested"
+    },
+    "smiles": {
+      "status": "yes",
+      "source": null,
+      "note": "Inserted all three SMILES. The inspector displayed canonical SMILES.",
+      "evidence": "tested"
+    },
+    "inchi": {
+      "status": "yes",
+      "source": null,
+      "note": "The selection inspector displayed InChI and InChIKey.",
+      "evidence": "tested"
+    },
+    "formula-mass": {
+      "status": "yes",
+      "source": null,
+      "note": "The inspector reported formula and molecular weight.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/mechdraw/f-formula-mass.webp",
+        "caption": "Cholesterol formula, mass and identifiers in the selection inspector."
+      }
+    },
+    "model-3d": {
+      "status": "yes",
+      "source": null,
+      "note": "The 3D viewer generated and saved a cholesterol conformer.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/mechdraw/f-model-3d.webp",
+        "caption": "The 3D viewer displays the cholesterol conformer and its MMFF energy."
+      }
+    },
+    "cleanup": {
+      "status": "yes",
+      "source": null,
+      "note": "Clean up was visible but not applied.",
+      "evidence": "ui"
+    }
+  },
+  "hands": {
+    "testedVersion": "0.4.1",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium (tagged frontend)",
+    "route": "source",
+    "artifact": "https://codeload.github.com/ppaivaa/mechdraw/tar.gz/refs/tags/v0.4-1",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 4794517,
+    "installedBytes": 34222080,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/mechdraw/simple.svg",
+        "note": "The exported MOL matched the full caffeine InChIKey.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/mechdraw/complex.svg",
+        "note": "The exported MOL preserved paclitaxel stereochemistry.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/mechdraw/threed.png",
+        "note": "OpenChemLib generated a ball-and-stick conformer with explicit hydrogens.",
+        "structure": "match"
+      }
+    ],
+    "canvas": "evidence/mechdraw/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "Ran the unmodified frontend from tag v0.4-1 locally in Chromium, without Tauri.",
+      "The macOS bundle reports 0.4.1. The source defaults to 0.4.0 before the release build sets MECHDRAW_VERSION.",
+      "Inserted SMILES on new blank pages with the default ACS Document 1996 style. Only the view was fitted.",
+      "The built-in Save PNG and Save 3D MOL controls exported the cholesterol model.",
+      "All three MOL files matched their full reference InChIKeys."
+    ]
+  },
+  "perf": null,
+  "downloadBytes": 4794517,
+  "slug": "mechdraw",
+  "name": "mechdraw",
+  "tierReason": null,
+  "summary": "A desktop editor for reaction mechanisms, with curved arrows, orbital shapes and valence checks.",
+  "website": "https://github.com/ppaivaa/mechdraw",
+  "repo": "https://github.com/ppaivaa/mechdraw",
+  "docs": "https://github.com/ppaivaa/mechdraw/blob/v0.4-1/README.md",
+  "vendor": null,
+  "license": {
+    "kind": "open-source",
+    "spdx": "MIT",
+    "text": "MIT",
+    "source": "https://github.com/ppaivaa/mechdraw/blob/v0.4-1/LICENSE"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/ppaivaa/mechdraw/blob/v0.4-1/README.md"
+  },
+  "platforms": {
+    "macos": true,
+    "windows": true,
+    "linux": true,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": null,
+    "chemistry": null,
+    "ui": null,
+    "source": null
+  },
+  "languages": [
+    "TypeScript"
+  ],
+  "caveats": [],
+  "github": {
+    "url": "https://github.com/ppaivaa/mechdraw",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-23",
+    "commits": 14,
+    "contributors": 1,
+    "pushedAt": "2026-12-28T23:42:29Z",
+    "archived": false
+  },
+  "references": [
+    "https://github.com/ppaivaa/mechdraw/blob/v0.4-1/README.md",
+    "https://github.com/ppaivaa/mechdraw/commit/13ed46c7fc658f1faf4118da5716a9a797f7b63d"
+  ],
+  "builtOn": null,
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "v0.4-1",
+    "date": "2026-12-23",
+    "source": "https://github.com/ppaivaa/mechdraw/releases/tag/v0.4-1",
+    "checkedOn": "2026-12-31"
+  }
+}

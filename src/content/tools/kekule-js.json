@@ -2,7 +2,7 @@
   "id": "p28",
   "slug": "kekule-js",
   "name": "Kekule.js",
-  "rank": 57,
+  "rank": 59,
   "tier": "embeddable",
   "tierReason": "Its primary product is a JavaScript toolkit whose Composer editor is embedded into web applications.",
   "summary": "JavaScript toolkit for embedding chemical structure editors, molecule viewers, and cheminformatics functions in web applications.",
@@ -32,7 +32,8 @@
   "version": {
     "name": "v1.0.4",
     "date": "2026-05-22",
-    "source": "https://github.com/partridgejiang/Kekule.js/releases/tag/v1.0.4"
+    "source": "https://github.com/partridgejiang/Kekule.js/releases/tag/v1.0.4",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "HTML Canvas 2D; optional SVG/VML via Raphaël; Three.js for 3D",
@@ -51,8 +52,10 @@
       "note": "Drew single, double and triple bonds.",
       "shot": {
         "image": "evidence/kekule-js/f-bonds-core.webp",
-        "caption": "Single, double and triple bonds on the editor canvas."
-      }
+        "caption": "Single, double and triple bonds on the editor canvas.",
+        "fromRun": "0.9.9.22022400 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.9.9.22022400 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "partial",
@@ -61,8 +64,10 @@
       "note": "Drew solid and hashed wedges; no wavy tool visible.",
       "shot": {
         "image": "evidence/kekule-js/f-stereo-bonds.webp",
-        "caption": "Solid and hashed wedge bonds on the editor canvas."
-      }
+        "caption": "Solid and hashed wedge bonds on the editor canvas.",
+        "fromRun": "0.9.9.22022400 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.9.9.22022400 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "yes",
@@ -83,8 +88,10 @@
       "note": "Drew benzene and cyclopentane; other sizes shown.",
       "shot": {
         "image": "evidence/kekule-js/f-rings.webp",
-        "caption": "Benzene and five-membered rings on the editor canvas."
-      }
+        "caption": "Benzene and five-membered rings on the editor canvas.",
+        "fromRun": "0.9.9.22022400 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.9.9.22022400 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "yes",
@@ -93,8 +100,10 @@
       "note": "Placed cyclohexane chair; Haworth tools also shown.",
       "shot": {
         "image": "evidence/kekule-js/f-conformers.webp",
-        "caption": "A cyclohexane chair alongside ring drawings."
-      }
+        "caption": "A cyclohexane chair alongside ring drawings.",
+        "fromRun": "0.9.9.22022400 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.9.9.22022400 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "chains": {
       "status": "yes",
@@ -106,7 +115,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/partridgejiang/Kekule.js/blob/7ad08b842d296ce78ba8edb187b0088b0191c43a/src/widgets/chem/editor/kekule.chemEditor.actions.js#L2076-L2147",
-      "note": "Placed Fischer projection; sawhorse templates also shown."
+      "note": "Placed Fischer projection; sawhorse templates also shown.",
+      "testedVersion": "0.9.9.22022400 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "custom-templates": {
       "status": "partial",
@@ -145,7 +155,8 @@
       "note": "Lasso, rotate and resize; negative scaling implements flipping.",
       "shot": {
         "image": "evidence/kekule-js/f-selection-tools.webp",
-        "caption": "A selected molecule and selection controls in the editor."
+        "caption": "A selected molecule and selection controls in the editor.",
+        "fromRun": "0.9.9.22022400 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "perspective": {
@@ -161,8 +172,10 @@
       "note": "Drew normal and reversible arrows.",
       "shot": {
         "image": "evidence/kekule-js/f-reaction-arrows.webp",
-        "caption": "Reaction arrows above a chemical scheme."
-      }
+        "caption": "Reaction arrows above a chemical scheme.",
+        "fromRun": "0.9.9.22022400 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.9.9.22022400 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "mechanism-arrows": {
       "status": "partial",
@@ -171,8 +184,10 @@
       "note": "Drew single- and double-electron arcs; editing unverified.",
       "shot": {
         "image": "evidence/kekule-js/f-mechanism-arrows.webp",
-        "caption": "Curved arrows beside a chemical reaction scheme."
-      }
+        "caption": "Curved arrows beside a chemical reaction scheme.",
+        "fromRun": "0.9.9.22022400 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.9.9.22022400 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "yes",
@@ -193,7 +208,8 @@
       "note": "Chemical symbol tools include plus signs, heat and light.",
       "shot": {
         "image": "evidence/kekule-js/f-orbitals.webp",
-        "caption": "Plus and heat symbols in a Friedel–Crafts reaction scheme."
+        "caption": "Plus and heat symbols in a Friedel–Crafts reaction scheme.",
+        "fromRun": "0.9.9.22022400 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "rich-text": {
@@ -209,7 +225,8 @@
       "note": "Editable line segments and arc curves.",
       "shot": {
         "image": "evidence/kekule-js/f-shapes.webp",
-        "caption": "Curved arrows beside a chemical reaction scheme."
+        "caption": "Curved arrows beside a chemical reaction scheme.",
+        "fromRun": "0.9.9.22022400 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "align": {
@@ -306,13 +323,15 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No name conversion control found in hosted editor."
+      "note": "No name conversion control found in hosted editor.",
+      "testedVersion": "0.9.9.22022400 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No naming command found in hosted editor."
+      "note": "No naming command found in hosted editor.",
+      "testedVersion": "0.9.9.22022400 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -352,9 +371,9 @@
     },
     "model-3d": {
       "status": "yes",
-      "evidence": "docs",
-      "source": "https://partridgejiang.github.io/Kekule.js/documents/tutorial/content/chemViewer.html#changing-zoom-level-and-rotation-of-object",
-      "note": "Rotatable wire, stick, ball-and-stick and space-filling models.",
+      "evidence": "tested",
+      "source": "https://github.com/partridgejiang/Kekule.js/tree/v1.0.4",
+      "note": "Viewer3D generated and rotated a model. The supplied SDF matched.",
       "engine": {
         "library": "Three.js (JavaScript; Kekule.Render.ThreeRendererBridge)",
         "source": "https://github.com/partridgejiang/Kekule.js/blob/7ad08b842d296ce78ba8edb187b0088b0191c43a/src/render/3d/kekule.render.threeRenderer.js#L329-L369"
@@ -370,7 +389,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "CDXML absent from load and save format lists."
+      "note": "CDXML absent from load and save format lists.",
+      "testedVersion": "0.9.9.22022400 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "unknown",
@@ -381,11 +401,12 @@
     "mol-sdf": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/partridgejiang/Kekule.js/blob/7ad08b842d296ce78ba8edb187b0088b0191c43a/src/io/mdl/kekule.io.mdlIO.js#L1478-L1502",
-      "note": "Imported and saved MOL and SDF.",
+      "source": "https://github.com/partridgejiang/Kekule.js/tree/v1.0.4",
+      "note": "Loaded the supplied cholesterol SDF in a separate test. Its MOL export matched the full reference InChIKey.",
       "shot": {
         "image": "evidence/kekule-js/f-mol-sdf.webp",
-        "caption": "MOL format and data preview beside a caffeine structure."
+        "caption": "MOL format and data preview beside a caffeine structure.",
+        "fromRun": "0.9.9.22022400 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (JavaScript; MDL V2000/V3000 and SDF readers/writers)",
@@ -395,8 +416,8 @@
     "smiles": {
       "status": "partial",
       "evidence": "tested",
-      "source": "https://github.com/partridgejiang/Kekule.js/blob/7ad08b842d296ce78ba8edb187b0088b0191c43a/src/_extras/Indigo/kekule.indigo.io.js#L34-L68",
-      "note": "SMILES export worked; load dialog lacks SMILES format.",
+      "source": "https://github.com/partridgejiang/Kekule.js/tree/v1.0.4",
+      "note": "Read and wrote SMILES. Two structures changed stereochemistry.",
       "engine": {
         "library": "In-house (JavaScript SMILES writer); Indigo or Open Babel (optional C++ compiled to WebAssembly readers)",
         "source": "https://github.com/partridgejiang/Kekule.js/blob/7ad08b842d296ce78ba8edb187b0088b0191c43a/src/kekule.js#L375-L601"
@@ -428,7 +449,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No PDF option in save dialog."
+      "note": "No PDF option in save dialog.",
+      "testedVersion": "0.9.9.22022400 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "png-export": {
       "status": "partial",
@@ -498,8 +520,8 @@
     }
   },
   "caveats": [
-    "Primarily a developer toolkit; the hosted Composer is a demonstration editor.",
-    "Native SMILES support is output only; input requires an optional adapter.",
+    "The hosted Composer demo reported 0.9.9. These images use the 1.0.4 package with the included Open Babel adapter.",
+    "Starting from SMILES changed stereochemistry in both paclitaxel and cholesterol. The separately supplied cholesterol SDF retained its full InChIKey.",
     "Stereo perception reports parity rather than R/S or E/Z labels."
   ],
   "github": {
@@ -513,50 +535,45 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": "0.9.9.22022400",
-    "testedOn": "2026-11-05",
-    "platform": "macOS 27.0.1 arm64",
-    "route": "hosted",
-    "artifact": "https://partridgejiang.github.io/Kekule.js/demos/items/chemEditor/chemEditor.html",
+    "testedVersion": "1.0.4.26052200",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium",
+    "route": "npm",
+    "artifact": "https://registry.npmjs.org/kekule/-/kekule-1.0.4.tgz",
     "ran": true,
     "failure": null,
-    "downloadBytes": null,
-    "installedBytes": null,
+    "downloadBytes": 11319897,
+    "installedBytes": 43806720,
     "captures": [
       {
         "fixture": "simple",
         "result": "ok",
-        "input": "mol",
+        "input": "smiles",
         "image": "evidence/kekule-js/simple.png",
-        "note": "SMILES failed; MOL loaded and saved. Image is a canvas capture.",
+        "note": "The MOL and SMILES exports matched caffeine’s full reference InChIKey.",
         "structure": "match"
       },
       {
         "fixture": "complex",
-        "result": "ok",
-        "input": "mol",
+        "result": "failed",
+        "input": "smiles",
         "image": "evidence/kekule-js/complex.png",
-        "note": "SMILES failed; MOL loaded and saved. Image is a canvas capture.",
-        "structure": "match"
+        "note": "Bonds overlap. The MOL and SMILES exports omit all eleven paclitaxel stereocentres.",
+        "structure": "stereo"
       },
       {
         "fixture": "threed",
-        "result": "unsupported",
-        "input": "sdf",
-        "image": null,
-        "note": "Opens the 3D file as a flat drawing",
-        "structure": null
+        "result": "failed",
+        "input": "smiles",
+        "image": "evidence/kekule-js/threed.png",
+        "note": "The model rotates, but its MOL and SMILES exports change cholesterol stereochemistry.",
+        "structure": "stereo"
       }
     ],
     "canvas": "evidence/kekule-js/canvas.webp",
-    "canvasLight": "evidence/kekule-js/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": null
-    },
+    "themes": null,
     "memory": {
       "idleMb": 207.38,
       "paclitaxelMb": 191.22,
@@ -569,13 +586,13 @@
       "note": null
     },
     "observations": [
-      "Version taken from research file; demo displayed no version.",
-      "The editor initially showed a Friedel-Crafts example.",
-      "SMILES pasted into the default CML loader produced a load error.",
-      "MOL round trips retained fixture atom and bond counts.",
-      "The save dialog offered chemical formats but no image export.",
-      "The hosted demo exposes Kekule.VERSION as 0.9.9.22022400 in its loaded code."
-    ]
+      "Kekule.VERSION reported 1.0.4.26052200. The npm package matches the v1.0.4 release commit.",
+      "Composer and Viewer3D read SMILES offline with the bundled Open Babel and calculation modules.",
+      "The PNGs retain the initial layout. Only the view changed and transparent margins were trimmed.",
+      "Paclitaxel lost all 11 stereocenters. Both exports of the generated 3D model changed stereochemistry.",
+      "A separate run loaded the supplied cholesterol SDF and preserved its full reference InChIKey."
+    ],
+    "measuredVersion": "0.9.9.22022400 on 5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": {
     "kind": "web",
@@ -584,7 +601,7 @@
     "loadMs": 246,
     "transferBytes": 578742
   },
-  "downloadBytes": null,
+  "downloadBytes": 11319897,
   "references": [
     "https://partridgejiang.github.io/Kekule.js/index.html",
     "https://github.com/partridgejiang/Kekule.js/"

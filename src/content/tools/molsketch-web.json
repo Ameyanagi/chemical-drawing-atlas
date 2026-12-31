@@ -2,7 +2,7 @@
   "id": "p15",
   "slug": "molsketch-web",
   "name": "MolSketch",
-  "rank": 54,
+  "rank": 61,
   "tier": "alternative",
   "tierReason": "Its standalone editor creates chemical drawings with reaction arrows and rich text, with vector SVG and editable PowerPoint export.",
   "summary": "A free browser editor for drawing chemical structures and reaction schemes and exporting figures.",
@@ -32,7 +32,9 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://molsketch.net/announcements?lang=en"
+    "source": "https://molsketch.net/announcements?lang=en",
+    "note": "The hosted editor publishes dated announcements without release numbers.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Custom HTML Canvas 2D renderer; custom SVG serialization and native PowerPoint shapes/text.",
@@ -51,8 +53,10 @@
       "note": "Clicked one bond through single, double, and triple orders.",
       "shot": {
         "image": "evidence/molsketch-web/f-bonds-core.webp",
-        "caption": "A triple bond drawn on the editor canvas."
-      }
+        "caption": "A triple bond drawn on the editor canvas.",
+        "fromRun": "build m0PiI1PnCmq4Tn2qz-p-a on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "build m0PiI1PnCmq4Tn2qz-p-a"
     },
     "stereo-bonds": {
       "status": "partial",
@@ -61,8 +65,10 @@
       "note": "Solid and hashed wedges drawn; no wavy tool found.",
       "shot": {
         "image": "evidence/molsketch-web/f-stereo-bonds.webp",
-        "caption": "Solid and hashed wedge bonds on the canvas."
-      }
+        "caption": "Solid and hashed wedge bonds on the canvas.",
+        "fromRun": "build m0PiI1PnCmq4Tn2qz-p-a on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "build m0PiI1PnCmq4Tn2qz-p-a"
     },
     "special-bonds": {
       "status": "unknown",
@@ -83,8 +89,10 @@
       "note": "Drew benzene; cyclopentane and cyclohexane tools visible.",
       "shot": {
         "image": "evidence/molsketch-web/f-rings.webp",
-        "caption": "A benzene ring and ring tools in the editor."
-      }
+        "caption": "A benzene ring and ring tools in the editor.",
+        "fromRun": "build m0PiI1PnCmq4Tn2qz-p-a on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "build m0PiI1PnCmq4Tn2qz-p-a"
     },
     "conformers": {
       "status": "unknown",
@@ -105,8 +113,10 @@
       "note": "Placed glycine from amino acid templates.",
       "shot": {
         "image": "evidence/molsketch-web/f-templates.webp",
-        "caption": "The amino acid template library, including glycine and alanine."
-      }
+        "caption": "The amino acid template library, including glycine and alanine.",
+        "fromRun": "build m0PiI1PnCmq4Tn2qz-p-a on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "build m0PiI1PnCmq4Tn2qz-p-a"
     },
     "custom-templates": {
       "status": "unknown",
@@ -127,7 +137,8 @@
       "note": "Charges/custom labels supported; stored isotopes lack editor/display controls.",
       "shot": {
         "image": "evidence/molsketch-web/f-atom-labels.webp",
-        "caption": "A caffeine structure with nitrogen and oxygen atom labels."
+        "caption": "A caffeine structure with nitrogen and oxygen atom labels.",
+        "fromRun": "build m0PiI1PnCmq4Tn2qz-p-a on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "radicals": {
@@ -149,7 +160,8 @@
       "note": "Lasso, rotation, and flips; no whole-selection resizing control.",
       "shot": {
         "image": "evidence/molsketch-web/f-selection-tools.webp",
-        "caption": "A selected curved arrow with a rotation handle and controls."
+        "caption": "A selected curved arrow with a rotation handle and controls.",
+        "fromRun": "build m0PiI1PnCmq4Tn2qz-p-a on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "perspective": {
@@ -165,8 +177,10 @@
       "note": "Drew forward and equilibrium arrows.",
       "shot": {
         "image": "evidence/molsketch-web/f-reaction-arrows.webp",
-        "caption": "A forward arrow and the reaction arrow menu."
-      }
+        "caption": "A forward arrow and the reaction arrow menu.",
+        "fromRun": "build m0PiI1PnCmq4Tn2qz-p-a on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "build m0PiI1PnCmq4Tn2qz-p-a"
     },
     "mechanism-arrows": {
       "status": "yes",
@@ -175,8 +189,10 @@
       "note": "Drew curved arrow; selection exposes control points.",
       "shot": {
         "image": "evidence/molsketch-web/f-mechanism-arrows.webp",
-        "caption": "A selected curved arrow with visible control points."
-      }
+        "caption": "A selected curved arrow with visible control points.",
+        "fromRun": "build m0PiI1PnCmq4Tn2qz-p-a on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "build m0PiI1PnCmq4Tn2qz-p-a"
     },
     "reaction-data": {
       "status": "unknown",
@@ -286,7 +302,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No formula or mass command found for editor drawing."
+      "note": "No formula or mass command found for editor drawing.",
+      "testedVersion": "build m0PiI1PnCmq4Tn2qz-p-a"
     },
     "properties": {
       "status": "yes",
@@ -302,13 +319,15 @@
       "engine": {
         "library": "PubChem PUG REST (remote HTTP name/CAS-to-SMILES lookup); RDKit.js browser WebAssembly normalization; SmilesDrawer browser JavaScript layout",
         "source": "https://molsketch.net/_next/static/chunks/5841-b835cc0641af835d.js"
-      }
+      },
+      "testedVersion": "build m0PiI1PnCmq4Tn2qz-p-a"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No structure-to-name command found in editor."
+      "note": "No structure-to-name command found in editor.",
+      "testedVersion": "build m0PiI1PnCmq4Tn2qz-p-a"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -341,7 +360,8 @@
       "note": "OCR imports printed or handwritten structures as editable chemistry.",
       "shot": {
         "image": "evidence/molsketch-web/f-image-to-structure.webp",
-        "caption": "The Auto Generate panel offers OCR image upload."
+        "caption": "The Auto Generate panel offers OCR image upload.",
+        "fromRun": "build m0PiI1PnCmq4Tn2qz-p-a on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "DECIMER Image Transformer (Python package in MolSketch-operated remote OCR service)",
@@ -362,7 +382,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No 3D view found in editor or chemistry navigation."
+      "note": "No 3D view found in editor or chemistry navigation.",
+      "testedVersion": "build m0PiI1PnCmq4Tn2qz-p-a"
     },
     "crystals": {
       "status": "unknown",
@@ -374,7 +395,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No CDXML import or export control found."
+      "note": "No CDXML import or export control found.",
+      "testedVersion": "build m0PiI1PnCmq4Tn2qz-p-a"
     },
     "cdx": {
       "status": "unknown",
@@ -386,16 +408,18 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No MOL or SDF import or export control found."
+      "note": "No MOL or SDF import or export control found.",
+      "testedVersion": "build m0PiI1PnCmq4Tn2qz-p-a"
     },
     "smiles": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
       "source": "https://molsketch.net/announcements?lang=en",
-      "note": "Caffeine matched; paclitaxel output changed ten stereocenters.",
+      "note": null,
       "shot": {
         "image": "evidence/molsketch-web/f-smiles.webp",
-        "caption": "A caffeine drawing with its SMILES output."
+        "caption": "A caffeine drawing with its SMILES output.",
+        "fromRun": "build m0PiI1PnCmq4Tn2qz-p-a on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit.js (browser WebAssembly normalization/export); SmilesDrawer Parser/SvgDrawer.preprocessor (browser JavaScript import/layout)",
@@ -418,17 +442,19 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://molsketch.net/blog/molsketch-features?lang=en#2-export-in-png-svg-powerpoint",
-      "note": "Downloaded SVG for both structures.",
+      "note": null,
       "shot": {
         "image": "evidence/molsketch-web/f-svg-export.webp",
-        "caption": "The download menu offers SVG export for the drawing."
+        "caption": "The download menu offers SVG export for the drawing.",
+        "fromRun": "build m0PiI1PnCmq4Tn2qz-p-a on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "pdf-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "Download menu offers PNG, SVG and PowerPoint only."
+      "note": "Download menu offers PNG, SVG and PowerPoint only.",
+      "testedVersion": "build m0PiI1PnCmq4Tn2qz-p-a"
     },
     "png-export": {
       "status": "partial",
@@ -437,8 +463,10 @@
       "note": "PNG exported; default caffeine image reports 72 dpi.",
       "shot": {
         "image": "evidence/molsketch-web/f-png-export.webp",
-        "caption": "The download menu offers PNG export for the drawing."
-      }
+        "caption": "The download menu offers PNG export for the drawing.",
+        "fromRun": "build m0PiI1PnCmq4Tn2qz-p-a on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "build m0PiI1PnCmq4Tn2qz-p-a"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -453,7 +481,8 @@
       "note": "PowerPoint objects remain editable as text and shapes.",
       "shot": {
         "image": "evidence/molsketch-web/f-office.webp",
-        "caption": "The download menu offers a PowerPoint file."
+        "caption": "The download menu offers a PowerPoint file.",
+        "fromRun": "build m0PiI1PnCmq4Tn2qz-p-a on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "python-api": {
@@ -518,8 +547,8 @@
   ],
   "github": null,
   "hands": {
-    "testedVersion": "build m0PiI1PnCmq4Tn2qz-p-a",
-    "testedOn": "2026-11-05",
+    "testedVersion": null,
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "hosted",
     "artifact": "https://molsketch.net/chemistry/structure-editor?lang=en",
@@ -533,35 +562,30 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/molsketch-web/simple.svg",
-        "note": "Caffeine SMILES round-tripped with matching structure.",
+        "note": null,
         "structure": "match"
       },
       {
         "fixture": "complex",
-        "result": "failed",
+        "result": "ok",
         "input": "smiles",
         "image": "evidence/molsketch-web/complex.svg",
-        "note": "Returned SMILES inverted nine stereocenters and lost one; MOL import unavailable.",
+        "note": "Labels and bonds overlap near the lower left of the ring system.",
         "structure": "stereo"
       },
       {
         "fixture": "threed",
         "result": "unsupported",
-        "input": null,
+        "input": "smiles",
         "image": null,
-        "note": "No rotatable 3D view found in the editor.",
+        "note": "No 3D mode found in editor.",
         "structure": null
       }
     ],
     "canvas": "evidence/molsketch-web/canvas.webp",
-    "canvasLight": "evidence/molsketch-web/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": "SMILES import changes stereochemistry; default layout has overlaps."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 226.36,
       "paclitaxelMb": 215.02,
@@ -574,12 +598,11 @@
       "note": "Drawing loaded; published capture reported altered or lost stereocenters."
     },
     "observations": [
-      "Caffeine imported as a black drawing with bold atom labels.",
-      "Paclitaxel's default layout has overlapping bonds and labels.",
-      "Paclitaxel SMILES retained connectivity but changed or lost ten stereocenters.",
-      "The default caffeine PNG measured 350 by 335 pixels.",
-      "No version number was visible in the editor."
-    ]
+      "Hosted build sIvPsYVvDndBAzQnGtDtS had no numbered release.",
+      "Used Auto Generate with SMILES, downloaded SVG and copied the editor's SMILES.",
+      "The editor showed no 3D viewer."
+    ],
+    "measuredVersion": "build m0PiI1PnCmq4Tn2qz-p-a"
   },
   "perf": {
     "kind": "web",

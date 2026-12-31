@@ -2,7 +2,7 @@
   "id": "p14",
   "slug": "moldraw",
   "name": "MolDraw",
-  "rank": 3,
+  "rank": 5,
   "tier": "alternative",
   "tierReason": "Its standalone editor produces styled 2D structures, reaction schemes, and publication-size SVG and PNG figures.",
   "summary": "MolDraw is a browser editor for chemical structures, reaction schemes, mechanisms, and publication figures.",
@@ -30,9 +30,11 @@
     "offline": true
   },
   "version": {
-    "name": null,
+    "name": "4.0",
     "date": null,
-    "source": "https://www.moldraw.com/pages/updates.html"
+    "source": "https://www.moldraw.com/",
+    "note": "The hosted app publishes this number in its page metadata.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": null,
@@ -49,10 +51,12 @@
       "note": "Drew single, double, and triple bonds.",
       "shot": {
         "image": "evidence/moldraw/f-bonds-core.webp",
-        "caption": "Single, double, and triple bonds on the drawing canvas."
+        "caption": "Single, double, and triple bonds on the drawing canvas.",
+        "fromRun": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "Free",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -61,10 +65,12 @@
       "note": "Drew wedge, hashed wedge, and wavy bonds.",
       "shot": {
         "image": "evidence/moldraw/f-stereo-bonds.webp",
-        "caption": "Wedge, hashed wedge, and wavy bonds on the canvas."
+        "caption": "Wedge, hashed wedge, and wavy bonds on the canvas.",
+        "fromRun": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "Free",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "yes",
@@ -73,7 +79,8 @@
       "note": "Dative, hydrogen, centroid, and query bonds are drawable.",
       "shot": {
         "image": "evidence/moldraw/f-special-bonds.webp",
-        "caption": "Bond menu listing dative and hydrogen bonds."
+        "caption": "Bond menu listing dative and hydrogen bonds.",
+        "fromRun": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "Free",
       "planLevel": "free"
@@ -93,10 +100,12 @@
       "note": "Placed benzene and cyclopentane rings.",
       "shot": {
         "image": "evidence/moldraw/f-rings.webp",
-        "caption": "Benzene and cyclopentane rings on the canvas."
+        "caption": "Benzene and cyclopentane rings on the canvas.",
+        "fromRun": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "Free",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "yes",
@@ -105,7 +114,8 @@
       "note": "Cyclohexane menu offers chair and boat projections.",
       "shot": {
         "image": "evidence/moldraw/f-conformers.webp",
-        "caption": "Cyclohexane menu with chair and boat options."
+        "caption": "Cyclohexane menu with chair and boat options.",
+        "fromRun": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "Free",
       "planLevel": "free"
@@ -125,10 +135,12 @@
       "note": "Placed alanine from structure library.",
       "shot": {
         "image": "evidence/moldraw/f-templates.webp",
-        "caption": "Structure library showing amino acid templates."
+        "caption": "Structure library showing amino acid templates.",
+        "fromRun": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "Free",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "custom-templates": {
       "status": "unknown",
@@ -151,7 +163,8 @@
       "note": "Atom editing sets elements, isotopes, charges, and labels.",
       "shot": {
         "image": "evidence/moldraw/f-atom-labels.webp",
-        "caption": "Structure with element labels and charged atoms."
+        "caption": "Structure with element labels and charged atoms.",
+        "fromRun": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "Free",
       "planLevel": "free"
@@ -163,7 +176,8 @@
       "note": "Atom-attached lone pairs and radical dots.",
       "shot": {
         "image": "evidence/moldraw/f-radicals.webp",
-        "caption": "Lone-pair dots appear on oxygen and nitrogen atoms."
+        "caption": "Lone-pair dots appear on oxygen and nitrogen atoms.",
+        "fromRun": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "Free",
       "planLevel": "free"
@@ -199,10 +213,12 @@
       "note": "Drew straight and equilibrium arrows.",
       "shot": {
         "image": "evidence/moldraw/f-reaction-arrows.webp",
-        "caption": "Arrow menu listing straight, equilibrium, and retrosynthetic arrows."
+        "caption": "Arrow menu listing straight, equilibrium, and retrosynthetic arrows.",
+        "fromRun": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "Free",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "mechanism-arrows": {
       "status": "yes",
@@ -211,10 +227,12 @@
       "note": "Drew electron-flow and fishhook curves.",
       "shot": {
         "image": "evidence/moldraw/f-mechanism-arrows.webp",
-        "caption": "Equilibrium and curved electron-flow arrows on the canvas."
+        "caption": "Equilibrium and curved electron-flow arrows on the canvas.",
+        "fromRun": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "Free",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "yes",
@@ -223,7 +241,8 @@
       "note": "Reaction SMILES input and RXN export preserve reaction chemistry.",
       "shot": {
         "image": "evidence/moldraw/f-reaction-data.webp",
-        "caption": "SMILES paste field shows an example reaction SMILES."
+        "caption": "SMILES paste field shows an example reaction SMILES.",
+        "fromRun": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "Free",
       "planLevel": "free"
@@ -314,7 +333,8 @@
       "status": "yes",
       "evidence": "ui",
       "source": null,
-      "note": "Page setup and separate slide list visible."
+      "note": "Page setup and separate slide list visible.",
+      "testedVersion": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "pictures": {
       "status": "yes",
@@ -360,10 +380,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://www.moldraw.com/docs/analyze/how-to-find-iupac-name-molecular-formula-and-weight/",
-      "note": "Caffeine: C8H10N4O2 and 194.19 g/mol.",
+      "note": null,
       "shot": {
         "image": "evidence/moldraw/f-formula-mass.webp",
-        "caption": "Caffeine molecule details show formula and molecular weight."
+        "caption": "Caffeine molecule details show formula and molecular weight.",
+        "fromRun": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house browser JavaScript formula/mass calculation; Indigo 1.46.0 browser WebAssembly calculations",
@@ -376,10 +397,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://www.moldraw.com/docs/analyze/how-to-find-iupac-name-molecular-formula-and-weight/",
-      "note": "Paclitaxel details displayed logP 3.736.",
+      "note": null,
       "shot": {
         "image": "evidence/moldraw/f-properties.webp",
-        "caption": "Molecule details show calculated logP and other properties."
+        "caption": "Molecule details show calculated logP and other properties.",
+        "fromRun": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Indigo 1.46.0 indigo-ketcher-norender (browser WebAssembly; logP, pKa, molar refractivity)",
@@ -398,16 +420,18 @@
         "source": "https://www.moldraw.com/assets/pubchemNameResolve-DUbYDozL.js"
       },
       "plan": "Free",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://www.moldraw.com/docs/analyze/how-to-find-iupac-name-molecular-formula-and-weight/",
-      "note": "Caffeine details displayed 1,3,7-trimethylpurine-2,6-dione.",
+      "note": null,
       "shot": {
         "image": "evidence/moldraw/f-structure-to-name.webp",
-        "caption": "Caffeine molecule details show its IUPAC name."
+        "caption": "Caffeine molecule details show its IUPAC name.",
+        "fromRun": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "PubChem PUG REST (remote SMILES-to-IUPACName lookup)",
@@ -474,16 +498,18 @@
         "source": "https://www.moldraw.com/assets/pubchemNameResolve-DUbYDozL.js"
       },
       "plan": "Free",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "model-3d": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
       "source": "https://www.moldraw.com/docs/analyze/how-to-view-molecules-in-3d/",
-      "note": "Rotates, but cholesterol bonds appeared severely elongated in headless Chromium.",
+      "note": null,
       "shot": {
         "image": "evidence/moldraw/f-model-3d.webp",
-        "caption": "Cholesterol drawing beside its three-dimensional model."
+        "caption": "Cholesterol drawing beside its three-dimensional model.",
+        "fromRun": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house browser JavaScript/WebGL2 molecule viewer and GLSL shaders",
@@ -507,14 +533,16 @@
       "note": "CDXML download prompted for an account; import unverified.",
       "shot": {
         "image": "evidence/moldraw/f-cdxml.webp",
-        "caption": "Download menu lists CDXML among chemistry formats."
+        "caption": "Download menu lists CDXML among chemistry formats.",
+        "fromRun": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house browser JavaScript CDXML parser/writer",
         "source": "https://www.moldraw.com/assets/index-CEgdk3Xo.js"
       },
       "plan": "Free",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "yes",
@@ -523,7 +551,8 @@
       "note": "Binary CDX import and export.",
       "shot": {
         "image": "evidence/moldraw/f-cdx.webp",
-        "caption": "Download menu lists CDX among chemistry formats."
+        "caption": "Download menu lists CDX among chemistry formats.",
+        "fromRun": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house browser JavaScript binary CDX import; Indigo 1.46.0 browser WebAssembly export and fallback import",
@@ -539,23 +568,26 @@
       "note": "MOL and SDF opened; MOL download requires account.",
       "shot": {
         "image": "evidence/moldraw/f-mol-sdf.webp",
-        "caption": "Download menu lists the MOL chemistry format."
+        "caption": "Download menu lists the MOL chemistry format.",
+        "fromRun": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house browser JavaScript MOL parser/writer and SDF record reader",
         "source": "https://www.moldraw.com/assets/index-CEgdk3Xo.js"
       },
       "plan": "Free",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "smiles": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
       "source": "https://www.moldraw.com/docs/import-export/how-to-copy-and-paste-smiles-inchi-and-mol/",
-      "note": "Import works; complex output changes stereochemistry; copying requires account.",
+      "note": null,
       "shot": {
         "image": "evidence/moldraw/f-smiles.webp",
-        "caption": "Caffeine molecule details display a SMILES string."
+        "caption": "Caffeine molecule details display a SMILES string.",
+        "fromRun": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house browser JavaScript SMILES parser/writer; optional Indigo 1.46.0 browser WebAssembly layout",
@@ -568,10 +600,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://www.moldraw.com/docs/import-export/how-to-copy-and-paste-smiles-inchi-and-mol/",
-      "note": "Caffeine details displayed an InChI.",
+      "note": null,
       "shot": {
         "image": "evidence/moldraw/f-inchi.webp",
-        "caption": "Caffeine molecule details display an InChI string."
+        "caption": "Caffeine molecule details display an InChI string.",
+        "fromRun": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Indigo 1.46.0 indigo-ketcher-norender (browser WebAssembly conversion)",
@@ -587,7 +620,8 @@
       "note": "MDL RXN reaction export.",
       "shot": {
         "image": "evidence/moldraw/f-rxn.webp",
-        "caption": "Download menu lists RXN among chemistry formats."
+        "caption": "Download menu lists RXN among chemistry formats.",
+        "fromRun": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "Free",
       "planLevel": "free"
@@ -596,10 +630,11 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://www.moldraw.com/docs/import-export/how-to-export-png-svg-pdf-mol-and-cdxml-files/",
-      "note": "SVG download prompted for an account.",
+      "note": "Copy SVG prompted for an account.",
       "shot": {
         "image": "evidence/moldraw/f-svg-export.webp",
-        "caption": "Download menu lists SVG among image formats."
+        "caption": "Download menu lists SVG among image formats.",
+        "fromRun": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "Free account",
       "planLevel": "account"
@@ -611,8 +646,10 @@
       "note": "PDF download prompted for an account.",
       "shot": {
         "image": "evidence/moldraw/f-pdf-export.webp",
-        "caption": "Download menu lists PDF among image formats."
-      }
+        "caption": "Download menu lists PDF among image formats.",
+        "fromRun": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "png-export": {
       "status": "partial",
@@ -620,7 +657,8 @@
       "source": "https://www.moldraw.com/docs/import-export/how-to-make-publication-ready-figures-dpi-size-and-journal-styles/",
       "note": "PNG download prompted for an account; resolution unverified.",
       "plan": "Free account",
-      "planLevel": "account"
+      "planLevel": "account",
+      "testedVersion": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -710,7 +748,7 @@
   "github": null,
   "hands": {
     "testedVersion": "4.0",
-    "testedOn": "2026-11-05",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "hosted",
     "artifact": "https://www.moldraw.com/",
@@ -724,35 +762,30 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/moldraw/simple.png",
-        "note": "Canvas paste; clean layout. Downloads require an account.",
-        "structure": null
+        "note": "Default drawing uses alternating double bonds.",
+        "structure": "match"
       },
       {
         "fixture": "complex",
         "result": "ok",
         "input": "smiles",
         "image": "evidence/moldraw/complex.png",
-        "note": "Canvas paste; clean, no wedge/hash bonds. Stereochemistry retention unverified.",
-        "structure": null
+        "note": "An oxygen label overlaps the neighboring hydroxyl label.",
+        "structure": "match"
       },
       {
         "fixture": "threed",
         "result": "ok",
         "input": "smiles",
         "image": "evidence/moldraw/threed.png",
-        "note": "Rotatable 3D model; zoomed out to fit. Downloads require an account.",
-        "structure": null
+        "note": "Default 3D viewport with rotation verified after capture.",
+        "structure": "match"
       }
     ],
     "canvas": "evidence/moldraw/canvas.webp",
-    "canvasLight": "evidence/moldraw/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": "evidence/moldraw/canvas-dark.webp",
-    "themes": {
-      "light": true,
-      "dark": true,
-      "how": "in-app setting",
-      "note": null
-    },
+    "themes": null,
     "memory": {
       "idleMb": 825.9,
       "paclitaxelMb": 787.28,
@@ -765,22 +798,15 @@
       "note": "Transient Chrome updater processes were included in idle measurements."
     },
     "observations": [
-      "Caffeine appeared with aromatic circles in the default SMILES layout.",
-      "Paclitaxel default 2D layout contained overlapping bonds.",
-      "Paclitaxel displayed SMILES differed from input at one stereocenter; connectivity matched.",
-      "Cholesterol 3D bonds appeared elongated in headless Chromium, including after SDF import.",
-      "Downloads and Copy SMILES prompted for an account; molecule details displayed SMILES.",
-      "Current paclitaxel SMILES layout overlapped; MOL import displayed a clear drawing.",
-      "A later cholesterol SMILES import produced a normally proportioned, rotatable 3D model.",
-      "Publisher homepage application metadata declares softwareVersion 4.0.",
-      "Paclitaxel remained stretched at 5, 30, 60 and 120 seconds; UFF stayed 24338.7 kcal/mol.",
-      "Headed Chrome also showed stretched paclitaxel with UFF 24338.7 kcal/mol.",
-      "Cholesterol headless model stayed normally proportioned at 5, 30, 60 and 120 seconds; UFF stayed 63.3 kcal/mol.",
-      "Headed Chrome cholesterol model remained stretched, with UFF 115.2 kcal/mol unchanged over the comparison.",
-      "Original paclitaxel SMILES overlapped through toolbar but drew cleanly through canvas paste.",
-      "Canvas and command-palette imports displayed no stereochemical wedges for paclitaxel.",
-      "Stereo-free paclitaxel produced a clean toolbar layout."
-    ]
+      "Used Paste SMILES on a cleared canvas for each structure.",
+      "Copy SVG requires an account. The 2D images are crops of the actual drawing canvas.",
+      "Molecule Details supplied the SMILES, formula and mass.",
+      "Cholesterol rotated without visible stretching. The viewer reported UFF 62.7 kcal/mol."
+    ],
+    "canvasFromRun": {
+      "dark": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "4.0 on 5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": {
     "kind": "web",

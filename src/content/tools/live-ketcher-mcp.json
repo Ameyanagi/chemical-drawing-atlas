@@ -2,7 +2,7 @@
   "id": "p58",
   "slug": "live-ketcher-mcp",
   "name": "live-ketcher-mcp",
-  "rank": 133,
+  "rank": 151,
   "tier": "related",
   "tierReason": "It automates an external Ketcher editor through MCP rather than providing its own publication drawing application, so it is not a standalone drawing tool.",
   "summary": "MCP server for AI-assisted editing and automation in a live Ketcher chemical structure editor.",
@@ -32,7 +32,8 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://github.com/MALeitch/live-ketcher-mcp/releases"
+    "source": "https://github.com/MALeitch/live-ketcher-mcp/releases",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "SVG through external Ketcher; no renderer bundled.",

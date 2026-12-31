@@ -2,7 +2,7 @@
   "id": "p22",
   "slug": "xdrawchem",
   "name": "XDrawChem",
-  "rank": 58,
+  "rank": 52,
   "tier": "alternative",
   "tierReason": "A standalone desktop editor provides chemical drawing documents with reaction schemes, annotations, templates, and layout controls.",
   "summary": "Desktop editor for drawing two-dimensional chemical structures, reaction schemes, and annotated chemistry figures.",
@@ -30,9 +30,10 @@
     "offline": true
   },
   "version": {
-    "name": "v2.0.1",
-    "date": "2026-04-24",
-    "source": "https://github.com/bryanherger/xdrawchem/releases/tag/v2.0.1"
+    "name": "v2.1.1",
+    "date": "2026-12-06",
+    "source": "https://github.com/bryanherger/xdrawchem/releases/tag/v2.1.1",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Qt QPainter; custom legacy SVG/EPS writers; raster-backed PDF and newer SVG export",
@@ -51,8 +52,10 @@
       "note": "Single and double drawn; triple control seen but not confirmed.",
       "shot": {
         "image": "evidence/xdrawchem/f-bonds-core.webp",
-        "caption": "A double bond on the drawing canvas."
-      }
+        "caption": "A double bond on the drawing canvas.",
+        "fromRun": "2.0.1 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "2.0.1"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -61,8 +64,10 @@
       "note": "Solid wedge, hashed wedge, and wavy bonds drawn.",
       "shot": {
         "image": "evidence/xdrawchem/f-stereo-bonds.webp",
-        "caption": "Solid wedge, hashed wedge, and wavy bonds on the canvas."
-      }
+        "caption": "Solid wedge, hashed wedge, and wavy bonds on the canvas.",
+        "fromRun": "2.0.1 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "2.0.1"
     },
     "special-bonds": {
       "status": "yes",
@@ -80,7 +85,8 @@
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/bryanherger/xdrawchem/blob/fec22dde95bfabfd55d616b77279d4fc4a79f7b7/xdrawchem-qt5/xdrawchem/application_ring.cpp#L87",
-      "note": "Benzene insertion reports missing Resources/benzene.cml."
+      "note": "Benzene insertion reports missing Resources/benzene.cml.",
+      "testedVersion": "2.0.1"
     },
     "conformers": {
       "status": "yes",
@@ -98,7 +104,8 @@
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/bryanherger/xdrawchem/blob/fec22dde95bfabfd55d616b77279d4fc4a79f7b7/xdrawchem-qt5/xdrawchem/application_ring.cpp#L111",
-      "note": "Alanine insertion reports missing Resources/alanine.cml."
+      "note": "Alanine insertion reports missing Resources/alanine.cml.",
+      "testedVersion": "2.0.1"
     },
     "custom-templates": {
       "status": "yes",
@@ -149,8 +156,10 @@
       "note": "Forward and retrosynthetic arrows drawn.",
       "shot": {
         "image": "evidence/xdrawchem/f-reaction-arrows.webp",
-        "caption": "Forward and hollow reaction arrows on the canvas."
-      }
+        "caption": "Forward and hollow reaction arrows on the canvas.",
+        "fromRun": "2.0.1 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "2.0.1"
     },
     "mechanism-arrows": {
       "status": "yes",
@@ -159,8 +168,10 @@
       "note": "90-degree curved arrow drawn on scratch canvas.",
       "shot": {
         "image": "evidence/xdrawchem/f-mechanism-arrows.webp",
-        "caption": "A curved arrow on the drawing canvas."
-      }
+        "caption": "A curved arrow on the drawing canvas.",
+        "fromRun": "2.0.1 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "2.0.1"
     },
     "reaction-data": {
       "status": "yes",
@@ -273,12 +284,14 @@
       "note": "Drawn ethene returned C2H4 and molecular weight 28.0538.",
       "shot": {
         "image": "evidence/xdrawchem/f-formula-mass.webp",
-        "caption": "Molecule Info displays C2H4 and molecular weight 28.0538."
+        "caption": "Molecule Info displays C2H4 and molecular weight 28.0538.",
+        "fromRun": "2.0.1 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (C++ Molecule formula calculation and MolData atomic masses)",
         "source": "https://github.com/bryanherger/xdrawchem/blob/fec22dde95bfabfd55d616b77279d4fc4a79f7b7/xdrawchem-qt5/xdrawchem/molecule_tools_2.cpp#L277"
-      }
+      },
+      "testedVersion": "2.0.1"
     },
     "properties": {
       "status": "yes",
@@ -294,13 +307,15 @@
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/bryanherger/xdrawchem/blob/fec22dde95bfabfd55d616b77279d4fc4a79f7b7/xdrawchem-qt5/xdrawchem/molecule_nts.cpp#L26",
-      "note": "Submitting caffeine returned without adding a structure."
+      "note": "Submitting caffeine returned without adding a structure.",
+      "testedVersion": "2.0.1"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/bryanherger/xdrawchem/blob/fec22dde95bfabfd55d616b77279d4fc4a79f7b7/xdrawchem-qt5/xdrawchem/molecule_iupac.cpp#L24",
-      "note": "Drawn ethene lookup reported Could not retrieve IUPAC name."
+      "note": "Drawn ethene lookup reported Could not retrieve IUPAC name.",
+      "testedVersion": "2.0.1"
     },
     "nmr-prediction": {
       "status": "yes",
@@ -349,8 +364,8 @@
     "model-3d": {
       "status": "no",
       "evidence": "tested",
-      "source": "https://github.com/bryanherger/xdrawchem/blob/fec22dde95bfabfd55d616b77279d4fc4a79f7b7/xdrawchem-qt5/xdrawchem/to3d.cpp#L259",
-      "note": "Build 3D reports coordinate-generation service unavailable."
+      "source": "https://github.com/bryanherger/xdrawchem/blob/v2.1.1/xdrawchem/xdrawchem/to3d.cpp",
+      "note": "Build 3D generated a MOL file on this Mac and returned to the flat canvas. There was no rotatable view."
     },
     "crystals": {
       "status": "unknown",
@@ -366,7 +381,8 @@
       "engine": {
         "library": "In-house (C++ CDXML_Reader parser and ToCDXML writer)",
         "source": "https://github.com/bryanherger/xdrawchem/blob/fec22dde95bfabfd55d616b77279d4fc4a79f7b7/xdrawchem-qt5/xdrawchem/chemdata_cdx.cpp#L32"
-      }
+      },
+      "testedVersion": "2.0.1"
     },
     "cdx": {
       "status": "partial",
@@ -379,16 +395,24 @@
       }
     },
     "mol-sdf": {
-      "status": "no",
+      "status": "partial",
       "evidence": "tested",
-      "source": "https://github.com/bryanherger/xdrawchem/blob/fec22dde95bfabfd55d616b77279d4fc4a79f7b7/xdrawchem-qt5/xdrawchem/application_ob.cpp#L56",
-      "note": "MOL/SDF opening rejected; format menus contain only CDX, CDXML, XDC."
+      "source": "https://github.com/bryanherger/xdrawchem/releases/tag/v2.1.1",
+      "note": "Opened a reference MOL. The MOL files written from all three SMILES read back with no hydrogens.",
+      "shot": {
+        "image": "evidence/xdrawchem/f-mol-sdf.webp",
+        "caption": "Caffeine opened from the reference MOL file."
+      }
     },
     "smiles": {
-      "status": "no",
+      "status": "partial",
       "evidence": "tested",
-      "source": "https://github.com/bryanherger/xdrawchem/blob/fec22dde95bfabfd55d616b77279d4fc4a79f7b7/xdrawchem-qt5/doc/toolmenu.html",
-      "note": "Fixture input left blank canvases; drawn ethene output string empty."
+      "source": "https://github.com/bryanherger/xdrawchem/releases/tag/v2.1.1",
+      "note": "After adding the matching Open Babel plug-ins, all three SMILES drew. Output SMILES for cholesterol contained radical carbons.",
+      "shot": {
+        "image": "evidence/xdrawchem/f-smiles.webp",
+        "caption": "Paclitaxel drawn from SMILES with the Open Babel format plug-ins loaded."
+      }
     },
     "inchi": {
       "status": "yes",
@@ -409,14 +433,15 @@
     "svg-export": {
       "status": "partial",
       "evidence": "tested",
-      "source": "https://github.com/bryanherger/xdrawchem/blob/fec22dde95bfabfd55d616b77279d4fc4a79f7b7/xdrawchem-qt5/xdrawchem/render2d_svg.cpp#L24",
-      "note": "Export succeeds, but SVG embeds one bitmap and no vector paths."
+      "source": "https://github.com/bryanherger/xdrawchem/releases/tag/v2.1.1",
+      "note": "Each SVG contains a single embedded bitmap. No vector bonds were present."
     },
     "pdf-export": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/bryanherger/xdrawchem/blob/fec22dde95bfabfd55d616b77279d4fc4a79f7b7/xdrawchem-qt5/xdrawchem/render2d_pdf.cpp#L33",
-      "note": "PDF export contains a raster image instead of vector drawing."
+      "note": "PDF export contains a raster image instead of vector drawing.",
+      "testedVersion": "2.0.1"
     },
     "png-export": {
       "status": "partial",
@@ -425,8 +450,10 @@
       "note": "Default file export is 263x350 pixels at 72 dpi.",
       "shot": {
         "image": "evidence/xdrawchem/f-png-export.webp",
-        "caption": "The canvas and a saved PNG file status message."
-      }
+        "caption": "The canvas and a saved PNG file status message.",
+        "fromRun": "2.0.1 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "2.0.1"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -490,9 +517,8 @@
     }
   },
   "caveats": [
-    "Ratings cover v2.0.1; newer unreleased source adds CIP labels and local 3D generation.",
-    "PDF and Export SVG embed bitmaps despite vector claims; the 300 dpi clipboard option upscales pixels.",
-    "Older docs conflict with code on 3D, Babel export, text/projections, template refresh, CDX output, and MOL/SDF support."
+    "The macOS 2.1.1 bundle needed external Open Babel format plug-ins for SMILES and MOL in our test.",
+    "The SVGs embed bitmaps. All three exported MOL records differed from the reference structures."
   ],
   "github": {
     "url": "https://github.com/bryanherger/xdrawchem",
@@ -505,50 +531,45 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": "2.0.1",
-    "testedOn": "2026-11-05",
+    "testedVersion": "2.1.1",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "dmg",
-    "artifact": "https://github.com/bryanherger/xdrawchem/releases/download/v2.0.1/XDrawChem-2.0.1-macos.dmg",
+    "artifact": "https://github.com/bryanherger/xdrawchem/releases/download/v2.1.1/XDrawChem-2.1.1-macos.dmg",
     "ran": true,
     "failure": null,
-    "downloadBytes": 39611513,
-    "installedBytes": 110833664,
+    "downloadBytes": 38557885,
+    "installedBytes": 110231552,
     "captures": [
       {
         "fixture": "simple",
-        "result": "failed",
-        "input": "mol",
-        "image": null,
-        "note": "No drawing: current Kekulé SMILES stayed blank; MOL rejected with file-type selection error.",
-        "structure": null
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/xdrawchem/simple.svg",
+        "note": "The MOL file read back as C₈N₄O₂, missing all ten hydrogens.",
+        "structure": "mismatch"
       },
       {
         "fixture": "complex",
-        "result": "failed",
-        "input": "mol",
-        "image": null,
-        "note": "No drawing: current Kekulé SMILES stayed blank; MOL rejected with file-type selection error.",
-        "structure": null
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/xdrawchem/complex.svg",
+        "note": "The MOL file read back as C₄₇NO₁₄, with no hydrogens.",
+        "structure": "mismatch"
       },
       {
         "fixture": "threed",
         "result": "unsupported",
-        "input": "sdf",
+        "input": "smiles",
         "image": null,
-        "note": "No rotatable model; cholesterol SMILES blank and SDF rejected.",
-        "structure": null
+        "note": "Build 3D wrote a MOL with depth coordinates but showed no rotatable model.",
+        "structure": "mismatch"
       }
     ],
     "canvas": "evidence/xdrawchem/canvas.webp",
-    "canvasLight": "evidence/xdrawchem/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": "Fixed light palette; paclitaxel import failed, leaving blank canvas."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 152.39,
       "paclitaxelMb": null,
@@ -561,15 +582,11 @@
       "note": "Paclitaxel MOL rejected: file-type selection error; no MOL filter available."
     },
     "observations": [
-      "Caffeine and paclitaxel SMILES inputs left empty default canvases.",
-      "Default controls show Helvetica 12 and line thickness 1.",
-      "Benzene and alanine insertion failed with missing-template-file alerts.",
-      "Default SVG and PDF exports embed raster images.",
-      "Reopening the app’s own CDXML export made it unresponsive.",
-      "Current Kekulé SMILES also left caffeine and paclitaxel canvases empty.",
-      "Redraw stderr reports missing OpenBabel plugins and zero atoms after each fixture SMILES import.",
-      "About reports 2.0.1; both Info.plist bundle-version fields report 2.0."
-    ]
+      "The stock macOS build left the canvas blank after SMILES import. Its app bundle contained the Open Babel library without the format plug-ins.",
+      "Launched with Open Babel 3.2.1 format plug-ins from JChemDraft 2.0.0 and data from the Homebrew 3.2.1 package. All three SMILES produced drawings.",
+      "The exported MOL files read back without hydrogens. The 3D file had nonzero Z coordinates and a different InChIKey."
+    ],
+    "measuredVersion": "2.0.1"
   },
   "perf": {
     "kind": "desktop",
@@ -578,7 +595,7 @@
     "loadMs": null,
     "transferBytes": null
   },
-  "downloadBytes": 39611513,
+  "downloadBytes": 38557885,
   "references": [
     "https://github.com/bryanherger/xdrawchem"
   ],

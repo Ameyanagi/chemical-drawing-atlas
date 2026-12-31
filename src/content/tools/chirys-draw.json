@@ -2,7 +2,7 @@
   "id": "p123",
   "slug": "chirys-draw",
   "name": "Chirys Draw",
-  "rank": 120,
+  "rank": 141,
   "tier": "alternative",
   "tierReason": "Standalone structure and reaction drawing with vector PDF export supports publication figures.",
   "summary": "An iPad app for drawing molecular structures and reaction schemes and exporting publication figures.",
@@ -32,7 +32,8 @@
   "version": {
     "name": "2.5",
     "date": "2021-04-23",
-    "source": "https://apps.apple.com/us/app/chirys-draw/id455125162"
+    "source": "https://itunes.apple.com/lookup?id=455125162&country=us",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": null,

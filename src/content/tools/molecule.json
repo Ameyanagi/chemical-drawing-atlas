@@ -2,7 +2,7 @@
   "id": "p128",
   "slug": "molecule",
   "name": "Molecule",
-  "rank": 128,
+  "rank": 148,
   "tier": "alternative",
   "tierReason": "A standalone structure editor with multiple structures per page and PDF/vector sharing can produce 2D chemical drawing documents.",
   "summary": "Mobile chemical structure editor for drawing molecules, calculating formulae and masses, and sharing drawings.",
@@ -32,7 +32,8 @@
   "version": {
     "name": "1.4",
     "date": "2017-11-05",
-    "source": "https://apps.apple.com/us/app/molecule/id797331776"
+    "source": "https://itunes.apple.com/lookup?id=797331776&country=us",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": null,

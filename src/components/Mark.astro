@@ -9,9 +9,14 @@ const label = feature.note ? `${markLabels[key]}: ${feature.note}` : markLabels[
 const sentence = /[.!?]$/.test(label) ? label : `${label}.`;
 const image = thumb ? proof?.zoom?.['data-zoom'] : undefined;
 const action = proof?.href.startsWith('http') ? 'Opens the cited page.' : 'Opens the screenshot.';
+// Table cells have no room for the page's own version labels, so a hands-on claim from an older version says so here.
+const earlier = thumb && feature.testedVersion && ['tested', 'ui'].includes(feature.evidence)
+  ? `${feature.evidence === 'ui' ? 'Seen' : 'Tested'} on ${feature.testedVersion}`
+  : null;
 ---
 {proof
   ? <a class="mark-link" href={proof.href} title={`${sentence} ${action}`} {...proof.zoom}><span class={`mark mark-${key}`}></span><span class="sr-only">{sentence} {action}</span>{image && <img class="mark-thumb" src={image} loading="lazy" decoding="async" alt="" />}</a>
   : <><span class={`mark mark-${key}`} title={label}></span><span class="sr-only">{label}</span></>}
 {plan && <span class:list={['plan-tag', { 'plan-paid': feature.planLevel === 'paid' }]}>{plan}</span>}
 {reason && feature.status === 'partial' && <span class="mark-reason" aria-hidden="true">{feature.note}</span>}
+{earlier && <span class="text-muted mt-1 block text-[0.75rem] leading-snug">{earlier}</span>}

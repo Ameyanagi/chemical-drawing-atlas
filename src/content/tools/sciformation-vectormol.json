@@ -2,7 +2,7 @@
   "id": "p102",
   "slug": "sciformation-vectormol",
   "name": "Sciformation VectorMol",
-  "rank": 25,
+  "rank": 27,
   "tier": "embeddable",
   "tierReason": "Its documented iframe and JavaScript interfaces primarily provide molecular and reaction input for other applications.",
   "summary": "A browser editor for drawing molecular structures and single-step reactions, with iframe embedding and SVG export.",
@@ -32,7 +32,9 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://sciformation.com/VecMol/info.html?embedded=&lang=en&mode=rxn"
+    "source": "https://sciformation.com/VecMol/index.html?lang=en&mode=rxn",
+    "note": "The drawing script identifies a deployment dated 25 August 2026.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Raphaël SVG graphics on screen and in SVG exports",
@@ -51,8 +53,10 @@
       "note": "Drew single, double, and triple bonds.",
       "shot": {
         "image": "evidence/sciformation-vectormol/f-bonds-core.webp",
-        "caption": "Single, triple and aromatic double bonds on the canvas."
-      }
+        "caption": "Single, triple and aromatic double bonds on the canvas.",
+        "fromRun": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -61,8 +65,10 @@
       "note": "Drew solid wedge, hashed wedge, and wavy bonds.",
       "shot": {
         "image": "evidence/sciformation-vectormol/f-stereo-bonds.webp",
-        "caption": "Solid and hashed wedge bonds on the canvas."
-      }
+        "caption": "Solid and hashed wedge bonds on the canvas.",
+        "fromRun": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "partial",
@@ -83,8 +89,10 @@
       "note": "Phenyl shortcut inserted an aromatic ring.",
       "shot": {
         "image": "evidence/sciformation-vectormol/f-rings.webp",
-        "caption": "A benzene ring on the drawing canvas."
-      }
+        "caption": "A benzene ring on the drawing canvas.",
+        "fromRun": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "unknown",
@@ -102,7 +110,8 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://sciformation.com/VecMol/svg-mol-full.min.min.js?version=2026-08-25",
-      "note": "Phenyl shortcut worked; broader library not verified."
+      "note": "Phenyl shortcut worked; broader library not verified.",
+      "testedVersion": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "custom-templates": {
       "status": "yes",
@@ -114,7 +123,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://sciformation.com/VecMol/help.html?embedded=&lang=en&mode=mol",
-      "note": "Ph inserted a phenyl structure."
+      "note": "Ph inserted a phenyl structure.",
+      "testedVersion": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "atom-labels": {
       "status": "yes",
@@ -132,7 +142,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://sciformation.com/VecMol/help.html?embedded=&lang=en&mode=mol",
-      "note": "Number and letter shortcuts changed drawing tools."
+      "note": "Number and letter shortcuts changed drawing tools.",
+      "testedVersion": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "selection-tools": {
       "status": "yes",
@@ -147,8 +158,10 @@
       "note": "3D rotation changed the selected structure's projection.",
       "shot": {
         "image": "evidence/sciformation-vectormol/f-perspective.webp",
-        "caption": "Cholesterol structure displayed in 3D mode with explicit hydrogens."
-      }
+        "caption": "Cholesterol structure displayed in 3D mode with explicit hydrogens.",
+        "fromRun": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-arrows": {
       "status": "partial",
@@ -157,20 +170,24 @@
       "note": "Forward arrow drawn; other arrow types not found.",
       "shot": {
         "image": "evidence/sciformation-vectormol/f-reaction-arrows.webp",
-        "caption": "A forward reaction arrow beside a benzene ring."
-      }
+        "caption": "A forward reaction arrow beside a benzene ring.",
+        "fromRun": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "mechanism-arrows": {
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Arrow tool drew a straight reaction arrow; no curved tool found."
+      "note": "Arrow tool drew a straight reaction arrow; no curved tool found.",
+      "testedVersion": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://sciformation.com/VecMol/help.html?embedded=&lang=en&mode=mol",
-      "note": "Reaction mode wrote RXN; reaction round-trip not checked."
+      "note": "Reaction mode wrote RXN; reaction round-trip not checked.",
+      "testedVersion": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "atom-mapping": {
       "status": "unknown",
@@ -270,10 +287,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": null,
-      "note": "Caffeine displayed formula and two masses.",
+      "note": null,
       "shot": {
         "image": "evidence/sciformation-vectormol/f-formula-mass.webp",
-        "caption": "Caffeine structure with its molecular formula and two mass values."
+        "caption": "Caffeine structure with its molecular formula and two mass values.",
+        "fromRun": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "properties": {
@@ -286,13 +304,15 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Entering caffeine in atom field did not create caffeine."
+      "note": "Entering caffeine in atom field did not create caffeine.",
+      "testedVersion": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Clicking formula did not produce a name; no command found."
+      "note": "Clicking formula did not produce a name; no command found.",
+      "testedVersion": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -334,10 +354,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://sciformation.com/VecMol/svg-mol-full.min.min.js?version=2026-08-25",
-      "note": "Imported 3D coordinates rotated in depth on canvas.",
+      "note": null,
       "shot": {
         "image": "evidence/sciformation-vectormol/f-model-3d.webp",
-        "caption": "Cholesterol structure displayed in 3D mode with explicit hydrogens."
+        "caption": "Cholesterol structure displayed in 3D mode with explicit hydrogens.",
+        "fromRun": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (JavaScript; line-bond models)",
@@ -358,7 +379,8 @@
       "engine": {
         "library": "In-house (JavaScript; CDXML import only)",
         "source": "https://sciformation.com/VecMol/svg-mol-full.min.min.js?version=2026-08-25"
-      }
+      },
+      "testedVersion": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "unknown",
@@ -370,7 +392,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://sciformation.com/VecMol/help.html?embedded=&lang=en&mode=mol",
-      "note": "Opened MOL and SDF; molecule mode saved MOL.",
+      "note": null,
       "engine": {
         "library": "In-house (JavaScript; MOL read/write)",
         "source": "https://sciformation.com/VecMol/svg-mol-full.min.min.js?version=2026-08-25"
@@ -380,7 +402,8 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Opening caffeine SMILES file left canvas empty."
+      "note": "Opening caffeine SMILES file left canvas empty.",
+      "testedVersion": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "inchi": {
       "status": "unknown",
@@ -389,32 +412,35 @@
       "note": null
     },
     "rxn": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
       "source": "https://sciformation.com/VecMol/help.html?embedded=&lang=en&mode=mol",
-      "note": "Reaction mode saved RXN; import not checked."
+      "note": null
     },
     "svg-export": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://sciformation.com/VecMol/help.html?embedded=&lang=en&mode=mol",
-      "note": "SVG button downloaded structure SVG.",
+      "note": null,
       "shot": {
         "image": "evidence/sciformation-vectormol/f-svg-export.webp",
-        "caption": "SVG button in the toolbar above the drawing canvas."
+        "caption": "SVG button in the toolbar above the drawing canvas.",
+        "fromRun": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "pdf-export": {
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Save controls offered RXN or SVG, not PDF."
+      "note": "Save controls offered RXN or SVG, not PDF.",
+      "testedVersion": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "png-export": {
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Save controls offered RXN or SVG, not PNG."
+      "note": "Save controls offered RXN or SVG, not PNG.",
+      "testedVersion": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "clipboard-chemdraw": {
       "status": "yes",
@@ -485,7 +511,7 @@
   "github": null,
   "hands": {
     "testedVersion": "2026-08-25",
-    "testedOn": "2026-11-05",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "hosted",
     "artifact": "https://sciformation.com/VecMol/index.html?lang=en&mode=rxn",
@@ -499,7 +525,7 @@
         "result": "ok",
         "input": "mol",
         "image": "evidence/sciformation-vectormol/simple.svg",
-        "note": "SMILES file produced no structure; MOL opened.",
+        "note": "Loaded the 2D MOL after SMILES produced no structure.",
         "structure": "match"
       },
       {
@@ -507,7 +533,7 @@
         "result": "ok",
         "input": "mol",
         "image": "evidence/sciformation-vectormol/complex.svg",
-        "note": null,
+        "note": "Loaded the 2D MOL after SMILES produced no structure.",
         "structure": "match"
       },
       {
@@ -515,19 +541,14 @@
         "result": "ok",
         "input": "sdf",
         "image": "evidence/sciformation-vectormol/threed.png",
-        "note": "3D coordinates rotate on the drawing canvas; explicit hydrogens overlap.",
+        "note": "The 3D coordinates rotate in depth on the canvas.",
         "structure": "match"
       }
     ],
     "canvas": "evidence/sciformation-vectormol/canvas.webp",
-    "canvasLight": "evidence/sciformation-vectormol/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": "Light and dark browser preferences rendered identically."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 506.4,
       "paclitaxelMb": 505.51,
@@ -540,12 +561,12 @@
       "note": null
     },
     "observations": [
-      "The script URL carries build identifier 2026-08-25; no semantic version was shown.",
-      "The public demo footer says test use only.",
-      "MOL exports in molecule mode matched fixture stereochemistry in RDKit.",
-      "The cholesterol SDF displayed all explicit hydrogens in a wireframe projection.",
-      "Reaction mode saves RXN; molecule mode saves MOL."
-    ]
+      "The hosted script version is 2026-08-25. The footer restricts this demo to testing.",
+      "SMILES produced no drawing. VectorMol opened 2D MOL fixtures and exported SVG and RXN.",
+      "Each saved MOL block was extracted verbatim from a single-component RXN.",
+      "3D-rotate selection turned the cholesterol model in depth. Hydrogen labels overlap."
+    ],
+    "measuredVersion": "2026-08-25 on 5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": {
     "kind": "web",

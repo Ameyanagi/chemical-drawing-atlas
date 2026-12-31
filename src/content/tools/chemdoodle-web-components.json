@@ -2,7 +2,7 @@
   "id": "p29",
   "slug": "chemdoodle-web-components",
   "name": "ChemDoodle Web Components",
-  "rank": 27,
+  "rank": 29,
   "tier": "embeddable",
   "tierReason": "Primarily a JavaScript component library for embedding chemical sketchers and molecular graphics in applications.",
   "summary": "JavaScript components for embedding chemical structure drawing, molecular visualization, and chemistry interfaces in websites.",
@@ -32,7 +32,8 @@
   "version": {
     "name": "11.0.0",
     "date": "2025-05-17",
-    "source": "https://web.chemdoodle.com/installation/changelog"
+    "source": "https://web.chemdoodle.com/installation/changelog",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "HTML5 Canvas 2D; WebGL for 3D; canvas2svg for proprietary SVG export",

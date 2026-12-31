@@ -2,7 +2,7 @@
   "id": "p108",
   "slug": "jmoldraw",
   "name": "JMolDraw",
-  "rank": 72,
+  "rank": 76,
   "tier": "alternative",
   "tierReason": "The standalone editor supports chemical structure drawing, rich-text captions and vector SVG export.",
   "summary": "A Java application for drawing and editing two-dimensional chemical structures.",
@@ -32,7 +32,9 @@
   "version": {
     "name": "0.6alpha",
     "date": "2006-10-02",
-    "source": "https://sourceforge.net/projects/jmoldraw/files/jmoldraw/source/"
+    "source": "https://sourceforge.net/projects/jmoldraw/files/jmoldraw/source/",
+    "note": "This is the source archive. The distributed application identifies itself as V0.5.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Java2D Graphics2D; Apache Batik for SVG; Java ImageIO for PNG/JPEG",
@@ -51,8 +53,10 @@
       "note": "Drew single bond; repeated clicks changed it to double and triple.",
       "shot": {
         "image": "evidence/jmoldraw/f-bonds-core.webp",
-        "caption": "Single, double, and triple bonds on the drawing canvas."
-      }
+        "caption": "Single, double, and triple bonds on the drawing canvas.",
+        "fromRun": "V0.5 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "V0.5"
     },
     "stereo-bonds": {
       "status": "partial",
@@ -61,8 +65,10 @@
       "note": "Filled wedges drawn; imported hashes render; wavy drawing unverified.",
       "shot": {
         "image": "evidence/jmoldraw/f-stereo-bonds.webp",
-        "caption": "A molecular structure with solid and hashed wedge bonds."
-      }
+        "caption": "A molecular structure with solid and hashed wedge bonds.",
+        "fromRun": "V0.5 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "V0.5"
     },
     "special-bonds": {
       "status": "unknown",
@@ -83,8 +89,10 @@
       "note": "Placed benzene; toolbar also exposes three- through eight-membered rings.",
       "shot": {
         "image": "evidence/jmoldraw/f-rings.webp",
-        "caption": "Ring tool buttons and a benzene ring on the canvas."
-      }
+        "caption": "Ring tool buttons and a benzene ring on the canvas.",
+        "fromRun": "V0.5 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "V0.5"
     },
     "conformers": {
       "status": "unknown",
@@ -96,13 +104,15 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://sourceforge.net/projects/jmoldraw/files/jmoldraw/source/JMolDraw-0.6alpha.src.tar.gz/download",
-      "note": "Dragging chain tool produced one bond; longer chain creation unverified."
+      "note": "Dragging chain tool produced one bond; longer chain creation unverified.",
+      "testedVersion": "V0.5"
     },
     "templates": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://sourceforge.net/projects/jmoldraw/files/jmoldraw/source/JMolDraw-0.6alpha.src.tar.gz/download",
-      "note": "Opened Bases palette and placed adenine from the library."
+      "note": "Opened Bases palette and placed adenine from the library.",
+      "testedVersion": "V0.5"
     },
     "custom-templates": {
       "status": "partial",
@@ -141,7 +151,8 @@
       "note": "Lasso selection, rotation, flipping and resize handles are implemented.",
       "shot": {
         "image": "evidence/jmoldraw/f-selection-tools.webp",
-        "caption": "A selected bond surrounded by square handles."
+        "caption": "A selected bond surrounded by square handles.",
+        "fromRun": "V0.5 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "perspective": {
@@ -154,13 +165,15 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No reaction-arrow command found in inspected menus and toolbars."
+      "note": "No reaction-arrow command found in inspected menus and toolbars.",
+      "testedVersion": "V0.5"
     },
     "mechanism-arrows": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No curved-arrow command found in inspected menus and toolbars."
+      "note": "No curved-arrow command found in inspected menus and toolbars.",
+      "testedVersion": "V0.5"
     },
     "reaction-data": {
       "status": "unknown",
@@ -266,7 +279,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No formula or mass command found in menus or molecule dialog."
+      "note": "No formula or mass command found in menus or molecule dialog.",
+      "testedVersion": "V0.5"
     },
     "properties": {
       "status": "unknown",
@@ -278,13 +292,15 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No name conversion command found in inspected menus or dialogs."
+      "note": "No name conversion command found in inspected menus or dialogs.",
+      "testedVersion": "V0.5"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No naming command found in inspected menus or molecule dialog."
+      "note": "No naming command found in inspected menus or molecule dialog.",
+      "testedVersion": "V0.5"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -326,7 +342,8 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Cholesterol SDF opened as flat drawing with overlapping hydrogen labels."
+      "note": "Cholesterol SDF opened as flat drawing with overlapping hydrogen labels.",
+      "testedVersion": "V0.5"
     },
     "crystals": {
       "status": "unknown",
@@ -338,7 +355,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "Absent from Open and Save As format lists."
+      "note": "Absent from Open and Save As format lists.",
+      "testedVersion": "V0.5"
     },
     "cdx": {
       "status": "unknown",
@@ -347,13 +365,14 @@
       "note": null
     },
     "mol-sdf": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
       "source": "https://sourceforge.net/projects/jmoldraw/files/jmoldraw/source/JMolDraw-0.6alpha.src.tar.gz/download",
-      "note": "MOL and first SDF structure import worked; writing remained unverified.",
+      "note": null,
       "shot": {
         "image": "evidence/jmoldraw/f-mol-sdf.webp",
-        "caption": "A structure displayed from simple.mol."
+        "caption": "A structure displayed from simple.mol.",
+        "fromRun": "V0.5 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house",
@@ -364,7 +383,7 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Opening simple.smi failed: Cannot read field x because vec2 is null."
+      "note": "The file reader rejected both one-line SMILES inputs."
     },
     "inchi": {
       "status": "unknown",
@@ -379,16 +398,17 @@
       "note": null
     },
     "svg-export": {
-      "status": "yes",
-      "evidence": "source",
+      "status": "partial",
+      "evidence": "tested",
       "source": "https://sourceforge.net/projects/jmoldraw/files/jmoldraw/source/JMolDraw-0.6alpha.src.tar.gz/download",
-      "note": "JMDSVGExportFilter generates vector SVG using Apache Batik."
+      "note": "Missing viewport bounds clip atoms at negative coordinates."
     },
     "pdf-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No PDF format or print command found in File menu."
+      "note": "No PDF format or print command found in File menu.",
+      "testedVersion": "V0.5"
     },
     "png-export": {
       "status": "partial",
@@ -464,50 +484,45 @@
   ],
   "github": null,
   "hands": {
-    "testedVersion": "V0.5",
-    "testedOn": "2026-11-05",
+    "testedVersion": "0.6alpha",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "jar",
-    "artifact": "JMolDraw-0.6alpha.bin.tar.gz",
+    "artifact": "https://downloads.sourceforge.net/project/jmoldraw/jmoldraw/binary/JMolDraw-0.6alpha.bin.tar.gz",
     "ran": true,
-    "failure": "Native image export and structure saving could not be completed: filename entry was inaccessible through computer-use automation.",
+    "failure": null,
     "downloadBytes": 1186927,
-    "installedBytes": 163483648,
+    "installedBytes": 2408448,
     "captures": [
       {
         "fixture": "simple",
         "result": "ok",
         "input": "mol",
         "image": "evidence/jmoldraw/simple.png",
-        "note": "SMILES produced none; MOL rendered correctly. Canvas crop, not a native export.",
-        "structure": null
+        "note": "SMILES gave no drawing. MOL supplied coordinates.",
+        "structure": "match"
       },
       {
         "fixture": "complex",
         "result": "ok",
         "input": "mol",
         "image": "evidence/jmoldraw/complex.png",
-        "note": "SMILES produced none; MOL rendered correctly. Canvas crop, not a native export.",
-        "structure": null
+        "note": "MOL fallback retained wedge and hashed bonds.",
+        "structure": "match"
       },
       {
         "fixture": "threed",
         "result": "unsupported",
-        "input": "sdf",
+        "input": "smiles",
         "image": null,
-        "note": "Opens the 3D file as a flat drawing",
+        "note": "No rotatable 3D view in the tested editor.",
         "structure": null
       }
     ],
-    "canvas": "evidence/jmoldraw/canvas.webp",
+    "canvas": null,
     "canvasLight": "evidence/jmoldraw/canvas-light.webp",
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": "Interface and canvas remain light under both per-process appearance overrides."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 182.0,
       "paclitaxelMb": 260.0,
@@ -520,13 +535,16 @@
       "note": "Single GUI run; published MOL import through existing packaged V0.5 JAR launcher."
     },
     "observations": [
-      "Archive is 0.6alpha; the unchanged application About box reports V0.5.",
-      "Default drawings use thin black bonds and black atom labels.",
-      "Paclitaxel retains visible filled wedges and hashed bonds from MOL.",
-      "Cholesterol SDF projection has overlapping explicit hydrogen labels.",
-      "Export PNGs are screenshot crops; native exports and MOL writing were unverified.",
-      "Redraw retried both current Kekule SMILES fixtures; each produced no drawing and the same vec2-null error."
-    ]
+      "The 0.6alpha archive still identifies itself as V0.5 in its About dialog source.",
+      "JMDMolFileFilter rejected the one-line SMILES files, then imported both MOL fixtures.",
+      "JMDSVGExportFilter omitted viewport bounds, clipping negative coordinates. JMDImageFilter exported complete PNGs.",
+      "Both exported MOL files matched the full fixture InChIKeys.",
+      "The native filters ran headlessly. The application frame requires a desktop."
+    ],
+    "canvasFromRun": {
+      "light": "V0.5 on 5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "V0.5"
   },
   "perf": null,
   "downloadBytes": 1186927,

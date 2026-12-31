@@ -2,7 +2,7 @@
   "id": "p90",
   "slug": "vue-chemdraw",
   "name": "vue-chemdraw (0chem)",
-  "rank": 76,
+  "rank": 94,
   "tier": "embeddable",
   "tierReason": "It is distributed as a Vue 3 structure-editor component for embedding in other applications.",
   "summary": "A Vue 3 component for embedding a browser-based chemical structure editor.",
@@ -32,7 +32,9 @@
   "version": {
     "name": "1.4.6",
     "date": "2024-09-12",
-    "source": "https://registry.npmjs.org/vue-chemdraw"
+    "source": "https://registry.npmjs.org/vue-chemdraw",
+    "note": "Published vue-chemdraw package.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Custom SVG DOM renderer (npm 1.4.6)",
@@ -51,8 +53,10 @@
       "note": "Single, double and triple drawn; changing order unconfirmed.",
       "shot": {
         "image": "evidence/vue-chemdraw/f-bonds-core.webp",
-        "caption": "Single, double, and triple bonds drawn on the canvas."
-      }
+        "caption": "Single, double, and triple bonds drawn on the canvas.",
+        "fromRun": "L1XkLMu0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "L1XkLMu0"
     },
     "stereo-bonds": {
       "status": "partial",
@@ -61,8 +65,10 @@
       "note": "Solid and hashed wedges drawn; wavy placement unconfirmed.",
       "shot": {
         "image": "evidence/vue-chemdraw/f-stereo-bonds.webp",
-        "caption": "Solid and hashed wedge bonds drawn on the canvas."
-      }
+        "caption": "Solid and hashed wedge bonds drawn on the canvas.",
+        "fromRun": "L1XkLMu0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "L1XkLMu0"
     },
     "special-bonds": {
       "status": "unknown",
@@ -83,8 +89,10 @@
       "note": "Benzene drawn; five-membered tool also visible.",
       "shot": {
         "image": "evidence/vue-chemdraw/f-rings.webp",
-        "caption": "Ring tools and a benzene ring on the canvas."
-      }
+        "caption": "Ring tools and a benzene ring on the canvas.",
+        "fromRun": "L1XkLMu0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "L1XkLMu0"
     },
     "conformers": {
       "status": "unknown",
@@ -102,7 +110,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "Only ring tools found; no broader library visible."
+      "note": "Only ring tools found; no broader library visible.",
+      "testedVersion": "L1XkLMu0"
     },
     "custom-templates": {
       "status": "unknown",
@@ -123,7 +132,8 @@
       "note": "Charges and element replacement; isotope rendering unfinished, arbitrary-label authoring undocumented.",
       "shot": {
         "image": "evidence/vue-chemdraw/f-atom-labels.webp",
-        "caption": "Element and charge controls above a structure with oxygen labels."
+        "caption": "Element and charge controls above a structure with oxygen labels.",
+        "fromRun": "L1XkLMu0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "radicals": {
@@ -157,14 +167,17 @@
       "note": "Forward and equilibrium arrows drawn.",
       "shot": {
         "image": "evidence/vue-chemdraw/f-reaction-arrows.webp",
-        "caption": "Forward and equilibrium arrows drawn on the canvas."
-      }
+        "caption": "Forward and equilibrium arrows drawn on the canvas.",
+        "fromRun": "L1XkLMu0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "L1XkLMu0"
     },
     "mechanism-arrows": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No curved electron-pushing arrow control found."
+      "note": "No curved electron-pushing arrow control found.",
+      "testedVersion": "L1XkLMu0"
     },
     "reaction-data": {
       "status": "unknown",
@@ -233,8 +246,10 @@
       "note": "Color palette and swatches visible; application untested.",
       "shot": {
         "image": "evidence/vue-chemdraw/f-color.webp",
-        "caption": "Color swatches and palette control above the drawing."
-      }
+        "caption": "Color swatches and palette control above the drawing.",
+        "fromRun": "L1XkLMu0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "L1XkLMu0"
     },
     "pages": {
       "status": "unknown",
@@ -270,7 +285,8 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Statistics entry did nothing when clicked."
+      "note": "Statistics entry did nothing when clicked.",
+      "testedVersion": "L1XkLMu0"
     },
     "properties": {
       "status": "unknown",
@@ -282,13 +298,15 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No chemical-name input found."
+      "note": "No chemical-name input found.",
+      "testedVersion": "L1XkLMu0"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No naming command found."
+      "note": "No naming command found.",
+      "testedVersion": "L1XkLMu0"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -306,7 +324,8 @@
       "status": "partial",
       "evidence": "ui",
       "source": null,
-      "note": "Group control shown; chemical repeat representation unverified."
+      "note": "Group control shown; chemical repeat representation unverified.",
+      "testedVersion": "L1XkLMu0"
     },
     "biomolecules": {
       "status": "unknown",
@@ -330,7 +349,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No 3D model view found in inspected tabs."
+      "note": "No 3D model view found in inspected tabs.",
+      "testedVersion": "L1XkLMu0"
     },
     "crystals": {
       "status": "unknown",
@@ -342,7 +362,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No CDXML import or export option found."
+      "note": "No CDXML import or export option found.",
+      "testedVersion": "L1XkLMu0"
     },
     "cdx": {
       "status": "unknown",
@@ -353,14 +374,15 @@
     "mol-sdf": {
       "status": "no",
       "evidence": "tested",
-      "source": "https://gitee.com/linghuaxue/vue-chemdraw/blob/d89eabd571f7c4a796d840739b2ec8311266a607/v1.4/plugin/draw-0chem-js/MoleculeStream/ctfile.js",
-      "note": "MOL text did not render; Save did nothing."
+      "source": "https://0chem.com/",
+      "note": "Pasting a MOL file into the parser left the existing example unchanged."
     },
     "smiles": {
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "SMILES in MOL input did not produce a structure."
+      "note": "SMILES in MOL input did not produce a structure.",
+      "testedVersion": "L1XkLMu0"
     },
     "inchi": {
       "status": "unknown",
@@ -378,19 +400,22 @@
       "status": "no",
       "evidence": "tested",
       "source": "https://0chem.com/doc/introduction",
-      "note": "Save did nothing; no SVG option appeared."
+      "note": "Save did nothing; no SVG option appeared.",
+      "testedVersion": "L1XkLMu0"
     },
     "pdf-export": {
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Save did nothing; no PDF option appeared."
+      "note": "Save did nothing; no PDF option appeared.",
+      "testedVersion": "L1XkLMu0"
     },
     "png-export": {
       "status": "no",
       "evidence": "tested",
       "source": "https://0chem.com/doc/introduction",
-      "note": "Save did nothing; no PNG option appeared."
+      "note": "Save did nothing; no PNG option appeared.",
+      "testedVersion": "L1XkLMu0"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -454,17 +479,17 @@
     }
   },
   "caveats": [
-    "2024 beta with Chinese UI and placeholder controls; runtime usability untested.",
+    "The hosted editor displayed its sample but did not replace it after either fixture import.",
     "npm declares ISC, while the repository LICENSE contains GPL-3.0.",
     "README's CSS-only rendering claim conflicts with SVG code; advertised image exports lack released handlers."
   ],
   "github": null,
   "hands": {
-    "testedVersion": "L1XkLMu0",
-    "testedOn": "2026-11-05",
+    "testedVersion": "build 2GaznuCr",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "hosted",
-    "artifact": "https://0chem.com/draw",
+    "artifact": "https://0chem.com/",
     "ran": true,
     "failure": null,
     "downloadBytes": null,
@@ -475,7 +500,7 @@
         "result": "failed",
         "input": "mol",
         "image": null,
-        "note": "MOL text entered; create left the built-in sample unchanged.",
+        "note": "SMILES and MOL parse attempts left the built-in sample unchanged.",
         "structure": null
       },
       {
@@ -483,7 +508,7 @@
         "result": "failed",
         "input": "mol",
         "image": null,
-        "note": "SMILES and MOL attempts left the built-in sample unchanged.",
+        "note": "SMILES and MOL parse attempts left the built-in sample unchanged.",
         "structure": null
       },
       {
@@ -491,19 +516,14 @@
         "result": "unsupported",
         "input": "smiles",
         "image": null,
-        "note": "No 3D view found; cholesterol test skipped.",
+        "note": "No 3D view found in the hosted demo.",
         "structure": null
       }
     ],
     "canvas": null,
     "canvasLight": "evidence/vue-chemdraw/canvas-light.webp",
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": "Paclitaxel import failed; screenshot shows built-in sample."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 492.48,
       "paclitaxelMb": null,
@@ -516,12 +536,15 @@
       "note": "Idle contains built-in sample; New ineffective; MOL import failed."
     },
     "observations": [
-      "The editor opens with a complex example already on the canvas.",
-      "The New and Save sidebar entries did not open a blank document or save dialog.",
-      "MOL input is a text area; attempted fixture imports left the example unchanged.",
-      "The About version button produced no visible response; L1XkLMu0 identifies the served editor bundle.",
-      "Supplemental screenshots show the failed import and manually drawn test tools."
-    ]
+      "The 0chem homepage embedded the editor and its sample. The direct /draw path returned 404.",
+      "New did not clear the sample. The canvas stayed unchanged after SMILES and MOL attempts.",
+      "No sample image was used as fixture evidence.",
+      "About did not show a version. The editor bundle suffix identifies this hosted build."
+    ],
+    "canvasFromRun": {
+      "light": "L1XkLMu0 on 5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "L1XkLMu0"
   },
   "perf": {
     "kind": "web",

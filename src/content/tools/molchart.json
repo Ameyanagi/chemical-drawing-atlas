@@ -2,7 +2,7 @@
   "id": "p97",
   "slug": "molchart",
   "name": "MolChart",
-  "rank": 18,
+  "rank": 20,
   "tier": "alternative",
   "tierReason": "Manual structure editing, reaction-scheme layout and vector SVG export support standalone publication-grade 2D chemical drawings.",
   "summary": "Browser editor for manually drawing 2D chemical structures and reaction schemes with an integrated AI assistant.",
@@ -30,9 +30,10 @@
     "offline": false
   },
   "version": {
-    "name": "v1.375",
+    "name": "v1.378",
     "date": null,
-    "source": "https://molchart.com/assets/main-BkJHgyhY.js"
+    "source": "https://molchart.com/assets/main-Cdlqdk82.js",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "SVG drawing canvas and SVG export; HTML canvas rasterization for PNG.",
@@ -50,7 +51,8 @@
       "source": "https://molchart.com/manual.html#drawing-bonds-and-chains",
       "note": "Drew all three and changed a single to double.",
       "plan": "Anonymous",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "v1.375"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -59,10 +61,12 @@
       "note": "Drew solid wedge, hashed wedge and wavy bonds.",
       "shot": {
         "image": "evidence/molchart/f-stereo-bonds.webp",
-        "caption": "Solid wedge, hashed wedge, and wavy bonds on the canvas."
+        "caption": "Solid wedge, hashed wedge, and wavy bonds on the canvas.",
+        "fromRun": "v1.375 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "Anonymous",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "v1.375"
     },
     "special-bonds": {
       "status": "unknown",
@@ -83,10 +87,12 @@
       "note": "Placed benzene and cyclohexane rings.",
       "shot": {
         "image": "evidence/molchart/f-rings.webp",
-        "caption": "Ring tools and a selected fused-ring structure."
+        "caption": "Ring tools and a selected fused-ring structure.",
+        "fromRun": "v1.375 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "Anonymous",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "v1.375"
     },
     "conformers": {
       "status": "unknown",
@@ -108,7 +114,8 @@
       "source": "https://molchart.com/manual.html#rings",
       "note": "Placed indole from the fused-ring library.",
       "plan": "Anonymous",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "v1.375"
     },
     "custom-templates": {
       "status": "yes",
@@ -131,7 +138,8 @@
       "note": "Charges and elements editable; isotope masses preserved on import.",
       "shot": {
         "image": "evidence/molchart/f-atom-labels.webp",
-        "caption": "Edit menu shows element and charge commands."
+        "caption": "Edit menu shows element and charge commands.",
+        "fromRun": "v1.375 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "Anonymous",
       "planLevel": "free"
@@ -143,7 +151,8 @@
       "note": "Computed or manually adjusted lone pairs.",
       "shot": {
         "image": "evidence/molchart/f-radicals.webp",
-        "caption": "Edit menu shows add and remove lone pair commands."
+        "caption": "Edit menu shows add and remove lone pair commands.",
+        "fromRun": "v1.375 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "Anonymous",
       "planLevel": "free"
@@ -177,10 +186,12 @@
       "note": "Drew forward and equilibrium arrows.",
       "shot": {
         "image": "evidence/molchart/f-reaction-arrows.webp",
-        "caption": "Forward and equilibrium arrows beside an indole structure."
+        "caption": "Forward and equilibrium arrows beside an indole structure.",
+        "fromRun": "v1.375 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "Anonymous",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "v1.375"
     },
     "mechanism-arrows": {
       "status": "partial",
@@ -189,10 +200,12 @@
       "note": "Drew curved and fishhook arrows; editing untested.",
       "shot": {
         "image": "evidence/molchart/f-mechanism-arrows.webp",
-        "caption": "A red curved arrow appears below reaction arrows."
+        "caption": "A red curved arrow appears below reaction arrows.",
+        "fromRun": "v1.375 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "Anonymous",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "v1.375"
     },
     "reaction-data": {
       "status": "unknown",
@@ -269,7 +282,8 @@
       "note": "Selected arrows can be recolored individually.",
       "shot": {
         "image": "evidence/molchart/f-color.webp",
-        "caption": "A red curved arrow appears below black reaction arrows."
+        "caption": "A red curved arrow appears below black reaction arrows.",
+        "fromRun": "v1.375 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "Anonymous",
       "planLevel": "free"
@@ -323,14 +337,16 @@
       "note": "Caffeine formula and mass shown after import.",
       "shot": {
         "image": "evidence/molchart/f-formula-mass.webp",
-        "caption": "Status bar shows a molecular formula and mass."
+        "caption": "Status bar shows a molecular formula and mass.",
+        "fromRun": "v1.375 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "OpenChemLib (browser JavaScript Molecule.getMolecularFormula, formula and absoluteWeight)",
         "source": "https://molchart.com/assets/main-BkJHgyhY.js"
       },
       "plan": "Anonymous",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "v1.375"
     },
     "properties": {
       "status": "yes",
@@ -338,7 +354,8 @@
       "source": "https://molchart.com/structure-to-iupac-name.html",
       "note": "Calculator returned caffeine logP and TPSA.",
       "plan": "Anonymous",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "v1.375"
     },
     "name-to-structure": {
       "status": "yes",
@@ -350,7 +367,8 @@
         "source": "https://molchart.com/assets/main-BkJHgyhY.js"
       },
       "plan": "Anonymous",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "v1.375"
     },
     "structure-to-name": {
       "status": "partial",
@@ -359,14 +377,16 @@
       "note": "CCCO returned incorrect locant: Propan-3-ol.",
       "shot": {
         "image": "evidence/molchart/f-structure-to-name.webp",
-        "caption": "Structure Name dialog displays Propan-3-ol."
+        "caption": "Structure Name dialog displays Propan-3-ol.",
+        "fromRun": "v1.375 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (browser naming rules and common-name dictionary); OpenChemLib (browser JavaScript canonical-SMILES/IDCode matching)",
         "source": "https://molchart.com/assets/main-BkJHgyhY.js"
       },
       "plan": "Anonymous",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "v1.375"
     },
     "nmr-prediction": {
       "status": "no",
@@ -416,10 +436,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://molchart.com/manual.html#view-options",
-      "note": "Generated cholesterol model and rotated it in depth.",
+      "note": null,
       "shot": {
         "image": "evidence/molchart/f-model-3d.webp",
-        "caption": "3D Structure Viewer shows a ball-and-stick model."
+        "caption": "3D Structure Viewer shows a ball-and-stick model.",
+        "fromRun": "v1.375 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "3Dmol.js (browser JavaScript viewer); RDKit (Python server conformer generation through FastAPI)",
@@ -442,7 +463,8 @@
       "source": "https://molchart.com/manual.html#import-and-export",
       "note": "Exported and reimported cholesterol CDXML.",
       "plan": "Anonymous",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "v1.375"
     },
     "cdx": {
       "status": "yes",
@@ -456,7 +478,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://molchart.com/manual.html#import-and-export",
-      "note": "Imported and exported MOL; exported SDF.",
+      "note": null,
       "engine": {
         "library": "OpenChemLib (browser JavaScript MOL import/export, Molecule.fromMolfile/toMolfile/toMolfileV3)",
         "source": "https://molchart.com/assets/main-BkJHgyhY.js"
@@ -468,7 +490,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://molchart.com/manual.html#import-and-export",
-      "note": "Imported SMILES and copied indole SMILES.",
+      "note": null,
       "engine": {
         "library": "OpenChemLib (browser JavaScript Molecule.fromSmiles/toSmiles)",
         "source": "https://molchart.com/assets/main-BkJHgyhY.js"
@@ -492,7 +514,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://molchart.com/manual.html#import-and-export",
-      "note": "Exported SVG drawings for all three fixtures.",
+      "note": null,
       "plan": "Anonymous",
       "planLevel": "free"
     },
@@ -500,7 +522,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No PDF export command found in File menu."
+      "note": "No PDF export command found in File menu.",
+      "testedVersion": "v1.375"
     },
     "png-export": {
       "status": "yes",
@@ -509,8 +532,10 @@
       "note": "Exported 1785×2000 PNG with 481 dpi metadata.",
       "shot": {
         "image": "evidence/molchart/f-png-export.webp",
-        "caption": "PNG output showing a cholesterol structure."
-      }
+        "caption": "PNG output showing a cholesterol structure.",
+        "fromRun": "v1.375 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "v1.375"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -567,7 +592,8 @@
       "note": null,
       "shot": {
         "image": "evidence/molchart/f-ai-assistant.webp",
-        "caption": "MolChart Assistant offers example drawing prompts."
+        "caption": "MolChart Assistant offers example drawing prompts.",
+        "fromRun": "v1.375 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "Anonymous",
       "planLevel": "free"
@@ -580,8 +606,8 @@
   ],
   "github": null,
   "hands": {
-    "testedVersion": "v1.375",
-    "testedOn": "2026-11-05",
+    "testedVersion": "v1.378",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "hosted",
     "artifact": "https://molchart.com/",
@@ -595,7 +621,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/molchart/simple.svg",
-        "note": "Caffeine imported and laid out automatically.",
+        "note": "Automatic SMILES layout.",
         "structure": "match"
       },
       {
@@ -603,7 +629,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/molchart/complex.svg",
-        "note": "Zoomed out to fit the automatic layout.",
+        "note": "Automatic SMILES layout.",
         "structure": "match"
       },
       {
@@ -611,19 +637,14 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/molchart/threed.png",
-        "note": "Generated rotatable 3D model; viewport saved as threed-view.png.",
+        "note": "Default rotatable cholesterol model.",
         "structure": "match"
       }
     ],
     "canvas": "evidence/molchart/canvas.webp",
-    "canvasLight": "evidence/molchart/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": null
-    },
+    "themes": null,
     "memory": {
       "idleMb": 284.28,
       "paclitaxelMb": 310.39,
@@ -636,12 +657,11 @@
       "note": null
     },
     "observations": [
-      "The anonymous New command requested sign-in; subsequent fixtures used Clear Canvas.",
-      "Caffeine's status bar showed 194.08; the property calculator showed 194.19.",
-      "Paclitaxel's automatic drawing required zooming out to fit the viewport.",
-      "The default 3D model used ball-and-stick with hydrogens hidden.",
-      "The 2D SVG and MOL exports are saved alongside the 3D viewport capture."
-    ]
+      "Imported both SMILES through File and exported SVG and MOL without cleanup.",
+      "Paclitaxel fit in the window with stereo bonds visible.",
+      "The 3D viewer generated a ball-and-stick cholesterol conformer with drag rotation."
+    ],
+    "measuredVersion": "v1.375"
   },
   "perf": {
     "kind": "web",

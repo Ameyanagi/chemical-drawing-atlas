@@ -2,7 +2,7 @@
   "id": "p42",
   "slug": "chemdraft",
   "name": "ChemDraft",
-  "rank": 6,
+  "rank": 8,
   "tier": "alternative",
   "tierReason": "Its desktop page editor combines editable structures, reaction schemes, text and tables with vector SVG and PDF export.",
   "summary": "Desktop editor for chemical structures, reaction schemes, mechanisms, and publication figures.",
@@ -30,9 +30,10 @@
     "offline": true
   },
   "version": {
-    "name": "v1.1.0",
-    "date": "2026-11-02",
-    "source": "https://github.com/jgassens/ChemDraft/releases/tag/v1.1.0"
+    "name": "v1.2.6",
+    "date": "2026-12-28",
+    "source": "https://github.com/jgassens/ChemDraft/releases/tag/v1.2.6",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Custom SVG page renderer; resvg raster export; svg2pdf.js and jsPDF vector PDF export",
@@ -50,13 +51,15 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/jgassens/ChemDraft/blob/c8de616521401c60404af2eed6e7659266c53425/docs/manual-stress-checklist.md#L1035",
-      "note": "Drew single bond; clicking cycled double and triple orders."
+      "note": "Drew single bond; clicking cycled double and triple orders.",
+      "testedVersion": "1.1.0"
     },
     "stereo-bonds": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/jgassens/ChemDraft/blob/c8de616521401c60404af2eed6e7659266c53425/packages/chem-core/src/schemas.ts#L390",
-      "note": "Imported wedge/hash visible; hand-drawing blocked by missing palette."
+      "note": "Imported wedge/hash visible; hand-drawing blocked by missing palette.",
+      "testedVersion": "1.1.0"
     },
     "special-bonds": {
       "status": "yes",
@@ -74,7 +77,8 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/jgassens/ChemDraft/blob/c8de616521401c60404af2eed6e7659266c53425/docs/architecture/toolbar-command-map.md#L28",
-      "note": "Rings palette reported open but never appeared; R produced no ring."
+      "note": "Rings palette reported open but never appeared; R produced no ring.",
+      "testedVersion": "1.1.0"
     },
     "conformers": {
       "status": "yes",
@@ -92,7 +96,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/jgassens/ChemDraft/blob/c8de616521401c60404af2eed6e7659266c53425/packages/template-library/README.md#L46",
-      "note": "Inserted 18-crown-6 from built-in template picker."
+      "note": "Inserted 18-crown-6 from built-in template picker.",
+      "testedVersion": "1.1.0"
     },
     "custom-templates": {
       "status": "unknown",
@@ -137,20 +142,24 @@
       "note": "Interactive 3D workspace projected cholesterol onto the drawing.",
       "shot": {
         "image": "evidence/chemdraft/f-perspective.webp",
-        "caption": "Cholesterol drawing shown in the rotation workspace."
-      }
+        "caption": "Cholesterol drawing shown in the rotation workspace.",
+        "fromRun": "1.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.1.0"
     },
     "reaction-arrows": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/jgassens/ChemDraft/blob/c8de616521401c60404af2eed6e7659266c53425/docs/architecture/toolbar-command-map.md#L34",
-      "note": "Arrows Toolbar reported open; no drawing controls appeared."
+      "note": "Arrows Toolbar reported open; no drawing controls appeared.",
+      "testedVersion": "1.1.0"
     },
     "mechanism-arrows": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/jgassens/ChemDraft/blob/c8de616521401c60404af2eed6e7659266c53425/docs/shipped/README.md#L665",
-      "note": "Annotation Toolbar reported open; no drawing controls appeared."
+      "note": "Annotation Toolbar reported open; no drawing controls appeared.",
+      "testedVersion": "1.1.0"
     },
     "reaction-data": {
       "status": "unknown",
@@ -267,12 +276,14 @@
       "note": "Caffeine: C8H10N4O2; average mass 194.194 g/mol.",
       "shot": {
         "image": "evidence/chemdraft/f-formula-mass.webp",
-        "caption": "Molecular Inspector displays caffeine formula and molecular masses."
+        "caption": "Molecular Inspector displays caffeine formula and molecular masses.",
+        "fromRun": "1.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (TypeScript live formula and mass) + RDKit MinimalLib (WebAssembly analysis)",
         "source": "https://github.com/jgassens/ChemDraft/blob/8c27d4819df011c2e313b877f7f5796e045cfc1e/packages/document-workflow-core/src/atoms.ts#L955"
-      }
+      },
+      "testedVersion": "1.1.0"
     },
     "properties": {
       "status": "yes",
@@ -292,7 +303,8 @@
       "engine": {
         "library": "OPSIN 2.9.0 (bundled Java CLI JAR and JRE, invoked through Rust; optional OPSIN plugin)",
         "source": "https://github.com/jgassens/ChemDraft/blob/8c27d4819df011c2e313b877f7f5796e045cfc1e/apps/desktop/src-tauri/src/opsin.rs"
-      }
+      },
+      "testedVersion": "1.1.0"
     },
     "structure-to-name": {
       "status": "yes",
@@ -301,12 +313,14 @@
       "note": "Ethanol named after installing official Orthonym plugin v0.1.0.",
       "shot": {
         "image": "evidence/chemdraft/f-structure-to-name.webp",
-        "caption": "Ethanol structure and generated name appear on the canvas."
+        "caption": "Ethanol structure and generated name appear on the canvas.",
+        "fromRun": "1.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Orthonym 1.0.8 (optional local Python sidecar; RDKit Python and OPSIN/centres Java JARs via JPype)",
         "source": "https://github.com/jgassens/ChemDraft/blob/8c27d4819df011c2e313b877f7f5796e045cfc1e/apps/desktop/src-tauri/resources/naming/orthonym_sidecar.py#L139"
-      }
+      },
+      "testedVersion": "1.1.0"
     },
     "nmr-prediction": {
       "status": "yes",
@@ -357,13 +371,13 @@
       }
     },
     "model-3d": {
-      "status": "yes",
+      "status": "partial",
       "evidence": "tested",
-      "source": "https://github.com/jgassens/ChemDraft/blob/c8de616521401c60404af2eed6e7659266c53425/site/index.html#L249",
-      "note": "Cholesterol SMILES built 3D wireframe; interaction triggered UFF settling.",
+      "source": "https://github.com/jgassens/ChemDraft/releases/tag/v1.2.6",
+      "note": "The Workshop built and displayed cholesterol. We could not verify the drag-to-turn control in this build.",
       "shot": {
         "image": "evidence/chemdraft/f-model-3d.webp",
-        "caption": "Cholesterol structure in the interactive 3D workspace."
+        "caption": "Cholesterol and the 3D Workshop’s ball-and-stick settings."
       },
       "engine": {
         "library": "In-house (SVG 3D projection) + RDKit MinimalLib (WebAssembly embedding) + OpenChemLib (JavaScript fallback); Avogadro Core/Calc (native C++ UFF sidecar for atom tug)",
@@ -383,12 +397,14 @@
       "note": "File export/reopen worked; clipboard paste explicitly unimplemented.",
       "shot": {
         "image": "evidence/chemdraft/f-cdxml.webp",
-        "caption": "Caffeine structure opened from a CDXML file."
+        "caption": "Caffeine structure opened from a CDXML file.",
+        "fromRun": "1.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (TypeScript CDXML reader/writer) + fast-xml-parser (JavaScript XML parser)",
         "source": "https://github.com/jgassens/ChemDraft/blob/8c27d4819df011c2e313b877f7f5796e045cfc1e/packages/cdx-compat/src/index.ts#L1"
-      }
+      },
+      "testedVersion": "1.1.0"
     },
     "cdx": {
       "status": "no",
@@ -404,16 +420,17 @@
       "engine": {
         "library": "In-house (TypeScript V2000/V3000 MOL parser/writer and SDF exporter)",
         "source": "https://github.com/jgassens/ChemDraft/blob/8c27d4819df011c2e313b877f7f5796e045cfc1e/apps/desktop/src/structureListExport.ts#L68"
-      }
+      },
+      "testedVersion": "1.1.0"
     },
     "smiles": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/jgassens/ChemDraft/blob/c8de616521401c60404af2eed6e7659266c53425/docs/shipped/README.md#L614",
-      "note": "All three pasted and exported; isomeric SMILES matched fixtures.",
+      "source": "https://github.com/jgassens/ChemDraft/releases/tag/v1.2.6",
+      "note": "Pasting each SMILES generated a layout. All three MOL records retained the expected full InChIKeys.",
       "shot": {
         "image": "evidence/chemdraft/f-smiles.webp",
-        "caption": "Molecular Inspector displays caffeine canonical SMILES."
+        "caption": "Paclitaxel after a SMILES paste and two view zooms."
       },
       "engine": {
         "library": "RDKit MinimalLib (WebAssembly parsing and canonical export) + OpenChemLib (JavaScript import fallback) + In-house (TypeScript graph writer fallback)",
@@ -427,12 +444,14 @@
       "note": "Molecular Inspector computed caffeine InChI and InChIKey.",
       "shot": {
         "image": "evidence/chemdraft/f-inchi.webp",
-        "caption": "Molecular Inspector displays caffeine InChI and InChIKey."
+        "caption": "Molecular Inspector displays caffeine InChI and InChIKey.",
+        "fromRun": "1.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "InChI (compiled into RDKit MinimalLib WebAssembly; identifier export)",
         "source": "https://github.com/jgassens/ChemDraft/blob/8c27d4819df011c2e313b877f7f5796e045cfc1e/packages/rdkit-adapter/src/identifiers.ts#L82"
-      }
+      },
+      "testedVersion": "1.1.0"
     },
     "rxn": {
       "status": "partial",
@@ -443,20 +462,22 @@
     "svg-export": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/jgassens/ChemDraft/blob/c8de616521401c60404af2eed6e7659266c53425/packages/export-engine/src/formats.ts#L52",
-      "note": "Default SVG exports saved for caffeine and cholesterol."
+      "source": "https://github.com/jgassens/ChemDraft/releases/tag/v1.2.6",
+      "note": "Copied both 2D structures as SVG. The Workshop also exported a shaded drawing."
     },
     "pdf-export": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/jgassens/ChemDraft/blob/c8de616521401c60404af2eed6e7659266c53425/packages/export-engine/README.md#L26",
-      "note": "Default vector PDF exported successfully."
+      "note": "Default vector PDF exported successfully.",
+      "testedVersion": "1.1.0"
     },
     "png-export": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/jgassens/ChemDraft/blob/c8de616521401c60404af2eed6e7659266c53425/packages/chemdraft-cli/README.md#L28",
-      "note": "Default 1x PNG exported at 96 dpi; print resolution untested."
+      "note": "Default 1x PNG exported at 96 dpi; print resolution untested.",
+      "testedVersion": "1.1.0"
     },
     "clipboard-chemdraw": {
       "status": "partial",
@@ -498,7 +519,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/jgassens/ChemDraft/blob/c8de616521401c60404af2eed6e7659266c53425/docs/plugin-architecture/AUTHORING.md#L1",
-      "note": "Installed and ran official OPSIN and Orthonym plugins."
+      "note": "Installed and ran official OPSIN and Orthonym plugins.",
+      "testedVersion": "1.1.0"
     },
     "embed": {
       "status": "unknown",
@@ -535,22 +557,22 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": "1.1.0",
-    "testedOn": "2026-11-05",
+    "testedVersion": "1.2.6",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "dmg",
-    "artifact": "ChemDraft_1.1.0_aarch64.dmg",
+    "artifact": "https://github.com/jgassens/ChemDraft/releases/download/v1.2.6/ChemDraft_1.2.6_aarch64.dmg",
     "ran": true,
     "failure": null,
-    "downloadBytes": 80257570,
-    "installedBytes": 122478592,
+    "downloadBytes": 84959980,
+    "installedBytes": 130715648,
     "captures": [
       {
         "fixture": "simple",
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chemdraft/simple.svg",
-        "note": "Current Kekule SMILES; automatic layout and default SVG export retained.",
+        "note": null,
         "structure": "match"
       },
       {
@@ -558,7 +580,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chemdraft/complex.svg",
-        "note": "Current Kekule SMILES; automatic layout retained; exported chemistry matches all 11 stereocenters.",
+        "note": null,
         "structure": "match"
       },
       {
@@ -566,19 +588,14 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chemdraft/threed.png",
-        "note": "SMILES-built 3D wireframe rotated in depth; cropped viewport retains default ghost overlay.",
+        "note": "The 3D Workshop generated ball and stick. The key checks the linked 2D document.",
         "structure": "match"
       }
     ],
     "canvas": "evidence/chemdraft/canvas.webp",
-    "canvasLight": "evidence/chemdraft/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": "Light interface and white canvas persisted under both per-process appearance overrides."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 1341.77,
       "paclitaxelMb": 1571.83,
@@ -591,14 +608,11 @@
       "note": "Published SMILES paste; 10-second settling; one document; WebKit helpers included."
     },
     "observations": [
-      "SMILES paste automatically generated 2D layouts; no cleanup was applied.",
-      "Default window displayed rulers, grid and crosshairs over structures.",
-      "SVG and PNG exports covered an entire US Letter page.",
-      "Exported SMILES retained all 11 paclitaxel and 8 cholesterol stereocenters.",
-      "Default PNG was 816 by 1056 pixels at 1x scale.",
-      "Workspace footer exposes Build 11.02.09.30-codex · 2026-11-02 09:59:39 c8de6165.",
-      "Interactive 3D empty-space dragging rotates the model; atom dragging tugs atoms and triggers UFF settling."
-    ]
+      "Pasted the three SMILES into separate blank tabs. Used Copy As for SVG and MOL V3000.",
+      "All three MOL records matched. The cholesterol MOL had zero Z values before and after opening the 3D Workshop.",
+      "The Workshop provided rotation instructions and exported a shaded model. We could not complete a rotation drag in this build."
+    ],
+    "measuredVersion": "1.1.0"
   },
   "perf": {
     "kind": "desktop",
@@ -607,7 +621,7 @@
     "loadMs": null,
     "transferBytes": null
   },
-  "downloadBytes": 80257570,
+  "downloadBytes": 84959980,
   "references": [
     "https://github.com/jgassens/ChemDraft/blob/644cadcde0c35e9b1f5e95e6c806cf63bfbd4194/ChemDraft_1.0.0_aarch64.md",
     "https://github.com/jgassens/ChemDraft/blob/644cadcde0c35e9b1f5e95e6c806cf63bfbd4194/packages/cdx-compat/src/index.ts#L213",

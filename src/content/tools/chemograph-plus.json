@@ -2,7 +2,7 @@
   "id": "p121",
   "slug": "chemograph-plus",
   "name": "Chemograph Plus",
-  "rank": 124,
+  "rank": 145,
   "tier": "alternative",
   "tierReason": "Its standalone 2D editor produces chemical structure and reaction documents with MOL exchange and Word object insertion.",
   "summary": "Windows software for drawing chemical structures and reaction schemes, with spectra editing and optional 3D structure viewing.",
@@ -32,7 +32,9 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://www.chemograph.de/download.html"
+    "source": "https://www.chemograph.de/download.html",
+    "note": "The publisher requires registration to download either edition and gives no release number on the public pages.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": null,

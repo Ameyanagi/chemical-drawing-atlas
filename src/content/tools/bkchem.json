@@ -2,7 +2,7 @@
   "id": "p23",
   "slug": "bkchem",
   "name": "BKChem",
-  "rank": 89,
+  "rank": 115,
   "tier": "alternative",
   "tierReason": "Standalone structure and reaction-scheme drawing, typography, layout controls and vector exports support publication figures.",
   "summary": "Desktop editor for drawing two-dimensional chemical structures, reaction schemes, and publication figures.",
@@ -30,9 +30,11 @@
     "offline": true
   },
   "version": {
-    "name": "0.14.0-pre4",
-    "date": "2014-01-19",
-    "source": "https://gitlab.com/bkchem/bkchem/-/tags/v0.14.0-pre4"
+    "name": "0.13.0",
+    "date": "2009-02-23",
+    "source": "https://bkchem.zirael.org/download_en.html",
+    "note": "The maintainer lists 0.13.0 as stable and 0.14.0-pre4 as a preview.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Tkinter Canvas on screen; custom SVG serialization and Cairo PDF/PNG export.",

@@ -5,7 +5,7 @@ import Mark from '../../components/Mark.astro';
 import Canvas from '../../components/Canvas.astro';
 import Thumb from '../../components/Thumb.astro';
 import { href } from '../../lib/paths';
-import { coverage, featureOf, firstCommit, historyLabel, features, formatBytes, groups, isTested, licenseNames, loadTools, mainLanguage, molecules, otherLanguages, planTag, plansLabel, platformNames, portedLabel, proofOf, reliesOn, rendererLabel, shotZoom, starsLabel, testedVersion, thirdPartySummary, type Tool } from '../../lib/tools';
+import { canvasImage, captureOf, coverage, featureCheckLabel, featureOf, firstCommit, hasDrawingEvidence, historyLabel, features, formatBytes, groups, inputNote, isTested, licenseNames, loadTools, mainLanguage, molecules, otherLanguages, planTag, plansLabel, platformNames, portedLabel, proofOf, reliesOn, rendererLabel, shotProvenance, shotZoom, starsLabel, structureNotes, testedVersion, thirdPartySummary, type Tool } from '../../lib/tools';
 
 export async function getStaticPaths() {
   const tools = await loadTools();
@@ -14,12 +14,51 @@ export async function getStaticPaths() {
 
 const { tool } = Astro.props as { tool: Tool };
 const links = [['Website', tool.website], ['Manual', tool.docs], [tool.github ? 'GitHub' : 'Source code', tool.github?.url ?? tool.repo]].filter(([, url]) => url);
-const facts: [string, string | null | undefined][] = [
+const day = (date: string) => {
+  const parsed = new Date(date);
+  return Number.isNaN(parsed.getTime()) ? date : parsed.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+};
+
+const sentence = (text: string) => (/[.!?]$/.test(text) ? text : `${text}.`);
+const capital = (text: string) => text.charAt(0).toUpperCase() + text.slice(1);
+
+// The newest release we found is kept apart from the build that made our drawings.
+type Fact = string | (string | { text: string; href: string })[];
+const { version } = tool;
+const checked = version.checkedOn ? `, checked ${day(version.checkedOn)}` : '';
+const versionFact: [string, Fact] = version.name
+  ? [version.current === false ? 'Last known version' : 'Latest version', [
+    version.source ? { text: version.name, href: version.source } : version.name,
+    `${version.date ? `, released ${day(version.date)}` : ''}${version.current === false ? ', not confirmed as the latest' : ''}${checked}`,
+    version.note ? `. ${sentence(version.note)}` : '',
+  ]]
+  : ['Version check', [
+    `No current version could be confirmed${checked}.`,
+    version.note ? ` ${sentence(version.note)}` : '',
+    ...(version.source ? [' ', { text: 'Source', href: version.source }] : []),
+  ]];
+const shownVersion = isTested(tool) ? testedVersion(tool) : null;
+const testedOn = tool.hands && isTested(tool) ? day(tool.hands.testedOn) : null;
+const drawnWith = testedOn ? (shownVersion?.includes(testedOn) ? shownVersion : `${shownVersion ?? 'Version not recorded'} on ${testedOn}`) : null;
+// Each drawing says how it was fed in, what the key check found and which run made it.
+// Without an image the note is already the tile's placeholder, so only the input and key check are added.
+const drawingNotes = (capture: NonNullable<ReturnType<typeof captureOf>>) => [
+  capture.input && sentence(capital(inputNote(capture.input))),
+  sentence(capture.structure ? capital(structureNotes[capture.structure]) : 'No key result'),
+  capture.image && capture.note && sentence(capture.note),
+].filter(Boolean).join(' ');
+const hasNotes = (capture: ReturnType<typeof captureOf>) => Boolean(capture?.image || capture?.structure);
+const anyDrawing = Boolean(tool.hands?.captures.some((capture) => capture.image));
+const drawingRun = [drawnWith, tool.hands?.platform].filter(Boolean).join(', ');
+// Related tools are kept out of the feature comparison, but their own results still show; some have exports and no canvas.
+const canvasModes = (['light', 'dark'] as const).filter((mode) => tool.tier !== 'related' || canvasImage(tool, mode));
+
+const facts: [string, Fact | null | undefined][] = [
   ['GitHub stars', starsLabel(tool)],
   ['First commit', firstCommit(tool)],
   ['Repository activity', historyLabel(tool)],
-  ['Latest version', tool.version.name],
-  ['Version we tested', isTested(tool) ? testedVersion(tool) : null],
+  versionFact,
+  [anyDrawing ? 'Drawings made with' : 'Version we ran', drawnWith],
   ['Runs on', platformNames(tool).join(', ')],
   ['License', tool.license.text],
   ['Price', tool.price.text],
@@ -36,9 +75,14 @@ const facts: [string, string | null | undefined][] = [
   ['Installed', tool.hands?.installedBytes ? formatBytes(tool.hands.installedBytes) : null],
 ];
 const shots = features.flatMap((feature) => {
-  const shot = featureOf(tool, feature.id).shot;
-  return shot ? [{ feature, shot }] : [];
+  const value = featureOf(tool, feature.id);
+  return value.shot ? [{ feature, value, shot: value.shot }] : [];
 });
+// Every card names the run or version behind it; ones from an earlier run or an older version are set in bold.
+const olderShot = (value: (typeof shots)[number]['value'], shot: (typeof shots)[number]['shot']) =>
+  Boolean(shot.fromRun || (value.testedVersion && value.testedVersion !== shownVersion));
+const shotsIntro = 'Screenshots from our own tests. Each card names the run or version it shows, where we know it.';
+const canvasFrom = (mode: 'light' | 'dark') => (canvasImage(tool, mode) ? tool.hands?.canvasFromRun?.[mode] : undefined);
 const sourceLabel = (source: string) => (source.startsWith('help:') ? 'Built-in help' : new URL(source).hostname.replace(/^www\./, ''));
 ---
 <Layout title={tool.name} description={tool.summary}>
@@ -60,27 +104,36 @@ const sourceLabel = (source: string) => (source.startsWith('help:') ? 'Built-in 
     </section>
   )}
 
-  {tool.tier !== 'related' && (
+  {(tool.tier !== 'related' || hasDrawingEvidence(tool)) && (
     <section class="page">
-      <h2 class="text-3xl">Main canvas</h2>
-      <div class="mt-4 grid gap-4 md:grid-cols-2">
-        {(['light', 'dark'] as const).map((mode) => (
-          <figure>
-            <Canvas class="border-line aspect-[16/10] w-full border" tool={tool} mode={mode} />
-            <figcaption class="text-muted mt-1 text-[0.95rem] capitalize">{mode} mode</figcaption>
-          </figure>
-        ))}
-      </div>
-      {tool.hands?.themes?.note && <p class="text-muted mt-2 text-[0.95rem]">{tool.hands.themes.note}</p>}
-      <h2 class="mt-14 text-3xl">Default drawings</h2>
+      {canvasModes.length > 0 && (
+        <>
+          <h2 class="text-3xl">Main canvas</h2>
+          <div class="mt-4 grid gap-4 md:grid-cols-2">
+            {canvasModes.map((mode) => (
+              <figure>
+                <Canvas class="border-line aspect-[16/10] w-full border" tool={tool} mode={mode} />
+                <figcaption class="text-muted mt-1 text-[0.95rem]"><span class="capitalize">{mode} mode</span>{canvasFrom(mode) && `, screenshot from ${canvasFrom(mode)}`}</figcaption>
+              </figure>
+            ))}
+          </div>
+          {tool.hands?.themes?.note && <p class="text-muted mt-2 text-[0.95rem]">{tool.hands.themes.note}</p>}
+        </>
+      )}
+      <h2 class:list={['text-3xl', { 'mt-14': canvasModes.length > 0 }]}>Default drawings</h2>
       {tool.hands?.failure && <p class="text-muted mt-2">We could not finish testing this tool: {tool.hands.failure}</p>}
       <div class="wall mt-4 md:grid-cols-3 xl:grid-cols-3">
-        {molecules.map((molecule) => (
-          <div class="bg-paper flex flex-col p-3">
-            <Thumb class="aspect-[4/3]" tool={tool} fixture={molecule.id} />
-            <p class="mt-2 font-semibold">{molecule.label}</p>
-          </div>
-        ))}
+        {molecules.map((molecule) => {
+          const capture = captureOf(tool, molecule.id);
+          return (
+            <div class="bg-paper flex flex-col p-3">
+              <Thumb class="aspect-[4/3]" tool={tool} fixture={molecule.id} />
+              <p class="mt-2 font-semibold">{molecule.label}</p>
+              {capture && hasNotes(capture) && <p class="text-muted text-[0.9rem]">{drawingNotes(capture)}</p>}
+              {hasNotes(capture) && drawingRun && <p class="text-muted mt-1 text-[0.85rem]">{drawingRun}</p>}
+            </div>
+          );
+        })}
       </div>
       {tool.hands && tool.hands.observations.length > 0 && (
         <ul class="mt-4 max-w-[66ch] list-disc pl-5">{tool.hands.observations.map((item) => <li>{item}</li>)}</ul>
@@ -94,7 +147,7 @@ const sourceLabel = (source: string) => (source.startsWith('help:') ? 'Built-in 
       {facts.filter(([, value]) => value).map(([label, value]) => (
         <>
           <dt class="border-line text-muted border-b py-1.5">{label}</dt>
-          <dd class="border-line border-b py-1.5">{value}</dd>
+          <dd class="border-line border-b py-1.5">{typeof value === 'string' ? value : value?.map((part) => (typeof part === 'string' ? part : <a href={part.href}>{part.text}</a>))}</dd>
         </>
       ))}
     </dl>
@@ -105,13 +158,14 @@ const sourceLabel = (source: string) => (source.startsWith('help:') ? 'Built-in 
   {shots.length > 0 && (
     <section class="page mt-14">
       <h2 class="text-3xl">In use</h2>
-      <p class="text-muted mt-1 mb-4">Screenshots from our test of this version.</p>
+      <p class="text-muted mt-1 mb-4">{shotsIntro}</p>
       <div class="wall">
-        {shots.map(({ feature, shot }) => (
+        {shots.map(({ feature, value, shot }) => (
           <a class="bg-paper hover:bg-silica flex flex-col p-3 no-underline" href={href(`shots/${tool.slug}/${feature.id}/`)}>
             <div class="aspect-[4/3] overflow-hidden"><img class="size-full cursor-zoom-in object-contain" {...shotZoom(tool, feature.id)} src={href(shot.image)} loading="lazy" decoding="async" alt={shot.caption} /></div>
             <p class="mt-2 font-semibold">{feature.name}</p>
             <p class="text-muted text-[0.9rem]">{shot.caption}</p>
+            {shotProvenance(tool, value).map((line) => <p class:list={['text-muted mt-1 text-[0.9rem]', { 'font-semibold': olderShot(value, shot) }]}>{line}</p>)}
           </a>
         ))}
       </div>
@@ -128,13 +182,15 @@ const sourceLabel = (source: string) => (source.startsWith('help:') ? 'Built-in 
           <ul class="mt-2 max-w-4xl">
             {features.filter((feature) => feature.group === group.id).map((feature) => {
               const value = featureOf(tool, feature.id);
+              const older = value.testedVersion && value.testedVersion !== shownVersion && ['tested', 'ui'].includes(value.evidence) ? featureCheckLabel(tool, value) : null;
+              const note = older ? [value.note && sentence(value.note), `${older}.`].filter(Boolean).join(' ') : value.note;
               return (
                 <li class="border-line grid grid-cols-[1.5rem_1fr] gap-x-1 border-b py-1.5 md:grid-cols-[1.5rem_18rem_1fr]">
                   <span><Mark feature={value} proof={proofOf(tool, feature.id)} /></span>
                   <span><a href={href(`features/${feature.id}/`)}>{feature.name}</a></span>
                   <span class="text-muted col-start-2 text-[0.95rem] md:col-start-3">
                     {planTag(tool, feature.id) && <span class="text-ink font-semibold">{planTag(tool, feature.id)}. </span>}
-                    {value.note}
+                    {note}
                     {value.source?.startsWith('help:') ? <span> ({sourceLabel(value.source)})</span> : value.source ? <a class="ml-1" href={value.source}>{sourceLabel(value.source)}</a> : null}
                   </span>
                 </li>

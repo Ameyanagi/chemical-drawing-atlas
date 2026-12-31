@@ -2,7 +2,7 @@
   "id": "p09",
   "slug": "medchem-designer",
   "name": "MedChem Designer",
-  "rank": 134,
+  "rank": 152,
   "tier": "related",
   "tierReason": "It focuses on molecular sketching and ADMET prediction, while public documentation does not establish ChemDraw-style publication document production.",
   "summary": "A molecular sketcher for designing compounds and predicting selected ADMET properties.",
@@ -32,7 +32,9 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://www.simulations-plus.com/software/medchem-designer/"
+    "source": "https://www.simulations-plus.com/software/medchem-designer/",
+    "note": "Downloads require registration.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": null,

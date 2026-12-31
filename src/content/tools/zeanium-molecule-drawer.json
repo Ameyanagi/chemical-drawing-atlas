@@ -1,8 +1,8 @@
 {
   "id": "p137",
   "slug": "zeanium-molecule-drawer",
-  "name": "Zeanium Molecule Drawer",
-  "rank": 24,
+  "name": "ZeanDraw",
+  "rank": 26,
   "tier": "alternative",
   "tierReason": "Editable drawing documents, reaction schemes, journal presets, and SVG export support standalone publication-oriented 2D figures.",
   "summary": "A free browser editor for drawing molecular structures, reaction schemes, and chemical figures with vector export.",
@@ -32,7 +32,9 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://zeanium.net/draw/"
+    "source": "https://zeanium.net/draw/",
+    "note": "The hosted editor now uses the name ZeanDraw.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "SVG for 2D drawing and export; HTML canvas for PNG; Three.js/WebGL for 3D.",
@@ -51,14 +53,17 @@
       "note": "Drew single bond and cycled through double and triple.",
       "shot": {
         "image": "evidence/zeanium-molecule-drawer/f-bonds-core.webp",
-        "caption": "Single-bond tool instructions describe cycling through bond orders."
-      }
+        "caption": "Single-bond tool instructions describe cycling through bond orders.",
+        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://zeanium.net/assets/MoleculeDrawerPage-JSxxZFpe.js",
-      "note": "Drew solid wedge, hashed wedge and wavy bond."
+      "note": "Drew solid wedge, hashed wedge and wavy bond.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "no",
@@ -79,8 +84,10 @@
       "note": "Placed benzene; multiple other ring tools are visible.",
       "shot": {
         "image": "evidence/zeanium-molecule-drawer/f-rings.webp",
-        "caption": "Ring tools include aromatic and several other ring shapes."
-      }
+        "caption": "Ring tools include aromatic and several other ring shapes.",
+        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "yes",
@@ -89,7 +96,8 @@
       "note": "Two cyclohexane chair templates.",
       "shot": {
         "image": "evidence/zeanium-molecule-drawer/f-conformers.webp",
-        "caption": "A chair-shaped ring tool appears in the ring toolbar."
+        "caption": "A chair-shaped ring tool appears in the ring toolbar.",
+        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "chains": {
@@ -102,7 +110,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://zeanium.net/assets/MoleculeDrawerPage-JSxxZFpe.js",
-      "note": "VSEPR library placed boron trifluoride."
+      "note": "VSEPR library placed boron trifluoride.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "custom-templates": {
       "status": "unknown",
@@ -153,8 +162,10 @@
       "note": "Drew forward and equilibrium arrows.",
       "shot": {
         "image": "evidence/zeanium-molecule-drawer/f-reaction-arrows.webp",
-        "caption": "Forward and equilibrium arrows on the drawing canvas."
-      }
+        "caption": "Forward and equilibrium arrows on the drawing canvas.",
+        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "mechanism-arrows": {
       "status": "yes",
@@ -163,8 +174,10 @@
       "note": "Drew curved electron arrow from bond to atom.",
       "shot": {
         "image": "evidence/zeanium-molecule-drawer/f-mechanism-arrows.webp",
-        "caption": "A curved electron arrow starts from a bond."
-      }
+        "caption": "A curved electron arrow starts from a bond.",
+        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "unknown",
@@ -261,7 +274,8 @@
       "note": "Flags excess valence, overlapping atoms, and undefined stereocenters.",
       "shot": {
         "image": "evidence/zeanium-molecule-drawer/f-valence-check.webp",
-        "caption": "The structure check flags ten items to review."
+        "caption": "The structure check flags ten items to review.",
+        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (JavaScript, browser)",
@@ -282,10 +296,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://zeanium.net/assets/MoleculeDrawerPage-JSxxZFpe.js",
-      "note": "Caffeine displayed C8H10N4O2 and 194.19 g/mol.",
+      "note": null,
       "shot": {
         "image": "evidence/zeanium-molecule-drawer/f-formula-mass.webp",
-        "caption": "Caffeine drawing with molecular formula and mass displayed below."
+        "caption": "Caffeine drawing with molecular formula and mass displayed below.",
+        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (JavaScript, browser)",
@@ -300,7 +315,8 @@
       "engine": {
         "library": "In-house (JavaScript Ertl TPSA and partial Wildman-Crippen logP)",
         "source": "https://zeanium.net/assets/chemDescriptors-BcucR2DD.js"
-      }
+      },
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "name-to-structure": {
       "status": "yes",
@@ -310,13 +326,15 @@
       "engine": {
         "library": "PubChem PUG REST (remote web service) + In-house JavaScript SMILES parser",
         "source": "https://zeanium.net/assets/MoleculeDrawerPage-JSxxZFpe.js"
-      }
+      },
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Action search found name lookup only, not structure naming."
+      "note": "Action search found name lookup only, not structure naming.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -356,16 +374,18 @@
       "engine": {
         "library": "PubChem PUG REST (remote web service)",
         "source": "https://zeanium.net/assets/pubchemClient-BrnAGLt-.js"
-      }
+      },
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "model-3d": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://zeanium.net/assets/MoleculeDrawerPage-JSxxZFpe.js",
-      "note": "Cholesterol model built automatically and rotated in depth.",
+      "note": null,
       "shot": {
         "image": "evidence/zeanium-molecule-drawer/f-model-3d.webp",
-        "caption": "Ball-and-stick 3D model of the molecule."
+        "caption": "Ball-and-stick 3D model of the molecule.",
+        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Three.js r185 + OrbitControls (JavaScript/WebGL, browser)",
@@ -382,7 +402,8 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Selected CDXML; drawing stayed unchanged; no export option."
+      "note": "Selected CDXML; drawing stayed unchanged; no export option.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "unknown",
@@ -391,23 +412,23 @@
       "note": null
     },
     "mol-sdf": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
       "source": "https://zeanium.net/assets/MoleculeDrawerPage-JSxxZFpe.js",
-      "note": "MOL import/export and single SDF import worked; no SDF export.",
+      "note": null,
       "engine": {
         "library": "In-house (JavaScript MOL V2000 parser/writer; no SDF)",
         "source": "https://zeanium.net/assets/MoleculeDrawerPage-JSxxZFpe.js"
       }
     },
     "smiles": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
       "source": "https://zeanium.net/assets/smiles-DtxJ4bPl.js",
-      "note": "Read and copied SMILES; importer discards stereochemistry.",
+      "note": "All three SMILES loaded. The paclitaxel MOL matched, but the cholesterol MOL differed in stereochemistry.",
       "engine": {
-        "library": "In-house (JavaScript parser/writer; stereo and isotopes omitted)",
-        "source": "https://zeanium.net/assets/smiles-DtxJ4bPl.js"
+        "library": "In-house JavaScript parser and writer",
+        "source": "https://zeanium.net/draw/"
       }
     },
     "inchi": {
@@ -426,13 +447,14 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://zeanium.net/draw/",
-      "note": "Exported SVG files for all three fixtures."
+      "note": null
     },
     "pdf-export": {
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "File menu and action search offered no PDF export."
+      "note": "File menu and action search offered no PDF export.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "png-export": {
       "status": "partial",
@@ -441,8 +463,10 @@
       "note": "PNG exported at 2000 pixels wide; no DPI control shown.",
       "shot": {
         "image": "evidence/zeanium-molecule-drawer/f-png-export.webp",
-        "caption": "Exported PNG image of a molecular drawing."
-      }
+        "caption": "Exported PNG image of a molecular drawing.",
+        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -506,14 +530,13 @@
     }
   },
   "caveats": [
-    "SMILES interchange omits stereochemistry and isotope information.",
-    "MOL support is V2000 only; text and arrows require .zeandraw files.",
-    "Offline operation is unverified; resource caching requires a prior online visit."
+    "The SMILES dialog warns that stereo markers are ignored. Our exported paclitaxel MOL still matched the full reference InChIKey.",
+    "The native project format preserves text and arrows."
   ],
   "github": null,
   "hands": {
-    "testedVersion": null,
-    "testedOn": "2026-11-05",
+    "testedVersion": "9VWmCaXi",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "hosted",
     "artifact": "https://zeanium.net/draw/",
@@ -527,7 +550,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/zeanium-molecule-drawer/simple.svg",
-        "note": null,
+        "note": "Automatic SMILES layout.",
         "structure": "match"
       },
       {
@@ -535,27 +558,22 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/zeanium-molecule-drawer/complex.svg",
-        "note": "SMILES stereochemistry discarded; several bonds and labels overlap.",
-        "structure": "stereo"
+        "note": "Fitted without cleanup. Paclitaxel stereochemistry matched despite the import warning.",
+        "structure": "match"
       },
       {
         "fixture": "threed",
         "result": "ok",
         "input": "smiles",
         "image": "evidence/zeanium-molecule-drawer/threed.png",
-        "note": "Rotating 3D view saved separately; SMILES stereochemistry discarded.",
+        "note": "The rotatable model was generated from SMILES. The cholesterol MOL export did not preserve every stereocentre.",
         "structure": "stereo"
       }
     ],
     "canvas": "evidence/zeanium-molecule-drawer/canvas.webp",
-    "canvasLight": "evidence/zeanium-molecule-drawer/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": "evidence/zeanium-molecule-drawer/canvas-dark.webp",
-    "themes": {
-      "light": true,
-      "dark": true,
-      "how": "in-app setting",
-      "note": "Canvas switches; surrounding interface stays dark."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 478.0,
       "paclitaxelMb": 682.0,
@@ -568,12 +586,14 @@
       "note": "SMILES import discards stereochemistry."
     },
     "observations": [
-      "No numbered version appeared; the served editor bundle identifies the build.",
-      "Default style was Adv. Synth. Catal. with colored heteroatoms.",
-      "Paclitaxel layout contains overlapping bonds and labels.",
-      "The import dialog says SMILES stereochemistry is not imported.",
-      "The default 3D preview spins and shows hydrogens and lone pairs."
-    ]
+      "The Find dialog warns that SMILES @ and @@ stereochemistry marks are ignored.",
+      "The paclitaxel MOL contained wedge and hash bonds. Its InChIKey matched the fixture.",
+      "ZeanDraw built a live 3D preview alongside each structure."
+    ],
+    "canvasFromRun": {
+      "dark": "5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": {
     "kind": "web",

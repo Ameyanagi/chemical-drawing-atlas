@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="16.62 29.10 311.69 201.65">
+<g>
+<g fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+<line x1="40" y1="40" x2="70" y2="40"/>
+<line x1="70" y1="37.8" x2="100" y2="37.8"/>
+<line x1="70" y1="42.2" x2="100" y2="42.2"/>
+<line x1="100" y1="40" x2="113.2" y2="40"/>
+<line x1="137.92" y1="40" x2="160" y2="40"/>
+<line x1="160" y1="37.8" x2="181.72" y2="37.8"/>
+<line x1="160" y1="42.2" x2="181.72" y2="42.2"/>
+<line x1="160" y1="40" x2="212.08" y2="40"/>
+<line x1="266.8" y1="40" x2="280" y2="40"/>
+<line x1="280" y1="40" x2="302.08" y2="40"/>
+<line x1="302.08" y1="40.88" x2="47.92" y2="69.12"/>
+<line x1="47.92" y1="70" x2="53.2" y2="70"/>
+<line x1="212.08" y1="41.58" x2="77.92" y2="68.42"/>
+<line x1="77.92" y1="70" x2="92.08" y2="70"/>
+<line x1="137.92" y1="70" x2="160" y2="70"/>
+<line x1="100" y1="40" x2="160" y2="70"/>
+<line x1="160" y1="70" x2="190" y2="70"/>
+<line x1="160" y1="70" x2="220" y2="70"/>
+<line x1="137.92" y1="70" x2="250" y2="70"/>
+<line x1="250" y1="70" x2="272.08" y2="70"/>
+<line x1="70" y1="40" x2="272.08" y2="68.87"/>
+<line x1="296.8" y1="70" x2="301.72" y2="70"/>
+<line x1="301.72" y1="70.92" x2="40" y2="100"/>
+<line x1="40" y1="97.8" x2="61.72" y2="97.8"/>
+<line x1="40" y1="102.2" x2="61.72" y2="102.2"/>
+<line x1="40" y1="100" x2="83.2" y2="100"/>
+<line x1="107.92" y1="100" x2="122.08" y2="100"/>
+<line x1="146.8" y1="100" x2="160" y2="100"/>
+<line x1="160" y1="97.8" x2="190" y2="97.8"/>
+<line x1="160" y1="102.2" x2="190" y2="102.2"/>
+<line x1="190" y1="100" x2="220" y2="100"/>
+<line x1="220" y1="97.8" x2="250" y2="97.8"/>
+<line x1="220" y1="102.2" x2="250" y2="102.2"/>
+<line x1="250" y1="100" x2="280" y2="100"/>
+<line x1="280" y1="97.8" x2="310" y2="97.8"/>
+<line x1="280" y1="102.2" x2="310" y2="102.2"/>
+<line x1="160" y1="100" x2="310" y2="100"/>
+<line x1="122.08" y1="102.64" x2="48.1" y2="127.3"/>
+<line x1="48.1" y1="130" x2="70" y2="130"/>
+<line x1="70" y1="127.8" x2="91.72" y2="127.8"/>
+<line x1="70" y1="132.2" x2="91.72" y2="132.2"/>
+<line x1="70" y1="130" x2="130" y2="130"/>
+<line x1="130" y1="127.8" x2="160" y2="127.8"/>
+<line x1="130" y1="132.2" x2="160" y2="132.2"/>
+<line x1="160" y1="130" x2="190" y2="130"/>
+<line x1="190" y1="127.8" x2="220" y2="127.8"/>
+<line x1="190" y1="132.2" x2="220" y2="132.2"/>
+<line x1="220" y1="130" x2="250" y2="130"/>
+<line x1="250" y1="127.8" x2="280" y2="127.8"/>
+<line x1="250" y1="132.2" x2="280" y2="132.2"/>
+<line x1="130" y1="130" x2="280" y2="130"/>
+<line x1="107.92" y1="101.13" x2="301.72" y2="128.82"/>
+<line x1="117.4" y1="82.6" x2="48.28" y2="151.72"/>
+<line x1="96.2" y1="81.4" x2="73.8" y2="148.6"/>
+<line x1="78.28" y1="160" x2="100" y2="160"/>
+<line x1="100" y1="157.8" x2="121.72" y2="157.8"/>
+<line x1="100" y1="162.2" x2="121.72" y2="162.2"/>
+<line x1="100" y1="160" x2="160" y2="160"/>
+<line x1="160" y1="157.8" x2="190" y2="157.8"/>
+<line x1="160" y1="162.2" x2="190" y2="162.2"/>
+<line x1="190" y1="160" x2="220" y2="160"/>
+<line x1="220" y1="157.8" x2="250" y2="157.8"/>
+<line x1="220" y1="162.2" x2="250" y2="162.2"/>
+<line x1="250" y1="160" x2="280" y2="160"/>
+<line x1="280" y1="157.8" x2="310" y2="157.8"/>
+<line x1="280" y1="162.2" x2="310" y2="162.2"/>
+<line x1="160" y1="160" x2="310" y2="160"/>
+<line x1="40" y1="82.6" x2="40" y2="190"/>
+<line x1="40" y1="190" x2="61.72" y2="190"/>
+<line x1="302.08" y1="44.95" x2="78.28" y2="184.83"/>
+<line x1="46.3" y1="82.6" x2="94.3" y2="178.6"/>
+<line x1="108.28" y1="190" x2="130" y2="190"/>
+<line x1="130" y1="187.8" x2="151.72" y2="187.8"/>
+<line x1="130" y1="192.2" x2="151.72" y2="192.2"/>
+<line x1="130" y1="190" x2="190" y2="190"/>
+<line x1="247.72" y1="51.4" x2="222.28" y2="178.6"/>
+<line x1="222.52" y1="52.6" x2="250" y2="190"/>
+<line x1="137.92" y1="47.92" x2="271.72" y2="181.72"/>
+<line x1="288.28" y1="190" x2="310" y2="190"/>
+<line x1="310.24" y1="192.19" x2="48.28" y2="221.29"/>
+<line x1="309.76" y1="187.81" x2="48.28" y2="216.87"/>
+<line x1="310" y1="190" x2="70" y2="220"/>
+</g>
+<g fill="#000000" font-family="sans-serif">
+<text x="125.56" y="40" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">H</tspan><tspan font-size="12" font-weight="500">C</tspan></text>
+<text x="190" y="40" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">O</tspan></text>
+<text x="227.2" y="40" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">C</tspan><tspan font-size="12" font-weight="500">H</tspan><tspan dy="4" font-size="8" font-weight="400">0</tspan></text>
+<text x="254.44" y="40" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">C</tspan><tspan font-size="12" font-weight="500">H</tspan></text>
+<text x="314.44" y="40" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">C</tspan><tspan font-size="12" font-weight="500">H</tspan></text>
+<text x="32.8" y="70" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">H</tspan><tspan dy="4" font-size="8" font-weight="400">0</tspan><tspan dy="-4" font-size="12" font-weight="500">C</tspan></text>
+<text x="65.56" y="70" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">H</tspan><tspan font-size="12" font-weight="500">C</tspan></text>
+<text x="104.44" y="70" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">C</tspan><tspan font-size="12" font-weight="500">H</tspan></text>
+<text x="122.8" y="70" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">H</tspan><tspan dy="4" font-size="8" font-weight="400">0</tspan><tspan dy="-4" font-size="12" font-weight="500">C</tspan></text>
+<text x="284.44" y="70" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">C</tspan><tspan font-size="12" font-weight="500">H</tspan></text>
+<text x="310" y="70" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">O</tspan></text>
+<text x="70" y="100" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">O</tspan></text>
+<text x="95.56" y="100" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">H</tspan><tspan font-size="12" font-weight="500">C</tspan></text>
+<text x="134.44" y="100" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">C</tspan><tspan font-size="12" font-weight="500">H</tspan></text>
+<text x="40" y="130" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">N</tspan></text>
+<text x="100" y="130" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">O</tspan></text>
+<text x="310" y="130" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">O</tspan></text>
+<text x="40" y="160" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">O</tspan></text>
+<text x="70" y="160" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">O</tspan></text>
+<text x="130" y="160" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">O</tspan></text>
+<text x="70" y="190" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">O</tspan></text>
+<text x="100" y="190" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">O</tspan></text>
+<text x="160" y="190" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">O</tspan></text>
+<text x="220" y="190" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">O</tspan></text>
+<text x="280" y="190" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">O</tspan></text>
+<text x="40" y="220" text-anchor="middle" dominant-baseline="central" xml:space="preserve"><tspan font-size="12" font-weight="500">O</tspan></text>
+</g>
+</g>
+</svg>

@@ -1,0 +1,191 @@
+{
+  "id": "p146",
+  "rank": 89,
+  "features": {
+    "bonds-core": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui",
+      "shot": {
+        "image": "evidence/kozo-shiki-maker/f-stereo-bonds.webp",
+        "caption": "The Japanese palette shows solid wedge, hash and wavy bonds."
+      }
+    },
+    "chains": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "rings": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "name-to-structure": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "formula-mass": {
+      "status": "yes",
+      "source": null,
+      "note": "The header displayed formula and molecular weight after each lookup.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/kozo-shiki-maker/f-formula-mass.webp",
+        "caption": "The header shows caffeine’s formula and molecular weight."
+      }
+    },
+    "database-lookup": {
+      "status": "yes",
+      "source": null,
+      "note": "The SMILES search fetched editable structures from PubChem.",
+      "evidence": "tested"
+    },
+    "smiles": {
+      "status": "yes",
+      "source": null,
+      "note": "SMILES lookup loaded both structures. The molecule panel exposes SMILES.",
+      "evidence": "tested"
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "source": null,
+      "note": "Saved MOL files. Import lists MOL and SDF.",
+      "evidence": "tested"
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": null,
+      "note": "The image dialog saved both structures as SVG.",
+      "evidence": "tested"
+    },
+    "png-export": {
+      "status": "partial",
+      "source": null,
+      "note": "The save dialog offers 1× through 4× PNG export.",
+      "evidence": "ui"
+    }
+  },
+  "hands": {
+    "testedVersion": null,
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium",
+    "route": "hosted",
+    "artifact": "https://entropy.jp/structure/",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "lookup",
+        "image": "evidence/kozo-shiki-maker/simple.svg",
+        "note": "SMILES lookup fetched caffeine coordinates from PubChem.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "lookup",
+        "image": "evidence/kozo-shiki-maker/complex.svg",
+        "note": "SMILES lookup fetched paclitaxel coordinates from PubChem.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": null,
+        "image": null,
+        "note": "No rotatable 3D viewer was visible.",
+        "structure": null
+      }
+    ],
+    "canvas": "evidence/kozo-shiki-maker/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "A fresh document was used for each SMILES lookup.",
+      "PubChem supplied 2D coordinates for both structures.",
+      "The formula button opened a panel with SMILES and MOL export.",
+      "The hosted page exposes no version number."
+    ]
+  },
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "kozo-shiki-maker",
+  "name": "構造式メーカー（Web版）",
+  "tierReason": null,
+  "summary": "A Japanese touch-friendly structure editor with ring and chain tools, stereobonds and local document storage.",
+  "website": "https://entropy.jp/structure/",
+  "repo": null,
+  "docs": "https://entropy.jp/structure/",
+  "vendor": null,
+  "license": {
+    "kind": "free",
+    "spdx": null,
+    "text": "Free to use online. The site does not specify a software license.",
+    "source": "https://entropy.jp/structure/"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://entropy.jp/structure/"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": false,
+    "linux": false,
+    "web": true,
+    "ios": false,
+    "android": false,
+    "offline": false
+  },
+  "engine": {
+    "rendering": null,
+    "chemistry": null,
+    "ui": null,
+    "source": null
+  },
+  "languages": [],
+  "caveats": [
+    "The editor uses PubChem lookups when importing a name or SMILES."
+  ],
+  "github": null,
+  "references": [
+    "https://entropy.jp/structure/"
+  ],
+  "builtOn": null,
+  "appKind": {
+    "desktop": false,
+    "web": true
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "alternative",
+  "version": {
+    "name": null,
+    "date": null,
+    "source": "https://entropy.jp/structure/",
+    "checkedOn": "2026-12-31"
+  }
+}

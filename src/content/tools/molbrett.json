@@ -2,7 +2,7 @@
   "id": "p127",
   "slug": "molbrett",
   "name": "Molbrett",
-  "rank": 23,
+  "rank": 25,
   "tier": "alternative",
   "tierReason": "Combines editable 2D chemical structures, annotations, diagram layout, and vector export for complete chemical figures.",
   "summary": "A browser whiteboard for drawing chemical structures, synthetic routes, and annotated chemistry diagrams.",
@@ -32,7 +32,8 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://elsci.io/docs/molbrett/installation.html"
+    "source": "https://molbrett.elsci.io/scene",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Excalidraw HTML canvas whiteboard displaying SVG molecular images",
@@ -46,7 +47,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/f4f013e1855b71b0cbd37fc79d55b0cbe51c2371/documentation/help.md#drawing-bonds",
-      "note": "Drew single, double and triple bonds."
+      "note": "Drew single, double and triple bonds.",
+      "testedVersion": "06dde1e7"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -55,8 +57,10 @@
       "note": "Drew solid wedge, hashed wedge and wavy bonds.",
       "shot": {
         "image": "evidence/molbrett/f-stereo-bonds.webp",
-        "caption": "Solid and hashed wedges in a molecular drawing."
-      }
+        "caption": "Solid and hashed wedges in a molecular drawing.",
+        "fromRun": "06dde1e7 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "06dde1e7"
     },
     "special-bonds": {
       "status": "yes",
@@ -77,8 +81,10 @@
       "note": "Placed benzene; other ring sizes appear in the toolbar.",
       "shot": {
         "image": "evidence/molbrett/f-rings.webp",
-        "caption": "Ring tools and aromatic rings in the editor."
-      }
+        "caption": "Ring tools and aromatic rings in the editor.",
+        "fromRun": "06dde1e7 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "06dde1e7"
     },
     "conformers": {
       "status": "unknown",
@@ -96,7 +102,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/f4f013e1855b71b0cbd37fc79d55b0cbe51c2371/documentation/help.md#templates-toolbar",
-      "note": "Selected and placed adenine from the structure library."
+      "note": "Selected and placed adenine from the structure library.",
+      "testedVersion": "06dde1e7"
     },
     "custom-templates": {
       "status": "yes",
@@ -144,19 +151,22 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/f4f013e1855b71b0cbd37fc79d55b0cbe51c2371/documentation/help.md#drawing-reactions",
-      "note": "Drew forward and equilibrium arrows."
+      "note": "Drew forward and equilibrium arrows.",
+      "testedVersion": "06dde1e7"
     },
     "mechanism-arrows": {
       "status": "partial",
       "evidence": "tested",
       "source": null,
-      "note": "Drew a curved arrow; later editing was not checked."
+      "note": "Drew a curved arrow; later editing was not checked.",
+      "testedVersion": "06dde1e7"
     },
     "reaction-data": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/f4f013e1855b71b0cbd37fc79d55b0cbe51c2371/documentation/help.md#reaction-specific-format-support",
-      "note": "Reaction drawing generated an RXN preview."
+      "note": "Reaction drawing generated an RXN preview.",
+      "testedVersion": "06dde1e7"
     },
     "atom-mapping": {
       "status": "yes",
@@ -214,7 +224,8 @@
       "status": "yes",
       "evidence": "ui",
       "source": null,
-      "note": "Settings provide Save to File and Open from File."
+      "note": "Settings provide Save to File and Open from File.",
+      "testedVersion": "06dde1e7"
     },
     "color": {
       "status": "yes",
@@ -268,25 +279,29 @@
       "engine": {
         "library": "Indigo 1.46.0 (WebAssembly, Ketcher standalone browser worker)",
         "source": "https://github.com/epam/ketcher/blob/f4f013e1855b71b0cbd37fc79d55b0cbe51c2371/packages/ketcher-react/src/script/ui/state/server/index.js"
-      }
+      },
+      "testedVersion": "06dde1e7"
     },
     "properties": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "Calculated Values showed formula, masses and elemental analysis only."
+      "note": "Calculated Values showed formula, masses and elemental analysis only.",
+      "testedVersion": "06dde1e7"
     },
     "name-to-structure": {
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Entering caffeine in Open structure produced an editor error."
+      "note": "Entering caffeine in Open structure produced an editor error.",
+      "testedVersion": "06dde1e7"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No naming command found in editor controls or save formats."
+      "note": "No naming command found in editor controls or save formats.",
+      "testedVersion": "06dde1e7"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -328,10 +343,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/f4f013e1855b71b0cbd37fc79d55b0cbe51c2371/documentation/help.md#3d-viewer",
-      "note": "SDF model rotated in depth; SMILES model was flat.",
+      "note": null,
       "shot": {
         "image": "evidence/molbrett/f-model-3d.webp",
-        "caption": "Molecular model in the 3D viewing dialog."
+        "caption": "Molecular model in the 3D viewing dialog.",
+        "fromRun": "06dde1e7 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Miew (JavaScript/Three.js via miew-react in Ketcher)",
@@ -352,7 +368,8 @@
       "engine": {
         "library": "Indigo 1.46.0 (WebAssembly, Ketcher standalone browser worker)",
         "source": "https://github.com/epam/ketcher/blob/f4f013e1855b71b0cbd37fc79d55b0cbe51c2371/packages/ketcher-standalone/src/infrastructure/services/struct/standaloneStructService.ts"
-      }
+      },
+      "testedVersion": "06dde1e7"
     },
     "cdx": {
       "status": "yes",
@@ -365,10 +382,10 @@
       }
     },
     "mol-sdf": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/f4f013e1855b71b0cbd37fc79d55b0cbe51c2371/documentation/help.md#working-with-files",
-      "note": "MOL and SDF opened; MOL preview generated, download absent.",
+      "note": null,
       "engine": {
         "library": "Ketcher MolSerializer (TypeScript, MOL V2000); Indigo 1.46.0 (WebAssembly, MOL V3000/SDF)",
         "source": "https://github.com/epam/ketcher/blob/f4f013e1855b71b0cbd37fc79d55b0cbe51c2371/packages/ketcher-core/src/application/formatters/formatterFactory.ts"
@@ -380,7 +397,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/f4f013e1855b71b0cbd37fc79d55b0cbe51c2371/documentation/help.md#working-with-files",
-      "note": "SMILES imported and output previews generated for three fixtures.",
+      "note": null,
       "engine": {
         "library": "Indigo 1.46.0 (WebAssembly, Ketcher standalone browser worker)",
         "source": "https://github.com/epam/ketcher/blob/f4f013e1855b71b0cbd37fc79d55b0cbe51c2371/packages/ketcher-core/src/application/formatters/formatterFactory.ts"
@@ -404,19 +421,21 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/f4f013e1855b71b0cbd37fc79d55b0cbe51c2371/ketcher-autotests/tests/specs/File-Management/Open-And-Save-Files/Rxn-Files/rxn-files.spec.ts#L44",
-      "note": "RXN preview generated for a drawing with arrows."
+      "note": "RXN preview generated for a drawing with arrows.",
+      "testedVersion": "06dde1e7"
     },
     "svg-export": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/elsci-io/excalidraw/blob/bf509553b4581be9a8db2d0e2388f690f31349e0/README.md#features",
-      "note": "Board SVG downloads generated for all three fixtures."
+      "note": null
     },
     "pdf-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "Board export offered PNG and SVG, with no PDF option."
+      "note": "Board export offered PNG and SVG, with no PDF option.",
+      "testedVersion": "06dde1e7"
     },
     "png-export": {
       "status": "partial",
@@ -425,8 +444,10 @@
       "note": "Default 2× PNG exported; no DPI control was shown.",
       "shot": {
         "image": "evidence/molbrett/f-png-export.webp",
-        "caption": "Caffeine structure exported as a PNG image."
-      }
+        "caption": "Caffeine structure exported as a PNG image.",
+        "fromRun": "06dde1e7 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "06dde1e7"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -490,8 +511,8 @@
   ],
   "github": null,
   "hands": {
-    "testedVersion": "06dde1e7",
-    "testedOn": "2026-11-05",
+    "testedVersion": "e543055d",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "hosted",
     "artifact": "https://molbrett.elsci.io/scene",
@@ -505,7 +526,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/molbrett/simple.svg",
-        "note": "Default SMILES layout; board SVG exported after placing the structure.",
+        "note": "Automatic SMILES layout.",
         "structure": "match"
       },
       {
@@ -513,7 +534,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/molbrett/complex.svg",
-        "note": "Default SMILES layout includes wedges and an ABS label.",
+        "note": "Automatic SMILES layout.",
         "structure": "match"
       },
       {
@@ -521,19 +542,14 @@
         "result": "ok",
         "input": "sdf",
         "image": "evidence/molbrett/threed.png",
-        "note": "Rotatable SDF model; default viewport saved as threed-view.png.",
+        "note": "The SMILES view was planar. Miew opened the supplied 3D SDF.",
         "structure": "match"
       }
     ],
     "canvas": "evidence/molbrett/canvas.webp",
-    "canvasLight": "evidence/molbrett/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": "evidence/molbrett/canvas-dark.webp",
-    "themes": {
-      "light": true,
-      "dark": true,
-      "how": "in-app setting",
-      "note": "Black bonds have very low contrast on the dark canvas."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 540.93,
       "paclitaxelMb": 644.73,
@@ -546,12 +562,15 @@
       "note": null
     },
     "observations": [
-      "Molbrett main bundle identifier was 06dde1e7; embedded Ketcher About reports 3.18.0.",
-      "SMILES layouts use colored heteroatoms and terminal carbon labels in the editor.",
-      "SDF viewer defaults to lines on a gray background with explicit hydrogens.",
-      "Chemical file download did not appear in the isolated WebKit host; SMILES previews were transcribed.",
-      "RDKit canonicalized all three transcribed outputs identically to their fixture SMILES."
-    ]
+      "The board embeds Ketcher 3.18.0 with an Indigo WebAssembly build.",
+      "Ketcher accepted SMILES through setMolecule and produced MOL files through getMolfile.",
+      "The embedded image API reported a missing renderer. The board exported the saved drawings as SVG.",
+      "The SMILES preview was flat. Miew opened the 3D SDF with explicit hydrogens."
+    ],
+    "canvasFromRun": {
+      "dark": "06dde1e7 on 5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "06dde1e7"
   },
   "perf": {
     "kind": "web",

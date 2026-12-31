@@ -2,7 +2,7 @@
   "id": "p124",
   "slug": "covalent",
   "name": "Covalent",
-  "rank": 8,
+  "rank": 10,
   "tier": "alternative",
   "tierReason": "Multipage layouts, ACS styling, formatted text and vector exports support finished 2D chemical drawing documents.",
   "summary": "A free browser editor for chemical structures, reaction schemes, and multipage drawing documents.",
@@ -32,7 +32,8 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://chempirical.com/covalent/"
+    "source": "https://chempirical.com/covalent/",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Custom SVG for 2D and SVG export; Canvas 2D for PNG and 3D; custom vector PDF writer.",
@@ -51,8 +52,10 @@
       "note": "Drew single, double and triple bonds.",
       "shot": {
         "image": "evidence/covalent/f-bonds-core.webp",
-        "caption": "Bond tools and a Paclitaxel structure with single and double bonds."
-      }
+        "caption": "Bond tools and a Paclitaxel structure with single and double bonds.",
+        "fromRun": "2uu6kqoryy on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "2uu6kqoryy"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -61,8 +64,10 @@
       "note": "Drew wedge and hash; changed selected bond to wavy.",
       "shot": {
         "image": "evidence/covalent/f-stereo-bonds.webp",
-        "caption": "Wedge, hashed and wavy bond tools beside a Paclitaxel structure."
-      }
+        "caption": "Wedge, hashed and wavy bond tools beside a Paclitaxel structure.",
+        "fromRun": "2uu6kqoryy on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "2uu6kqoryy"
     },
     "special-bonds": {
       "status": "unknown",
@@ -83,8 +88,10 @@
       "note": "Drew benzene and a six-membered ring.",
       "shot": {
         "image": "evidence/covalent/f-rings.webp",
-        "caption": "Ring tools and aromatic rings in a Paclitaxel structure."
-      }
+        "caption": "Ring tools and aromatic rings in a Paclitaxel structure.",
+        "fromRun": "2uu6kqoryy on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "2uu6kqoryy"
     },
     "conformers": {
       "status": "unknown",
@@ -102,7 +109,8 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://chempirical.com/_/1u8nv47olv/covalent/document.js",
-      "note": "Worksheet template adds several editable structures, not individual structure templates."
+      "note": "Worksheet template adds several editable structures, not individual structure templates.",
+      "testedVersion": "2uu6kqoryy"
     },
     "custom-templates": {
       "status": "unknown",
@@ -117,7 +125,8 @@
       "note": "Groups such as Ph, OMe and Boc expand into atoms.",
       "shot": {
         "image": "evidence/covalent/f-abbreviations.webp",
-        "caption": "Keyboard instructions mention OMe, Ph and Boc group labels."
+        "caption": "Keyboard instructions mention OMe, Ph and Boc group labels.",
+        "fromRun": "2uu6kqoryy on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "atom-labels": {
@@ -127,7 +136,8 @@
       "note": "Charges and elements editable; direct isotope editing unverified.",
       "shot": {
         "image": "evidence/covalent/f-atom-labels.webp",
-        "caption": "Keyboard instructions for element labels and atom charges."
+        "caption": "Keyboard instructions for element labels and atom charges.",
+        "fromRun": "2uu6kqoryy on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "radicals": {
@@ -143,7 +153,8 @@
       "note": "Element hotkeys and 1/2/3 change atoms and bonds under pointer.",
       "shot": {
         "image": "evidence/covalent/f-keyboard-drawing.webp",
-        "caption": "Keyboard instructions for atom labels, charges and bond order."
+        "caption": "Keyboard instructions for atom labels, charges and bond order.",
+        "fromRun": "2uu6kqoryy on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "selection-tools": {
@@ -162,13 +173,15 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://chempirical.com/_/1u8nv47olv/covalent/document.js",
-      "note": "Drew forward arrow and changed another to equilibrium."
+      "note": "Drew forward arrow and changed another to equilibrium.",
+      "testedVersion": "2uu6kqoryy"
     },
     "mechanism-arrows": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://chempirical.com/_/1u8nv47olv/covalent/document.js",
-      "note": "Converted page arrow to curved electron-pair arrow."
+      "note": "Converted page arrow to curved electron-pair arrow.",
+      "testedVersion": "2uu6kqoryy"
     },
     "reaction-data": {
       "status": "yes",
@@ -219,7 +232,8 @@
       "note": "Clean up command: Ctrl+L.",
       "shot": {
         "image": "evidence/covalent/f-cleanup.webp",
-        "caption": "Clean up command above the caffeine drawing."
+        "caption": "Clean up command above the caffeine drawing.",
+        "fromRun": "2uu6kqoryy on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house layoutMolecule 2D coordinate generator (JavaScript module in browser)",
@@ -248,7 +262,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://chempirical.com/_/1u8nv47olv/covalent/document.js",
-      "note": "Worksheet template added a second page; page-size control visible."
+      "note": "Worksheet template added a second page; page-size control visible.",
+      "testedVersion": "2uu6kqoryy"
     },
     "pictures": {
       "status": "unknown",
@@ -279,21 +294,24 @@
       "note": "Paclitaxel panel displayed R/S descriptors.",
       "shot": {
         "image": "evidence/covalent/f-stereo-perception.webp",
-        "caption": "Paclitaxel structure with R and S descriptors in the panel."
+        "caption": "Paclitaxel structure with R and S descriptors in the panel.",
+        "fromRun": "2uu6kqoryy on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Ported from SiMolecule Centres (JavaScript adaptation of CIP rules in chem/cip.js; browser and inspector Web Worker)",
         "source": "https://chempirical.com/_/20y4li0mgj/chem/cip.js"
-      }
+      },
+      "testedVersion": "2uu6kqoryy"
     },
     "formula-mass": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://chempirical.com/_/1u8nv47olv/covalent/inspector.js",
-      "note": "Caffeine displayed C8H10N4O2 and 194.19 g/mol.",
+      "note": null,
       "shot": {
         "image": "evidence/covalent/f-formula-mass.webp",
-        "caption": "Caffeine structure with molecular formula and molar mass."
+        "caption": "Caffeine structure with molecular formula and molar mass.",
+        "fromRun": "2uu6kqoryy on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house formula.js formula, molecular weight and exact mass calculations (JavaScript; inspector Web Worker)",
@@ -314,7 +332,8 @@
       "engine": {
         "library": "Chempirical catalogue web service; PubChem web service (fallback)",
         "source": "https://chempirical.com/_/20y4li0mgj/covalent/app.js"
-      }
+      },
+      "testedVersion": "2uu6kqoryy"
     },
     "structure-to-name": {
       "status": "partial",
@@ -323,12 +342,14 @@
       "note": "Identified caffeine; systematic name generation was not demonstrated.",
       "shot": {
         "image": "evidence/covalent/f-structure-to-name.webp",
-        "caption": "Caffeine structure and its name in the structure panel."
+        "caption": "Caffeine structure and its name in the structure panel.",
+        "fromRun": "2uu6kqoryy on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Chempirical catalogue web service; PubChem web service (existing-name lookup)",
         "source": "https://chempirical.com/_/20y4li0mgj/covalent/inspector.js"
-      }
+      },
+      "testedVersion": "2uu6kqoryy"
     },
     "nmr-prediction": {
       "status": "no",
@@ -368,16 +389,18 @@
       "engine": {
         "library": "PubChem web service (via Chempirical server proxy)",
         "source": "https://chempirical.com/_/20y4li0mgj/ui/lookup.js"
-      }
+      },
+      "testedVersion": "2uu6kqoryy"
     },
     "model-3d": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://chempirical.com/_/1u8nv47olv/ui/viewer3d.js",
-      "note": "Generated cholesterol ball-and-stick model and rotated it.",
+      "note": null,
       "shot": {
         "image": "evidence/covalent/f-model-3d.webp",
-        "caption": "Cholesterol ball-and-stick model with 3D display controls."
+        "caption": "Cholesterol ball-and-stick model with 3D display controls.",
+        "fromRun": "2uu6kqoryy on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house Canvas 2D molecular viewer (JavaScript; in-house JavaScript 3D embedding in a module Web Worker)",
@@ -398,7 +421,8 @@
       "engine": {
         "library": "In-house CDXML reader (JavaScript module in browser; import only)",
         "source": "https://chempirical.com/_/20y4li0mgj/chem/cdxml.js"
-      }
+      },
+      "testedVersion": "2uu6kqoryy"
     },
     "cdx": {
       "status": "no",
@@ -410,7 +434,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://chempirical.com/covalent/",
-      "note": "Imported MOL and SDF; exported V3000 MOL.",
+      "note": null,
       "engine": {
         "library": "In-house MOL V2000/V3000 reader and V3000 writer with SDF record handling (JavaScript modules in browser)",
         "source": "https://chempirical.com/_/20y4li0mgj/chem/molfile.js"
@@ -420,7 +444,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://chempirical.com/covalent/",
-      "note": "Pasted fixtures and copied caffeine SMILES.",
+      "note": null,
       "engine": {
         "library": "In-house parseSmiles and writeSmiles (JavaScript parser, canonicalizer and writer modules in browser)",
         "source": "https://chempirical.com/_/20y4li0mgj/chem/smiles-writer.js"
@@ -442,13 +466,14 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://chempirical.com/covalent/",
-      "note": "Downloaded structure SVGs."
+      "note": null
     },
     "pdf-export": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://chempirical.com/_/1u8nv47olv/covalent/pdf.js",
-      "note": "Downloaded a one-page PDF."
+      "note": "Downloaded a one-page PDF.",
+      "testedVersion": "2uu6kqoryy"
     },
     "png-export": {
       "status": "yes",
@@ -457,8 +482,10 @@
       "note": "Page PNG was 2550 by 3300 pixels for US Letter.",
       "shot": {
         "image": "evidence/covalent/f-png-export.webp",
-        "caption": "Exported PNG page showing a caffeine structure."
-      }
+        "caption": "Exported PNG page showing a caffeine structure.",
+        "fromRun": "2uu6kqoryy on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "2uu6kqoryy"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -528,8 +555,8 @@
   ],
   "github": null,
   "hands": {
-    "testedVersion": "2uu6kqoryy",
-    "testedOn": "2026-11-05",
+    "testedVersion": "310bhqcbuj",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "hosted",
     "artifact": "https://chempirical.com/covalent/",
@@ -543,7 +570,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/covalent/simple.svg",
-        "note": "Pasted SMILES; automatic layout and fit.",
+        "note": "Automatic SMILES layout.",
         "structure": "match"
       },
       {
@@ -551,7 +578,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/covalent/complex.svg",
-        "note": "Pasted SMILES; automatic layout with stereobonds.",
+        "note": "Automatic SMILES layout.",
         "structure": "match"
       },
       {
@@ -559,19 +586,14 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/covalent/threed.png",
-        "note": "3D model saved in threed-view.png; rotation verified.",
+        "note": "Default rotatable cholesterol model.",
         "structure": "match"
       }
     ],
     "canvas": "evidence/covalent/canvas.webp",
-    "canvasLight": "evidence/covalent/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": "evidence/covalent/canvas-dark.webp",
-    "themes": {
-      "light": true,
-      "dark": true,
-      "how": "in-app setting",
-      "note": null
-    },
+    "themes": null,
     "memory": {
       "idleMb": 381.96,
       "paclitaxelMb": 353.96,
@@ -584,12 +606,14 @@
       "note": null
     },
     "observations": [
-      "The hosted build identifier appears in the served asset path.",
-      "Default 2D canvas used a dark background and coloured heteroatoms.",
-      "Paclitaxel was automatically fitted with wedge and hashed bonds.",
-      "Cholesterol 3D default was ball-and-stick with hydrogens shown.",
-      "The SDF import displayed explicit hydrogens in the drawing."
-    ]
+      "Pasted SMILES directly into each new document.",
+      "Covalent identified paclitaxel and listed stereocenters in the side panel.",
+      "The default ACS 1996 export and a V2000 MOL were saved."
+    ],
+    "canvasFromRun": {
+      "dark": "2uu6kqoryy on 5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "2uu6kqoryy"
   },
   "perf": {
     "kind": "web",

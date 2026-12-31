@@ -2,7 +2,7 @@
   "id": "p26",
   "slug": "jsme-molecule-editor",
   "name": "JSME Molecule Editor",
-  "rank": 60,
+  "rank": 65,
   "tier": "embeddable",
   "tierReason": "JSME is primarily a browser component for entering molecules, reactions and search queries in other web applications.",
   "summary": "A browser-based editor for drawing molecules and reactions and entering chemical search queries in web applications.",
@@ -30,9 +30,11 @@
     "offline": true
   },
   "version": {
-    "name": "v2021.07.13",
-    "date": "2021-07-13",
-    "source": "https://github.com/jsme-editor/jsme-editor.github.io/releases/tag/v2021.07.13"
+    "name": "2024.4.29",
+    "date": "2024-07-21",
+    "source": "https://www.npmjs.com/package/jsme-editor/v/2024.4.29",
+    "note": "The live editor reports 2024-04-29. The date shown is for the npm package.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Browser SVG through JSApplet; optional OpenChemLib SVG export",

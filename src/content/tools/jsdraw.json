@@ -2,7 +2,7 @@
   "id": "p31",
   "slug": "jsdraw",
   "name": "JSDraw",
-  "rank": 104,
+  "rank": 128,
   "tier": "embeddable",
   "tierReason": "JSDraw is primarily a JavaScript framework for embedding chemical and biological structure editing in other applications.",
   "summary": "A commercial JavaScript SDK for embedding chemical and biological structure editors in web applications.",
@@ -32,7 +32,10 @@
   "version": {
     "name": "7.4.0.52930",
     "date": null,
-    "source": "http://elncloud.com/jsdrawapp/jsdraw/Scilligence.JSDraw2.Pro.js"
+    "source": "http://elncloud.com/jsdrawapp/jsdraw/Scilligence.JSDraw2.Pro.js",
+    "current": false,
+    "note": "We could not reach the vendor demo to verify the current build.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "SVG; legacy VML fallback documented",

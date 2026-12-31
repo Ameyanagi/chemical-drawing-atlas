@@ -2,7 +2,7 @@
   "id": "p20",
   "slug": "molsketch-desktop",
   "name": "Molsketch",
-  "rank": 41,
+  "rank": 44,
   "tier": "alternative",
   "tierReason": "A standalone 2D editor with reaction diagrams, captions, alignment, and vector output can produce publication figures.",
   "summary": "Desktop editor for drawing two-dimensional molecular structures, reaction schemes, and mechanism diagrams.",
@@ -32,7 +32,8 @@
   "version": {
     "name": "0.8.4",
     "date": "2025-10-11",
-    "source": "https://sourceforge.net/p/molsketch/news/2025/10/084-fluorine-16/"
+    "source": "https://sourceforge.net/p/molsketch/news/2025/10/084-fluorine-16/",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Qt QPainter on QGraphicsScene; QSvgGenerator for SVG and QPrinter for printing.",

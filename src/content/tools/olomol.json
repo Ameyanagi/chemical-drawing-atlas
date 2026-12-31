@@ -1,0 +1,306 @@
+{
+  "id": "p142",
+  "rank": 85,
+  "features": {
+    "bonds-core": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui",
+      "shot": {
+        "image": "evidence/olomol/f-bonds-core.webp",
+        "caption": "Bond palette with single, double and triple bonds."
+      }
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "special-bonds": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "rings": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "chains": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "templates": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui",
+      "shot": {
+        "image": "evidence/olomol/f-templates.webp",
+        "caption": "Structure templates include indole, quinoline and steroid skeletons."
+      }
+    },
+    "conformers": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "radicals": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "mechanism-arrows": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "orbitals": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "color": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "color-highlight": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "align": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "cleanup": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "inchi": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "rxn": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "pdf-export": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "embed": {
+      "status": "yes",
+      "source": "https://github.com/jan-salomon/olomol/blob/v0.8.0/docs/embed.md",
+      "note": "The editor offers an Embed in a page command.",
+      "evidence": "ui"
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": null,
+      "note": "Both molecular drawings saved directly as SVG.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/olomol/f-svg-export.webp",
+        "caption": "The Export menu offers SVG, PNG and PDF printing."
+      }
+    },
+    "model-3d": {
+      "status": "yes",
+      "source": null,
+      "note": "Turn in 3D rotated cholesterol with the arrow keys.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/olomol/f-model-3d.webp",
+        "caption": "Cholesterol in the Turn in 3D dialog."
+      }
+    },
+    "smiles": {
+      "status": "yes",
+      "source": null,
+      "note": "SMILES URLs opened drawings and cholesterol exported as SMILES.",
+      "evidence": "tested"
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "source": null,
+      "note": "Saved MOL for each fixture. The Open dialog lists SDF.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/olomol/f-mol-sdf.webp",
+        "caption": "The structure export menu lists Molfile and SDF."
+      }
+    },
+    "png-export": {
+      "status": "partial",
+      "source": null,
+      "note": "Exported a 4× PNG. No physical resolution was shown.",
+      "evidence": "tested"
+    },
+    "cdxml": {
+      "status": "partial",
+      "source": null,
+      "note": "The Open command lists CDXML. No CDXML export was visible.",
+      "evidence": "ui"
+    }
+  },
+  "hands": {
+    "testedVersion": "0.8.1",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium",
+    "route": "hosted",
+    "artifact": "https://olomol.org/",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/olomol/simple.svg",
+        "note": null,
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/olomol/complex.svg",
+        "note": "Some methyl labels overlap bonds and neighboring labels.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/olomol/threed.png",
+        "note": "Turn in 3D displays a rotatable skeletal model.",
+        "structure": "match"
+      }
+    ],
+    "canvas": "evidence/olomol/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "Each SMILES URL opened a separate drawing.",
+      "The default SVG includes an embedded olomol document.",
+      "Paclitaxel has several overlapping methyl labels.",
+      "MOL export used the download fallback with the browser file picker disabled.",
+      "The arrow keys rotated cholesterol in depth."
+    ]
+  },
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "olomol",
+  "name": "olomol",
+  "tierReason": null,
+  "summary": "A browser editor for molecular structures, reactions, stereochemical projections and curved arrows anchored to atoms and bonds.",
+  "website": "https://olomol.org/",
+  "repo": "https://github.com/jan-salomon/olomol",
+  "docs": "https://github.com/jan-salomon/olomol/blob/v0.8.0/README.md",
+  "vendor": "Jan Salomon",
+  "license": {
+    "kind": "open-source",
+    "spdx": "MIT",
+    "text": "MIT",
+    "source": "https://github.com/jan-salomon/olomol/blob/v0.8.0/LICENSE"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/jan-salomon/olomol/blob/v0.8.0/README.md"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": false,
+    "linux": false,
+    "web": true,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": null,
+    "chemistry": null,
+    "ui": null,
+    "source": null
+  },
+  "languages": [
+    "JavaScript"
+  ],
+  "caveats": [],
+  "github": {
+    "url": "https://github.com/jan-salomon/olomol",
+    "stars": 2,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-11-20",
+    "commits": 33,
+    "contributors": 1,
+    "pushedAt": "2026-12-09T13:15:28Z",
+    "archived": false
+  },
+  "references": [
+    "https://github.com/jan-salomon/olomol/blob/v0.8.0/README.md",
+    "https://github.com/jan-salomon/olomol/commit/37243be14a66110408a84c2f60667e9e59c5bbc1"
+  ],
+  "builtOn": null,
+  "appKind": {
+    "desktop": false,
+    "web": true
+  },
+  "embedding": {
+    "methods": [
+      "iframe"
+    ],
+    "package": null,
+    "limit": "The host page chooses which tools are available.",
+    "how": "Choose Embed in a page to create an iframe pointing to embed.html."
+  },
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "0.8.1",
+    "date": "2026-12-20",
+    "source": "https://olomol.org/changelog.html?lang=en#v0.8.1",
+    "note": "The hosted changelog is newer than the tagged GitHub release.",
+    "checkedOn": "2026-12-31"
+  }
+}

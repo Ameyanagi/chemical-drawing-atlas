@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="13.73 13.73 265.55 259.90">
+  <style>
+    .bond { stroke: #000; stroke-linecap: round; }
+    .atom-text { font-weight: bold; text-anchor: middle; dominant-baseline: central; }   /* Farbe: fill am Element (CSS würde es überstimmen) */
+  </style>
+  <line class="bond" x1="47.26669135526163" y1="257.3114237935497" x2="56.00622319532327" y2="216.9808363503192" style="stroke-width: 2; stroke: #000;" />
+  <line class="bond" x1="45.82321483671196" y1="182.82213278991526" x2="20" y2="153.9212186766573" style="stroke-width: 2; stroke: #000;" />
+  <line class="bond" x1="20" y1="153.9212186766573" x2="39.67579560756856" y2="120.15108080431074" style="stroke-width: 2; stroke: #000;" />
+  <line class="bond" x1="25.83046949052792" y1="153.84621520991695" x2="42.48572548552907" y2="125.26031695866345" style="stroke-width: 2; stroke: #000;" />
+  <line class="bond" x1="66.69123098266847" y1="105.64555196022319" x2="108.8447694115327" y2="114.7733545917701" style="stroke-width: 2; stroke: #000;" />
+  <line class="bond" x1="108.8447694115327" y1="114.7733545917701" x2="114.88136525294846" y2="174.479247854282" style="stroke-width: 2; stroke: #000;" />
+  <line class="bond" x1="104.17190902268473" y1="118.26110111156417" x2="109.6049487289664" y2="171.99742822637808" style="stroke-width: 2; stroke: #000;" />
+  <line class="bond" x1="114.88136525294846" y1="174.479247854282" x2="169.60676691667788" y2="199.09367741838486" style="stroke-width: 2; stroke: #000;" />
+  <line class="bond" x1="167.1194476884704" y1="199.34515914135739" x2="171.3879765037361" y2="241.56370955079396" style="stroke-width: 2; stroke: #000;" />
+  <line class="bond" x1="172.09408614488538" y1="198.84219569541233" x2="176.3626149601511" y2="241.0607461048489" style="stroke-width: 2; stroke: #000;" />
+  <line class="bond" x1="169.60676691667788" y1="199.09367741838486" x2="201.55013971784666" y2="176.0733424337161" style="stroke-width: 2; stroke: #000;" />
+  <line class="bond" x1="216.5227337731657" y1="146.60187469791114" x2="212.24697571300044" y2="104.32032282661476" style="stroke-width: 2; stroke: #000;" />
+  <line class="bond" x1="213.70861998441018" y1="106.34852301985386" x2="245.15739713864826" y2="83.68462370480505" style="stroke-width: 2; stroke: #000;" />
+  <line class="bond" x1="210.7853314415907" y1="102.29212263337566" x2="242.2341085958288" y2="79.62822331832685" style="stroke-width: 2; stroke: #000;" />
+  <line class="bond" x1="212.24697571300044" y1="104.32032282661476" x2="175.01784646351217" y2="87.56721466434506" style="stroke-width: 2; stroke: #000;" />
+  <line class="bond" x1="155.7607362680205" y1="62.28155187129644" x2="151.48497820785525" y2="20" style="stroke-width: 2; stroke: #000;" />
+  <line class="bond" x1="235.77984396865736" y1="171.88753749095977" x2="273.0089732181457" y2="188.6406456532295" style="stroke-width: 2; stroke: #000;" />
+  <line class="bond" x1="114.88136525294846" y1="174.479247854282" x2="77.46724718498339" y2="190.95781570279556" style="stroke-width: 2; stroke: #000;" />
+  <line class="bond" x1="140.78814221270147" y1="91.75301960710141" x2="108.8447694115327" y2="114.7733545917701" style="stroke-width: 2; stroke: #000;" />
+  <text class="atom-text" font-family="Arial" x="59.97594582058832" y="198.6616347736712" font-size="27px" fill="#000">N</text>
+  <text class="atom-text" font-family="Arial" x="50.206981576229566" y="102.07610131101887" font-size="27px" fill="#000">N</text>
+  <text class="atom-text" font-family="Arial" x="175.64336275809376" y="258.79957068089675" font-size="27px" fill="#000">O</text>
+  <text class="atom-text" font-family="Arial" x="218.2835715544162" y="164.01421490455124" font-size="27px" fill="#000">N</text>
+  <text class="atom-text" font-family="Arial" x="260.92378035073875" y="69.24086031278114" font-size="27px" fill="#000">O</text>
+  <text class="atom-text" font-family="Arial" x="157.521574049271" y="79.69389207793654" font-size="27px" fill="#000">N</text>
+  <desc id="chemable-data">{"atoms":[{"id":1,"element":"C","x":400.55443496895475,"y":501.9116384531013,"mol":"S1"},{"id":2,"element":"N","x":413.26368943428145,"y":443.26184943322284,"mol":"S1"},{"id":3,"element":"C","x":373.2877436136931,"y":398.52143333620893,"mol":"S1"},{"id":4,"element":"N","x":403.4947251899227,"y":346.6763159705705,"mol":"S1"},{"id":5,"element":"C","x":462.1325130252258,"y":359.3735692513217,"mol":"S1"},{"id":6,"element":"C","x":468.1691088666416,"y":419.0794625138336,"mol":"S1"},{"id":7,"element":"C","x":522.894510530371,"y":443.6938920779365,"mol":"S1"},{"id":8,"element":"O","x":528.9311063717869,"y":503.3997853404484,"mol":"S1"},{"id":9,"element":"N","x":571.5713151681093,"y":408.61442956410286,"mol":"S1"},{"id":10,"element":"C","x":565.5347193266936,"y":348.9205374861664,"mol":"S1"},{"id":11,"element":"O","x":614.2115239644319,"y":313.84107497233276,"mol":"S1"},{"id":12,"element":"N","x":510.80931766296413,"y":324.29410673748816,"mol":"S1"},{"id":13,"element":"C","x":504.7727218215484,"y":264.6002146595516,"mol":"S1"},{"id":14,"element":"C","x":626.2967168318388,"y":433.24086031278114,"mol":"S1"}],"bonds":[{"id1":1,"id2":2,"type":1},{"id1":2,"id2":3,"type":1},{"id1":3,"id2":4,"type":2},{"id1":4,"id2":5,"type":1},{"id1":5,"id2":6,"type":2},{"id1":6,"id2":7,"type":1},{"id1":7,"id2":8,"type":2},{"id1":7,"id2":9,"type":1},{"id1":9,"id2":10,"type":1},{"id1":10,"id2":11,"type":2},{"id1":10,"id2":12,"type":1},{"id1":12,"id2":13,"type":1},{"id1":9,"id2":14,"type":1},{"id1":6,"id2":2,"type":1},{"id1":12,"id2":5,"type":1}],"graphics":[],"structures":[{"id":"S1","name":"","formula":"C₈H₁₀N₄O₂","mw":194.194,"created":1798691526552,"smiles":"CN2C=NC1=C2C(=O)N(C(=O)N1C)C"}]}</desc>
+</svg>

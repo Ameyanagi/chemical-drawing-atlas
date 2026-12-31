@@ -2,7 +2,7 @@
   "id": "p53",
   "slug": "ketchdraw",
   "name": "KetchDraw",
-  "rank": 38,
+  "rank": 42,
   "tier": "embeddable",
   "tierReason": "Its main interface combines an embedded Ketcher structure-input editor with RDKit property cards.",
   "summary": "Browser-based molecular drawing editor combining Ketcher structure editing with RDKit property calculations.",
@@ -32,7 +32,8 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://github.com/GSmithOfficial/Ketchdraw/releases"
+    "source": "https://github.com/GSmithOfficial/Ketchdraw/releases",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "SVG in the Ketcher editor and RDKit.js previews; Indigo renders SVG/PNG exports",

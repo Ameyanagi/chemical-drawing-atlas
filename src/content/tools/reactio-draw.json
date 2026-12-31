@@ -2,7 +2,7 @@
   "id": "p11",
   "slug": "reactio-draw",
   "name": "Reactio Draw",
-  "rank": 9,
+  "rank": 4,
   "tier": "alternative",
   "tierReason": "It creates standalone chemical drawing documents with reaction schemes, styled captions, vector figures and editable Office output.",
   "summary": "An editor for drawing chemical structures, reaction schemes and publication figures.",
@@ -30,9 +30,10 @@
     "offline": true
   },
   "version": {
-    "name": "v1.11",
-    "date": "2026-11-05",
-    "source": "https://github.com/Paivel/reactio-draw/releases/tag/v1.11"
+    "name": "v1.19.9",
+    "date": "2026-12-28",
+    "source": "https://github.com/Paivel/reactio-draw/releases/tag/v1.19.9",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Custom SVG renderer; HTML canvas for PNG/TIFF and custom vector EPS export",
@@ -51,8 +52,10 @@
       "note": "Drew single, double, triple bonds; changed an existing bond order.",
       "shot": {
         "image": "evidence/reactio-draw/f-bonds-core.webp",
-        "caption": "Bond examples and ring structures on the drawing canvas."
-      }
+        "caption": "Bond examples and ring structures on the drawing canvas.",
+        "fromRun": "1.10 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.10"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -61,8 +64,10 @@
       "note": "Drew solid wedge, hashed wedge, and wavy bonds.",
       "shot": {
         "image": "evidence/reactio-draw/f-stereo-bonds.webp",
-        "caption": "Solid wedge, hashed wedge, and wavy bonds on the canvas."
-      }
+        "caption": "Solid wedge, hashed wedge, and wavy bonds on the canvas.",
+        "fromRun": "1.10 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.10"
     },
     "special-bonds": {
       "status": "yes",
@@ -83,8 +88,10 @@
       "note": "Placed benzene and cyclohexane using dedicated tools.",
       "shot": {
         "image": "evidence/reactio-draw/f-rings.webp",
-        "caption": "Benzene and cyclohexane drawings beside the ring tools."
-      }
+        "caption": "Benzene and cyclohexane drawings beside the ring tools.",
+        "fromRun": "1.10 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.10"
     },
     "conformers": {
       "status": "yes",
@@ -93,7 +100,8 @@
       "note": "Two cyclohexane chair templates.",
       "shot": {
         "image": "evidence/reactio-draw/f-conformers.webp",
-        "caption": "Bridged and chair-shaped structure templates in the left palette."
+        "caption": "Bridged and chair-shaped structure templates in the left palette.",
+        "fromRun": "1.10 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "chains": {
@@ -109,8 +117,10 @@
       "note": "Placed adamantane from built-in bridged structure palette.",
       "shot": {
         "image": "evidence/reactio-draw/f-templates.webp",
-        "caption": "Bridged structure palette and an adamantane drawing."
-      }
+        "caption": "Bridged structure palette and an adamantane drawing.",
+        "fromRun": "1.10 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.10"
     },
     "custom-templates": {
       "status": "yes",
@@ -143,7 +153,8 @@
       "note": null,
       "shot": {
         "image": "evidence/reactio-draw/f-keyboard-drawing.webp",
-        "caption": "Hotkeys for changing atoms while pointing at them."
+        "caption": "Hotkeys for changing atoms while pointing at them.",
+        "fromRun": "1.10 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "selection-tools": {
@@ -153,7 +164,8 @@
       "note": "Lasso, rotate, flip, proportional scaling and stretching.",
       "shot": {
         "image": "evidence/reactio-draw/f-selection-tools.webp",
-        "caption": "Selected ethanol structure with resize and rotation handles."
+        "caption": "Selected ethanol structure with resize and rotation handles.",
+        "fromRun": "1.10 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "perspective": {
@@ -163,7 +175,8 @@
       "note": null,
       "shot": {
         "image": "evidence/reactio-draw/f-perspective.webp",
-        "caption": "Cholesterol drawing with the rotation tool selected."
+        "caption": "Cholesterol drawing with the rotation tool selected.",
+        "fromRun": "1.10 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "reaction-arrows": {
@@ -173,8 +186,10 @@
       "note": "Drew forward and equilibrium arrows.",
       "shot": {
         "image": "evidence/reactio-draw/f-reaction-arrows.webp",
-        "caption": "Forward and equilibrium arrows on the canvas."
-      }
+        "caption": "Forward and equilibrium arrows on the canvas.",
+        "fromRun": "1.10 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.10"
     },
     "mechanism-arrows": {
       "status": "yes",
@@ -183,8 +198,10 @@
       "note": "Drew curved electron-pair arrow and edited its curvature.",
       "shot": {
         "image": "evidence/reactio-draw/f-mechanism-arrows.webp",
-        "caption": "Curved arrow on the drawing canvas."
-      }
+        "caption": "Curved arrow on the drawing canvas.",
+        "fromRun": "1.10 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.10"
     },
     "reaction-data": {
       "status": "yes",
@@ -193,8 +210,10 @@
       "note": "Drawing reaction arrows produced reaction SMILES in Analysis.",
       "shot": {
         "image": "evidence/reactio-draw/f-reaction-data.webp",
-        "caption": "Reaction drawing with reaction SMILES in the analysis panel."
-      }
+        "caption": "Reaction drawing with reaction SMILES in the analysis panel.",
+        "fromRun": "1.10 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.10"
     },
     "atom-mapping": {
       "status": "unknown",
@@ -215,7 +234,8 @@
       "note": "Font selection, subscripts, superscripts, bold and italic.",
       "shot": {
         "image": "evidence/reactio-draw/f-rich-text.webp",
-        "caption": "Font, bold, italic, subscript, and superscript controls."
+        "caption": "Font, bold, italic, subscript, and superscript controls.",
+        "fromRun": "1.10 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "shapes": {
@@ -289,12 +309,14 @@
       "note": "Default paclitaxel layout triggered a highlighted ring-stereobond warning.",
       "shot": {
         "image": "evidence/reactio-draw/f-valence-check.webp",
-        "caption": "Highlighted ring bond and a stereobond warning."
+        "caption": "Highlighted ring bond and a stereobond warning.",
+        "fromRun": "1.10 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house JavaScript valence and drawing checks; bundled OpenChemLib 9.25.1 JavaScript stereo perception for stereochemical warnings",
         "source": "https://github.com/Paivel/reactio-draw/blob/738c371a10a85b51c606619d713be441523374f8/index.html#L18445"
-      }
+      },
+      "testedVersion": "1.10"
     },
     "stereo-perception": {
       "status": "yes",
@@ -303,7 +325,8 @@
       "note": "Computed CIP R/S and E/Z labels.",
       "shot": {
         "image": "evidence/reactio-draw/f-stereo-perception.webp",
-        "caption": "Analysis panel includes a checkbox for R/S and E/Z labels."
+        "caption": "Analysis panel includes a checkbox for R/S and E/Z labels.",
+        "fromRun": "1.10 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Bundled OpenChemLib 9.25.1 JavaScript CIP perception via getAtomCIPParity/getBondCIPParity",
@@ -313,11 +336,12 @@
     "formula-mass": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/Paivel/reactio-draw/blob/92d4c7cf7abf1f8bf0b738bd3dc5a41f53b07734/Local%20API.txt",
-      "note": "Caffeine: C8H10N4O2, molecular weight 194.19, exact mass 194.0804.",
+      "source": "https://github.com/Paivel/reactio-draw/tree/v1.19.9",
+      "note": "The analysis panel showed the corresponding formulas, exact masses and isotope patterns.",
       "shot": {
         "image": "evidence/reactio-draw/f-formula-mass.webp",
-        "caption": "Caffeine drawing alongside molecular weight and exact mass."
+        "caption": "Caffeine drawing alongside molecular weight and exact mass.",
+        "fromRun": "1.10 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house JavaScript atom counting and mass calculation using IUPAC/NIST atomic-weight/isotope data",
@@ -331,12 +355,14 @@
       "note": "Caffeine cLogP -0.18 and TPSA 58.4 displayed.",
       "shot": {
         "image": "evidence/reactio-draw/f-properties.webp",
-        "caption": "Caffeine drawing with cLogP and TPSA values."
+        "caption": "Caffeine drawing with cLogP and TPSA values.",
+        "fromRun": "1.10 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Bundled OpenChemLib 9.25.1 JavaScript MoleculeProperties for cLogP, TPSA and related descriptors",
         "source": "https://github.com/Paivel/reactio-draw/blob/738c371a10a85b51c606619d713be441523374f8/index.html#L16699"
-      }
+      },
+      "testedVersion": "1.10"
     },
     "name-to-structure": {
       "status": "yes",
@@ -346,7 +372,8 @@
       "engine": {
         "library": "In-house JavaScript lookup; OPSIN 2.8.0 compiled to JavaScript with TeaVM 0.16.0, Octet Draw name tables/condensed-formula reader and Wikidata dictionary; desktop fallback to bundled OPSIN 2.9.0 Java JAR subprocess",
         "source": "https://github.com/Paivel/reactio-draw/blob/738c371a10a85b51c606619d713be441523374f8/names/README.md#L3"
-      }
+      },
+      "testedVersion": "1.10"
     },
     "structure-to-name": {
       "status": "partial",
@@ -355,12 +382,14 @@
       "note": "Alternative naming worked; primary command failed because openclatura was absent.",
       "shot": {
         "image": "evidence/reactio-draw/f-structure-to-name.webp",
-        "caption": "Caffeine drawing and its alternative systematic name."
+        "caption": "Caffeine drawing and its alternative systematic name.",
+        "fromRun": "1.10 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Octet Draw namer/complexes TypeScript transpiled to bundled JavaScript unchanged; optional desktop openclatura Python subprocess with RDKit; OPSIN read-back verification",
         "source": "https://github.com/Paivel/reactio-draw/blob/738c371a10a85b51c606619d713be441523374f8/THIRD-PARTY-NOTICES.md#L16"
-      }
+      },
+      "testedVersion": "1.10"
     },
     "nmr-prediction": {
       "status": "yes",
@@ -369,7 +398,8 @@
       "note": "Offline 1H, 13C, 19F and 31P predictions.",
       "shot": {
         "image": "evidence/reactio-draw/f-nmr-prediction.webp",
-        "caption": "NMR prediction controls with a proton nucleus selector."
+        "caption": "NMR prediction controls with a proton nucleus selector.",
+        "fromRun": "1.10 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house JavaScript rd-sphere-v1 environment encoder/table predictor with local nmrshiftdb2-derived measured-shift tables",
@@ -411,13 +441,17 @@
       "note": null
     },
     "model-3d": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/Paivel/reactio-draw/blob/92d4c7cf7abf1f8bf0b738bd3dc5a41f53b07734/index.html#L3111",
-      "note": "Builds and rotates; generated cholesterol inverted one stereocenter.",
+      "source": "https://github.com/Paivel/reactio-draw/tree/v1.19.9",
+      "note": "Rotated the cholesterol model and exported a 3D SDF with the expected InChIKey.",
       "engine": {
-        "library": "Bundled OpenChemLib 9.25.1 JavaScript ConformerGenerator and MMFF94s+; In-house JavaScript SVG rendering/rotation and fallback force field; xyzrender style values only",
-        "source": "https://github.com/Paivel/reactio-draw/blob/738c371a10a85b51c606619d713be441523374f8/index.html#L48928"
+        "library": "OpenChemLib conformer generation and MMFF94s+ with Reactio Draw’s 3D rendering",
+        "source": "https://github.com/Paivel/reactio-draw/tree/v1.19.9"
+      },
+      "shot": {
+        "image": "evidence/reactio-draw/f-model-3d.webp",
+        "caption": "Cholesterol in the ball-and-stick style after rotating the model."
       }
     },
     "crystals": {
@@ -434,7 +468,8 @@
       "engine": {
         "library": "In-house JavaScript CDXML reader/writer using browser DOMParser",
         "source": "https://github.com/Paivel/reactio-draw/blob/738c371a10a85b51c606619d713be441523374f8/index.html#L42259"
-      }
+      },
+      "testedVersion": "1.10"
     },
     "cdx": {
       "status": "yes",
@@ -449,8 +484,8 @@
     "mol-sdf": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/Paivel/reactio-draw/blob/92d4c7cf7abf1f8bf0b738bd3dc5a41f53b07734/EMBEDDING.md#3-commands",
-      "note": "MOL import/export and SDF export/reimport succeeded.",
+      "source": "https://github.com/Paivel/reactio-draw/tree/v1.19.9",
+      "note": "Exported caffeine and paclitaxel as MOL and a 74-atom cholesterol conformer as SDF.",
       "engine": {
         "library": "In-house JavaScript V2000 MOL/SDF reader/writer and V3000 writer; bundled OpenChemLib 9.25.1 JavaScript for V3000 import and enhanced-stereo export",
         "source": "https://github.com/Paivel/reactio-draw/blob/738c371a10a85b51c606619d713be441523374f8/index.html#L42040"
@@ -459,11 +494,11 @@
     "smiles": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/Paivel/reactio-draw/blob/92d4c7cf7abf1f8bf0b738bd3dc5a41f53b07734/EMBEDDING.md#3-commands",
-      "note": "All three fixture SMILES imported; SMILES exports saved.",
+      "source": "https://github.com/Paivel/reactio-draw/tree/v1.19.9",
+      "note": "Entered the three SMILES in separate documents. Reactio also wrote matching caffeine and paclitaxel SMILES.",
       "shot": {
         "image": "evidence/reactio-draw/f-smiles.webp",
-        "caption": "Caffeine drawing and its SMILES string."
+        "caption": "Paclitaxel after entering its SMILES, with the stereo drawing warning in the Analysis panel."
       },
       "engine": {
         "library": "In-house JavaScript SMILES parser/writer; bundled OpenChemLib 9.25.1 JavaScript toIsomericSmiles for stereochemical output",
@@ -472,12 +507,12 @@
     },
     "inchi": {
       "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/Paivel/reactio-draw/blob/92d4c7cf7abf1f8bf0b738bd3dc5a41f53b07734/Local%20API.txt",
-      "note": "Offline InChI and InChIKey output.",
+      "evidence": "tested",
+      "source": "https://github.com/Paivel/reactio-draw/tree/v1.19.9",
+      "note": "The Analysis panel showed the full reference InChIKey for each example.",
       "shot": {
         "image": "evidence/reactio-draw/f-inchi.webp",
-        "caption": "Caffeine drawing with InChI and InChIKey fields."
+        "caption": "InChI and InChIKey for caffeine in the Analysis panel."
       },
       "engine": {
         "library": "InChI 1.07 C library compiled to bundled WebAssembly with wasi-sdk 25; In-house C/JavaScript adapter; local execution",
@@ -493,20 +528,22 @@
     "svg-export": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/Paivel/reactio-draw/blob/92d4c7cf7abf1f8bf0b738bd3dc5a41f53b07734/EMBEDDING.md#3-commands",
-      "note": "All three SVG exports saved and parsed as vector XML."
+      "source": "https://github.com/Paivel/reactio-draw/tree/v1.19.9",
+      "note": "Rendered both 2D structures as vector SVG through the bundled command line."
     },
     "pdf-export": {
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "No PDF/Print command found; Cmd+P opened no print dialog."
+      "note": "No PDF/Print command found; Cmd+P opened no print dialog.",
+      "testedVersion": "1.10"
     },
     "png-export": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/Paivel/reactio-draw/blob/92d4c7cf7abf1f8bf0b738bd3dc5a41f53b07734/index.html#L33231",
-      "note": "Default 3× PNG exported; roughly 600 dpi at SVG physical size."
+      "note": "Default 3× PNG exported; roughly 600 dpi at SVG physical size.",
+      "testedVersion": "1.10"
     },
     "clipboard-chemdraw": {
       "status": "yes",
@@ -534,12 +571,13 @@
     },
     "cli": {
       "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/Paivel/reactio-draw/blob/92d4c7cf7abf1f8bf0b738bd3dc5a41f53b07734/Command%20line.txt",
-      "note": "Renders and converts without a window; Linux needs a desktop session.",
+      "evidence": "tested",
+      "source": "https://github.com/Paivel/reactio-draw/tree/v1.19.9",
+      "note": "Used reactio render, convert and check on both 2D examples.",
       "shot": {
         "image": "evidence/reactio-draw/f-cli.webp",
-        "caption": "Info panel lists command-line render, convert, calc, nmr, and check."
+        "caption": "Info panel lists command-line render, convert, calc, nmr, and check.",
+        "fromRun": "1.10 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "mcp-agents": {
@@ -549,7 +587,8 @@
       "note": "Separate AI-assistants add-on required.",
       "shot": {
         "image": "evidence/reactio-draw/f-mcp-agents.webp",
-        "caption": "Info panel describes a separate AI assistants add-on and commands."
+        "caption": "Info panel describes a separate AI assistants add-on and commands.",
+        "fromRun": "1.10 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "plugins": {
@@ -584,9 +623,9 @@
     }
   },
   "caveats": [
-    "macOS installation builds the app locally and requires Apple's Command Line Tools.",
-    "Local API/MCP require a separate add-on; image recognition additionally requires MolScribe.",
-    "Some naming guides still require desktop Java; v1.10 includes browser-based OPSIN."
+    "The macOS download builds the app locally with Apple’s command line tools.",
+    "Reactio reported a stereo drawing warning for paclitaxel even though the exported molecular record retained the full InChIKey.",
+    "The local API and MCP integration need a separate add-on."
   ],
   "github": {
     "url": "https://github.com/Paivel/reactio-draw",
@@ -599,22 +638,22 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": "1.10",
-    "testedOn": "2026-11-05",
+    "testedVersion": "1.19.9",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "zip",
-    "artifact": "https://github.com/Paivel/reactio-draw/releases/download/v1.10/ReactioDraw-Mac.zip",
+    "artifact": "https://github.com/Paivel/reactio-draw/releases/download/v1.19.9/ReactioDraw-Mac.zip",
     "ran": true,
     "failure": null,
-    "downloadBytes": 23709865,
-    "installedBytes": 27414528,
+    "downloadBytes": 27293536,
+    "installedBytes": 30539776,
     "captures": [
       {
         "fixture": "simple",
         "result": "ok",
         "input": "smiles",
         "image": "evidence/reactio-draw/simple.svg",
-        "note": "Current Kekule SMILES; default layout; fitted view only.",
+        "note": null,
         "structure": "match"
       },
       {
@@ -622,27 +661,22 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/reactio-draw/complex.svg",
-        "note": "Current Kekule SMILES; default layout; ring-stereobond warning retained; fitted view only.",
+        "note": "The editor flagged a bond between stereocentres. Both MOL and SMILES preserved the full InChIKey.",
         "structure": "match"
       },
       {
         "fixture": "threed",
-        "result": "failed",
+        "result": "ok",
         "input": "smiles",
         "image": "evidence/reactio-draw/threed.png",
-        "note": "Generated 3D model inverted hydroxyl stereocenter; depth rotation worked.",
-        "structure": "stereo"
+        "note": "Ball and stick built a rotatable conformer. The 74-atom 3D SDF retained all eight stereocentres.",
+        "structure": "match"
       }
     ],
     "canvas": "evidence/reactio-draw/canvas.webp",
-    "canvasLight": "evidence/reactio-draw/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": "evidence/reactio-draw/canvas-dark.webp",
-    "themes": {
-      "light": true,
-      "dark": true,
-      "how": "in-app setting",
-      "note": "Dark interface; canvas remains white."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 216.28,
       "paclitaxelMb": 288.54,
@@ -655,13 +689,14 @@
       "note": "Native app; open -n failed (-10825), direct executable launch. Values in MiB."
     },
     "observations": [
-      "Default ACS style used colored heteroatoms and a visible grid.",
-      "SMILES import required clicking the sheet to place each structure.",
-      "Caffeine and paclitaxel exports preserved fixture identity and stereochemistry.",
-      "Paclitaxel's default layout triggered a ring-stereobond warning.",
-      "Cholesterol 3D generation inverted its hydroxyl stereocenter; rotation restored it.",
-      "Native cholesterol model stores depth coordinates; MOL export flattens them to zero Z."
-    ]
+      "Entered each SMILES in Add a structure and placed it in an empty document. The desktop editor reported the reference InChIKey for each molecule.",
+      "Used the bundled reactio render and convert commands for the two SVGs and the 2D structure checks. The drawing style remained ACS.",
+      "Generated the ball-and-stick model in the desktop app, rotated it, and saved the 3D structure as SDF."
+    ],
+    "canvasFromRun": {
+      "dark": "1.10 on 5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "1.10"
   },
   "perf": {
     "kind": "desktop",
@@ -670,7 +705,7 @@
     "loadMs": null,
     "transferBytes": null
   },
-  "downloadBytes": 23709865,
+  "downloadBytes": 27293536,
   "references": [
     "https://github.com/Paivel/reactio-draw/blob/736db9c52de06d384a678bcd623c6138150523b2/README.md",
     "https://github.com/Paivel/reactio-draw/blob/736db9c52de06d384a678bcd623c6138150523b2/THIRD-PARTY-NOTICES.md",
@@ -783,5 +818,6 @@
         "source": "https://github.com/rdkit/rdkit/blob/master/license.txt"
       }
     ]
-  }
+  },
+  "drawingStyle": "ACS"
 }

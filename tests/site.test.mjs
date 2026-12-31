@@ -87,7 +87,8 @@ test('The comparison table starts with the chosen tools', async () => {
 
 test('Ported code is never listed as a linked library', () => {
   const reshiki = tools.find((tool) => tool.slug === 'reshiki').builtOn;
-  assert.deepEqual(reshiki.libraries, ['COSMolKit (Rust port of RDKit)']);
+  assert.deepEqual(reshiki.libraries, ['COSMolKit', 'nazuchem', 'axtb']);
+  assert(!reshiki.libraries.includes('RDKit'));
   assert(reshiki.ported.includes('RDKit'));
 });
 
@@ -114,14 +115,89 @@ test('OPSIN is never credited with generating names, because it only reads them'
   }
 });
 
-test('ReShiki marks follow the release we tested, where Python and lookup are stable', () => {
+test('Every published release entry matches the dated source audit', async () => {
+  const audit = JSON.parse(await fs.readFile('evidence/versions.json', 'utf8'));
+  assert.deepEqual(Object.keys(audit.tools).sort(), tools.map((tool) => tool.id).sort());
+  for (const tool of tools) {
+    const entry = audit.tools[tool.id];
+    assert.deepEqual(tool.version, { ...entry, checkedOn: audit.checkedOn }, tool.name);
+    assert.match(entry.source, /^https?:\/\//, tool.name);
+  }
+  const historical = tools.find((tool) => tool.slug === 'symyx-draw');
+  assert.equal(historical.version.current, false);
+  assert.equal(historical.hands, null);
+});
+
+test('ReShiki drawings and feature pictures all come from the current release', async () => {
   const reshiki = tools.find((tool) => tool.slug === 'reshiki');
-  assert.equal(reshiki.hands.testedVersion, '0.14.0');
-  for (const id of ['python-api', 'database-lookup']) {
+  assert.equal(reshiki.version.name, 'v0.19.0');
+  assert.equal(reshiki.hands.testedVersion, '0.19.0');
+  assert.equal(reshiki.drawingStyle, 'JACS Publication');
+  assert.deepEqual(reshiki.hands.captures.map(({ fixture, result, structure }) => [fixture, result, structure]), [
+    ['simple', 'ok', 'match'], ['complex', 'ok', 'match'], ['threed', 'ok', 'match'],
+  ]);
+  for (const id of ['python-api', 'database-lookup', 'properties', 'png-export', 'reaction-data', 'atom-mapping', 'nmr-prediction']) {
     assert.equal(reshiki.features[id].status, 'yes', id);
     assert.equal(reshiki.features[id].evidence, 'tested', id);
     assert.doesNotMatch(reshiki.features[id].note, /nightly/, id);
   }
+  const shots = Object.values(reshiki.features).filter((value) => value.shot);
+  assert(shots.length >= 48);
+  assert(shots.every(({ shot, testedVersion }) => !shot.fromRun && !testedVersion));
+  assert(!reshiki.hands.canvasFromRun && reshiki.hands.canvasLight && reshiki.hands.canvasDark);
+  const page = await fs.readFile(path.join(root, 'tools/reshiki/index.html'), 'utf8');
+  assert(!page.includes('reshiki-promo-poster'));
+  for (const { shot } of shots) {
+    const hash = createHash('sha256').update(await fs.readFile(path.join(root, shot.image))).digest('hex');
+    assert(page.includes(`${shot.image}?v=${hash.slice(0, 10)}`), shot.image);
+  }
+  assert.equal(reshiki.features['image-to-structure'].evidence, 'docs');
+});
+
+test('The issue submissions and the two OpenDraw projects keep distinct, checked runs', () => {
+  const bySlug = (slug) => tools.find((tool) => tool.slug === slug);
+  for (const [slug, version] of [['bondcraft', '0.2.9'], ['athanor', '0.3.84']]) {
+    const { hands } = bySlug(slug);
+    assert.equal(hands.testedVersion, version);
+    assert.deepEqual(hands.captures.map((capture) => capture.structure), ['match', 'match', 'match']);
+    assert(hands.captures.every((capture) => capture.result === 'ok' && capture.image));
+  }
+  const bondcraft = bySlug('bondcraft');
+  assert(Object.values(bondcraft.features).every((feature) => !feature.shot?.fromRun));
+  for (const id of ['reaction-data', 'perspective', 'clipboard-chemdraw']) {
+    assert.equal(bondcraft.features[id].evidence, 'tested');
+    assert(bondcraft.features[id].shot && !bondcraft.features[id].shot.fromRun, id);
+  }
+  assert.equal(bondcraft.features['nmr-prediction'].status, 'no');
+  const win = bySlug('opendraw-nanamiwww');
+  assert.notEqual(win.repo, bySlug('opendraw-dev').repo);
+  assert.equal(win.hands.testedVersion, '1.0.43');
+  assert.match(win.hands.platform, /Windows/);
+  assert.deepEqual(win.hands.captures.map((capture) => capture.structure), ['match', 'match', null]);
+  const model = win.hands.captures.find((capture) => capture.fixture === 'threed');
+  assert.equal(model.result, 'unsupported');
+  assert.equal(model.image, null);
+  assert.match(model.note, /flat drawing/);
+});
+
+test('Drawings without pictures still show their recorded chemistry and limitations', async () => {
+  const gallery = await fs.readFile(path.join(root, 'drawings/index.html'), 'utf8');
+  const xdraw = tools.find((tool) => tool.slug === 'xdrawchem');
+  const model = xdraw.hands.captures.find((capture) => capture.fixture === 'threed');
+  assert(!model.image && model.structure === 'mismatch');
+  for (const page of [gallery, await fs.readFile(path.join(root, 'tools/xdrawchem/index.html'), 'utf8')]) {
+    const start = page.indexOf(model.note);
+    assert(start >= 0 && /structure changed in export/i.test(page.slice(start, start + 1200)));
+  }
+  for (const slug of ['radsketch', 'sketchscape']) {
+    const { hands } = tools.find((tool) => tool.slug === slug);
+    assert(hands.canvasDark && !hands.canvasFromRun?.dark);
+    assert(gallery.includes(hands.canvasDark));
+  }
+  const windowsRun = tools.find((tool) => tool.slug === 'molglidex');
+  assert.match(windowsRun.hands.measuredVersion, /macOS/);
+  assert.match(windowsRun.hands.platform, /Windows/);
+  assert.match(windowsRun.features['keyboard-drawing'].testedVersion, /macOS/);
 });
 
 test('ChemDraw API marks match the edition we tested, and embedding is its own section', async () => {

@@ -1,0 +1,1371 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2.20 1.78 191.88 152.91">
+  <metadata><bondsmith:scene xmlns:bondsmith="https://bioforhumanity.org/bondsmith/scene/1">{
+  "atoms": [
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_1",
+      "implicit_h": 3,
+      "position": {
+        "x": -17.98899355407798,
+        "y": 38.59311254219745
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_2",
+      "implicit_h": 0,
+      "position": {
+        "x": -25.08637867012449,
+        "y": 26.06366225439466
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_3",
+      "implicit_h": 0,
+      "position": {
+        "x": -38.76996223098608,
+        "y": 25.629442722178034
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_4",
+      "implicit_h": 1,
+      "position": {
+        "x": -49.564417355051205,
+        "y": 34.73580158461823
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_5",
+      "implicit_h": 0,
+      "position": {
+        "x": -60.65546497363933,
+        "y": 25.94164507727174
+      }
+    },
+    {
+      "element": "O",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_6",
+      "implicit_h": 0,
+      "position": {
+        "x": -72.27561512639863,
+        "y": 34.44647373088543
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_7",
+      "implicit_h": 0,
+      "position": {
+        "x": -65.57000087756485,
+        "y": 13.012304838887061
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_8",
+      "implicit_h": 1,
+      "position": {
+        "x": -79.64878086328005,
+        "y": 15.489961697563217
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_9",
+      "implicit_h": 2,
+      "position": {
+        "x": -89.95268986162067,
+        "y": 5.847202770799506
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_10",
+      "implicit_h": 1,
+      "position": {
+        "x": -85.56607488325395,
+        "y": -7.043092501474293
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_11",
+      "implicit_h": 0,
+      "position": {
+        "x": -71.72523575756613,
+        "y": -9.580403231273499
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_12",
+      "implicit_h": 1,
+      "position": {
+        "x": -61.73613550209163,
+        "y": -0.23372428885907867
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_13",
+      "implicit_h": 1,
+      "position": {
+        "x": -49.41498401019252,
+        "y": -7.4568094804630585
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_14",
+      "implicit_h": 0,
+      "position": {
+        "x": -39.08319825533484,
+        "y": 2.08159084817009
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_15",
+      "implicit_h": 0,
+      "position": {
+        "x": -46.43016499346855,
+        "y": 13.909634015029079
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_16",
+      "implicit_h": 3,
+      "position": {
+        "x": -55.97137833084937,
+        "y": 3.124215708325051
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_17",
+      "implicit_h": 3,
+      "position": {
+        "x": -32.081204008518924,
+        "y": 12.6983047235508
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_18",
+      "implicit_h": 2,
+      "position": {
+        "x": -25.356125245256738,
+        "y": 1.4288027421401437
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_19",
+      "implicit_h": 1,
+      "position": {
+        "x": -18.178925417268413,
+        "y": 13.665204456158886
+      }
+    },
+    {
+      "element": "O",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_20",
+      "implicit_h": 0,
+      "position": {
+        "x": -3.7798103362584263,
+        "y": 13.505564599510237
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_21",
+      "implicit_h": 0,
+      "position": {
+        "x": 3.281495032932334,
+        "y": 0.9557452190156411
+      }
+    },
+    {
+      "element": "O",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_22",
+      "implicit_h": 0,
+      "position": {
+        "x": -4.056314678886898,
+        "y": -11.434434304830308
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_23",
+      "implicit_h": 1,
+      "position": {
+        "x": 17.680610113942326,
+        "y": 0.7961053623670052
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_24",
+      "implicit_h": 1,
+      "position": {
+        "x": 25.018419825761534,
+        "y": 13.186284886212965
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_25",
+      "implicit_h": 0,
+      "position": {
+        "x": 17.957114456570753,
+        "y": 25.73610426670755
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_26",
+      "implicit_h": 1,
+      "position": {
+        "x": 25.294924168389958,
+        "y": 38.12628379055351
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_27",
+      "implicit_h": 1,
+      "position": {
+        "x": 18.233618799199192,
+        "y": 50.6761031710481
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_28",
+      "implicit_h": 1,
+      "position": {
+        "x": 3.834503718189168,
+        "y": 50.835743027696715
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_29",
+      "implicit_h": 1,
+      "position": {
+        "x": -3.5033059936300255,
+        "y": 38.44556350385075
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_30",
+      "implicit_h": 1,
+      "position": {
+        "x": 3.557999375560754,
+        "y": 25.895744123356174
+      }
+    },
+    {
+      "element": "N",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_31",
+      "implicit_h": 1,
+      "position": {
+        "x": 39.417534906771515,
+        "y": 13.026645029564339
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_32",
+      "implicit_h": 0,
+      "position": {
+        "x": 46.755344618590726,
+        "y": 25.416824553410297
+      }
+    },
+    {
+      "element": "O",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_33",
+      "implicit_h": 0,
+      "position": {
+        "x": 39.69403924939994,
+        "y": 37.96664393390489
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_34",
+      "implicit_h": 0,
+      "position": {
+        "x": 61.1544596996007,
+        "y": 25.257184696761673
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_35",
+      "implicit_h": 1,
+      "position": {
+        "x": 68.21576506879148,
+        "y": 12.707365316267083
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_36",
+      "implicit_h": 1,
+      "position": {
+        "x": 82.61488014980145,
+        "y": 12.547725459618452
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_37",
+      "implicit_h": 1,
+      "position": {
+        "x": 89.95268986162067,
+        "y": 24.937904983464414
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_38",
+      "implicit_h": 1,
+      "position": {
+        "x": 82.89138449242992,
+        "y": 37.487724363958996
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_39",
+      "implicit_h": 1,
+      "position": {
+        "x": 68.49226941141995,
+        "y": 37.647364220607635
+      }
+    },
+    {
+      "element": "O",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_40",
+      "implicit_h": 1,
+      "position": {
+        "x": 24.74191548313309,
+        "y": -11.753714018127589
+      }
+    },
+    {
+      "element": "O",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_41",
+      "implicit_h": 1,
+      "position": {
+        "x": -34.15918915272888,
+        "y": -11.450376279984397
+      }
+    },
+    {
+      "element": "O",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_42",
+      "implicit_h": 0,
+      "position": {
+        "x": -47.86814167344446,
+        "y": -21.77348782375358
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_43",
+      "implicit_h": 0,
+      "position": {
+        "x": -34.696113361970326,
+        "y": -27.592222236125732
+      }
+    },
+    {
+      "element": "O",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_44",
+      "implicit_h": 0,
+      "position": {
+        "x": -23.070927387244264,
+        "y": -19.094278305207354
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_45",
+      "implicit_h": 0,
+      "position": {
+        "x": -33.14927102522226,
+        "y": -41.908900579416255
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_46",
+      "implicit_h": 1,
+      "position": {
+        "x": -44.77445699994835,
+        "y": -50.40684451033462
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_47",
+      "implicit_h": 1,
+      "position": {
+        "x": -43.227614663200285,
+        "y": -64.72352285362514
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_48",
+      "implicit_h": 1,
+      "position": {
+        "x": -30.055586351726138,
+        "y": -70.5422572659973
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_49",
+      "implicit_h": 1,
+      "position": {
+        "x": -18.430400377000076,
+        "y": -62.04431333507894
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_50",
+      "implicit_h": 1,
+      "position": {
+        "x": -19.977242713748133,
+        "y": -47.72763499178842
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_51",
+      "implicit_h": 2,
+      "position": {
+        "x": -73.86870455191821,
+        "y": -23.62957941972861
+      }
+    },
+    {
+      "element": "O",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_52",
+      "implicit_h": 0,
+      "position": {
+        "x": -88.45904717389772,
+        "y": -20.90001393018524
+      }
+    },
+    {
+      "element": "O",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_53",
+      "implicit_h": 0,
+      "position": {
+        "x": -58.985956432780284,
+        "y": -16.293879401268008
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_54",
+      "implicit_h": 0,
+      "position": {
+        "x": -58.43035768130408,
+        "y": -30.683157007435657
+      }
+    },
+    {
+      "element": "O",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_55",
+      "implicit_h": 0,
+      "position": {
+        "x": -45.69107835651825,
+        "y": -37.39663317743017
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_56",
+      "implicit_h": 3,
+      "position": {
+        "x": -70.61403825461369,
+        "y": -38.35895844360881
+      }
+    },
+    {
+      "element": "O",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_57",
+      "implicit_h": 1,
+      "position": {
+        "x": -83.75312675774259,
+        "y": 29.2926550861236
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_58",
+      "implicit_h": 3,
+      "position": {
+        "x": -76.15872279084567,
+        "y": 3.2532593813022754
+      }
+    },
+    {
+      "element": "O",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_59",
+      "implicit_h": 0,
+      "position": {
+        "x": -49.34572571728978,
+        "y": 49.13414086272851
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_60",
+      "implicit_h": 0,
+      "position": {
+        "x": -36.76705231125827,
+        "y": 56.14391798788702
+      }
+    },
+    {
+      "element": "O",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_61",
+      "implicit_h": 0,
+      "position": {
+        "x": -36.54836067349684,
+        "y": 70.5422572659973
+      }
+    },
+    {
+      "element": "C",
+      "explicit_h": 0,
+      "formal_charge": 0,
+      "id": "a_62",
+      "implicit_h": 3,
+      "position": {
+        "x": -24.407070542988187,
+        "y": 48.75535583493526
+      }
+    }
+  ],
+  "bonds": [
+    {
+      "begin": "a_1",
+      "double_bond_offset": "auto",
+      "end": "a_2",
+      "id": "b_1",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_2",
+      "double_bond_offset": "auto",
+      "end": "a_3",
+      "id": "b_2",
+      "order": "double",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_3",
+      "double_bond_offset": "auto",
+      "end": "a_4",
+      "id": "b_3",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_4",
+      "double_bond_offset": "auto",
+      "end": "a_5",
+      "id": "b_4",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_5",
+      "double_bond_offset": "auto",
+      "end": "a_6",
+      "id": "b_5",
+      "order": "double",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_5",
+      "double_bond_offset": "auto",
+      "end": "a_7",
+      "id": "b_6",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_7",
+      "double_bond_offset": "auto",
+      "end": "a_8",
+      "id": "b_7",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_8",
+      "double_bond_offset": "auto",
+      "end": "a_9",
+      "id": "b_8",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_9",
+      "double_bond_offset": "auto",
+      "end": "a_10",
+      "id": "b_9",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_10",
+      "double_bond_offset": "auto",
+      "end": "a_11",
+      "id": "b_10",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_11",
+      "double_bond_offset": "auto",
+      "end": "a_12",
+      "id": "b_11",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_7",
+      "double_bond_offset": "auto",
+      "end": "a_12",
+      "id": "b_12",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_12",
+      "double_bond_offset": "auto",
+      "end": "a_13",
+      "id": "b_13",
+      "order": "single",
+      "stereo": "hashed_wedge"
+    },
+    {
+      "begin": "a_13",
+      "double_bond_offset": "auto",
+      "end": "a_14",
+      "id": "b_14",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_14",
+      "double_bond_offset": "auto",
+      "end": "a_15",
+      "id": "b_15",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_3",
+      "double_bond_offset": "auto",
+      "end": "a_15",
+      "id": "b_16",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_15",
+      "double_bond_offset": "auto",
+      "end": "a_16",
+      "id": "b_17",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_15",
+      "double_bond_offset": "auto",
+      "end": "a_17",
+      "id": "b_18",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_14",
+      "double_bond_offset": "auto",
+      "end": "a_18",
+      "id": "b_19",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_18",
+      "double_bond_offset": "auto",
+      "end": "a_19",
+      "id": "b_20",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_2",
+      "double_bond_offset": "auto",
+      "end": "a_19",
+      "id": "b_21",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_19",
+      "double_bond_offset": "auto",
+      "end": "a_20",
+      "id": "b_22",
+      "order": "single",
+      "stereo": "solid_wedge"
+    },
+    {
+      "begin": "a_20",
+      "double_bond_offset": "auto",
+      "end": "a_21",
+      "id": "b_23",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_21",
+      "double_bond_offset": "auto",
+      "end": "a_22",
+      "id": "b_24",
+      "order": "double",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_21",
+      "double_bond_offset": "auto",
+      "end": "a_23",
+      "id": "b_25",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_23",
+      "double_bond_offset": "auto",
+      "end": "a_24",
+      "id": "b_26",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_24",
+      "double_bond_offset": "auto",
+      "end": "a_25",
+      "id": "b_27",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_25",
+      "double_bond_offset": "auto",
+      "end": "a_26",
+      "id": "b_28",
+      "order": "double",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_26",
+      "double_bond_offset": "auto",
+      "end": "a_27",
+      "id": "b_29",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_27",
+      "double_bond_offset": "auto",
+      "end": "a_28",
+      "id": "b_30",
+      "order": "double",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_28",
+      "double_bond_offset": "auto",
+      "end": "a_29",
+      "id": "b_31",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_29",
+      "double_bond_offset": "auto",
+      "end": "a_30",
+      "id": "b_32",
+      "order": "double",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_25",
+      "double_bond_offset": "auto",
+      "end": "a_30",
+      "id": "b_33",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_24",
+      "double_bond_offset": "auto",
+      "end": "a_31",
+      "id": "b_34",
+      "order": "single",
+      "stereo": "hashed_wedge"
+    },
+    {
+      "begin": "a_31",
+      "double_bond_offset": "auto",
+      "end": "a_32",
+      "id": "b_35",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_32",
+      "double_bond_offset": "auto",
+      "end": "a_33",
+      "id": "b_36",
+      "order": "double",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_32",
+      "double_bond_offset": "auto",
+      "end": "a_34",
+      "id": "b_37",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_34",
+      "double_bond_offset": "auto",
+      "end": "a_35",
+      "id": "b_38",
+      "order": "double",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_35",
+      "double_bond_offset": "auto",
+      "end": "a_36",
+      "id": "b_39",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_36",
+      "double_bond_offset": "auto",
+      "end": "a_37",
+      "id": "b_40",
+      "order": "double",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_37",
+      "double_bond_offset": "auto",
+      "end": "a_38",
+      "id": "b_41",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_38",
+      "double_bond_offset": "auto",
+      "end": "a_39",
+      "id": "b_42",
+      "order": "double",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_34",
+      "double_bond_offset": "auto",
+      "end": "a_39",
+      "id": "b_43",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_23",
+      "double_bond_offset": "auto",
+      "end": "a_40",
+      "id": "b_44",
+      "order": "single",
+      "stereo": "solid_wedge"
+    },
+    {
+      "begin": "a_14",
+      "double_bond_offset": "auto",
+      "end": "a_41",
+      "id": "b_45",
+      "order": "single",
+      "stereo": "hashed_wedge"
+    },
+    {
+      "begin": "a_13",
+      "double_bond_offset": "auto",
+      "end": "a_42",
+      "id": "b_46",
+      "order": "single",
+      "stereo": "solid_wedge"
+    },
+    {
+      "begin": "a_42",
+      "double_bond_offset": "auto",
+      "end": "a_43",
+      "id": "b_47",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_43",
+      "double_bond_offset": "auto",
+      "end": "a_44",
+      "id": "b_48",
+      "order": "double",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_43",
+      "double_bond_offset": "auto",
+      "end": "a_45",
+      "id": "b_49",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_45",
+      "double_bond_offset": "auto",
+      "end": "a_46",
+      "id": "b_50",
+      "order": "double",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_46",
+      "double_bond_offset": "auto",
+      "end": "a_47",
+      "id": "b_51",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_47",
+      "double_bond_offset": "auto",
+      "end": "a_48",
+      "id": "b_52",
+      "order": "double",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_48",
+      "double_bond_offset": "auto",
+      "end": "a_49",
+      "id": "b_53",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_49",
+      "double_bond_offset": "auto",
+      "end": "a_50",
+      "id": "b_54",
+      "order": "double",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_45",
+      "double_bond_offset": "auto",
+      "end": "a_50",
+      "id": "b_55",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_11",
+      "double_bond_offset": "auto",
+      "end": "a_51",
+      "id": "b_56",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_51",
+      "double_bond_offset": "auto",
+      "end": "a_52",
+      "id": "b_57",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_10",
+      "double_bond_offset": "auto",
+      "end": "a_52",
+      "id": "b_58",
+      "order": "single",
+      "stereo": "hashed_wedge"
+    },
+    {
+      "begin": "a_11",
+      "double_bond_offset": "auto",
+      "end": "a_53",
+      "id": "b_59",
+      "order": "single",
+      "stereo": "solid_wedge"
+    },
+    {
+      "begin": "a_53",
+      "double_bond_offset": "auto",
+      "end": "a_54",
+      "id": "b_60",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_54",
+      "double_bond_offset": "auto",
+      "end": "a_55",
+      "id": "b_61",
+      "order": "double",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_54",
+      "double_bond_offset": "auto",
+      "end": "a_56",
+      "id": "b_62",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_8",
+      "double_bond_offset": "auto",
+      "end": "a_57",
+      "id": "b_63",
+      "order": "single",
+      "stereo": "hashed_wedge"
+    },
+    {
+      "begin": "a_7",
+      "double_bond_offset": "auto",
+      "end": "a_58",
+      "id": "b_64",
+      "order": "single",
+      "stereo": "hashed_wedge"
+    },
+    {
+      "begin": "a_4",
+      "double_bond_offset": "auto",
+      "end": "a_59",
+      "id": "b_65",
+      "order": "single",
+      "stereo": "hashed_wedge"
+    },
+    {
+      "begin": "a_59",
+      "double_bond_offset": "auto",
+      "end": "a_60",
+      "id": "b_66",
+      "order": "single",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_60",
+      "double_bond_offset": "auto",
+      "end": "a_61",
+      "id": "b_67",
+      "order": "double",
+      "stereo": "none"
+    },
+    {
+      "begin": "a_60",
+      "double_bond_offset": "auto",
+      "end": "a_62",
+      "id": "b_68",
+      "order": "single",
+      "stereo": "none"
+    }
+  ],
+  "schema_version": 1,
+  "style_id": "acs_journal_14_4pt",
+  "style_overrides": {},
+  "superatoms": []
+}</bondsmith:scene></metadata>
+  <g id="mol_1">
+    <line x1="82.04" y1="41.49" x2="74.94" y2="54.02" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="74.94" y1="54.02" x2="61.26" y2="54.45" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="73.45" y1="56.66" x2="62.69" y2="57.00" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="61.26" y1="54.45" x2="50.47" y2="45.35" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="50.47" y1="45.35" x2="39.37" y2="54.14" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="40.14" y1="53.09" x2="32.77" y2="47.70" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="38.61" y1="55.19" x2="32.58" y2="50.77" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="39.37" y1="54.14" x2="34.46" y2="67.07" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="34.46" y1="67.07" x2="20.38" y2="64.59" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="20.38" y1="64.59" x2="10.08" y2="74.23" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="10.08" y1="74.23" x2="14.46" y2="87.12" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="14.46" y1="87.12" x2="28.30" y2="89.66" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="28.30" y1="89.66" x2="38.29" y2="80.32" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="34.46" y1="67.07" x2="38.29" y2="80.32" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="38.45" y1="80.06" x2="38.14" y2="80.57" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="40.56" y1="81.16" x2="40.14" y2="81.88" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="42.67" y1="82.26" x2="42.13" y2="83.18" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="44.78" y1="83.37" x2="44.13" y2="84.49" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="46.90" y1="84.47" x2="46.12" y2="85.79" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="49.01" y1="85.57" x2="48.11" y2="87.10" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="51.12" y1="86.68" x2="50.11" y2="88.40" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="50.61" y1="87.54" x2="60.95" y2="78.00" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="60.95" y1="78.00" x2="53.60" y2="66.17" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="61.26" y1="54.45" x2="53.60" y2="66.17" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="53.60" y1="66.17" x2="44.06" y2="76.96" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="53.60" y1="66.17" x2="67.95" y2="67.38" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="60.95" y1="78.00" x2="74.67" y2="78.65" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="74.67" y1="78.65" x2="81.85" y2="66.42" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="74.94" y1="54.02" x2="81.85" y2="66.42" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="99.14" y1="71.71" x2="103.31" y2="79.13" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="102.20" y1="78.47" x2="97.51" y2="86.38" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="104.43" y1="79.79" x2="100.52" y2="86.38" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="103.31" y1="79.13" x2="117.71" y2="79.29" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="117.71" y1="79.29" x2="125.05" y2="66.90" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="125.05" y1="66.90" x2="117.99" y2="54.35" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="117.99" y1="54.35" x2="125.32" y2="41.96" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="116.52" y1="51.74" x2="122.33" y2="41.92" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="125.32" y1="41.96" x2="118.26" y2="29.41" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="118.26" y1="29.41" x2="103.86" y2="29.25" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="116.74" y1="31.98" x2="105.33" y2="31.85" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="103.86" y1="29.25" x2="96.53" y2="41.64" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="96.53" y1="41.64" x2="103.59" y2="54.19" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="99.52" y1="41.67" x2="105.11" y2="51.61" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="117.99" y1="54.35" x2="103.59" y2="54.19" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="125.05" y1="66.60" x2="125.04" y2="67.20" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="127.56" y1="66.45" x2="127.55" y2="67.40" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="130.06" y1="66.30" x2="130.05" y2="67.60" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="132.56" y1="66.15" x2="132.55" y2="67.80" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="135.07" y1="66.01" x2="135.05" y2="68.01" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="142.43" y1="62.02" x2="146.78" y2="54.66" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="147.91" y1="54.03" x2="144.10" y2="47.25" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="145.66" y1="55.30" x2="141.13" y2="47.25" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="146.78" y1="54.66" x2="161.18" y2="54.82" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="161.18" y1="54.82" x2="168.25" y2="67.37" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="164.18" y1="54.86" x2="169.77" y2="64.80" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="168.25" y1="67.37" x2="182.64" y2="67.53" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="182.64" y1="67.53" x2="189.98" y2="55.14" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="181.18" y1="64.93" x2="186.99" y2="55.11" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="189.98" y1="55.14" x2="182.92" y2="42.59" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="182.92" y1="42.59" x2="168.52" y2="42.43" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="181.40" y1="45.17" x2="169.99" y2="45.04" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="161.18" y1="54.82" x2="168.52" y2="42.43" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="61.23" y1="77.90" x2="60.66" y2="78.10" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="62.16" y1="79.94" x2="61.26" y2="80.26" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="63.08" y1="81.97" x2="61.86" y2="82.42" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="64.01" y1="84.01" x2="62.46" y2="84.58" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="64.94" y1="86.05" x2="63.06" y2="86.73" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="57.18" y1="104.07" x2="65.33" y2="107.67" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="66.10" y1="108.72" x2="72.12" y2="104.31" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="64.57" y1="106.63" x2="71.94" y2="101.24" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="65.33" y1="107.67" x2="66.88" y2="121.99" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="66.88" y1="121.99" x2="55.26" y2="130.49" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="67.20" y1="124.97" x2="57.99" y2="131.70" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="55.26" y1="130.49" x2="56.80" y2="144.80" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="56.80" y1="144.80" x2="69.97" y2="150.62" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="59.22" y1="143.04" x2="69.65" y2="147.65" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="69.97" y1="150.62" x2="81.60" y2="142.13" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="81.60" y1="142.13" x2="80.05" y2="127.81" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="78.86" y1="140.92" x2="77.64" y2="129.58" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="66.88" y1="121.99" x2="80.05" y2="127.81" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="28.30" y1="89.66" x2="26.16" y2="103.71" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="26.16" y1="103.71" x2="16.58" y2="101.92" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="14.76" y1="87.19" x2="14.17" y2="87.06" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="14.47" y1="89.40" x2="13.54" y2="89.21" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="14.19" y1="91.62" x2="12.92" y2="91.35" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="13.91" y1="93.83" x2="12.29" y2="93.49" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="13.62" y1="96.05" x2="11.66" y2="95.64" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="41.24" y1="101.51" x2="41.60" y2="110.76" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="40.99" y1="111.91" x2="49.32" y2="116.30" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="42.20" y1="109.62" x2="49.32" y2="113.37" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="41.60" y1="110.76" x2="29.42" y2="118.44" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="20.09" y1="64.68" x2="20.67" y2="64.51" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="19.28" y1="62.56" x2="20.19" y2="62.29" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="18.47" y1="60.44" x2="19.72" y2="60.07" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="17.66" y1="58.33" x2="19.24" y2="57.86" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="16.85" y1="56.21" x2="18.76" y2="55.64" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="34.66" y1="67.29" x2="34.26" y2="66.85" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="32.98" y1="69.00" x2="32.41" y2="68.39" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="31.29" y1="70.71" x2="30.57" y2="69.93" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="29.61" y1="72.43" x2="28.72" y2="71.47" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="27.92" y1="74.14" x2="26.88" y2="73.01" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="26.23" y1="75.85" x2="25.04" y2="74.55" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="24.55" y1="77.56" x2="23.19" y2="76.09" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="50.17" y1="45.34" x2="50.77" y2="45.35" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="50.03" y1="43.02" x2="50.98" y2="43.04" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="49.89" y1="40.71" x2="51.19" y2="40.73" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="49.75" y1="38.39" x2="51.40" y2="38.41" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="49.61" y1="36.07" x2="51.61" y2="36.10" stroke="#000000" stroke-width="0.60" stroke-linecap="butt"/>
+    <line x1="55.70" y1="28.15" x2="63.26" y2="23.94" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="64.56" y1="23.96" x2="64.70" y2="14.68" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="61.97" y1="23.92" x2="62.11" y2="14.68" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <line x1="63.26" y1="23.94" x2="75.62" y2="31.33" stroke="#000000" stroke-width="0.60" stroke-linecap="round"/>
+    <polygon points="81.85,66.12 90.25,65.51 90.22,67.51 81.85,66.72" fill="#000000" stroke="none"/>
+    <polygon points="117.97,79.14 122.19,85.21 120.45,86.19 117.45,79.43" fill="#000000" stroke="none"/>
+    <polygon points="50.91,87.51 52.49,95.61 50.50,95.82 50.32,87.57" fill="#000000" stroke="none"/>
+    <polygon points="28.44,89.40 35.50,92.32 34.56,94.09 28.16,89.93" fill="#000000" stroke="none"/>
+    <text x="23.87" y="49.08" font-family="Arimo, 'Liberation Sans', sans-serif, 'STIX Two Math'" font-size="10.00" font-weight="normal" font-style="normal" fill="#000000" stroke="none" xml:space="preserve">O</text>
+    <text x="92.37" y="70.02" font-family="Arimo, 'Liberation Sans', sans-serif, 'STIX Two Math'" font-size="10.00" font-weight="normal" font-style="normal" fill="#000000" stroke="none" xml:space="preserve">O</text>
+    <text x="92.09" y="94.96" font-family="Arimo, 'Liberation Sans', sans-serif, 'STIX Two Math'" font-size="10.00" font-weight="normal" font-style="normal" fill="#000000" stroke="none" xml:space="preserve">O</text>
+    <text x="135.83" y="70.49" font-family="Arimo, 'Liberation Sans', sans-serif, 'STIX Two Math'" font-size="10.00" font-weight="normal" font-style="normal" fill="#000000" stroke="none" xml:space="preserve">NH</text>
+    <text x="135.84" y="45.56" font-family="Arimo, 'Liberation Sans', sans-serif, 'STIX Two Math'" font-size="10.00" font-weight="normal" font-style="normal" fill="#000000" stroke="none" xml:space="preserve">O</text>
+    <text x="120.89" y="95.28" font-family="Arimo, 'Liberation Sans', sans-serif, 'STIX Two Math'" font-size="10.00" font-weight="normal" font-style="normal" fill="#000000" stroke="none" xml:space="preserve">OH</text>
+    <text x="54.77" y="94.98" font-family="Arimo, 'Liberation Sans', sans-serif, 'STIX Two Math'" font-size="10.00" font-weight="normal" font-style="normal" fill="#000000" stroke="none" xml:space="preserve">HO</text>
+    <text x="48.28" y="105.30" font-family="Arimo, 'Liberation Sans', sans-serif, 'STIX Two Math'" font-size="10.00" font-weight="normal" font-style="normal" fill="#000000" stroke="none" xml:space="preserve">O</text>
+    <text x="73.08" y="102.62" font-family="Arimo, 'Liberation Sans', sans-serif, 'STIX Two Math'" font-size="10.00" font-weight="normal" font-style="normal" fill="#000000" stroke="none" xml:space="preserve">O</text>
+    <text x="7.69" y="104.43" font-family="Arimo, 'Liberation Sans', sans-serif, 'STIX Two Math'" font-size="10.00" font-weight="normal" font-style="normal" fill="#000000" stroke="none" xml:space="preserve">O</text>
+    <text x="37.16" y="99.82" font-family="Arimo, 'Liberation Sans', sans-serif, 'STIX Two Math'" font-size="10.00" font-weight="normal" font-style="normal" fill="#000000" stroke="none" xml:space="preserve">O</text>
+    <text x="50.46" y="120.92" font-family="Arimo, 'Liberation Sans', sans-serif, 'STIX Two Math'" font-size="10.00" font-weight="normal" font-style="normal" fill="#000000" stroke="none" xml:space="preserve">O</text>
+    <text x="5.17" y="54.23" font-family="Arimo, 'Liberation Sans', sans-serif, 'STIX Two Math'" font-size="10.00" font-weight="normal" font-style="normal" fill="#000000" stroke="none" xml:space="preserve">HO</text>
+    <text x="46.80" y="34.39" font-family="Arimo, 'Liberation Sans', sans-serif, 'STIX Two Math'" font-size="10.00" font-weight="normal" font-style="normal" fill="#000000" stroke="none" xml:space="preserve">O</text>
+    <text x="59.60" y="12.98" font-family="Arimo, 'Liberation Sans', sans-serif, 'STIX Two Math'" font-size="10.00" font-weight="normal" font-style="normal" fill="#000000" stroke="none" xml:space="preserve">O</text>
+  </g>
+</svg>

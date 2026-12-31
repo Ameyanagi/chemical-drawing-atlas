@@ -2,7 +2,7 @@
   "id": "p44",
   "slug": "sketchiq",
   "name": "SketchIQ",
-  "rank": 7,
+  "rank": 9,
   "tier": "alternative",
   "tierReason": "The standalone editor produces reaction schemes and mechanisms with ACS styling and vector exports for publication figures.",
   "summary": "Browser editor for chemical structures, reaction schemes, mechanisms, and publication figures.",
@@ -32,7 +32,9 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://proteiniq.io/app/molecule-drawer"
+    "source": "https://proteiniq.io/app/molecule-drawer",
+    "note": "The editor does not publish a version number.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": null,
@@ -49,10 +51,12 @@
       "note": "Drew single, double and triple bonds.",
       "shot": {
         "image": "evidence/sketchiq/f-bonds-core.webp",
-        "caption": "Single, double, and triple bonds drawn on the canvas."
+        "caption": "Single, double, and triple bonds drawn on the canvas.",
+        "fromRun": "dpl_44ysNf1Cbx9iepy8z4SrXP7… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "SketchIQ (no account)",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "dpl_44ysNf1Cbx9iepy8z4SrXP7…"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -61,16 +65,19 @@
       "note": "Drew solid, hashed and wavy bonds.",
       "shot": {
         "image": "evidence/sketchiq/f-stereo-bonds.webp",
-        "caption": "Solid wedge, hashed wedge, and wavy bonds on the canvas."
+        "caption": "Solid wedge, hashed wedge, and wavy bonds on the canvas.",
+        "fromRun": "dpl_44ysNf1Cbx9iepy8z4SrXP7… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "SketchIQ (no account)",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "dpl_44ysNf1Cbx9iepy8z4SrXP7…"
     },
     "special-bonds": {
       "status": "yes",
       "evidence": "ui",
       "source": null,
-      "note": "Dative and hydrogen bond tools in palette."
+      "note": "Dative and hydrogen bond tools in palette.",
+      "testedVersion": "dpl_44ysNf1Cbx9iepy8z4SrXP7…"
     },
     "double-bond-side": {
       "status": "unknown",
@@ -85,10 +92,12 @@
       "note": "Drew benzene; multiple ring sizes shown.",
       "shot": {
         "image": "evidence/sketchiq/f-rings.webp",
-        "caption": "Benzene drawing with ring tools below the canvas."
+        "caption": "Benzene drawing with ring tools below the canvas.",
+        "fromRun": "dpl_44ysNf1Cbx9iepy8z4SrXP7… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "SketchIQ (no account)",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "dpl_44ysNf1Cbx9iepy8z4SrXP7…"
     },
     "conformers": {
       "status": "unknown",
@@ -111,10 +120,12 @@
       "note": "Library opens; attempted naphthalene placement did not succeed.",
       "shot": {
         "image": "evidence/sketchiq/f-templates.webp",
-        "caption": "Template library displaying rings and fused-ring scaffolds."
+        "caption": "Template library displaying rings and fused-ring scaffolds.",
+        "fromRun": "dpl_44ysNf1Cbx9iepy8z4SrXP7… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "SketchIQ (no account)",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "dpl_44ysNf1Cbx9iepy8z4SrXP7…"
     },
     "custom-templates": {
       "status": "unknown",
@@ -137,7 +148,8 @@
       "note": "Isotopes can be drawn or entered through SMILES.",
       "shot": {
         "image": "evidence/sketchiq/f-atom-labels.webp",
-        "caption": "Element palette and charge buttons beside a caffeine drawing."
+        "caption": "Element palette and charge buttons beside a caffeine drawing.",
+        "fromRun": "dpl_44ysNf1Cbx9iepy8z4SrXP7… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "SketchIQ (no account)",
       "planLevel": "free"
@@ -159,10 +171,10 @@
       "planLevel": "free"
     },
     "selection-tools": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "ui",
       "source": null,
-      "note": "Rectangle selection and hand tools visible."
+      "note": null
     },
     "perspective": {
       "status": "unknown",
@@ -177,10 +189,12 @@
       "note": "Drew forward and equilibrium arrows.",
       "shot": {
         "image": "evidence/sketchiq/f-reaction-arrows.webp",
-        "caption": "An equilibrium arrow on the drawing canvas."
+        "caption": "An equilibrium arrow on the drawing canvas.",
+        "fromRun": "dpl_44ysNf1Cbx9iepy8z4SrXP7… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "SketchIQ (no account)",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "dpl_44ysNf1Cbx9iepy8z4SrXP7…"
     },
     "mechanism-arrows": {
       "status": "partial",
@@ -189,10 +203,12 @@
       "note": "Curved and fishhook tools shown; attempted drag produced no clear arrow.",
       "shot": {
         "image": "evidence/sketchiq/f-mechanism-arrows.webp",
-        "caption": "Arrow palette includes curved arrow icons."
+        "caption": "Arrow palette includes curved arrow icons.",
+        "fromRun": "dpl_44ysNf1Cbx9iepy8z4SrXP7… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "SketchIQ (no account)",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "dpl_44ysNf1Cbx9iepy8z4SrXP7…"
     },
     "reaction-data": {
       "status": "yes",
@@ -201,7 +217,8 @@
       "note": null,
       "shot": {
         "image": "evidence/sketchiq/f-reaction-data.webp",
-        "caption": "Reaction panel displays an empty reaction SMILES field."
+        "caption": "Reaction panel displays an empty reaction SMILES field.",
+        "fromRun": "dpl_44ysNf1Cbx9iepy8z4SrXP7… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "SketchIQ (no account)",
       "planLevel": "free"
@@ -210,7 +227,7 @@
       "status": "yes",
       "evidence": "ui",
       "source": null,
-      "note": "Reaction mapping tool visible."
+      "note": null
     },
     "orbitals": {
       "status": "unknown",
@@ -222,13 +239,14 @@
       "status": "partial",
       "evidence": "ui",
       "source": null,
-      "note": "Add text tool visible; formatting not checked."
+      "note": "Add text tool visible; formatting not checked.",
+      "testedVersion": "dpl_44ysNf1Cbx9iepy8z4SrXP7…"
     },
     "shapes": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "ui",
       "source": null,
-      "note": "Shape ellipse tool visible."
+      "note": null
     },
     "align": {
       "status": "unknown",
@@ -286,7 +304,7 @@
       "status": "yes",
       "evidence": "ui",
       "source": null,
-      "note": "Add Image button visible."
+      "note": null
     },
     "tlc-tables": {
       "status": "yes",
@@ -312,10 +330,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://proteiniq.io/guides/stereochemistry-wedges-dashes#how-to-draw-a-stereocenter-in-sketchiq",
-      "note": "Paclitaxel panel displays stereocenter descriptors.",
+      "note": null,
       "shot": {
         "image": "evidence/sketchiq/f-stereo-perception.webp",
-        "caption": "Cholesterol panel lists eight stereocentres and their descriptors."
+        "caption": "Cholesterol panel lists eight stereocentres and their descriptors.",
+        "fromRun": "dpl_44ysNf1Cbx9iepy8z4SrXP7… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit.js (WebAssembly)",
@@ -328,10 +347,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://proteiniq.io/app/molecule-drawer#what-the-details-panel-shows",
-      "note": "Caffeine formula C8H10N4O2 and mass 194.19 displayed.",
+      "note": null,
       "shot": {
         "image": "evidence/sketchiq/f-formula-mass.webp",
-        "caption": "Caffeine structure with molecular formula and molecular weight."
+        "caption": "Caffeine structure with molecular formula and molecular weight.",
+        "fromRun": "dpl_44ysNf1Cbx9iepy8z4SrXP7… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Indigo (WebAssembly); RDKit.js (WebAssembly, fragment masses) with In-house formula assembly",
@@ -344,10 +364,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://proteiniq.io/app/molecule-drawer#what-the-details-panel-shows",
-      "note": "Caffeine cLogP and TPSA displayed.",
+      "note": null,
       "shot": {
         "image": "evidence/sketchiq/f-properties.webp",
-        "caption": "Caffeine structure with cLogP and TPSA values."
+        "caption": "Caffeine structure with cLogP and TPSA values.",
+        "fromRun": "dpl_44ysNf1Cbx9iepy8z4SrXP7… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit.js (WebAssembly, Crippen logP and TPSA); PubChem web service for XLogP3",
@@ -366,7 +387,8 @@
         "source": "https://proteiniq.io/app/molecule-drawer#names-pubchem-does-not-have"
       },
       "plan": "SketchIQ (no account)",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "dpl_44ysNf1Cbx9iepy8z4SrXP7…"
     },
     "structure-to-name": {
       "status": "yes",
@@ -375,14 +397,16 @@
       "note": "Caffeine drawing displayed a systematic name.",
       "shot": {
         "image": "evidence/sketchiq/f-structure-to-name.webp",
-        "caption": "Caffeine structure and its systematic name."
+        "caption": "Caffeine structure and its systematic name.",
+        "fromRun": "dpl_44ysNf1Cbx9iepy8z4SrXP7… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Orthonym (remote server), validated with OPSIN; PubChem web service for known compounds",
         "source": "https://proteiniq.io/app/molecule-drawer#systematic-names-from-orthonym"
       },
       "plan": "SketchIQ (no account)",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "dpl_44ysNf1Cbx9iepy8z4SrXP7…"
     },
     "nmr-prediction": {
       "status": "yes",
@@ -391,7 +415,8 @@
       "note": "1H/13C predictions require sign-in and 10 credits per structure.",
       "shot": {
         "image": "evidence/sketchiq/f-nmr-prediction.webp",
-        "caption": "Caffeine panel offers NMR prediction for 10 credits."
+        "caption": "Caffeine panel offers NMR prediction for 10 credits.",
+        "fromRun": "dpl_44ysNf1Cbx9iepy8z4SrXP7… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "MagNET with AIMNet2 geometry optimisation (remote server)",
@@ -412,7 +437,8 @@
       "status": "partial",
       "evidence": "ui",
       "source": null,
-      "note": "S-Group tool visible."
+      "note": "S-Group tool visible.",
+      "testedVersion": "dpl_44ysNf1Cbx9iepy8z4SrXP7…"
     },
     "biomolecules": {
       "status": "unknown",
@@ -436,13 +462,15 @@
         "source": "https://proteiniq.io/_next/static/immutable/chunks/333cktyh0dvz-.js"
       },
       "plan": "SketchIQ (no account)",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "dpl_44ysNf1Cbx9iepy8z4SrXP7…"
     },
     "model-3d": {
       "status": "partial",
       "evidence": "tested",
       "source": null,
-      "note": "Viewer rotates; SMILES and 3D SDF yielded flat cholesterol."
+      "note": "Viewer rotates; SMILES and 3D SDF yielded flat cholesterol.",
+      "testedVersion": "dpl_44ysNf1Cbx9iepy8z4SrXP7…"
     },
     "crystals": {
       "status": "unknown",
@@ -457,14 +485,16 @@
       "note": "Exported and reimported caffeine CDXML.",
       "shot": {
         "image": "evidence/sketchiq/f-cdxml.webp",
-        "caption": "Export menu includes a ChemDraw CDXML download."
+        "caption": "Export menu includes a ChemDraw CDXML download.",
+        "fromRun": "dpl_44ysNf1Cbx9iepy8z4SrXP7… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Indigo (WebAssembly, through Ketcher); In-house mechanism-arrow preservation",
         "source": "https://proteiniq.io/_next/static/immutable/chunks/1_ntzx6hx6o-0.js"
       },
       "plan": "SketchIQ (no account)",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "dpl_44ysNf1Cbx9iepy8z4SrXP7…"
     },
     "cdx": {
       "status": "yes",
@@ -473,7 +503,8 @@
       "note": "Export excludes multi-step schemes and convergent arrows.",
       "shot": {
         "image": "evidence/sketchiq/f-cdx.webp",
-        "caption": "Export menu includes a ChemDraw CDX download."
+        "caption": "Export menu includes a ChemDraw CDX download.",
+        "fromRun": "dpl_44ysNf1Cbx9iepy8z4SrXP7… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Indigo (WebAssembly, through Ketcher); In-house mechanism-arrow preservation",
@@ -486,10 +517,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://proteiniq.io/app/molecule-drawer#copying-and-exporting",
-      "note": "MOL and SDF imports, MOL export worked; SDF flattened.",
+      "note": null,
       "shot": {
         "image": "evidence/sketchiq/f-mol-sdf.webp",
-        "caption": "Export menu lists MOL and SDF download formats."
+        "caption": "Export menu lists MOL and SDF download formats.",
+        "fromRun": "dpl_44ysNf1Cbx9iepy8z4SrXP7… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Ketcher (TypeScript/JavaScript MOL V2000 parser/writer); Indigo (WebAssembly, V3000/SDF conversion)",
@@ -502,10 +534,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://proteiniq.io/app/molecule-drawer#copying-and-exporting",
-      "note": "Imported SMILES and downloaded SMILES.",
+      "note": null,
       "shot": {
         "image": "evidence/sketchiq/f-smiles.webp",
-        "caption": "Export menu lists SMILES copy and download options."
+        "caption": "Export menu lists SMILES copy and download options.",
+        "fromRun": "dpl_44ysNf1Cbx9iepy8z4SrXP7… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit.js (WebAssembly, canonicalisation); Indigo (WebAssembly, through Ketcher import/export)",
@@ -521,7 +554,8 @@
       "note": null,
       "shot": {
         "image": "evidence/sketchiq/f-inchi.webp",
-        "caption": "Export menu lists InChI copy and download options."
+        "caption": "Export menu lists InChI copy and download options.",
+        "fromRun": "dpl_44ysNf1Cbx9iepy8z4SrXP7… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Indigo/InChI (WebAssembly, through Ketcher standalone)",
@@ -537,7 +571,8 @@
       "note": null,
       "shot": {
         "image": "evidence/sketchiq/f-rxn.webp",
-        "caption": "Reaction panel lists RXN among the export formats."
+        "caption": "Reaction panel lists RXN among the export formats.",
+        "fromRun": "dpl_44ysNf1Cbx9iepy8z4SrXP7… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "SketchIQ (no account)",
       "planLevel": "free"
@@ -546,10 +581,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://proteiniq.io/app/molecule-drawer#copying-and-exporting",
-      "note": "Downloaded SVG drawings.",
+      "note": null,
       "shot": {
         "image": "evidence/sketchiq/f-svg-export.webp",
-        "caption": "Export menu includes an SVG image download."
+        "caption": "Export menu includes an SVG image download.",
+        "fromRun": "dpl_44ysNf1Cbx9iepy8z4SrXP7… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "SketchIQ (no account)",
       "planLevel": "free"
@@ -561,10 +597,12 @@
       "note": "Downloaded PDF; no embedded raster images detected.",
       "shot": {
         "image": "evidence/sketchiq/f-pdf-export.webp",
-        "caption": "Export menu includes a PDF image download."
+        "caption": "Export menu includes a PDF image download.",
+        "fromRun": "dpl_44ysNf1Cbx9iepy8z4SrXP7… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "SketchIQ (no account)",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "dpl_44ysNf1Cbx9iepy8z4SrXP7…"
     },
     "png-export": {
       "status": "partial",
@@ -573,10 +611,12 @@
       "note": "PNG downloaded at 880×640; metadata says 72 dpi.",
       "shot": {
         "image": "evidence/sketchiq/f-png-export.webp",
-        "caption": "PNG export menu shows image size choices up to 4×."
+        "caption": "PNG export menu shows image size choices up to 4×.",
+        "fromRun": "dpl_44ysNf1Cbx9iepy8z4SrXP7… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "plan": "SketchIQ (no account)",
-      "planLevel": "free"
+      "planLevel": "free",
+      "testedVersion": "dpl_44ysNf1Cbx9iepy8z4SrXP7…"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -640,8 +680,8 @@
   ],
   "github": null,
   "hands": {
-    "testedVersion": "dpl_44ysNf1Cbx9iepy8z4SrXP7…",
-    "testedOn": "2026-11-05",
+    "testedVersion": null,
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "hosted",
     "artifact": "https://proteiniq.io/app/molecule-drawer",
@@ -655,7 +695,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/sketchiq/simple.svg",
-        "note": "Current SMILES rendered caffeine; exported MOL matches fixture InChIKey.",
+        "note": null,
         "structure": "match"
       },
       {
@@ -663,27 +703,22 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/sketchiq/complex.svg",
-        "note": "Current SMILES rendered paclitaxel; exported MOL matches fixture InChIKey.",
+        "note": "Crowded central methyl labels.",
         "structure": "match"
       },
       {
         "fixture": "threed",
         "result": "unsupported",
-        "input": "sdf",
+        "input": "smiles",
         "image": null,
-        "note": "Opens the 3D file as a flat drawing",
-        "structure": "match"
+        "note": "No rotatable model found in this editor.",
+        "structure": null
       }
     ],
     "canvas": "evidence/sketchiq/canvas.webp",
-    "canvasLight": "evidence/sketchiq/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": "Dark browser preference did not change the appearance."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 384.0,
       "paclitaxelMb": 362.0,
@@ -696,12 +731,11 @@
       "note": null
     },
     "observations": [
-      "Caffeine aromatic rings appear as circles in the default SMILES layout.",
-      "Paclitaxel's automatically generated layout has overlapping methyl labels.",
-      "Cholesterol SMILES opened as a flat structure in the 3D viewer.",
-      "The 3D SDF import became 2D and showed an AND racemic stereo group.",
-      "The default PNG export reports 72 dpi; a 4× print option is offered."
-    ]
+      "The search field replaced a blank canvas using each SMILES.",
+      "The details panel identified caffeine and paclitaxel and displayed their molecular formulas.",
+      "No rotatable viewer found in SketchIQ. Its editor explains that 3D imports become flat drawings."
+    ],
+    "measuredVersion": "dpl_44ysNf1Cbx9iepy8z4SrXP7…"
   },
   "perf": {
     "kind": "web",

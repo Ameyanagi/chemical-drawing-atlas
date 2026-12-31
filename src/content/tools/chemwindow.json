@@ -2,7 +2,7 @@
   "id": "p10",
   "slug": "chemwindow",
   "name": "ChemWindow (KnowItAll ChemWindow Edition)",
-  "rank": 91,
+  "rank": 117,
   "tier": "alternative",
   "tierReason": "ChemWindow provides chemical structure drawing and ReportIt publishing tools for publication documents.",
   "summary": "Windows software for drawing chemical structures, preparing publication figures, and managing chemical databases.",
@@ -30,9 +30,11 @@
     "offline": true
   },
   "version": {
-    "name": "2026.1",
-    "date": "2025-12-19",
-    "source": "https://sciencesolutions.wiley.com/knowitall-version-history/"
+    "name": "2027",
+    "date": "2026-11-17",
+    "source": "https://help.knowitall.com/en/home/GettingStartedWithKnowItAll/KnowItAllSupportingInformation/SoftwareVersionHistory#version-2027-nov-17-2026",
+    "note": "The release history covers the KnowItAll suite.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": null,

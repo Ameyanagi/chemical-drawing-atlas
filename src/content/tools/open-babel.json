@@ -2,7 +2,7 @@
   "id": "p37",
   "slug": "open-babel",
   "name": "Open Babel",
-  "rank": 137,
+  "rank": 98,
   "tier": "related",
   "tierReason": "Open Babel converts chemical data and generates depictions, but its conversion GUI does not provide ChemDraw-style drawing document authoring.",
   "summary": "A chemical data conversion toolkit for translating file formats, analyzing molecules, and generating molecular depictions.",
@@ -32,7 +32,8 @@
   "version": {
     "name": "openbabel-3-2-1",
     "date": "2026-07-11",
-    "source": "https://github.com/openbabel/openbabel/releases/tag/openbabel-3-2-1"
+    "source": "https://github.com/openbabel/openbabel/releases/tag/openbabel-3-2-1",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Open Babel OBDepict with SVGPainter for SVG and CairoPainter/Cairo for PNG; SVG displayed in an external browser.",
@@ -43,7 +44,32 @@
   "languages": [
     "C++"
   ],
-  "features": {},
+  "features": {
+    "cli": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "tested"
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "tested"
+    },
+    "smiles": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "tested"
+    },
+    "mol-sdf": {
+      "status": "partial",
+      "source": null,
+      "note": "The paclitaxel 2D MOL differed in stereochemistry.",
+      "evidence": "tested"
+    }
+  },
   "caveats": [
     "The GUI converts chemical data and displays structures in an external browser.",
     "PNG depiction requires a build with Cairo.",
@@ -59,9 +85,56 @@
     "pushedAt": "2026-09-14T13:06:15Z",
     "archived": false
   },
-  "hands": null,
+  "hands": {
+    "testedVersion": "3.2.1",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64",
+    "route": "source",
+    "artifact": "https://codeload.github.com/openbabel/openbabel/tar.gz/refs/tags/openbabel-3-2-1",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 37835590,
+    "installedBytes": 24313856,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/open-babel/simple.svg",
+        "note": null,
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/open-babel/complex.svg",
+        "note": "Methyl labels overlap nearby bonds. Open Babel could not assign one stereochemical bond.",
+        "structure": "stereo"
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": "smiles",
+        "image": null,
+        "note": "No rotatable 3D viewport in the tested interface.",
+        "structure": null
+      }
+    ],
+    "canvas": null,
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "The official Open Babel CLI generated both SVGs directly from SMILES.",
+      "The native 2D layout reported an unassigned stereochemical bond for paclitaxel.",
+      "Its generated 2D MOL retained connectivity but differed in stereochemistry. The SMILES export matched.",
+      "Both caffeine exports matched. The CLI has no desktop window."
+    ]
+  },
   "perf": null,
-  "downloadBytes": 38665910,
+  "downloadBytes": 37835590,
   "references": [
     "https://github.com/openbabel/openbabel",
     "https://openbabel.org/docs/FileFormats/Overview.html"

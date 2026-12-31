@@ -2,7 +2,7 @@
   "id": "p17",
   "slug": "chemstitch",
   "name": "ChemStitch",
-  "rank": 109,
+  "rank": 132,
   "tier": "alternative",
   "tierReason": "Its standalone editor produces publication figures with ACS presets, vector SVG, high-resolution PNG, and structured reaction documents.",
   "summary": "A browser-based chemical drawing editor for publication figures, property calculations, and AI-assisted structure and reaction analysis.",
@@ -32,7 +32,9 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://www.chemstitch.ai/"
+    "source": "https://www.chemstitch.ai/",
+    "note": "The embedded editor is Ketcher 3.12.0.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": null,

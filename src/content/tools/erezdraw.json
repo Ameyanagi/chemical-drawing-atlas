@@ -2,7 +2,7 @@
   "id": "p72",
   "slug": "erezdraw",
   "name": "ErezDraw",
-  "rank": 17,
+  "rank": 18,
   "tier": "alternative",
   "tierReason": "Implemented structure, reaction, text and layout tools export vector drawings, although the application remains an incomplete prototype.",
   "summary": "A prototype desktop and self-hosted web editor for drawing chemical structures, reactions, and figures.",
@@ -32,7 +32,9 @@
   "version": {
     "name": "windows-2026-10-15-template-picker",
     "date": null,
-    "source": "https://github.com/nathantallen/ErezDraw/tree/windows-2026-10-15-template-picker"
+    "source": "https://github.com/nathantallen/ErezDraw/tree/windows-2026-10-15-template-picker",
+    "note": "Windows build identified by a repository tag.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Custom JavaScript/SVG",
@@ -54,8 +56,10 @@
       "note": "Drew single, double and triple bonds by hand.",
       "shot": {
         "image": "evidence/erezdraw/f-bonds-core.webp",
-        "caption": "Single, double and triple bonds on the drawing canvas."
-      }
+        "caption": "Single, double and triple bonds on the drawing canvas.",
+        "fromRun": "178f2b5 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "178f2b5"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -64,8 +68,10 @@
       "note": "Drew solid wedge, hashed wedge and wavy bonds.",
       "shot": {
         "image": "evidence/erezdraw/f-stereo-bonds.webp",
-        "caption": "Solid wedge, hashed wedge and wavy bonds on the canvas."
-      }
+        "caption": "Solid wedge, hashed wedge and wavy bonds on the canvas.",
+        "fromRun": "178f2b5 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "178f2b5"
     },
     "special-bonds": {
       "status": "partial",
@@ -86,8 +92,10 @@
       "note": "Placed a six-membered ring; aromatic ring tool also visible.",
       "shot": {
         "image": "evidence/erezdraw/f-rings.webp",
-        "caption": "Six-membered ring and aromatic rings on the canvas."
-      }
+        "caption": "Six-membered ring and aromatic rings on the canvas.",
+        "fromRun": "178f2b5 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "178f2b5"
     },
     "conformers": {
       "status": "yes",
@@ -108,8 +116,10 @@
       "note": "Placed the triphenylphosphine ligand template.",
       "shot": {
         "image": "evidence/erezdraw/f-templates.webp",
-        "caption": "Triphenylphosphine drawing on the canvas."
-      }
+        "caption": "Triphenylphosphine drawing on the canvas.",
+        "fromRun": "178f2b5 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "178f2b5"
     },
     "custom-templates": {
       "status": "no",
@@ -160,8 +170,10 @@
       "note": "Drew forward and equilibrium arrows.",
       "shot": {
         "image": "evidence/erezdraw/f-reaction-arrows.webp",
-        "caption": "Forward and equilibrium arrows on the canvas."
-      }
+        "caption": "Forward and equilibrium arrows on the canvas.",
+        "fromRun": "178f2b5 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "178f2b5"
     },
     "mechanism-arrows": {
       "status": "yes",
@@ -170,8 +182,10 @@
       "note": "Drew and moved a curved half-head arrow.",
       "shot": {
         "image": "evidence/erezdraw/f-mechanism-arrows.webp",
-        "caption": "Selected curved fishhook arrow on the canvas."
-      }
+        "caption": "Selected curved fishhook arrow on the canvas.",
+        "fromRun": "178f2b5 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "178f2b5"
     },
     "reaction-data": {
       "status": "unknown",
@@ -284,12 +298,14 @@
       "note": "MOL caffeine: C8H10N4O2, molecular weight 194.194.",
       "shot": {
         "image": "evidence/erezdraw/f-formula-mass.webp",
-        "caption": "Molecular analysis shows caffeine’s formula and molecular weight."
+        "caption": "Molecular analysis shows caffeine’s formula and molecular weight.",
+        "fromRun": "178f2b5 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit (Python rdMolDescriptors and periodic table)",
         "source": "https://github.com/nathantallen/ErezDraw/blob/178f2b534b74da128a5710f4654ffa193c6e4b01/structure_ops.py#L170-L179"
-      }
+      },
+      "testedVersion": "178f2b5"
     },
     "properties": {
       "status": "yes",
@@ -309,7 +325,8 @@
       "engine": {
         "library": "In-house common-name dictionary (Python); optional PubChem PUG REST web service; RDKit (Python structure generation)",
         "source": "https://github.com/nathantallen/ErezDraw/blob/178f2b534b74da128a5710f4654ffa193c6e4b01/structure_ops.py#L153-L168"
-      }
+      },
+      "testedVersion": "178f2b5"
     },
     "structure-to-name": {
       "status": "yes",
@@ -318,12 +335,14 @@
       "note": "PubChem returned 1,3,7-trimethylpurine-2,6-dione for MOL caffeine.",
       "shot": {
         "image": "evidence/erezdraw/f-structure-to-name.webp",
-        "caption": "Caffeine structure with its systematic name beneath it."
+        "caption": "Caffeine structure with its systematic name beneath it.",
+        "fromRun": "178f2b5 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "PubChem PUG REST web service (Python client; exact structure matches)",
         "source": "https://github.com/nathantallen/ErezDraw/blob/178f2b534b74da128a5710f4654ffa193c6e4b01/structure_ops.py#L228-L245"
-      }
+      },
+      "testedVersion": "178f2b5"
     },
     "nmr-prediction": {
       "status": "yes",
@@ -367,13 +386,15 @@
       "engine": {
         "library": "PubChem PUG REST web service (Python urllib client)",
         "source": "https://github.com/nathantallen/ErezDraw/blob/178f2b534b74da128a5710f4654ffa193c6e4b01/structure_ops.py#L153-L168"
-      }
+      },
+      "testedVersion": "178f2b5"
     },
     "model-3d": {
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/nathantallen/ErezDraw/blob/178f2b534b74da128a5710f4654ffa193c6e4b01/FEATURE-AUDIT.md#L55",
-      "note": "SDF opens flat; perspective edits drawings without a model viewer."
+      "note": "SDF opens flat; perspective edits drawings without a model viewer.",
+      "testedVersion": "178f2b5"
     },
     "crystals": {
       "status": "unknown",
@@ -389,7 +410,8 @@
       "engine": {
         "library": "In-house (Python xml.etree.ElementTree importer; import only)",
         "source": "https://github.com/nathantallen/ErezDraw/blob/178f2b534b74da128a5710f4654ffa193c6e4b01/chemdraw_io.py#L128-L153"
-      }
+      },
+      "testedVersion": "178f2b5"
     },
     "cdx": {
       "status": "partial",
@@ -402,10 +424,10 @@
       }
     },
     "mol-sdf": {
-      "status": "yes",
+      "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/nathantallen/ErezDraw/blob/178f2b534b74da128a5710f4654ffa193c6e4b01/assets/editor.html#L106",
-      "note": "Imported MOL and SDF; exported MOL.",
+      "note": "Caffeine failed MOL sanitization. Paclitaxel matched.",
       "engine": {
         "library": "In-house (JavaScript MOL V2000 parser/writer; first SDF record only)",
         "source": "https://github.com/nathantallen/ErezDraw/blob/178f2b534b74da128a5710f4654ffa193c6e4b01/assets/editor.html#L106-L110"
@@ -415,7 +437,7 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/nathantallen/ErezDraw/blob/178f2b534b74da128a5710f4654ffa193c6e4b01/web/desktop.js#L114",
-      "note": "Paclitaxel imports correctly; caffeine becomes +3. No SMILES export.",
+      "note": "Caffeine acquired three positive charges.",
       "engine": {
         "library": "RDKit (Python Chem.MolFromSmiles import); output limited to PubChem-matched properties",
         "source": "https://github.com/nathantallen/ErezDraw/blob/178f2b534b74da128a5710f4654ffa193c6e4b01/structure_ops.py#L38-L53"
@@ -437,7 +459,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/nathantallen/ErezDraw/blob/178f2b534b74da128a5710f4654ffa193c6e4b01/assets/editor.html#L357",
-      "note": "Default SVG files saved for both 2D fixtures."
+      "note": null
     },
     "pdf-export": {
       "status": "partial",
@@ -446,8 +468,10 @@
       "note": "Print PDF rasterizes the entire editor, including toolbars.",
       "shot": {
         "image": "evidence/erezdraw/f-pdf-export.webp",
-        "caption": "Printed page includes the editor toolbar and caffeine drawing."
-      }
+        "caption": "Printed page includes the editor toolbar and caffeine drawing.",
+        "fromRun": "178f2b5 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "178f2b5"
     },
     "png-export": {
       "status": "partial",
@@ -456,8 +480,10 @@
       "note": "Default output is 276×243 pixels, without DPI metadata.",
       "shot": {
         "image": "evidence/erezdraw/f-png-export.webp",
-        "caption": "Exported PNG of the caffeine drawing."
-      }
+        "caption": "Exported PNG of the caffeine drawing.",
+        "fromRun": "178f2b5 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "178f2b5"
     },
     "clipboard-chemdraw": {
       "status": "no",
@@ -536,50 +562,45 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": "178f2b5",
-    "testedOn": "2026-11-05",
+    "testedVersion": "0.11",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "source",
-    "artifact": "https://codeload.github.com/nathantallen/ErezDraw/zip/178f2b534b74da128a5710f4654ffa193c6e4b01",
+    "artifact": "https://codeload.github.com/nathantallen/ErezDraw/tar.gz/178f2b534b74da128a5710f4654ffa193c6e4b01",
     "ran": true,
     "failure": null,
-    "downloadBytes": 20858221,
-    "installedBytes": 660791296,
+    "downloadBytes": 20810019,
+    "installedBytes": 69554176,
     "captures": [
       {
         "fixture": "simple",
         "result": "failed",
         "input": "smiles",
         "image": "evidence/erezdraw/simple.svg",
-        "note": "SMILES import adds +3 charge; exported MOL fails aromatic sanitization.",
-        "structure": "mismatch"
+        "note": "Three nitrogens acquired positive charges. The exported MOL failed aromatic sanitization.",
+        "structure": null
       },
       {
         "fixture": "complex",
         "result": "ok",
         "input": "smiles",
         "image": "evidence/erezdraw/complex.svg",
-        "note": "Default SMILES layout; exported stereochemistry matches all 11 fixture centers.",
+        "note": "The exported MOL matched the full paclitaxel InChIKey.",
         "structure": "match"
       },
       {
         "fixture": "threed",
         "result": "unsupported",
-        "input": "sdf",
+        "input": "smiles",
         "image": null,
-        "note": "Opens the 3D file as a flat drawing",
+        "note": "No rotatable 3D viewport in the tested interface.",
         "structure": null
       }
     ],
-    "canvas": "evidence/erezdraw/canvas.webp",
+    "canvas": null,
     "canvasLight": "evidence/erezdraw/canvas-light.webp",
     "canvasDark": "evidence/erezdraw/canvas-dark.webp",
-    "themes": {
-      "light": true,
-      "dark": true,
-      "how": "in-app setting",
-      "note": "Dark mode changes surrounding interface; drawing canvas stays white."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 506.74,
       "paclitaxelMb": 509.68,
@@ -592,15 +613,19 @@
       "note": "Published SMILES route; QtWebEngine main and renderer included; native app, no browser baseline."
     },
     "observations": [
-      "Default canvas is white; labels use Arial 10 pt.",
-      "SMILES caffeine gains three positive nitrogen charges.",
-      "Caffeine MOL export fails RDKit aromatic sanitization.",
-      "Paclitaxel retains all 11 fixture stereocenters.",
-      "Default PNG is 276×243 pixels without DPI metadata."
-    ]
+      "ErezDraw 0.11 at commit 178f2b5 ran through its bundled editor in an offscreen LocalPage.",
+      "structure_ops.from_smiles fed StructureActions.apply_structure with the default document settings.",
+      "Native SVG and MOL exports preserved the default drawings without an application window.",
+      "Caffeine gained three positive nitrogen charges and failed MOL sanitization. Paclitaxel matched the complete InChIKey."
+    ],
+    "canvasFromRun": {
+      "light": "178f2b5 on 5 Nov 2026, macOS 27.0.1 arm64",
+      "dark": "178f2b5 on 5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "178f2b5"
   },
   "perf": null,
-  "downloadBytes": 20858221,
+  "downloadBytes": 20810019,
   "references": [
     "https://github.com/nathantallen/ErezDraw"
   ],

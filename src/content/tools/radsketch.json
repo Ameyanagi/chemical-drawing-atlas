@@ -2,7 +2,7 @@
   "id": "p86",
   "slug": "radsketch",
   "name": "RadSketch",
-  "rank": 62,
+  "rank": 67,
   "tier": "alternative",
   "tierReason": "It is a standalone 2D structure and reaction drawing editor with figure export, although implementation defects limit publication use.",
   "summary": "An experimental browser-based chemical structure sketcher with templates, valence checks, and PNG and MOL export.",
@@ -32,7 +32,8 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://github.com/GTeninbaum/RadSketch/releases"
+    "source": "https://github.com/GTeninbaum/RadSketch/releases",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "HTML Canvas 2D with custom JavaScript screen and PNG renderers",
@@ -51,8 +52,10 @@
       "note": "Bond orders stored, but multiple bonds appear single on canvas.",
       "shot": {
         "image": "evidence/radsketch/f-bonds-core.webp",
-        "caption": "Single, double and triple controls above three drawn bonds."
-      }
+        "caption": "Single, Double and Triple controls appear in the bond palette.",
+        "fromRun": "b7450e4 on 31 Dec 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "b7450e4 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "partial",
@@ -61,8 +64,10 @@
       "note": "Wedge and dash draw; no wavy tool; MOL loses stereo.",
       "shot": {
         "image": "evidence/radsketch/f-stereo-bonds.webp",
-        "caption": "Wedge and dash bonds on the canvas."
-      }
+        "caption": "Wedge and dash bonds on the canvas.",
+        "fromRun": "b7450e4 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "b7450e4 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "unknown",
@@ -83,8 +88,10 @@
       "note": "Benzene inserts, but canvas displays its double bonds as single.",
       "shot": {
         "image": "evidence/radsketch/f-rings.webp",
-        "caption": "Ring controls and a six-membered ring on the canvas."
-      }
+        "caption": "Ring buttons include benzene, cyclopentane and cyclohexane.",
+        "fromRun": "b7450e4 on 31 Dec 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "b7450e4 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "unknown",
@@ -105,8 +112,10 @@
       "note": "COOH template inserts; other templates are listed.",
       "shot": {
         "image": "evidence/radsketch/f-templates.webp",
-        "caption": "Template buttons include COOH, glucose and adenine."
-      }
+        "caption": "Template buttons include glucose and adenine.",
+        "fromRun": "b7450e4 on 31 Dec 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "b7450e4 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "custom-templates": {
       "status": "unknown",
@@ -127,7 +136,8 @@
       "note": "Charges and custom labels only; no separate isotope attribute.",
       "shot": {
         "image": "evidence/radsketch/f-atom-labels.webp",
-        "caption": "Element and charge controls beside a structure with labeled atoms."
+        "caption": "Element and charge controls beside a structure with labeled atoms.",
+        "fromRun": "b7450e4 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "radicals": {
@@ -161,14 +171,17 @@
       "note": "Forward and equilibrium arrows drawn.",
       "shot": {
         "image": "evidence/radsketch/f-reaction-arrows.webp",
-        "caption": "Forward and equilibrium arrows on the canvas."
-      }
+        "caption": "Arrow and Equilibrium tools appear below the bond controls.",
+        "fromRun": "b7450e4 on 31 Dec 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "b7450e4 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "mechanism-arrows": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No curved-arrow control found in the interface."
+      "note": "No curved-arrow control found in the interface.",
+      "testedVersion": "b7450e4 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "no",
@@ -261,7 +274,8 @@
       "note": "Flags excessive valence using a limited built-in element table.",
       "shot": {
         "image": "evidence/radsketch/f-valence-check.webp",
-        "caption": "The molecule panel displays a valence indicator reading OK."
+        "caption": "The molecule panel displays a valence indicator reading OK.",
+        "fromRun": "b7450e4 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house",
@@ -278,10 +292,10 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/GTeninbaum/RadSketch/blob/b7450e40a71c6011fc0367f037ba210fcaf929c8/index.html#L872-L891",
-      "note": "Caffeine displayed C8H10N4O2 and 194.19.",
+      "note": null,
       "shot": {
         "image": "evidence/radsketch/f-formula-mass.webp",
-        "caption": "Caffeine structure with formula C8H10N4O2 and molecular weight 194.19."
+        "caption": "Caffeine formula and mass appear below the drawing tools."
       },
       "engine": {
         "library": "In-house",
@@ -298,13 +312,15 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Entering caffeine rendered a two-atom CH5N structure."
+      "note": "Entering caffeine rendered a two-atom CH5N structure.",
+      "testedVersion": "b7450e4 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No naming command found in the interface."
+      "note": "No naming command found in the interface.",
+      "testedVersion": "b7450e4 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -346,7 +362,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No 3D viewer control found."
+      "note": "No 3D viewer control found.",
+      "testedVersion": "b7450e4 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "crystals": {
       "status": "unknown",
@@ -358,7 +375,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No CDXML import or export control found."
+      "note": "No CDXML import or export control found.",
+      "testedVersion": "b7450e4 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "unknown",
@@ -370,20 +388,24 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/GTeninbaum/RadSketch/blob/b7450e40a71c6011fc0367f037ba210fcaf929c8/index.html#L1020-L1043",
-      "note": "MOL export works; no MOL or SDF import control found.",
+      "note": "MOL export omitted stereo. No SDF command found.",
       "engine": {
         "library": "In-house",
         "source": "https://github.com/GTeninbaum/RadSketch/blob/b7450e40a71c6011fc0367f037ba210fcaf929c8/index.html#L1020-L1043"
+      },
+      "shot": {
+        "image": "evidence/radsketch/f-mol-sdf.webp",
+        "caption": "The top bar includes a MOL button."
       }
     },
     "smiles": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/GTeninbaum/RadSketch/blob/b7450e40a71c6011fc0367f037ba210fcaf929c8/index.html#L893-L925",
-      "note": "SMILES input renders; no SMILES output control found.",
+      "note": "SMILES import worked. No SMILES export found.",
       "shot": {
         "image": "evidence/radsketch/f-smiles.webp",
-        "caption": "A SMILES entry and its rendered structure."
+        "caption": "The bottom SMILES field contains the caffeine input."
       },
       "engine": {
         "library": "In-house",
@@ -406,22 +428,24 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No SVG export control found."
+      "note": "No SVG export control found.",
+      "testedVersion": "b7450e4 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "pdf-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No PDF export control found."
+      "note": "No PDF export control found.",
+      "testedVersion": "b7450e4 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "png-export": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/GTeninbaum/RadSketch/blob/b7450e40a71c6011fc0367f037ba210fcaf929c8/index.html#L960-L1004",
-      "note": "PNG exported at 976 by 915 pixels, without resolution controls.",
+      "note": "PNG uses viewport dimensions without a resolution setting.",
       "shot": {
         "image": "evidence/radsketch/f-png-export.webp",
-        "caption": "PNG output showing the exported caffeine structure."
+        "caption": "The top bar includes a PNG button."
       }
     },
     "clipboard-chemdraw": {
@@ -502,7 +526,7 @@
   },
   "hands": {
     "testedVersion": "b7450e4",
-    "testedOn": "2026-11-05",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "hosted",
     "artifact": "https://gteninbaum.github.io/RadSketch/",
@@ -516,7 +540,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/radsketch/simple.png",
-        "note": "Correct connectivity; automatic layout overlaps atoms and bonds.",
+        "note": "Default SMILES layout preserved despite overlapping atoms and bonds.",
         "structure": "match"
       },
       {
@@ -524,7 +548,7 @@
         "result": "failed",
         "input": "smiles",
         "image": "evidence/radsketch/complex.png",
-        "note": "Connectivity preserved, but MOL export loses all 11 specified stereocenters.",
+        "note": "The drawing overlaps. MOL export preserved connectivity and omitted all eleven stereocenters.",
         "structure": "stereo"
       },
       {
@@ -532,7 +556,7 @@
         "result": "unsupported",
         "input": "smiles",
         "image": null,
-        "note": "No 3D view found; skipped as instructed.",
+        "note": "No 3D viewer found.",
         "structure": null
       }
     ],
@@ -543,7 +567,7 @@
       "light": false,
       "dark": true,
       "how": "fixed",
-      "note": null
+      "note": "The drawing canvas was dark. No light option was found."
     },
     "memory": {
       "idleMb": 455.0,
@@ -557,12 +581,12 @@
       "note": null
     },
     "observations": [
-      "Hosted HTML matched repository commit b7450e4; no version string found.",
-      "Caffeine and paclitaxel layouts contain overlapping bonds and atoms.",
-      "Canvas shows multiple bonds as single lines; PNG shows multiple lines.",
-      "The default PNG uses a white background and substantial whitespace.",
-      "MOL exports preserve fixture connectivity but omit paclitaxel stereochemistry."
-    ]
+      "The hosted HTML matched the b7450e40 source commit byte for byte.",
+      "Render read the two SMILES. Labels and bonds overlap.",
+      "PNG exports include the full white viewport. The editor shows a dark canvas.",
+      "MOL export kept connectivity and omitted all eleven paclitaxel stereocenters."
+    ],
+    "measuredVersion": "b7450e4 on 5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": {
     "kind": "web",

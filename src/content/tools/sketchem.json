@@ -2,7 +2,7 @@
   "id": "p104",
   "slug": "sketchem",
   "name": "SketChem",
-  "rank": 75,
+  "rank": 93,
   "tier": "alternative",
   "tierReason": "Its implemented interface focuses on molecular structure input, and publication-grade document output is unverified.",
   "summary": "A browser-based editor for creating and editing 2D chemical structures.",
@@ -32,7 +32,8 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://github.com/itayYaakov/SketChem/releases"
+    "source": "https://github.com/itayYaakov/SketChem/releases",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Custom SVG drawing",

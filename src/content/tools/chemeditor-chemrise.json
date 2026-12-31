@@ -2,7 +2,7 @@
   "id": "p119",
   "slug": "chemeditor-chemrise",
   "name": "Chemeditor (Chemrise)",
-  "rank": 28,
+  "rank": 31,
   "tier": "alternative",
   "tierReason": "It creates complete 2D chemistry documents with editable Ketcher structures, rich text, HTML saving, and PDF printing.",
   "summary": "Browser-based editor for chemistry articles, reaction equations, and embedded molecular structure drawings.",
@@ -32,7 +32,9 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://chemrise.ru/chemeditor/en"
+    "source": "https://chemrise.ru/chemeditor/en",
+    "note": "The embedded editor is Ketcher 3.18.0.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "SVG through Ketcher/Raphaël; Indigo generates SVG and PNG exports",
@@ -51,8 +53,10 @@
       "note": "Drew single, double, and triple bonds.",
       "shot": {
         "image": "evidence/chemeditor-chemrise/f-bonds-core.webp",
-        "caption": "Single, double and triple bonds on the drawing canvas."
-      }
+        "caption": "Single, double and triple bonds on the drawing canvas.",
+        "fromRun": "Ketcher 3.18.0 (build 2026-… on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "Ketcher 3.18.0 (build 2026-…"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -61,8 +65,10 @@
       "note": "Drew solid wedge, hashed wedge, and wavy bonds.",
       "shot": {
         "image": "evidence/chemeditor-chemrise/f-stereo-bonds.webp",
-        "caption": "Solid wedge, hashed wedge and wavy bonds on the canvas."
-      }
+        "caption": "Solid wedge, hashed wedge and wavy bonds on the canvas.",
+        "fromRun": "Ketcher 3.18.0 (build 2026-… on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "Ketcher 3.18.0 (build 2026-…"
     },
     "special-bonds": {
       "status": "yes",
@@ -83,8 +89,10 @@
       "note": "Placed benzene; common ring buttons are available.",
       "shot": {
         "image": "evidence/chemeditor-chemrise/f-rings.webp",
-        "caption": "Benzene and ring buttons in the structure editor."
-      }
+        "caption": "Benzene and ring buttons in the structure editor.",
+        "fromRun": "Ketcher 3.18.0 (build 2026-… on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "Ketcher 3.18.0 (build 2026-…"
     },
     "conformers": {
       "status": "yes",
@@ -102,7 +110,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://chemrise.ru/chemeditor/help",
-      "note": "Placed bicyclo[2.2.1]heptane from structure library."
+      "note": "Placed bicyclo[2.2.1]heptane from structure library.",
+      "testedVersion": "Ketcher 3.18.0 (build 2026-…"
     },
     "custom-templates": {
       "status": "yes",
@@ -123,7 +132,8 @@
       "note": "Ketcher atom properties include labels, charges and isotopes.",
       "shot": {
         "image": "evidence/chemeditor-chemrise/f-atom-labels.webp",
-        "caption": "Atom labels and charge controls in the structure editor."
+        "caption": "Atom labels and charge controls in the structure editor.",
+        "fromRun": "Ketcher 3.18.0 (build 2026-… on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "radicals": {
@@ -145,7 +155,8 @@
       "note": "Lasso, rotate and flip; document insertion controls whole-molecule resizing.",
       "shot": {
         "image": "evidence/chemeditor-chemrise/f-selection-tools.webp",
-        "caption": "Rectangle selection and hand tools beside a caffeine structure."
+        "caption": "Rectangle selection and hand tools beside a caffeine structure.",
+        "fromRun": "Ketcher 3.18.0 (build 2026-… on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "perspective": {
@@ -161,8 +172,10 @@
       "note": "Drew forward and equilibrium arrows.",
       "shot": {
         "image": "evidence/chemeditor-chemrise/f-reaction-arrows.webp",
-        "caption": "Forward and equilibrium arrows on the drawing canvas."
-      }
+        "caption": "Forward and equilibrium arrows on the drawing canvas.",
+        "fromRun": "Ketcher 3.18.0 (build 2026-… on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "Ketcher 3.18.0 (build 2026-…"
     },
     "mechanism-arrows": {
       "status": "yes",
@@ -171,8 +184,10 @@
       "note": "Drew a curved filled arrow.",
       "shot": {
         "image": "evidence/chemeditor-chemrise/f-mechanism-arrows.webp",
-        "caption": "Curved arrow on the structure editor canvas."
-      }
+        "caption": "Curved arrow on the structure editor canvas.",
+        "fromRun": "Ketcher 3.18.0 (build 2026-… on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "Ketcher 3.18.0 (build 2026-…"
     },
     "reaction-data": {
       "status": "yes",
@@ -199,7 +214,8 @@
       "note": "Document toolbar provides fonts, subscripts and superscripts.",
       "shot": {
         "image": "evidence/chemeditor-chemrise/f-rich-text.webp",
-        "caption": "Document editor toolbar with subscript and superscript controls."
+        "caption": "Document editor toolbar with subscript and superscript controls.",
+        "fromRun": "Ketcher 3.18.0 (build 2026-… on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "shapes": {
@@ -252,7 +268,8 @@
       "status": "partial",
       "evidence": "ui",
       "source": null,
-      "note": "Insert Page Break for Printing command."
+      "note": "Insert Page Break for Printing command.",
+      "testedVersion": "Ketcher 3.18.0 (build 2026-…"
     },
     "pictures": {
       "status": "yes",
@@ -294,7 +311,8 @@
       "engine": {
         "library": "Indigo (WebAssembly through ketcher-standalone, calculate)",
         "source": "https://github.com/epam/ketcher/blob/f4f013e1855b71b0cbd37fc79d55b0cbe51c2371/packages/ketcher-standalone/src/infrastructure/services/struct/indigoWorker.ts#L181"
-      }
+      },
+      "testedVersion": "Ketcher 3.18.0 (build 2026-…"
     },
     "properties": {
       "status": "unknown",
@@ -306,13 +324,15 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Open structure rejected caffeine as a name."
+      "note": "Open structure rejected caffeine as a name.",
+      "testedVersion": "Ketcher 3.18.0 (build 2026-…"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No naming command found in drawing or calculation controls."
+      "note": "No naming command found in drawing or calculation controls.",
+      "testedVersion": "Ketcher 3.18.0 (build 2026-…"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -354,10 +374,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/f4f013e1855b71b0cbd37fc79d55b0cbe51c2371/documentation/help.md#3d-viewer",
-      "note": "SDF model rotated in Miew.",
+      "note": null,
       "shot": {
         "image": "evidence/chemeditor-chemrise/f-model-3d.webp",
-        "caption": "Miew viewer showing a molecular model and 3D rotation note."
+        "caption": "Miew viewer showing a molecular model and 3D rotation note.",
+        "fromRun": "Ketcher 3.18.0 (build 2026-… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Miew (JavaScript/WebGL through miew-react)",
@@ -378,7 +399,8 @@
       "engine": {
         "library": "Indigo (WebAssembly through ketcher-standalone)",
         "source": "https://github.com/epam/Indigo/blob/indigo-1.46.0/api/wasm/indigo-ketcher/indigo-ketcher.cpp#L193"
-      }
+      },
+      "testedVersion": "Ketcher 3.18.0 (build 2026-…"
     },
     "cdx": {
       "status": "yes",
@@ -394,7 +416,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/f4f013e1855b71b0cbd37fc79d55b0cbe51c2371/documentation/help.md#working-with-files",
-      "note": "Opened MOL and SDF; saved MOL.",
+      "note": null,
       "engine": {
         "library": "Ketcher (TypeScript MOL V2000 parser/writer); Indigo (WebAssembly for SDF, MOL V3000 and query MOL)",
         "source": "https://github.com/epam/ketcher/blob/f4f013e1855b71b0cbd37fc79d55b0cbe51c2371/packages/ketcher-core/src/application/formatters/formatterFactory.ts#L82"
@@ -404,7 +426,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/f4f013e1855b71b0cbd37fc79d55b0cbe51c2371/documentation/help.md#working-with-files",
-      "note": "Opened SMILES; generated SMILES shown in save preview.",
+      "note": null,
       "engine": {
         "library": "Indigo (WebAssembly through ketcher-standalone)",
         "source": "https://github.com/epam/Indigo/blob/indigo-1.46.0/api/wasm/indigo-ketcher/indigo-ketcher.cpp#L137"
@@ -430,19 +452,21 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/f4f013e1855b71b0cbd37fc79d55b0cbe51c2371/documentation/help.md#working-with-files",
-      "note": "Downloaded SVG exports."
+      "note": null
     },
     "pdf-export": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://chemrise.ru/chemeditor/help",
-      "note": "Print preview opened; host did not invoke print dialog."
+      "note": "Print preview opened; host did not invoke print dialog.",
+      "testedVersion": "Ketcher 3.18.0 (build 2026-…"
     },
     "png-export": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/f4f013e1855b71b0cbd37fc79d55b0cbe51c2371/packages/ketcher-react/src/script/ui/data/schema/options-schema.ts#L38",
-      "note": "PNG saved at 223 × 162; no DPI metadata."
+      "note": "PNG saved at 223 × 162; no DPI metadata.",
+      "testedVersion": "Ketcher 3.18.0 (build 2026-…"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -512,8 +536,8 @@
   ],
   "github": null,
   "hands": {
-    "testedVersion": "Ketcher 3.18.0 (build 2026-…",
-    "testedOn": "2026-11-05",
+    "testedVersion": "Ketcher 3.18.0 (2026-09-02 …",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "hosted",
     "artifact": "https://chemrise.ru/chemeditor/en",
@@ -527,7 +551,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chemeditor-chemrise/simple.svg",
-        "note": "SMILES layout; SVG and MOL saved at defaults.",
+        "note": "Automatic SMILES layout.",
         "structure": "match"
       },
       {
@@ -535,7 +559,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chemeditor-chemrise/complex.svg",
-        "note": "SMILES layout includes an ABS stereochemistry label.",
+        "note": "Automatic SMILES layout.",
         "structure": "match"
       },
       {
@@ -543,19 +567,14 @@
         "result": "ok",
         "input": "sdf",
         "image": "evidence/chemeditor-chemrise/threed.png",
-        "note": "SMILES viewer blank; SDF model rotates; SVG is projection.",
+        "note": "Rotatable SDF model after planar SMILES preview.",
         "structure": "match"
       }
     ],
     "canvas": "evidence/chemeditor-chemrise/canvas.webp",
-    "canvasLight": "evidence/chemeditor-chemrise/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": null
-    },
+    "themes": null,
     "memory": {
       "idleMb": 835.85,
       "paclitaxelMb": 786.07,
@@ -568,12 +587,10 @@
       "note": null
     },
     "observations": [
-      "Ketcher reports build 2026-09-02 13:33:46; parent script is chemeditor.js?26.",
-      "Paclitaxel layout includes an ABS label and wedge bonds.",
-      "Miew displayed explicit hydrogens from the supplied SDF.",
-      "Downloads required a Chrome-like user agent in the isolated WebKit host.",
-      "Print preview worked; the host did not open a print dialog."
-    ]
+      "Chemrise embedded Ketcher 3.18.0. Its setMolecule, getMolfile and generateImage APIs handled the two SMILES fixtures.",
+      "Miew showed a planar SMILES projection and then displayed the supplied 3D SDF with hydrogens."
+    ],
+    "measuredVersion": "Ketcher 3.18.0 (build 2026-…"
   },
   "perf": {
     "kind": "web",

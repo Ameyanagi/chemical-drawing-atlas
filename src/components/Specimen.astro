@@ -6,10 +6,9 @@ interface Props { tool: Tool; fixture: Fixture; index?: number; compact?: boolea
 const { tool, fixture, index = 0, compact = false, zoom = false } = Astro.props;
 const capture = captureOf(tool, fixture);
 const moleculeName = { simple: 'caffeine', complex: 'paclitaxel', threed: 'cholesterol' }[fixture];
-const reason =
-  tool.hands?.ran && capture?.result === 'unsupported' ? (fixture === 'threed' ? 'No 3D view' : 'Could not load this input')
-  : tool.hands?.ran ? capture?.note ?? `Could not show ${moleculeName}`
-  : notRunReason(tool);
+// A recorded note says what actually happened, so it wins over the generic fallback.
+const fallback = capture?.result === 'unsupported' ? (fixture === 'threed' ? 'No 3D view' : 'Could not load this input') : `Could not show ${moleculeName}`;
+const reason = tool.hands?.ran ? capture?.note ?? fallback : notRunReason(tool);
 ---
 {capture?.image
   ? <img class:list={['size-full object-contain', { 'cursor-zoom-in': zoom }]} style={`--i:${index}`} src={href(capture.image)} {...(zoom ? drawingZoom(tool, fixture) : {})} loading="lazy" decoding="async" alt={`${moleculeName} as drawn by ${tool.name} with default settings`} />

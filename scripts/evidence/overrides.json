@@ -43,10 +43,12 @@
       "relation": "original",
       "editor": null,
       "libraries": [
-        "COSMolKit (Rust port of RDKit)"
+        "COSMolKit",
+        "nazuchem",
+        "axtb"
       ],
-      "source": "https://github.com/Ameyanagi/ReShiki/blob/main/NOTICE",
-      "note": "Own Rust canvas. All chemistry is Rust: code ported with custom changes, plus a pinned fork of COSMolKit, a Rust port of RDKit.",
+      "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/NOTICE",
+      "note": "The Rust canvas uses the COSMolKit port of CoordGen for 2D coordinates. nazuchem provides naming, and the full desktop edition includes axtb for xTB calculations.",
       "ported": [
         "RDKit",
         "OPSIN",
@@ -56,8 +58,46 @@
       ]
     },
     "thirdParty": {
-      "summary": "MIT or Apache compatible code. Bundled NMR data is share-alike, ChEBI aliases are CC BY 4.0, and fonts are OFL-1.1 and Bitstream Vera.",
-      "source": "https://github.com/Ameyanagi/ReShiki/blob/main/NOTICE"
+      "summary": "COSMolKit includes the CoordGen port. The full edition includes axtb under LGPL-3.0-or-later. NMR data, aliases and fonts have separate terms.",
+      "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/NOTICE",
+      "notice": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/NOTICE",
+      "libraries": [
+        {
+          "name": "RDKit",
+          "license": "BSD-3-Clause",
+          "source": "https://github.com/rdkit/rdkit/blob/master/license.txt"
+        },
+        {
+          "name": "COSMolKit",
+          "license": "MIT",
+          "source": "https://github.com/cosmol-studio/COSMolKit/blob/main/LICENSE"
+        },
+        {
+          "name": "OPSIN",
+          "license": "MIT",
+          "source": "https://github.com/dan2097/opsin/blob/master/LICENSE.txt"
+        },
+        {
+          "name": "OpenClatura",
+          "license": "MIT",
+          "source": "https://github.com/lamalab-org/openclatura/blob/main/LICENSE"
+        },
+        {
+          "name": "InChI",
+          "license": "MIT",
+          "source": "https://github.com/IUPAC-InChI/InChI/blob/dev/LICENSE"
+        },
+        {
+          "name": "Centres",
+          "license": "BSD-2-Clause",
+          "source": "https://github.com/SiMolecule/centres/blob/develop/LICENSE"
+        },
+        {
+          "name": "axtb",
+          "license": "LGPL-3.0-or-later",
+          "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/NOTICE"
+        }
+      ]
     },
     "languages": [
       "Rust"
@@ -67,17 +107,62 @@
       "database-lookup": {
         "status": "yes",
         "evidence": "tested",
-        "source": "https://github.com/Ameyanagi/ReShiki/releases/tag/v0.14.0",
-        "note": "Look up online… returned caffeine, PubChem CID 2519, after the query was confirmed."
+        "note": "The Python package resolved caffeine online to the PubChem InChIKey. The desktop importer asks before sending a name.",
+        "source": "https://pypi.org/project/reshiki/0.19.0/"
       },
       "python-api": {
         "status": "yes",
         "evidence": "tested",
-        "source": "https://pypi.org/project/reshiki/",
-        "note": "reshiki 0.14.0 from PyPI drew, converted and analysed caffeine."
+        "note": "The 0.19.0 Python package generated all three structures and exported caffeine in six formats.",
+        "source": "https://pypi.org/project/reshiki/0.19.0/"
       },
       "cdx": {
-        "note": "Bounded subset: Open and Copy as offer CDX; structure export does not."
+        "status": "partial",
+        "evidence": "tested",
+        "note": "Wrote a binary CDX file and reopened it with the same caffeine InChIKey. Only a subset of CDX is supported.",
+        "source": "https://reshiki.com/guide/sharing/"
+      },
+      "mol-sdf": {
+        "status": "yes",
+        "evidence": "tested",
+        "note": "Opened caffeine from both MOL and SDF, verified its InChIKey and saved both formats.",
+        "source": "https://reshiki.com/guide/sharing/",
+        "engine": {
+          "library": "Rust MOL and SDF reader and writer",
+          "source": "https://github.com/Ameyanagi/ReShiki/tree/v0.19.0"
+        }
+      },
+      "tlc-tables": {
+        "status": "yes",
+        "evidence": "tested",
+        "note": "Inserted a table with two rows and three columns and edited a cell.",
+        "source": "https://reshiki.com/guide/"
+      },
+      "ts-api": {
+        "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/packages/editor/README.md",
+        "note": "The editor package provides mount and embed. A separate headless package handles conversion and rendering."
+      },
+      "embed": {
+        "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/packages/editor/README.md",
+        "note": "Mount the editor, use the web component or embed it in an iframe."
+      },
+      "name-to-structure": {
+        "engine": {
+          "library": "nazuchem (Rust port of OPSIN) with optional PubChem lookup",
+          "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/NOTICE"
+        }
+      },
+      "structure-to-name": {
+        "engine": {
+          "library": "nazuchem (derived from openclatura 0.4.3)",
+          "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/NOTICE"
+        }
+      },
+      "ai-assistant": {
+        "note": "The desktop assistant requests a Codex sign-in. The signed-out screen was inspected. No prompt was sent."
+      },
+      "image-to-structure": {
+        "note": "The desktop assistant accepts image input and requires sign-in. Recognition of a plain image was not tested."
       }
     },
     "otherLanguages": [
@@ -91,14 +176,41 @@
       }
     ],
     "embed": {
-      "limit": "Browser preview. One editor per page, or use iframes. Printing, assistant and Office need the desktop app.",
-      "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.14.0/packages/editor/README.md"
+      "limit": "One directly mounted editor per page. Use frames for multiple editors. Office integration and the assistant require the desktop app.",
+      "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/packages/editor/README.md"
     },
     "caveats": [
-      "CDX/CDXML interchange covers a subset; CDX can be opened and copied, but not exported as a file.",
-      "Editable Office objects require Windows; the browser omits Office integration, printing and the assistant.",
-      "Some drawings saved by 0.14.0, such as ones with a 3D model made in 0.14.0, cannot be opened in 0.13.1."
-    ]
+      "CDX and CDXML support covers a subset of ChemDraw objects. Caffeine survived a binary CDX export and reopen.",
+      "Editable Office objects require Windows. The browser can print a page PDF, while the assistant requires the desktop app.",
+      "Documents using format versions 60 to 65 require ReShiki 0.19.0."
+    ],
+    "engine": {
+      "rendering": "Iced Canvas and a shared vector scene for SVG, vector PDF and raster PNG",
+      "chemistry": "Rust with COSMolKit for 2D coordinates, nazuchem for naming and native InChI support.",
+      "ui": "Iced 0.14",
+      "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/NOTICE"
+    },
+    "drawingStyle": "JACS Publication",
+    "embedding": {
+      "methods": [
+        "npm package",
+        "web component",
+        "iframe",
+        "script tag"
+      ],
+      "package": "@ameyanagi/reshiki",
+      "limit": "One directly mounted editor per page. Use frames for multiple editors. Office integration and the assistant require the desktop app.",
+      "how": "Mount the editor, use the web component or embed it in an iframe."
+    },
+    "video": {
+      "provider": "link",
+      "url": "https://reshiki.com/media/reshiki-promo.mp4?v=0.13.1",
+      "embed": null,
+      "title": "ReShiki full tour (earlier version, 0.13.1)",
+      "author": null,
+      "linkedFrom": "https://reshiki.com/",
+      "poster": null
+    }
   },
   "p112": {
     "builtOn": {
@@ -202,9 +314,557 @@
     "embed": {
       "status": "partial",
       "limit": "README says an ImGui app can host it, with no steps. C++20 source build."
-    }
+    },
+    "caveats": [
+      "No tagged releases or prebuilt installers; documented builds target Linux and Windows.",
+      "Documents store molecules, without a general figure or page composition model.",
+      "PNG captures the screen canvas; SVG uses a separate RDKit depiction.",
+      "Only the chemistry library was run on macOS. Its SVG exporter drew both 2D fixtures, but the paclitaxel drawing lost all eleven stereocentres."
+    ]
   },
   "p58": {
     "tierReason": "It automates an external Ketcher editor through MCP rather than providing its own publication drawing application, so it is not a standalone drawing tool."
+  },
+  "p66": {
+    "docs": "https://doi.org/10.5281/zenodo.18520070",
+    "price": {
+      "text": "Free for academic and personal use",
+      "source": "https://www.bondcraft.net/"
+    },
+    "summary": "Browser editor for chemical structures, reactions and orbitals, with stereochemistry checks and a 3D viewer for molecules and crystals.",
+    "engine": {
+      "rendering": "HTML Canvas 2D with SVG, PDF and EPS export",
+      "chemistry": "RDKit and CoordGen for imported SMILES, with a fallback to the RDKit layout engine",
+      "ui": "React",
+      "source": "https://www.bondcraft.net/#manual-rules"
+    },
+    "caveats": [
+      "Free use is limited to academic and personal work.",
+      "For editable transfer to ChemDraw on macOS, copy CDXML text and choose Paste Special → CDXML Text in ChemDraw.",
+      "Custom styles stay in the current browser."
+    ],
+    "builtOn": {
+      "relation": "original",
+      "editor": null,
+      "libraries": [
+        "RDKit",
+        "CoordGen"
+      ],
+      "source": "https://www.bondcraft.net/#manual-rules",
+      "note": "Imported SMILES use CoordGen, with the classic RDKit layout as a fallback."
+    },
+    "references": [
+      "https://www.bondcraft.net/",
+      "https://www.bondcraft.net/changelog/",
+      "https://doi.org/10.5281/zenodo.18520070",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/issues/10"
+    ],
+    "embedding": {
+      "methods": [],
+      "package": null,
+      "limit": null,
+      "how": "The developer reports that BondCraft cannot be embedded in other sites."
+    },
+    "renderer": {
+      "origin": "original",
+      "name": "BondCraft Canvas, SVG, PDF and EPS renderer",
+      "language": "JavaScript",
+      "source": "https://www.bondcraft.net/#manual"
+    },
+    "thirdParty": {
+      "summary": "BondCraft uses RDKit and CoordGen for SMILES layout and the Arimo and Tinos fonts for text.",
+      "source": "https://www.bondcraft.net/#manual"
+    },
+    "features": {
+      "bonds-core": {
+        "source": "https://www.bondcraft.net/#manual"
+      },
+      "rings": {
+        "source": "https://www.bondcraft.net/#manual"
+      },
+      "custom-templates": {
+        "source": "https://www.bondcraft.net/assets/main-dTGFL_w5.js"
+      },
+      "keyboard-drawing": {
+        "source": "https://www.bondcraft.net/assets/main-dTGFL_w5.js"
+      },
+      "rich-text": {
+        "source": "https://www.bondcraft.net/assets/main-dTGFL_w5.js"
+      },
+      "valence-check": {
+        "engine": {
+          "library": "In-house",
+          "source": "https://www.bondcraft.net/assets/main-dTGFL_w5.js"
+        }
+      },
+      "stereo-perception": {
+        "engine": {
+          "library": "In-house",
+          "source": "https://www.bondcraft.net/assets/main-dTGFL_w5.js"
+        }
+      },
+      "formula-mass": {
+        "engine": {
+          "library": "In-house",
+          "source": "https://www.bondcraft.net/assets/main-dTGFL_w5.js"
+        }
+      },
+      "polymers": {
+        "source": "https://www.bondcraft.net/assets/main-dTGFL_w5.js"
+      },
+      "biomolecules": {
+        "source": "https://www.bondcraft.net/assets/main-dTGFL_w5.js"
+      },
+      "cdxml": {
+        "engine": {
+          "library": "In-house",
+          "source": "https://www.bondcraft.net/assets/main-dTGFL_w5.js"
+        }
+      },
+      "smiles": {
+        "engine": {
+          "library": "RDKit.js (WebAssembly, import, with CoordGen layout); In-house (export)",
+          "source": "https://www.bondcraft.net/assets/main-dTGFL_w5.js"
+        }
+      }
+    }
+  },
+  "p67": {
+    "name": "Chemweave",
+    "website": "https://nathanohare.github.io/Chemweave/",
+    "repo": "https://github.com/nathanohare/Chemweave",
+    "docs": "https://github.com/nathanohare/Chemweave/tree/v0.1.388/docs",
+    "github": {
+      "url": "https://github.com/nathanohare/Chemweave",
+      "stars": 12,
+      "checkedOn": "2026-12-31",
+      "firstCommit": "2026-10-12",
+      "commits": 2880,
+      "contributors": 6,
+      "pushedAt": "2026-12-31T02:45:49Z",
+      "archived": false
+    },
+    "references": [
+      "https://nathanohare.github.io/Chemweave/",
+      "https://github.com/nathanohare/Chemweave",
+      "https://github.com/nathanohare/Chemweave/releases/tag/v0.1.388"
+    ],
+    "summary": "Previously Chem Illustrator, this editor draws structures, reactions and figures in the browser and on the desktop.",
+    "license": {
+      "kind": "open-source",
+      "spdx": "GPL-3.0-or-later",
+      "text": "GPL version 3 or later, with an Apple App Store distribution exception.",
+      "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.388/README.md#licence"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.388/README.md"
+    },
+    "downloadBytes": 180258377,
+    "renderer": {
+      "origin": "original",
+      "name": "Chemweave Canvas 2D renderer",
+      "language": "TypeScript",
+      "source": "https://github.com/nathanohare/Chemweave/blob/fb2cc2afba4e815be4cbf0bd6324488113fccc76/src/render/renderer.ts#L912"
+    },
+    "builtOn": {
+      "id": "p67",
+      "relation": "original",
+      "editor": null,
+      "libraries": [
+        "RDKit",
+        "OPSIN",
+        "OpenClatura",
+        "OpenChemLib",
+        "cdxmorph"
+      ],
+      "source": "https://github.com/nathanohare/Chemweave/blob/4ebd676997123e6829f5f4a0c1e75e644f821089/src/main.ts#L344",
+      "note": "Custom Canvas editor; cdxmorph port provides reaction animation."
+    },
+    "engine": {
+      "rendering": "HTML Canvas 2D with custom SVG, EMF and PDF vector exporters",
+      "chemistry": "RDKit (WebAssembly), OPSIN, OpenClatura and OpenChemLib",
+      "ui": "Custom TypeScript DOM/CSS interface; Tauri desktop WebView",
+      "source": "https://github.com/nathanohare/Chemweave/blob/fb2cc2afba4e815be4cbf0bd6324488113fccc76/docs/developers.md"
+    },
+    "thirdParty": {
+      "source": "https://github.com/nathanohare/Chemweave/blob/fb2cc2afba4e815be4cbf0bd6324488113fccc76/public/nmr/NOTICE.md",
+      "notice": "https://github.com/nathanohare/Chemweave/blob/v0.1.388/THIRD-PARTY-NOTICES.md"
+    },
+    "features": {
+      "office-ole": {
+        "note": "On Windows, Office objects reopen in Chemweave. Saving updates the Office document.",
+        "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.388/docs/guide/files-and-sharing.md#editing-drawings-inside-word-powerpoint-and-excel-windows"
+      }
+    }
+  },
+  "p117": {
+    "license": {
+      "kind": "open-source",
+      "spdx": "GPL-3.0-or-later",
+      "text": "GNU GPL version 3 or later",
+      "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package.json"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/LICENSE"
+    },
+    "docs": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/README.md",
+    "references": [
+      "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/LICENSE",
+      "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/README.md",
+      "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package.json"
+    ],
+    "caveats": [
+      "The released editor dialog ran in a minimal Chromium host. We did not test integration with a running Obsidian vault.",
+      "The Ketcher editor reported Indigo 1.49.0.0. Its 3D view needed the supplied SDF coordinates."
+    ],
+    "features": {
+      "cleanup": {
+        "engine": {
+          "library": "Indigo 1.49.0 (C++ compiled to WebAssembly, indigo-ketcher through ketcher-standalone 3.21.0)",
+          "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
+        }
+      },
+      "valence-check": {
+        "engine": {
+          "library": "Ketcher 3.21.0 (TypeScript calcValence/badConn live warnings); Indigo 1.49.0 (WebAssembly explicit structure check)",
+          "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
+        }
+      },
+      "stereo-perception": {
+        "engine": {
+          "library": "Indigo 1.49.0 (C++ compiled to WebAssembly, calculateCip through ketcher-standalone 3.21.0)",
+          "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
+        }
+      },
+      "formula-mass": {
+        "engine": {
+          "library": "Indigo 1.49.0 (WebAssembly via Ketcher calculate); OpenChemLib JS 9.26.0 fallback; CACTUS and PubChem remote HTTP fallbacks; In-house rough estimate as final fallback",
+          "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
+        }
+      },
+      "properties": {
+        "engine": {
+          "library": "OpenChemLib JS 9.26.0 (bundled Java-to-JavaScript library, MoleculeProperties.logP and polarSurfaceArea)",
+          "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
+        }
+      },
+      "cdxml": {
+        "engine": {
+          "library": "Indigo 1.49.0 (C++ compiled to WebAssembly, CDXML import/export through Ketcher 3.21.0)",
+          "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
+        }
+      },
+      "cdx": {
+        "engine": {
+          "library": "Indigo 1.49.0 (C++ compiled to WebAssembly, CDX import/export through Ketcher 3.21.0)",
+          "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
+        }
+      },
+      "mol-sdf": {
+        "engine": {
+          "library": "Ketcher 3.21.0 (TypeScript MolSerializer for ordinary MOL V2000); Indigo 1.49.0 (WebAssembly for query MOL, V3000 and SDF); OpenChemLib JS 9.26.0 (MOL parsing helpers)",
+          "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
+        }
+      },
+      "smiles": {
+        "engine": {
+          "library": "Indigo 1.49.0 (C++ compiled to WebAssembly, SMILES import/export via Ketcher); OpenChemLib JS 9.26.0 (SMILES parsing and MOL-to-SMILES helper)",
+          "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
+        }
+      },
+      "inchi": {
+        "engine": {
+          "library": "Indigo 1.49.0 with indigo-inchi/InChI (C/C++ compiled into indigo-ketcher WebAssembly)",
+          "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
+        }
+      }
+    },
+    "engine": {
+      "rendering": "SVG through Ketcher/Raphael, Indigo exports, and SmilesDrawer; optional HTML canvas previews.",
+      "chemistry": "Indigo via Ketcher standalone, and OpenChemLib.",
+      "ui": "React within Obsidian.",
+      "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
+    },
+    "builtOn": {
+      "id": "p117",
+      "relation": "wrapper",
+      "editor": "Ketcher",
+      "libraries": [
+        "Ketcher",
+        "Indigo",
+        "OpenChemLib",
+        "SmilesDrawer",
+        "Miew"
+      ],
+      "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json",
+      "note": "Embeds packaged Ketcher; Indigo supplies chemistry, OpenChemLib properties, SmilesDrawer previews, and Miew 3D."
+    },
+    "renderer": {
+      "origin": "borrowed",
+      "name": "Ketcher/Raphaël, SmilesDrawer, and Indigo",
+      "language": "TypeScript",
+      "source": "https://github.com/ruzx/obsidian-chemedit/blob/1.8.0/package-lock.json"
+    }
+  },
+  "p137": {
+    "name": "ZeanDraw",
+    "caveats": [
+      "The SMILES dialog warns that stereo markers are ignored. Our exported paclitaxel MOL still matched the full reference InChIKey.",
+      "The native project format preserves text and arrows."
+    ],
+    "features": {
+      "smiles": {
+        "engine": {
+          "library": "In-house JavaScript parser and writer",
+          "source": "https://zeanium.net/draw/"
+        },
+        "note": "All three SMILES loaded. The paclitaxel MOL matched, but the cholesterol MOL differed in stereochemistry."
+      }
+    }
+  },
+  "p50": {
+    "caveats": [
+      "The original Windows release is no longer publicly accessible.",
+      "The separate Elk_Draw entry covers its author’s ELG edition and current downloads."
+    ]
+  },
+  "p11": {
+    "drawingStyle": "ACS",
+    "caveats": [
+      "The macOS download builds the app locally with Apple’s command line tools.",
+      "Reactio reported a stereo drawing warning for paclitaxel even though the exported molecular record retained the full InChIKey.",
+      "The local API and MCP integration need a separate add-on."
+    ]
+  },
+  "p74": {
+    "caveats": [
+      "The Windows ZIP contains a portable 64-bit executable.",
+      "Print resolution and vector PDF output were not confirmed."
+    ]
+  },
+  "p22": {
+    "caveats": [
+      "The macOS 2.1.1 bundle needed external Open Babel format plug-ins for SMILES and MOL in our test.",
+      "The SVGs embed bitmaps. All three exported MOL records differed from the reference structures."
+    ]
+  },
+  "p85": {
+    "caveats": [
+      "The installed wheel and source checkout have different version numbers. This test used the wheel.",
+      "Invoking the batch methods directly avoided a Python 3 argument decoding error in the command-line launcher."
+    ]
+  },
+  "p90": {
+    "caveats": [
+      "The hosted editor displayed its sample but did not replace it after either fixture import.",
+      "npm declares ISC, while the repository LICENSE contains GPL-3.0.",
+      "README's CSS-only rendering claim conflicts with SVG code; advertised image exports lack released handlers."
+    ]
+  },
+  "p18": {
+    "caveats": [
+      "Legacy app is deprecated and receives only critical bug fixes.",
+      "These drawings come from the v2.4.6 MolPad and GLmol components running locally. The hosted service was not tested.",
+      "The paclitaxel MOL preserved the full structure, but its SMILES export changed connectivity.",
+      "Structure images export as PNG; SVG export, reaction mechanisms and custom styles are unavailable.",
+      "The newer MolView at molview.com has separate features and pricing."
+    ]
+  },
+  "p61": {
+    "caveats": [
+      "Glass is an embeddable sketcher without a packaged release.",
+      "The current revision (e210ea7a) has a duplicate declaration in fileIO.js. These drawings use the earlier, unmodified revision 6b984585.",
+      "The editor used the supplied MOL coordinates. It rejected both test SMILES."
+    ]
+  },
+  "p109": {
+    "summary": "A legacy Java editor for 2D structures and animated reaction presentations, distributed as an applet and a standalone program.",
+    "tierReason": "The standalone application draws chemical structures, text and shapes. Its MOL reader lost bonds in both tests.",
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": true,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "appKind": {
+      "desktop": true,
+      "web": true
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": null,
+      "ui": "Java Swing desktop application and legacy applet",
+      "source": "https://knalltundstinkt.de/Download/MyChemiSE/MyChemiSE.jnlp"
+    },
+    "caveats": [
+      "The browser edition requires an obsolete Java plug-in. The standalone Java build ran on macOS.",
+      "The exported PNGs show broken bonds after MOL import. Neither saved structure passed valence checks.",
+      "The latest release and licensing terms remain unconfirmed."
+    ]
+  },
+  "p19": {
+    "caveats": [
+      "The December build required acceptance of its terms before the editor would open. These drawings are from the earlier November run.",
+      "Free cannot save diagrams; Student excludes custom styling and SVG/SDF/XYZ export.",
+      "Standard allows 10 SVG exports monthly; for-profit content creation requires Publisher.",
+      "New MolView.com excludes legacy crystal-lattice and protein viewers."
+    ]
+  },
+  "p28": {
+    "caveats": [
+      "The hosted Composer demo reported 0.9.9. These images use the 1.0.4 package with the included Open Babel adapter.",
+      "Starting from SMILES changed stereochemistry in both paclitaxel and cholesterol. The separately supplied cholesterol SDF retained its full InChIKey.",
+      "Stereo perception reports parity rather than R/S or E/Z labels."
+    ]
+  },
+  "p88": {
+    "caveats": [
+      "Minimal drawing prototype with no tagged release; ring grafting onto bonds is explicitly unimplemented.",
+      "Both SMILES imports and MOL exports worked. Custom labels and implicit hydrogen display remain limited.",
+      "README lists vector copying as unfinished; implemented SVG clipboard serialization omits required external drawing styles."
+    ]
+  },
+  "p68": {
+    "summary": "A local browser editor with a Rust CLI for drawing structures, annotating figures and exporting multipage PDFs.",
+    "tierReason": "Chemifree supports annotated figures and page layout. Complex stereochemical structures can still import on a grid and lose stereo information in picture exports.",
+    "caveats": [
+      "The tested build runs from source with a local service.",
+      "Paclitaxel imported on a grid. Its SVG export required consent to omit stored stereochemistry.",
+      "CDX and CDXML drawing exports use the first molecular placement. Extra placements, graphics and captions trigger loss warnings."
+    ],
+    "docs": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md",
+    "references": [
+      "https://github.com/EunhakChoi/chemifree",
+      "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/README.md",
+      "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md"
+    ],
+    "engine": {
+      "rendering": "The browser uses SVG. The service exports SVG, rasterizes it with resvg for PNG and uses krilla for PDF.",
+      "chemistry": "In-house Rust models for bounded valence, aromaticity, identity, stereochemistry and formula/mass calculations.",
+      "ui": "React and TypeScript with shadcn/ui (Base UI), Tailwind CSS and Vite.",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/README.md#L325-L329"
+    },
+    "renderer": {
+      "origin": "original",
+      "name": "Chemifree SVG DrawingLayer",
+      "language": "TypeScript",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/apps/web/src/editor/structure-canvas.tsx#L1333-L1357"
+    },
+    "builtOn": {
+      "id": "p68",
+      "relation": "original",
+      "editor": null,
+      "libraries": [],
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/apps/web/src/editor/structure-canvas.tsx#L1333-L1357",
+      "note": "Custom SVG canvas and in-house Rust chemistry."
+    },
+    "thirdParty": {
+      "summary": "MIT and ISC UI components, OFL Geist and Liberation fonts, resvg for PNG and krilla for PDF.",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/THIRD_PARTY_NOTICES.md",
+      "notice": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/THIRD_PARTY_NOTICES.md"
+    },
+    "features": {
+      "rings": {
+        "status": "partial",
+        "evidence": "docs",
+        "note": "Five- and six-carbon rings can attach to atoms. Six-membered rings allow alternating bonds.",
+        "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/README.md#L12-L56"
+      },
+      "templates": {
+        "status": "no",
+        "evidence": "docs",
+        "note": "Reusable fragments come from user files. No built-in template library is documented.",
+        "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/README.md#L20-L34"
+      },
+      "custom-templates": {
+        "status": "yes",
+        "evidence": "docs",
+        "note": "Save selected components as native fragment files and insert or attach them later.",
+        "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/README.md#L20-L41"
+      },
+      "abbreviations": {
+        "status": "partial",
+        "evidence": "docs",
+        "note": "Collapse and expand terminal Et while retaining the underlying carbon atoms.",
+        "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L195-L205"
+      },
+      "selection-tools": {
+        "status": "partial",
+        "evidence": "docs",
+        "note": "Marquee selection supports movement, rotation and reflection.",
+        "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/README.md#L84-L90"
+      },
+      "perspective": {
+        "status": "no",
+        "evidence": "docs",
+        "note": "The 2D drawing stays independent of stored 3D coordinates.",
+        "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1424-L1435"
+      },
+      "reaction-data": {
+        "status": "no",
+        "evidence": "docs",
+        "note": "Arrow styles do not assign reaction roles.",
+        "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1288-L1298"
+      },
+      "orbitals": {
+        "status": "yes",
+        "evidence": "docs",
+        "note": "Place and rotate s, p, hybrid and d orbital shapes or scientific symbols.",
+        "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1312-L1349"
+      },
+      "rich-text": {
+        "status": "yes",
+        "evidence": "docs",
+        "note": "Single-line Unicode captions support subscripts, superscripts, emphasis, font, size and color by run.",
+        "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L3478-L3509"
+      },
+      "align": {
+        "status": "yes",
+        "evidence": "docs",
+        "note": "Align whole objects or groups and distribute them with equal gaps.",
+        "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1538-L1548"
+      },
+      "color": {
+        "status": "yes",
+        "evidence": "docs",
+        "note": "Set stroke and fill colors on individual graphics.",
+        "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1300-L1310"
+      },
+      "color-highlight": {
+        "status": "partial",
+        "evidence": "source",
+        "note": "Selection and hover highlights are temporary canvas overlays.",
+        "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/apps/web/src/editor/structure-canvas.tsx#L1084-L1103"
+      },
+      "pictures": {
+        "status": "yes",
+        "evidence": "docs",
+        "note": "Embed static PNG images as independent drawing objects.",
+        "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L645-L663"
+      },
+      "inchi": {
+        "status": "partial",
+        "evidence": "docs",
+        "note": "Standard InChI and InChIKey generation requires a separately configured Linux library.",
+        "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L2240-L2248"
+      },
+      "clipboard-chemdraw": {
+        "status": "unknown",
+        "evidence": "docs",
+        "note": "The web editor copies and imports CDXML text. Direct exchange with ChemDraw remains unverified.",
+        "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/README.md#L96"
+      },
+      "mcp-agents": {
+        "status": "yes",
+        "evidence": "docs",
+        "note": "The chemifree-mcp adapter connects local clients to the running API over stdio.",
+        "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/README.md#L170-L176"
+      }
+    }
   }
 }

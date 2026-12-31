@@ -33,7 +33,9 @@ bun run test    # generated pages and internal links
 | `evidence/fixtures/` | Test molecules from PubChem, built by `scripts/evidence/make-fixtures.py` |
 | `evidence/CAPTURE.md` | The brief for each hands-on run |
 | `scripts/evidence/tiers.json` | Which tools are compared and which are only listed |
+| `scripts/evidence/additions.json` | Sourced entries added since the original research pass |
 | `scripts/evidence/overrides.json` | Hand-written corrections applied last |
+| `evidence/versions.json` | Dated release checks, including unnumbered and historical builds |
 | `evidence/*.md` | The brief for each research and capture pass |
 | `evidence/perf.json` | Measured startup and page size |
 | `src/content/tools/*.json` | Generated records the site reads |
@@ -41,7 +43,19 @@ bun run test    # generated pages and internal links
 
 `evidence/raw/` and `evidence/downloads/` hold run output and are not committed.
 
-Research and capture run through Codex: `scripts/evidence/run-research.py` makes one read-only job per tool, and `scripts/evidence/run-capture.py` drives each app one at a time. `scripts/evidence/merge.py` then combines the results. Hands-on results win over documentation, and it checks any exported structure against PubChem's InChIKey.
+For a full research pass, `scripts/evidence/run-research.py` makes one read-only job per tool and `scripts/evidence/run-capture.py` drives each app in turn. `scripts/evidence/merge.py` combines the results and checks readable structure exports against PubChem's InChIKeys.
+
+For a metadata update, edit the source tables above and run `uv run scripts/evidence/merge.py --refresh`. This keeps the existing captures and needs no local research archive. The release check and the version used for a drawing can differ. See the [December 2026 run notes](evidence/REFRESH-2026-12-31.md).
+
+To replace selected drawings, prepare complete local runs in `evidence/raw/<id>/` following [the capture brief](evidence/CAPTURE.md). Give the merge command only the IDs of those runs.
+
+```sh
+uv run --with playwright playwright install chromium
+uv run scripts/evidence/merge.py --refresh p02 p66
+bun run check && bun run build && bun run test
+```
+
+For an incremental update, include a new memory reading in the run manifest's `memory` field only if it was measured during that run. Older readings and retained screenshots keep their original attribution.
 
 ChemDraw is published as exported drawings only, because its license restricts republishing its interface and bundled images. `scripts/check-content.mjs` enforces this and the first and second listing positions.
 

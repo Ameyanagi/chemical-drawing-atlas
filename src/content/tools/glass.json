@@ -2,7 +2,7 @@
   "id": "p61",
   "slug": "glass",
   "name": "Glass",
-  "rank": 79,
+  "rank": 92,
   "tier": "embeddable",
   "tierReason": "Glass is primarily a JavaScript sketcher and viewer library intended for embedding in web pages.",
   "summary": "A JavaScript library for embedding chemical structure and reaction drawing in web pages.",
@@ -32,7 +32,8 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://github.com/joe-glass/glass/releases"
+    "source": "https://github.com/joe-glass/glass/releases",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "HTML5 Canvas 2D",
@@ -51,8 +52,10 @@
       "note": "Single, double, triple drawn; history raises errors.",
       "shot": {
         "image": "evidence/glass/f-bonds-core.webp",
-        "caption": "Triple bond and benzene ring on the drawing canvas."
-      }
+        "caption": "Triple bond and benzene ring on the drawing canvas.",
+        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "partial",
@@ -61,8 +64,10 @@
       "note": "Wedge and hash applied; no wavy tool visible.",
       "shot": {
         "image": "evidence/glass/f-stereo-bonds.webp",
-        "caption": "Solid wedge on the canvas with the wedge tool selected."
-      }
+        "caption": "Solid wedge on the canvas with the wedge tool selected.",
+        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "unknown",
@@ -83,8 +88,10 @@
       "note": "Six-membered and benzene rings drawn.",
       "shot": {
         "image": "evidence/glass/f-rings.webp",
-        "caption": "Benzene ring on the canvas beside ring tools."
-      }
+        "caption": "Benzene ring on the canvas beside ring tools.",
+        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "unknown",
@@ -102,7 +109,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No templates beyond ring tools visible."
+      "note": "No templates beyond ring tools visible.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "custom-templates": {
       "status": "unknown",
@@ -150,13 +158,15 @@
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/joe-glass/glass/blob/e210ea7a1b88c87ff98ea1793ad29417e43061bc/canvasfn.js",
-      "note": "Forward arrow drag failed with JavaScript error."
+      "note": "Forward arrow drag failed with JavaScript error.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "mechanism-arrows": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No curved arrow tool visible."
+      "note": "No curved arrow tool visible.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "yes",
@@ -258,7 +268,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No formula or mass command visible."
+      "note": "No formula or mass command visible.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "properties": {
       "status": "unknown",
@@ -270,13 +281,15 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No name input command visible."
+      "note": "No name input command visible.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No naming command visible."
+      "note": "No naming command visible.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -318,7 +331,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No 3D view control visible."
+      "note": "No 3D view control visible.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "crystals": {
       "status": "unknown",
@@ -330,7 +344,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No CDXML option in import or export dialog."
+      "note": "No CDXML option in import or export dialog.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "unknown",
@@ -339,16 +354,16 @@
       "note": null
     },
     "mol-sdf": {
-      "status": "no",
+      "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/joe-glass/glass/blob/e210ea7a1b88c87ff98ea1793ad29417e43061bc/README.md#functions-currently-included",
-      "note": "MOL import and export failed; SDF not tested."
+      "source": "https://github.com/joe-glass/glass/tree/6b9845857b42fbbd52b6c19d794e7b658b157046",
+      "note": "Read and wrote both MOL files. SDF export untested."
     },
     "smiles": {
       "status": "no",
       "evidence": "tested",
-      "source": "https://github.com/joe-glass/glass/blob/e210ea7a1b88c87ff98ea1793ad29417e43061bc/README.md#functions-currently-included",
-      "note": "SMILES import and export failed."
+      "source": "https://github.com/joe-glass/glass/tree/6b9845857b42fbbd52b6c19d794e7b658b157046",
+      "note": "The I/O dialog rejected the two test SMILES. Both MOL files opened successfully."
     },
     "inchi": {
       "status": "unknown",
@@ -366,19 +381,22 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No SVG option in export dialog."
+      "note": "No SVG option in export dialog.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "pdf-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No PDF option in export dialog."
+      "note": "No PDF option in export dialog.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "png-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No PNG option in export dialog."
+      "note": "No PNG option in export dialog.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -442,9 +460,9 @@
     }
   },
   "caveats": [
-    "Requires webpage integration and jQuery; no tagged releases or packaged application.",
-    "The expected GitHub Pages demo could not be reached on 2026-11-05.",
-    "Main-branch fileIO.js has a duplicate let declaration that prevents JavaScript parsing."
+    "Glass is an embeddable sketcher without a packaged release.",
+    "The current revision (e210ea7a) has a duplicate declaration in fileIO.js. These drawings use the earlier, unmodified revision 6b984585.",
+    "The editor used the supplied MOL coordinates. It rejected both test SMILES."
   ],
   "github": {
     "url": "https://github.com/joe-glass/glass",
@@ -457,50 +475,45 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": null,
-    "testedOn": "2026-11-05",
-    "platform": "macOS 27.0.1 arm64",
-    "route": "hosted",
-    "artifact": "https://github.com/joe-glass/glass",
+    "testedVersion": "commit 6b984585",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium",
+    "route": "source",
+    "artifact": "https://codeload.github.com/joe-glass/glass/tar.gz/6b9845857b42fbbd52b6c19d794e7b658b157046",
     "ran": true,
     "failure": null,
-    "downloadBytes": null,
-    "installedBytes": null,
+    "downloadBytes": 69615,
+    "installedBytes": 348160,
     "captures": [
       {
         "fixture": "simple",
-        "result": "failed",
+        "result": "ok",
         "input": "mol",
-        "image": null,
-        "note": "SMILES and MOL imports failed; file I/O script did not load.",
-        "structure": null
+        "image": "evidence/glass/simple.png",
+        "note": "Supplied MOL coordinates. The exported MOL matched the full reference InChIKey.",
+        "structure": "match"
       },
       {
         "fixture": "complex",
-        "result": "failed",
+        "result": "ok",
         "input": "mol",
-        "image": null,
-        "note": "SMILES and MOL imports failed; file I/O script did not load.",
-        "structure": null
+        "image": "evidence/glass/complex.png",
+        "note": "Supplied MOL coordinates. The exported MOL matched the full reference InChIKey.",
+        "structure": "match"
       },
       {
         "fixture": "threed",
         "result": "unsupported",
-        "input": "sdf",
+        "input": null,
         "image": null,
-        "note": "No 3D view found in the editor.",
+        "note": "No 3D viewer appeared in the sketcher.",
         "structure": null
       }
     ],
     "canvas": "evidence/glass/canvas.webp",
-    "canvasLight": "evidence/glass/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": "MOL import fails; molecule absent from screenshot."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 72.31,
       "paclitaxelMb": null,
@@ -513,12 +526,13 @@
       "note": "MOL import failed: importMol is not a function; molecule absent."
     },
     "observations": [
-      "No HTML demo was bundled; the repository was embedded in a minimal local page.",
-      "The fileIO.js script fails to parse because index2 is declared twice.",
-      "MOL import reports that importMol is not a function.",
-      "Drawing changes appear, but each canvas mousedown raises an exportGlass error.",
-      "The export dialog offers Glass, Mol2000 and SMILES; all failed."
-    ]
+      "Tested the complete upstream 6b984585 sketcher, an earlier untagged revision.",
+      "The current e210ea7a revision fails to parse. This earlier revision required no edits.",
+      "The I/O dialog rejected both SMILES and opened the supplied MOL coordinates.",
+      "Only the zoom changed. The PNGs are canvas crops from the sketcher.",
+      "Both MOL exports matched their full reference InChIKeys. Native Glass files are also saved."
+    ],
+    "measuredVersion": "5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": {
     "kind": "web",
@@ -527,7 +541,7 @@
     "loadMs": 294,
     "transferBytes": 2220020
   },
-  "downloadBytes": null,
+  "downloadBytes": 69615,
   "references": [
     "https://github.com/joe-glass/glass",
     "https://github.com/joe-glass/glass/blob/e210ea7a1b88c87ff98ea1793ad29417e43061bc/README.md"

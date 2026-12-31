@@ -2,7 +2,7 @@
   "id": "p78",
   "slug": "molecule-builder",
   "name": "Molecule Builder (OvOHongYu)",
-  "rank": 37,
+  "rank": 41,
   "tier": "alternative",
   "tierReason": "A standalone 2D molecule editor with cleanup and vector figure export, despite its limited chemistry scope.",
   "summary": "A browser-based workbench for drawing small organic molecules and assembling reaction schemes.",
@@ -32,7 +32,8 @@
   "version": {
     "name": "v0.1.0",
     "date": "2026-09-13",
-    "source": "https://github.com/OvOHongYu/molecule-builder/releases/tag/v0.1.0"
+    "source": "https://github.com/OvOHongYu/molecule-builder/releases/tag/v0.1.0",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Custom SVG rendering; serialized SVG, browser-print PDF, and HTML canvas rasterization for PNG.",
@@ -51,8 +52,10 @@
       "note": "Added and changed single, double and triple bonds.",
       "shot": {
         "image": "evidence/molecule-builder/f-bonds-core.webp",
-        "caption": "Selected bond with single, double and triple bond controls."
-      }
+        "caption": "Selected bond with single, double and triple bond controls.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "no",
@@ -79,8 +82,10 @@
       "note": "Phenyl group inserts a benzene ring; no ring-size tools visible.",
       "shot": {
         "image": "evidence/molecule-builder/f-rings.webp",
-        "caption": "Ethylbenzene drawing with an aromatic ring."
-      }
+        "caption": "Ethylbenzene drawing with an aromatic ring.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "unknown",
@@ -101,8 +106,10 @@
       "note": "Fixed functional groups and phenyl insert; no broader template library.",
       "shot": {
         "image": "evidence/molecule-builder/f-templates.webp",
-        "caption": "Ethylbenzene drawing beside functional-group replacement controls."
-      }
+        "caption": "Ethylbenzene drawing beside functional-group replacement controls.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "custom-templates": {
       "status": "partial",
@@ -111,8 +118,10 @@
       "note": "Library saves and reloads whole molecules, replacing the drawing.",
       "shot": {
         "image": "evidence/molecule-builder/f-custom-templates.webp",
-        "caption": "Ethane drawing and save-to-molecule-library button."
-      }
+        "caption": "Ethane drawing and save-to-molecule-library button.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "abbreviations": {
       "status": "yes",
@@ -121,8 +130,10 @@
       "note": "Ph group expands into a chemically recognized phenyl ring.",
       "shot": {
         "image": "evidence/molecule-builder/f-abbreviations.webp",
-        "caption": "Ethylbenzene drawing and Ph group replacement control."
-      }
+        "caption": "Ethylbenzene drawing and Ph group replacement control.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "atom-labels": {
       "status": "partial",
@@ -131,7 +142,8 @@
       "note": "Fixed element buttons; no charge or isotope editing controls.",
       "shot": {
         "image": "evidence/molecule-builder/f-atom-labels.webp",
-        "caption": "Selected atom and element replacement buttons."
+        "caption": "Selected atom and element replacement buttons.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "radicals": {
@@ -153,8 +165,10 @@
       "note": "Individual atom and bond selection; no lasso or transforms visible.",
       "shot": {
         "image": "evidence/molecule-builder/f-selection-tools.webp",
-        "caption": "Selected bond with its properties and bond-order controls."
-      }
+        "caption": "Selected bond with its properties and bond-order controls.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "perspective": {
       "status": "unknown",
@@ -172,7 +186,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No curved arrow control found."
+      "note": "No curved arrow control found.",
+      "testedVersion": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "yes",
@@ -218,12 +233,12 @@
     },
     "cleanup": {
       "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/OvOHongYu/molecule-builder/blob/4e260930e92e80f115aa174b184ee76889e5ed02/docs/%E7%94%A8%E6%88%B7%E6%89%8B%E5%86%8C.md#L156-L177",
+      "evidence": "ui",
+      "source": "https://github.com/OvOHongYu/molecule-builder/releases/tag/v0.1.0",
       "note": null,
       "shot": {
         "image": "evidence/molecule-builder/f-cleanup.webp",
-        "caption": "Automatic layout button beside an ethylbenzene drawing."
+        "caption": "The layout panel offers automatic layout."
       },
       "engine": {
         "library": "In-house (TypeScript ring and chain layout, alignment and spacing)",
@@ -274,7 +289,8 @@
       "engine": {
         "library": "In-house (TypeScript valence tables and bond-order checks)",
         "source": "https://github.com/OvOHongYu/molecule-builder/blob/4e260930e92e80f115aa174b184ee76889e5ed02/src/engine/valence.ts#L89-L123"
-      }
+      },
+      "testedVersion": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-perception": {
       "status": "no",
@@ -289,12 +305,14 @@
       "note": "Formula updates; molecular mass is not displayed.",
       "shot": {
         "image": "evidence/molecule-builder/f-formula-mass.webp",
-        "caption": "Ethylbenzene drawing and molecular formula C8H10."
+        "caption": "Ethylbenzene drawing and molecular formula C8H10.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (TypeScript; molecular formula only, no mass calculation)",
         "source": "https://github.com/OvOHongYu/molecule-builder/blob/4e260930e92e80f115aa174b184ee76889e5ed02/src/engine/descriptors.ts#L13-L44"
-      }
+      },
+      "testedVersion": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "properties": {
       "status": "unknown",
@@ -306,7 +324,8 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Typing caffeine into the name field left ethane unchanged."
+      "note": "Typing caffeine into the name field left ethane unchanged.",
+      "testedVersion": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "yes",
@@ -315,12 +334,14 @@
       "note": "Changing ethane to ethene updated the IUPAC name.",
       "shot": {
         "image": "evidence/molecule-builder/f-structure-to-name.webp",
-        "caption": "Ethylbenzene drawing and IUPAC name."
+        "caption": "Ethylbenzene drawing and IUPAC name.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (TypeScript IUPAC and Chinese naming rules); PubChem PUG REST and NCI CACTUS (remote server fallbacks)",
         "source": "https://github.com/OvOHongYu/molecule-builder/blob/4e260930e92e80f115aa174b184ee76889e5ed02/src/engine/naming.ts#L39-L61"
-      }
+      },
+      "testedVersion": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -362,7 +383,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No 3D view control found."
+      "note": "No 3D view control found.",
+      "testedVersion": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "crystals": {
       "status": "unknown",
@@ -374,7 +396,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No CDXML import or export control found."
+      "note": "No CDXML import or export control found.",
+      "testedVersion": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "unknown",
@@ -389,12 +412,14 @@
       "note": "MOL exports, but RDKit rejects coordinates; no import or SDF control.",
       "shot": {
         "image": "evidence/molecule-builder/f-mol-sdf.webp",
-        "caption": "MOL export button beside an ethylbenzene drawing."
+        "caption": "MOL export button beside an ethylbenzene drawing.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (TypeScript V2000 MOL writer; user export only, no SDF workflow)",
         "source": "https://github.com/OvOHongYu/molecule-builder/blob/4e260930e92e80f115aa174b184ee76889e5ed02/src/engine/serialize.ts#L34-L74"
-      }
+      },
+      "testedVersion": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "smiles": {
       "status": "partial",
@@ -403,12 +428,14 @@
       "note": "SMILES exports; pasting fixture SMILES did not import.",
       "shot": {
         "image": "evidence/molecule-builder/f-smiles.webp",
-        "caption": "Ethylbenzene drawing and its SMILES identifier."
+        "caption": "Ethylbenzene drawing and its SMILES identifier.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit.js @rdkit/rdkit 2025.3.4-1.0.0 (browser WebAssembly canonical SMILES); In-house (TypeScript fallback writer; user export only)",
         "source": "https://github.com/OvOHongYu/molecule-builder/blob/4e260930e92e80f115aa174b184ee76889e5ed02/src/engine/naming.ts#L25-L37"
-      }
+      },
+      "testedVersion": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "inchi": {
       "status": "partial",
@@ -417,12 +444,14 @@
       "note": "InChI and InChIKey displayed and updated; no import found.",
       "shot": {
         "image": "evidence/molecule-builder/f-inchi.webp",
-        "caption": "Ethane drawing with InChI and InChIKey fields."
+        "caption": "Ethane drawing with InChI and InChIKey fields.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit.js @rdkit/rdkit 2025.3.4-1.0.0 (browser WebAssembly with bundled InChI; InChI/InChIKey generation only)",
         "source": "https://github.com/OvOHongYu/molecule-builder/blob/4e260930e92e80f115aa174b184ee76889e5ed02/src/layout/rdkitLayout.ts#L30-L64"
-      }
+      },
+      "testedVersion": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "rxn": {
       "status": "yes",
@@ -437,8 +466,10 @@
       "note": "Downloaded SVG of a manually built ethylbenzene.",
       "shot": {
         "image": "evidence/molecule-builder/f-svg-export.webp",
-        "caption": "SVG export button beside an ethylbenzene drawing."
-      }
+        "caption": "SVG appears alongside PNG, MOL and SMILES under export.",
+        "fromRun": "0.1.0 on 31 Dec 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "pdf-export": {
       "status": "yes",
@@ -453,8 +484,10 @@
       "note": "PNG exports at 447×471; no DPI metadata or resolution control.",
       "shot": {
         "image": "evidence/molecule-builder/f-png-export.webp",
-        "caption": "PNG export button beside an ethylbenzene drawing."
-      }
+        "caption": "PNG export button beside an ethylbenzene drawing.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -534,10 +567,10 @@
   },
   "hands": {
     "testedVersion": "0.1.0",
-    "testedOn": "2026-11-05",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "zip",
-    "artifact": "molecule-builder-0.1.0-dist.zip",
+    "artifact": "https://github.com/OvOHongYu/molecule-builder/releases/download/v0.1.0/molecule-builder-0.1.0-dist.zip",
     "ran": true,
     "failure": null,
     "downloadBytes": 2168382,
@@ -546,17 +579,17 @@
       {
         "fixture": "simple",
         "result": "failed",
-        "input": "smiles",
+        "input": "mol",
         "image": null,
-        "note": "SMILES paste and MOL drop did nothing; no import control found.",
+        "note": "SMILES paste, MOL paste and file drop left the initial ethane unchanged.",
         "structure": null
       },
       {
         "fixture": "complex",
         "result": "failed",
-        "input": "smiles",
+        "input": "mol",
         "image": null,
-        "note": "SMILES paste and MOL drop did nothing; no import control found.",
+        "note": "SMILES paste, MOL paste and file drop left the initial ethane unchanged.",
         "structure": null
       },
       {
@@ -564,19 +597,14 @@
         "result": "unsupported",
         "input": "smiles",
         "image": null,
-        "note": "No 3D view found; cholesterol test skipped.",
+        "note": "No rotatable 3D viewer found.",
         "structure": null
       }
     ],
     "canvas": "evidence/molecule-builder/canvas.webp",
-    "canvasLight": "evidence/molecule-builder/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": "Paclitaxel import unsupported; default ethane shown. Fixed light appearance."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 507.99,
       "paclitaxelMb": null,
@@ -589,12 +617,11 @@
       "note": "Idle is default ethane; no empty-document control; paclitaxel SMILES paste and MOL drop failed."
     },
     "observations": [
-      "Version comes from the release archive; the app shows no version.",
-      "The editor starts and resets to ethane; no blank-document control found.",
-      "Default ethylbenzene export showed an expanded aromatic ring.",
-      "MOL export failed RDKit parsing: cannot process coordinates on line 5.",
-      "Editor status says hover edits, but clicking opened editing controls."
-    ]
+      "The official v0.1.0 distribution matched the release SHA-256 digest and loaded RDKit.",
+      "The default ethane remained after both SMILES and MOL paste and MOL file drop.",
+      "The molecule library was empty. SMILES and MOL appeared under export only."
+    ],
+    "measuredVersion": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": null,
   "downloadBytes": 2168382,

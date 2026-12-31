@@ -1,12 +1,13 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Legend from '../components/Legend.astro';
-import { features, loadTools, isTested, measuredNote } from '../lib/tools';
+import { features, loadTools, isTested, measuredNote, structureNotes } from '../lib/tools';
 import fixtures from '../../evidence/fixtures/index.json';
 
 const tools = (await loadTools()).filter((tool) => tool.tier !== 'related');
 const notRun = tools.filter((tool) => !isTested(tool));
 const rows = Object.values(fixtures);
+const capital = (text: string) => text.charAt(0).toUpperCase() + text.slice(1);
 ---
 <Layout title="How we test" description="How the drawings, feature marks, sizes and timings on this site were produced.">
   <article class="page prose-col py-10">
@@ -14,18 +15,19 @@ const rows = Object.values(fixtures);
     <p class="lede mt-4">Every result on this site says how we know it. If we have not confirmed something, we say that instead of guessing.</p>
 
     <h2 class="mt-12 text-3xl">Which tools are compared</h2>
-    <p class="mt-3">A tool belongs here if you can use it to produce a publication-grade 2D chemical drawing, which is what ChemDraw is for. Web editors built to be embedded in other software are compared separately. Viewers, converters and libraries such as Avogadro and Open Babel are listed with a reason, but not compared.</p>
+    <p class="mt-3">A tool belongs here if you can use it to produce a publication-grade 2D chemical drawing, which is what ChemDraw is for. Web editors built to be embedded in other software are compared separately. Viewers, converters and libraries such as Avogadro and Open Babel are listed with a reason and kept out of the feature comparison. Where we ran one, its page still shows the drawings it produced.</p>
 
     <h2 class="mt-12 text-3xl">The drawings</h2>
-    <p class="mt-3">Free tools are installed and run on a Mac (macOS 27, Apple M4). Browser tools are opened in Chromium. ChemDraw Prime 26.0 is included as the baseline, and because of its license we show only exported drawings of our test molecules, not its interface. Other paid tools are checked from their manuals.</p>
-    <p class="mt-3">Each tool gets the same three molecules, taken from PubChem. We use default settings and do not tidy the result. The one exception is ChemDraw, shown in its ACS Document 1996 style rather than its out-of-box style. SMILES is the first choice of input, because then the layout is the tool's own work. We paste the Kekulé SMILES that PubChem publishes, so ring drawing is also left to the tool. MOL is the fallback, used only when SMILES gives no drawing at all. A MOL file carries our own coordinates, so those drawings show the tool's style but not its layout, and the page says so. A SMILES drawing stays even if it overlaps, because that is what you would get.</p>
+    <p class="mt-3">Most tools are run on a Mac, and browser tools are opened in Chromium. Earlier drawings were made on an Apple M4. Drawings refreshed in December 2026 were made on an Apple M1 running macOS 27.0.1, in the desktop app itself or in Chromium. In the 31 December 2026 tests, some desktop tools were also captured on Windows 11 x64. Command-line tools and libraries were compiled or installed and run directly. Plugins for other apps run unmodified inside the smallest host that loads them. Each drawing names the version, date and setup that made it. ChemDraw is the baseline, and its page names the version its drawings were made with. Because of its license we show only exported drawings of our test molecules, not its interface. Paid tools we could not run are checked from their manuals.</p>
+    <p class="mt-3">Each tool gets the same three molecules, taken from PubChem. We use default settings and do not tidy the result. The one exception is ChemDraw, shown in its ACS Document 1996 style rather than its out-of-box style. SMILES is the first choice of input, because then the layout is the tool's own work. We supply the Kekulé SMILES that PubChem publishes, so ring drawing is also left to the tool. MOL is the fallback, used only when SMILES gives no drawing at all. A MOL file carries our own coordinates, so those drawings show the tool's style but not its layout, and the page says so. The same applies to SDF files used for 3D views, and to formats such as CML or ChemMD when a tool accepts nothing else. Some web tools look a SMILES up in PubChem and draw PubChem's coordinates instead of making their own layout, and their captions say so. A SMILES drawing stays even if it overlaps, because that is what you would get.</p>
     <div class="table-wrap mt-4">
       <table class="data-table">
         <thead><tr><th scope="col">Molecule</th><th scope="col">Formula</th><th scope="col">Heavy atoms</th><th scope="col">Stereocenters</th><th scope="col">PubChem CID</th></tr></thead>
         <tbody>{rows.map((row) => <tr><th scope="row" class="capitalize">{row.name}</th><td>{row.formula}</td><td>{row.heavyAtoms}</td><td>{row.stereocenters}</td><td><a href={`https://pubchem.ncbi.nlm.nih.gov/compound/${row.pubchemCid}`}>{row.pubchemCid}</a></td></tr>)}</tbody>
       </table>
     </div>
-    <p class="mt-3">When a tool can write the structure back out, we compare its InChIKey with PubChem's. A match shows as "structure verified", which includes stereochemistry. "Stereochemistry changed" means the atoms and bonds survived but at least one stereocenter did not. Drawings with a problem stay on the page, so you can judge them yourself.</p>
+    <p class="mt-3">When a tool can save the structure, we read the saved record with RDKit and compare its InChIKey with PubChem's. The record is usually MOL, SDF or SMILES, and we also read CDXML when a tool saves it. We do not repair saved files, so a MOL record that lacks its closing M END line is checked as saved. RDKit's permissive reader may accept a record with short fields, but a file it cannot read gets no key result. Where a caption says so, the structure was rebuilt from another output, such as the tool's own reading of its CDXML. A match shows as "{structureNotes.match}", which includes stereochemistry. "{capital(structureNotes.stereo)}" means the atoms and bonds survived but at least one stereocenter did not. "{capital(structureNotes.mismatch)}" means the atoms or bonds differ. "No key result" means there was no readable record to check. Some results come from a structure-only test, which checks the chemistry without a drawing to judge.</p>
+    <p class="mt-3">The key check covers the saved chemistry only. It cannot tell whether the picture is good, so labels, wedges, layout and 3D shape are for you to judge from the image. Drawings with a problem stay on the page, so you can judge them yourself.</p>
 
     <h2 class="mt-12 text-3xl">The feature checklist</h2>
     <p class="mt-3">The {features.length} features come from ReShiki's feature list, plus things only other tools do, such as TLC plates and peptide tools, so the list does not favor ReShiki. Each feature has a one-sentence test. Hands-on results take priority over manuals.</p>
@@ -37,7 +39,7 @@ const rows = Object.values(fixtures);
     <p class="mt-3">Startup is the median of three launches in a row on the same Mac, timed until the first window appears. Memory is the actual memory in use, the macOS physical footprint shown in Activity Monitor, added up across the app's whole process tree. It is read after 10 quiet seconds on an empty document and again with paclitaxel loaded. For browser tools we also show the share used by an empty browser, so the two kinds of tool are not confused. For browser tools, startup is the median of three uncached loads. These timings show rough differences only: hosted tools also depend on the network and on their server.</p>
 
     <p class="mt-3 font-semibold">{measuredNote}</p>
-    <p class="mt-3">Memory depends on window size, because a window needs memory for every pixel it draws. ReShiki doubled when its window was enlarged from 1280 by 848 to 2144 by 1256 points, so we leave every app at its own default window size, on a 2× display.</p>
+    <p class="mt-3">Memory depends on window size, because a window needs memory for every pixel it draws. ReShiki doubled when its window was enlarged from 1280 by 848 to 2144 by 1256 points, so for these measurements we left each app at its own default window size, on a 2× display.</p>
 
     <h2 class="mt-12 text-3xl" id="embedding">Embedding</h2>
     <p class="mt-3">Embedding means another app or web page can place the working editor inside itself, using something the project offers for that purpose. Yes needs documentation. Partial means there is a real limit, such as a separately sold product, an undocumented route or a Java applet that browsers no longer run. No needs a source, such as a site that refuses to load in a frame and offers no other route. We fetched those response headers ourselves. Unknown means we could not confirm it either way. Office OLE is its own feature, so it does not count here.</p>
@@ -48,10 +50,13 @@ const rows = Object.values(fixtures);
     <h2 class="mt-12 text-3xl" id="demos">Official demos</h2>
     <p class="mt-3">A video counts as official only if the tool's maker published it and its own website, documentation or repository links to it. We check that the link is really on that page and that the video still plays. If a page blocks our check, or a video cannot be embedded, we show a link and name the publisher where we can confirm it.</p>
 
+    <h2 class="mt-12 text-3xl" id="versions">Versions and dates</h2>
+    <p class="mt-3">A tool page can name more than one version. The latest version is the newest release we found from the maker, with the day we last checked it. If we could not confirm it is still the newest, the page calls it the last known version. Software we could not get access to may be described from older manuals, archived pages or past releases, even when no current release is available. The drawings name the version and day they were made. Memory, startup and browser transfer figures, and some older screenshots and feature claims, come from the earlier round on the Apple M4, and where that version differs, they say so. Results apply only to the version named and may change with the next release.</p>
+
     <h2 class="mt-12 text-3xl">Listing order</h2>
     <p class="mt-3">Order is not a score. ChemDraw is first because it is the baseline. ReShiki is second because the maintainer of this site wrote it, and that position is a choice, not a measurement. Everything else is sorted by tools we ran first, then by features we tested by hand, then by features confirmed from manuals. This rewards what we could check, and it is still not a measure of quality. One exception: Octet Draw sits directly above ChemDraft, which is also a choice and not a measurement.</p>
 
     <h2 class="mt-12 text-3xl">What we have not tested</h2>
-    <p class="mt-3">{notRun.length} of the {tools.length} compared tools were not run: paid tools, tools for Windows or Linux only, and tools that would not start on our Mac. Their pages say which applies. Results apply to the exact version shown and may change with the next release.</p>
+    <p class="mt-3">{notRun.length} of the {tools.length} compared tools were not run: paid tools, tools for systems we did not test on, and tools that would not start for us. Their pages say which applies.</p>
   </article>
 </Layout>

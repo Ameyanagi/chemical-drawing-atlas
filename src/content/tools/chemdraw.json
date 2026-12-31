@@ -32,7 +32,9 @@
   "version": {
     "name": "26.1",
     "date": null,
-    "source": "https://revvitysignals.com/whats-new/Signals%20ChemDraw"
+    "source": "https://revvitysignals.com/whats-new/Signals%20ChemDraw",
+    "note": "Desktop release from September 2026. The cloud edition has separate version numbers.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": null,
@@ -48,13 +50,15 @@
       "source": "help:3-Drawing_10.htm",
       "note": "Drew single, double and triple bonds in scratch document.",
       "plan": "ChemDraw Prime",
-      "planLevel": "paid"
+      "planLevel": "paid",
+      "testedVersion": "26.0.0.6599"
     },
     "stereo-bonds": {
       "status": "yes",
       "evidence": "tested",
       "source": "help:3-Drawing_10.htm",
-      "note": "Drew wedge, hashed wedge and wavy bonds."
+      "note": "Drew wedge, hashed wedge and wavy bonds.",
+      "testedVersion": "26.0.0.6599"
     },
     "special-bonds": {
       "status": "yes",
@@ -74,7 +78,8 @@
       "source": "help:Rings.htm",
       "note": "Drew cyclohexane and benzene with dedicated tools.",
       "plan": "ChemDraw Prime",
-      "planLevel": "paid"
+      "planLevel": "paid",
+      "testedVersion": "26.0.0.6599"
     },
     "conformers": {
       "status": "yes",
@@ -94,7 +99,8 @@
       "source": "help:Tutorial 7_ Templates.htm",
       "note": "Inserted anthracene from built-in Aromatics palette.",
       "plan": "ChemDraw Prime",
-      "planLevel": "paid"
+      "planLevel": "paid",
+      "testedVersion": "26.0.0.6599"
     },
     "custom-templates": {
       "status": "yes",
@@ -154,13 +160,15 @@
       "source": "help:Objects.htm",
       "note": "Drew forward and equilibrium arrows.",
       "plan": "ChemDraw Prime",
-      "planLevel": "paid"
+      "planLevel": "paid",
+      "testedVersion": "26.0.0.6599"
     },
     "mechanism-arrows": {
       "status": "yes",
       "evidence": "tested",
       "source": "help:Drawing Reactions.htm",
-      "note": "Drew curved full-head and fishhook arrows."
+      "note": "Drew curved full-head and fishhook arrows.",
+      "testedVersion": "26.0.0.6599"
     },
     "reaction-data": {
       "status": "yes",
@@ -276,7 +284,8 @@
       "source": "help:Check Structure.htm",
       "note": "Check Structure on caffeine returned No errors found.",
       "plan": "ChemDraw Prime",
-      "planLevel": "paid"
+      "planLevel": "paid",
+      "testedVersion": "26.0.0.6599"
     },
     "stereo-perception": {
       "status": "yes",
@@ -292,7 +301,8 @@
       "source": "help:6a-Chem.htm",
       "note": "Caffeine: C8H10N4O2; molecular weight 194.19; exact mass 194.08.",
       "plan": "ChemDraw Prime",
-      "planLevel": "paid"
+      "planLevel": "paid",
+      "testedVersion": "26.0.0.6599"
     },
     "properties": {
       "status": "yes",
@@ -304,7 +314,8 @@
         "source": "https://chemistry.beloit.edu/classes/programs/ChemDraw_25_manual.pdf"
       },
       "plan": "ChemDraw Prime",
-      "planLevel": "paid"
+      "planLevel": "paid",
+      "testedVersion": "26.0.0.6599"
     },
     "name-to-structure": {
       "status": "yes",
@@ -406,7 +417,8 @@
       "source": "https://assets.revvitysignals.com/asset/0b9656e8-339d-47ab-9834-6c08beb6abee/Full-Dot-Chart-ChemDraw-Suite-of-Products.pdf#page=10",
       "note": "Saved CDXML and reopened caffeine as editable structure.",
       "plan": "ChemDraw Prime",
-      "planLevel": "paid"
+      "planLevel": "paid",
+      "testedVersion": "26.0.0.6599"
     },
     "cdx": {
       "status": "yes",
@@ -422,13 +434,14 @@
       "source": "https://assets.revvitysignals.com/asset/0b9656e8-339d-47ab-9834-6c08beb6abee/Full-Dot-Chart-ChemDraw-Suite-of-Products.pdf#page=10",
       "note": "MOL roundtrip worked; V3000 output; SDF save formats listed.",
       "plan": "ChemDraw Prime",
-      "planLevel": "paid"
+      "planLevel": "paid",
+      "testedVersion": "26.0.0.6599"
     },
     "smiles": {
       "status": "yes",
       "evidence": "tested",
       "source": "help:9-Sharing_Info.htm",
-      "note": "Pasted fixture SMILES; copied caffeine back as SMILES.",
+      "note": "Paste Special imported both fixture SMILES. Copy As returned both structures with all stereocentres intact.",
       "plan": "ChemDraw Prime",
       "planLevel": "paid"
     },
@@ -452,7 +465,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://assets.revvitysignals.com/asset/0b9656e8-339d-47ab-9834-6c08beb6abee/Full-Dot-Chart-ChemDraw-Suite-of-Products.pdf#page=10",
-      "note": "Saved vector SVGs for caffeine and paclitaxel.",
+      "note": "Exported both structures as separate SVG files in ACS Document 1996 style.",
       "plan": "ChemDraw Prime",
       "planLevel": "paid"
     },
@@ -460,13 +473,15 @@
       "status": "yes",
       "evidence": "tested",
       "source": null,
-      "note": "Saved vector PDF; one Letter page, no raster images."
+      "note": "Saved vector PDF; one Letter page, no raster images.",
+      "testedVersion": "26.0.0.6599"
     },
     "png-export": {
       "status": "yes",
       "evidence": "tested",
       "source": "help:9-Sharing_Info.htm",
-      "note": "Default PNG: 552 by 532 pixels, approximately 301 dpi."
+      "note": "Default PNG: 552 by 532 pixels, approximately 301 dpi.",
+      "testedVersion": "26.0.0.6599"
     },
     "clipboard-chemdraw": {
       "status": "yes",
@@ -474,7 +489,8 @@
       "source": "help:Transferring Objects.htm",
       "note": "Native copy/paste between own ChemDraw documents retained caffeine chemistry.",
       "plan": "ChemDraw Prime",
-      "planLevel": "paid"
+      "planLevel": "paid",
+      "testedVersion": "26.0.0.6599"
     },
     "office": {
       "status": "yes",
@@ -555,22 +571,22 @@
   ],
   "github": null,
   "hands": {
-    "testedVersion": "26.0.0.6599",
-    "testedOn": "2026-11-05",
+    "testedVersion": "26.1.0.6801",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
-    "route": "dmg",
-    "artifact": "/Applications/ChemDraw.app",
+    "route": "installed",
+    "artifact": "ChemDraw Prime 26.1.0.6801",
     "ran": true,
     "failure": null,
     "downloadBytes": null,
-    "installedBytes": 334413824,
+    "installedBytes": 329818112,
     "captures": [
       {
         "fixture": "simple",
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chemdraw/simple.svg",
-        "note": "ACS Document 1996; automatic SMILES layout; formula verified; SVG and Molfile saved.",
+        "note": null,
         "structure": "match"
       },
       {
@@ -578,7 +594,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chemdraw/complex.svg",
-        "note": "ACS Document 1996; automatic SMILES layout; crowded labels retained; formula verified.",
+        "note": null,
         "structure": "match"
       },
       {
@@ -586,7 +602,7 @@
         "result": "unsupported",
         "input": null,
         "image": null,
-        "note": "ACS Document 1996 run; Prime has no 3D view; skipped.",
+        "note": "This edition of ChemDraw Prime has no rotatable 3D viewer.",
         "structure": null
       }
     ],
@@ -606,12 +622,11 @@
       "note": "Idle 181.96–285.99 MiB; paclitaxel 222.35–294.21 MiB; protected user instance excluded."
     },
     "observations": [
-      "Paclitaxel received wedge and hashed stereobonds automatically.",
-      "SVG exports were tightly cropped with transparent backgrounds.",
-      "Default PDF export used a full Letter page.",
-      "Prime exposed no naming, NMR prediction or 3D view commands.",
-      "Drawn in the ACS Document 1996 style."
-    ]
+      "Opened a new ACS Document 1996 for each SMILES and exported the automatic layout.",
+      "Copy As SMILES preserved the full InChIKey of each molecule.",
+      "Paste Special accepted BondCraft CDXML text as an editable caffeine structure."
+    ],
+    "measuredVersion": "26.0.0.6599"
   },
   "perf": {
     "kind": "desktop",

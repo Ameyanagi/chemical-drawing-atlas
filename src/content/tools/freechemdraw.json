@@ -2,7 +2,7 @@
   "id": "p16",
   "slug": "freechemdraw",
   "name": "FreeChemDraw",
-  "rank": 15,
+  "rank": 16,
   "tier": "alternative",
   "tierReason": "Users can compose 2D structures and reaction schemes with text and export vector SVG figures.",
   "summary": "A free browser workspace for drawing chemical structures and reactions, converting names, calculating properties, and exporting figures.",
@@ -32,7 +32,9 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://freechemdraw.com/en/"
+    "source": "https://freechemdraw.com/en/",
+    "note": "The embedded editor is Ketcher 3.18.0.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Ketcher SVG/Raphael editor; Indigo image rendering",
@@ -49,8 +51,10 @@
       "note": "Drew separate single, double, and triple bonds.",
       "shot": {
         "image": "evidence/freechemdraw/f-bonds-core.webp",
-        "caption": "Single, double and triple bonds on the drawing canvas."
-      }
+        "caption": "Single, double and triple bonds on the drawing canvas.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -59,8 +63,10 @@
       "note": "Drew solid wedge, hashed wedge, and wavy bonds.",
       "shot": {
         "image": "evidence/freechemdraw/f-stereo-bonds.webp",
-        "caption": "Solid wedge, hashed wedge and wavy bonds on the canvas."
-      }
+        "caption": "Solid wedge, hashed wedge and wavy bonds on the canvas.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "yes",
@@ -81,8 +87,10 @@
       "note": "Placed benzene and cyclohexane with ring tools.",
       "shot": {
         "image": "evidence/freechemdraw/f-rings.webp",
-        "caption": "Benzene and cyclohexane rings on the drawing canvas."
-      }
+        "caption": "Benzene and cyclohexane rings on the drawing canvas.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "yes",
@@ -103,8 +111,10 @@
       "note": "Selected and placed D-alanine from structure library.",
       "shot": {
         "image": "evidence/freechemdraw/f-templates.webp",
-        "caption": "Structure library showing template categories and amino acid structures."
-      }
+        "caption": "Structure library showing template categories and amino acid structures.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "custom-templates": {
       "status": "yes",
@@ -113,7 +123,8 @@
       "note": "Save to Templates creates reusable user templates.",
       "shot": {
         "image": "evidence/freechemdraw/f-custom-templates.webp",
-        "caption": "Save Structure dialog with a Save to Templates button."
+        "caption": "Save Structure dialog with a Save to Templates button.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "abbreviations": {
@@ -159,8 +170,10 @@
       "note": "Drew forward and equilibrium arrows.",
       "shot": {
         "image": "evidence/freechemdraw/f-reaction-arrows.webp",
-        "caption": "Forward and equilibrium arrows on the drawing canvas."
-      }
+        "caption": "Forward and equilibrium arrows on the drawing canvas.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "mechanism-arrows": {
       "status": "partial",
@@ -169,8 +182,10 @@
       "note": "Drew curved full-head arrow; editing was not verified.",
       "shot": {
         "image": "evidence/freechemdraw/f-mechanism-arrows.webp",
-        "caption": "Curved arrow on the drawing canvas."
-      }
+        "caption": "Curved arrow on the drawing canvas.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "yes",
@@ -179,7 +194,8 @@
       "note": "Embedded Ketcher preserves reactants, products and reagents in reaction formats.",
       "shot": {
         "image": "evidence/freechemdraw/f-reaction-data.webp",
-        "caption": "Save Structure dialog with MDL Rxnfile V2000 selected."
+        "caption": "Save Structure dialog with MDL Rxnfile V2000 selected.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "atom-mapping": {
@@ -207,7 +223,8 @@
       "note": "Ellipse, rectangle and line tools; chemical S-group brackets.",
       "shot": {
         "image": "evidence/freechemdraw/f-shapes.webp",
-        "caption": "Shape tool menu with ellipse, rectangle and line icons."
+        "caption": "Shape tool menu with ellipse, rectangle and line icons.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "align": {
@@ -239,7 +256,8 @@
       "note": "ACS preset applies coordinated bond, font and spacing settings.",
       "shot": {
         "image": "evidence/freechemdraw/f-journal-styles.webp",
-        "caption": "Benzoic acid drawing with Default and ACS style options."
+        "caption": "Benzoic acid drawing with Default and ACS style options.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "custom-styles": {
@@ -279,7 +297,8 @@
       "note": "Embedded Ketcher underlines atoms with incorrect valence in red.",
       "shot": {
         "image": "evidence/freechemdraw/f-valence-check.webp",
-        "caption": "Settings dialog with Show valence warnings enabled."
+        "caption": "Settings dialog with Show valence warnings enabled.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Ketcher TypeScript valence rules; Indigo WebAssembly full structure checker",
@@ -300,10 +319,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://freechemdraw.com/en/molecular-properties-calculator/",
-      "note": "Ethanol showed C2H6O, 46.069 molecular weight, 46.042 exact mass.",
+      "note": null,
       "shot": {
         "image": "evidence/freechemdraw/f-formula-mass.webp",
-        "caption": "Calculated molecular formula, molecular weight and exact mass."
+        "caption": "Calculated molecular formula, molecular weight and exact mass.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Indigo (WebAssembly in Ketcher Calculate dialog; separate live-property-strip server engine undisclosed)",
@@ -317,8 +337,10 @@
       "note": "Ethanol showed TPSA 20.23 and LogP -0.001.",
       "shot": {
         "image": "evidence/freechemdraw/f-properties.webp",
-        "caption": "Calculated TPSA and LogP in the molecular properties results."
-      }
+        "caption": "Calculated TPSA and LogP in the molecular properties results.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "name-to-structure": {
       "status": "yes",
@@ -327,8 +349,10 @@
       "note": "Ethanol and systematic aspirin name worked; aspirin alone failed.",
       "shot": {
         "image": "evidence/freechemdraw/f-name-to-structure.webp",
-        "caption": "Ethanol name and resulting structure in the editor."
-      }
+        "caption": "Ethanol name and resulting structure in the editor.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "yes",
@@ -337,8 +361,10 @@
       "note": "Ethanol and systematic aspirin structures returned names.",
       "shot": {
         "image": "evidence/freechemdraw/f-structure-to-name.webp",
-        "caption": "Ethanol structure and generated IUPAC name."
-      }
+        "caption": "Ethanol structure and generated IUPAC name.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -371,7 +397,8 @@
       "note": "Recognition produces an editable structure; server processing required.",
       "shot": {
         "image": "evidence/freechemdraw/f-image-to-structure.webp",
-        "caption": "Image Recognition panel with upload and Recognize controls."
+        "caption": "Image Recognition panel with upload and Recognize controls.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "database-lookup": {
@@ -381,7 +408,8 @@
       "note": "Searches CAS numbers, formulas and English names through ChemTradeHub.",
       "shot": {
         "image": "evidence/freechemdraw/f-database-lookup.webp",
-        "caption": "Structure Lookup search field beside the editor."
+        "caption": "Structure Lookup search field beside the editor.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "ChemTradeHub chemical structure lookup (remote web service through /api/query-chem)",
@@ -392,10 +420,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://freechemdraw.com/en/chemical-structure-knowledge-base/freechemdraw-workspace-update-name-3d-search/",
-      "note": "Generated cholesterol model from SMILES and rotated it by dragging.",
+      "note": null,
       "shot": {
         "image": "evidence/freechemdraw/f-model-3d.webp",
-        "caption": "Cholesterol ball-and-stick model with 3D view controls."
+        "caption": "Cholesterol ball-and-stick model with 3D view controls.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "3Dmol.js (browser JavaScript/WebGL viewer); 3D coordinates supplied by an undisclosed remote engine",
@@ -415,12 +444,14 @@
       "note": "Exported caffeine CDXML and reopened it in editor.",
       "shot": {
         "image": "evidence/freechemdraw/f-cdxml.webp",
-        "caption": "Open structure dialog containing CDXML text."
+        "caption": "Open structure dialog containing CDXML text.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Indigo (WebAssembly conversion through Ketcher)",
         "source": "https://github.com/epam/ketcher/blob/f4f013e1855b71b0cbd37fc79d55b0cbe51c2371/packages/ketcher-core/src/application/formatters/formatterFactory.ts#L106"
-      }
+      },
+      "testedVersion": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "yes",
@@ -429,7 +460,8 @@
       "note": "Binary and Base64 CDX through embedded Ketcher in molecule mode.",
       "shot": {
         "image": "evidence/freechemdraw/f-cdx.webp",
-        "caption": "Local file upload lists CDX among supported formats."
+        "caption": "Local file upload lists CDX among supported formats.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Indigo (WebAssembly conversion through Ketcher)",
@@ -440,10 +472,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/epam/ketcher/blob/f4f013e1855b71b0cbd37fc79d55b0cbe51c2371/documentation/help.md#working-with-files",
-      "note": "Imported and exported MOL; SDF save option visible.",
+      "note": null,
       "shot": {
         "image": "evidence/freechemdraw/f-mol-sdf.webp",
-        "caption": "Save Structure dialog showing an MDL Molfile preview."
+        "caption": "Save Structure dialog showing an MDL Molfile preview.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Ketcher TypeScript MolSerializer for ordinary MOL V2000; Indigo WebAssembly for SDF, V3000 and query MOL",
@@ -454,10 +487,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://freechemdraw.com/en/",
-      "note": "Imported caffeine SMILES and copied generated SMILES.",
+      "note": null,
       "shot": {
         "image": "evidence/freechemdraw/f-smiles.webp",
-        "caption": "Benzoic acid structure and its displayed SMILES."
+        "caption": "Benzoic acid structure and its displayed SMILES.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Indigo (WebAssembly conversion/layout through Ketcher)",
@@ -481,24 +515,27 @@
       "note": "Embedded Ketcher reads and writes MDL RXN reactions.",
       "shot": {
         "image": "evidence/freechemdraw/f-rxn.webp",
-        "caption": "Save Structure dialog with MDL Rxnfile V2000 selected."
+        "caption": "Save Structure dialog with MDL Rxnfile V2000 selected.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "svg-export": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://freechemdraw.com/en/chemical-structure-editor/",
-      "note": "Downloaded SVG drawings for all three structures.",
+      "note": null,
       "shot": {
         "image": "evidence/freechemdraw/f-svg-export.webp",
-        "caption": "Benzoic acid drawing with an Export as SVG button."
+        "caption": "Benzoic acid drawing with an Export as SVG button.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "pdf-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No PDF option in editor save or workspace export controls."
+      "note": "No PDF option in editor save or workspace export controls.",
+      "testedVersion": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "png-export": {
       "status": "partial",
@@ -507,8 +544,10 @@
       "note": "PNG downloaded at 526×194; high-resolution option untested.",
       "shot": {
         "image": "evidence/freechemdraw/f-png-export.webp",
-        "caption": "Benzoic acid drawing with an Export as PNG button."
-      }
+        "caption": "Benzoic acid drawing with an Export as PNG button.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -547,7 +586,8 @@
       "note": "Separate MCP service; editor transfer requires manual SMILES/MOL import.",
       "shot": {
         "image": "evidence/freechemdraw/f-mcp-agents.webp",
-        "caption": "FreeChemDraw MCP card and Explore MCP Tools link."
+        "caption": "FreeChemDraw MCP card and Explore MCP Tools link.",
+        "fromRun": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "plugins": {
@@ -583,7 +623,7 @@
   "github": null,
   "hands": {
     "testedVersion": "3.18.0",
-    "testedOn": "2026-11-05",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "hosted",
     "artifact": "https://freechemdraw.com/en/",
@@ -597,7 +637,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/freechemdraw/simple.svg",
-        "note": "Current caffeine SMILES imported; MOL also saved.",
+        "note": "Automatic SMILES layout.",
         "structure": "match"
       },
       {
@@ -605,7 +645,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/freechemdraw/complex.svg",
-        "note": "Current paclitaxel SMILES imported; MOL also saved.",
+        "note": "Automatic SMILES layout.",
         "structure": "match"
       },
       {
@@ -613,19 +653,14 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/freechemdraw/threed.png",
-        "note": "Generated rotatable cholesterol 3D model; 2D MOL also saved.",
+        "note": "Default ball-and-stick conformer from SMILES.",
         "structure": "match"
       }
     ],
     "canvas": "evidence/freechemdraw/canvas.webp",
-    "canvasLight": "evidence/freechemdraw/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": "evidence/freechemdraw/canvas-dark.webp",
-    "themes": {
-      "light": true,
-      "dark": true,
-      "how": "in-app setting",
-      "note": null
-    },
+    "themes": null,
     "memory": {
       "idleMb": 562.99,
       "paclitaxelMb": 466.94,
@@ -638,13 +673,14 @@
       "note": null
     },
     "observations": [
-      "About identifies embedded Ketcher 3.18.0; no FreeChemDraw release version shown.",
-      "Default caffeine layout uses aromatic circles and colored heteroatoms.",
-      "Default cholesterol 3D view shows a ball-and-stick model.",
-      "Default PNG carried 72 dpi metadata; editor offers high and low resolution.",
-      "Name conversion rejected aspirin but accepted its systematic name.",
-      "Current Kekulé caffeine SMILES produced alternating double bonds in the default layout."
-    ]
+      "The embedded Ketcher editor loaded SMILES through setMolecule and produced default SVG and MOL files.",
+      "FreeChemDraw’s View 3D generated cholesterol with hydrogens visible.",
+      "Ketcher’s SVG Document dialog and generateImage produced the same SVG format."
+    ],
+    "canvasFromRun": {
+      "dark": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "3.18.0 on 5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": {
     "kind": "web",

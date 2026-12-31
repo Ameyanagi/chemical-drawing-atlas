@@ -2,7 +2,7 @@
   "id": "p81",
   "slug": "schematic",
   "name": "schematic",
-  "rank": 65,
+  "rank": 72,
   "tier": "alternative",
   "tierReason": "A standalone editor produces 2D structure and reaction drawings with ACS styling, vector SVG and print-resolution PNG export.",
   "summary": "Browser-based editor for drawing 2D chemical structures and simple reaction schemes with SVG and PNG export.",
@@ -32,7 +32,8 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://github.com/grebenyyk/schematic/releases"
+    "source": "https://github.com/grebenyyk/schematic/releases",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "SVG DOM renderer and SVG export; HTML Canvas 2D rasterization for PNG.",
@@ -48,13 +49,15 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/grebenyyk/schematic/blob/ede2ccfe71c0a02d351bae9924ca38b5fbd92056/README.md#controls",
-      "note": "Drew a bond and cycled single, double, triple."
+      "note": "Drew a bond and cycled single, double, triple.",
+      "testedVersion": "0.1.0 (ede2ccf) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Chiral SMILES rendered only plain bonds; no stereo tools visible."
+      "note": "Chiral SMILES rendered only plain bonds; no stereo tools visible.",
+      "testedVersion": "0.1.0 (ede2ccf) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "unknown",
@@ -72,7 +75,8 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/grebenyyk/schematic/blob/ede2ccfe71c0a02d351bae9924ca38b5fbd92056/README.md#controls",
-      "note": "Placed benzene; tool indicates sizes 3–8."
+      "note": "Placed benzene; tool indicates sizes 3–8.",
+      "testedVersion": "0.1.0 (ede2ccf) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "unknown",
@@ -84,13 +88,15 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/grebenyyk/schematic/blob/ede2ccfe71c0a02d351bae9924ca38b5fbd92056/src/interaction/tools/chain.ts#L16-L60",
-      "note": "Chain tool visible; attempted drags produced no chain."
+      "note": "Chain tool visible; attempted drags produced no chain.",
+      "testedVersion": "0.1.0 (ede2ccf) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "templates": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No template library visible."
+      "note": "No template library visible.",
+      "testedVersion": "0.1.0 (ede2ccf) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "custom-templates": {
       "status": "unknown",
@@ -138,13 +144,15 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/grebenyyk/schematic/blob/ede2ccfe71c0a02d351bae9924ca38b5fbd92056/src/core/model/reaction.ts#L3-L12",
-      "note": "Drew a forward arrow; no alternate arrow controls visible."
+      "note": "Drew a forward arrow; no alternate arrow controls visible.",
+      "testedVersion": "0.1.0 (ede2ccf) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "mechanism-arrows": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No curved arrow tool visible."
+      "note": "No curved arrow tool visible.",
+      "testedVersion": "0.1.0 (ede2ccf) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "no",
@@ -246,10 +254,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/grebenyyk/schematic/blob/ede2ccfe71c0a02d351bae9924ca38b5fbd92056/src/core/chem/formula.ts#L4-L32",
-      "note": "Caffeine displayed C₈H₁₀N₄O₂ and 194.19 g/mol.",
+      "note": "Selected structures displayed formula and molecular weight.",
       "shot": {
         "image": "evidence/schematic/f-formula-mass.webp",
-        "caption": "Caffeine structure with its molecular formula and mass."
+        "caption": "Caffeine structure with its molecular formula and mass.",
+        "fromRun": "0.1.0 (ede2ccf) on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (TypeScript formula, implicit hydrogens and atomic-weight table)",
@@ -266,13 +275,15 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Pasting caffeine produced CH₃N, not caffeine."
+      "note": "Pasting caffeine produced CH₃N, not caffeine.",
+      "testedVersion": "0.1.0 (ede2ccf) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No naming command visible."
+      "note": "No naming command visible.",
+      "testedVersion": "0.1.0 (ede2ccf) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -314,7 +325,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No 3D viewer or control visible."
+      "note": "No 3D viewer or control visible.",
+      "testedVersion": "0.1.0 (ede2ccf) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "crystals": {
       "status": "unknown",
@@ -326,7 +338,8 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Pasting CDXML produced no structure; no file controls visible."
+      "note": "Pasting CDXML produced no structure; no file controls visible.",
+      "testedVersion": "0.1.0 (ede2ccf) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "unknown",
@@ -338,13 +351,14 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Pasting MOL produced no structure; no file controls visible."
+      "note": "Pasting MOL produced no structure; no file controls visible.",
+      "testedVersion": "0.1.0 (ede2ccf) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "smiles": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/grebenyyk/schematic/blob/ede2ccfe71c0a02d351bae9924ca38b5fbd92056/src/core/chem/smiles.ts",
-      "note": "SMILES paste works; no output command; chirality not depicted.",
+      "note": "Both pasted SMILES produced drawings.",
       "engine": {
         "library": "In-house (TypeScript SMILES subset parser; import only)",
         "source": "https://github.com/grebenyyk/schematic/blob/ede2ccfe71c0a02d351bae9924ca38b5fbd92056/src/core/chem/smiles.ts#L22-L36"
@@ -366,19 +380,21 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/grebenyyk/schematic/blob/ede2ccfe71c0a02d351bae9924ca38b5fbd92056/README.md#what-it-does",
-      "note": "Downloaded SVG for both 2D fixtures."
+      "note": "Downloaded both structures as SVG."
     },
     "pdf-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "Export menu offers SVG and PNG only."
+      "note": "Export menu offers SVG and PNG only.",
+      "testedVersion": "0.1.0 (ede2ccf) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "png-export": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/grebenyyk/schematic/blob/ede2ccfe71c0a02d351bae9924ca38b5fbd92056/src/render/export.ts#L7-L62",
-      "note": "PNG downloaded at 4200 × 4294; no DPI metadata."
+      "note": "PNG downloaded at 4200 × 4294; no DPI metadata.",
+      "testedVersion": "0.1.0 (ede2ccf) on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -458,8 +474,8 @@
   },
   "hands": {
     "testedVersion": "0.1.0 (ede2ccf)",
-    "testedOn": "2026-11-05",
-    "platform": "macOS 27.0.1 arm64",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium",
     "route": "hosted",
     "artifact": "https://grebenyyk.github.io/schematic/",
     "ran": true,
@@ -472,35 +488,30 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/schematic/simple.svg",
-        "note": "Caffeine displayed with the expected formula and mass.",
+        "note": "Formula and displayed mass were consistent with caffeine.",
         "structure": null
       },
       {
         "fixture": "complex",
-        "result": "failed",
+        "result": "ok",
         "input": "smiles",
-        "image": null,
-        "note": "Severe bond crossings and stretched bonds; stereochemistry is not depicted.",
+        "image": "evidence/schematic/complex.svg",
+        "note": "Paclitaxel shows long crossing bonds, overlapping labels and no stereo wedges.",
         "structure": null
       },
       {
         "fixture": "threed",
         "result": "unsupported",
-        "input": "smiles",
+        "input": null,
         "image": null,
-        "note": "No 3D view available in the interface.",
+        "note": "No rotatable model view was visible.",
         "structure": null
       }
     ],
     "canvas": "evidence/schematic/canvas.webp",
-    "canvasLight": "evidence/schematic/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": null
-    },
+    "themes": null,
     "memory": {
       "idleMb": 389,
       "paclitaxelMb": 392,
@@ -513,12 +524,12 @@
       "note": "Paclitaxel renders with crossing bonds and missing stereochemistry."
     },
     "observations": [
-      "Caffeine SMILES produced a readable drawing and correct formula.",
-      "Paclitaxel layout contains long crossing bonds and overlapping labels.",
-      "Pasted chiral SMILES displayed no wedge or hash bonds.",
-      "Export menu offers SVG and PNG downloads.",
-      "The hosted page shows no application version; deployed commit identifies the build."
-    ]
+      "A fresh page received each SMILES via its paste handler.",
+      "The formula and mass for paclitaxel read C47H51NO14 and 853.92 g/mol.",
+      "The default layout severely stretched the paclitaxel core. No cleanup was applied.",
+      "Download SVG produced both vector files."
+    ],
+    "measuredVersion": "0.1.0 (ede2ccf) on 5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": {
     "kind": "web",

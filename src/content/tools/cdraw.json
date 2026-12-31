@@ -2,7 +2,7 @@
   "id": "p24",
   "slug": "cdraw",
   "name": "cDraw",
-  "rank": 44,
+  "rank": 54,
   "tier": "alternative",
   "tierReason": "It creates styled 2D structures and reaction figures with text, layout tools and vector export.",
   "summary": "A Java desktop editor for creating publication-quality 2D chemical structures and reaction schemes.",
@@ -32,7 +32,8 @@
   "version": {
     "name": "1.4.1",
     "date": "2019-10-21",
-    "source": "https://zenodo.org/records/6814919"
+    "source": "https://zenodo.org/api/records/6814919/versions/latest",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Java2D in ChemPanel; custom SVG/PostScript generators; Ghostscript converts PostScript to PDF.",
@@ -51,8 +52,10 @@
       "note": "Tools selected; canvas input produced no visible marks during automation.",
       "shot": {
         "image": "evidence/cdraw/f-bonds-core.webp",
-        "caption": "Single, double and triple bond tools above a structure."
-      }
+        "caption": "Single, double and triple bond tools above a structure.",
+        "fromRun": "1.4.1 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.4.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "partial",
@@ -61,8 +64,10 @@
       "note": "Tools selected; canvas input produced no visible marks during automation.",
       "shot": {
         "image": "evidence/cdraw/f-stereo-bonds.webp",
-        "caption": "A molecular drawing with solid and hashed wedge bonds."
-      }
+        "caption": "A molecular drawing with solid and hashed wedge bonds.",
+        "fromRun": "1.4.1 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.4.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "unknown",
@@ -83,8 +88,10 @@
       "note": "Tools selected; canvas input produced no visible marks during automation.",
       "shot": {
         "image": "evidence/cdraw/f-rings.webp",
-        "caption": "Ring tools above benzene and cyclohexane chair drawings."
-      }
+        "caption": "Ring tools above benzene and cyclohexane chair drawings.",
+        "fromRun": "1.4.1 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.4.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "yes",
@@ -93,7 +100,8 @@
       "note": "Two cyclohexane chair templates.",
       "shot": {
         "image": "evidence/cdraw/f-conformers.webp",
-        "caption": "Chair presets and a cyclohexane chair on the canvas."
+        "caption": "Chair presets and a cyclohexane chair on the canvas.",
+        "fromRun": "1.4.1 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "chains": {
@@ -109,8 +117,10 @@
       "note": "Ring and chair presets; insertion attempt produced no visible drawing.",
       "shot": {
         "image": "evidence/cdraw/f-templates.webp",
-        "caption": "Ring and chair presets above two drawings."
-      }
+        "caption": "Ring and chair presets above two drawings.",
+        "fromRun": "1.4.1 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.4.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "custom-templates": {
       "status": "unknown",
@@ -146,7 +156,8 @@
       "status": "partial",
       "evidence": "ui",
       "source": null,
-      "note": "Freehand Select and Rotation Mode tools; resizing unverified."
+      "note": "Freehand Select and Rotation Mode tools; resizing unverified.",
+      "testedVersion": "1.4.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "perspective": {
       "status": "unknown",
@@ -158,13 +169,15 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://zenodo.org/records/6814919/files/cdraw_v1.4_manual.pdf#page=9",
-      "note": "Tools selected; canvas input produced no visible marks during automation."
+      "note": "Tools selected; canvas input produced no visible marks during automation.",
+      "testedVersion": "1.4.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "mechanism-arrows": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://zenodo.org/records/6814919/files/cdraw_v1.4_manual.pdf#page=9",
-      "note": "Tools selected; canvas input produced no visible marks during automation."
+      "note": "Tools selected; canvas input produced no visible marks during automation.",
+      "testedVersion": "1.4.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "partial",
@@ -270,7 +283,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No formula or molecular mass command found."
+      "note": "No formula or molecular mass command found.",
+      "testedVersion": "1.4.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "properties": {
       "status": "unknown",
@@ -282,13 +296,15 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "Insert menu offers SMILES, InChI, MCDL; no chemical-name entry."
+      "note": "Insert menu offers SMILES, InChI, MCDL; no chemical-name entry.",
+      "testedVersion": "1.4.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "tested",
       "source": "https://zenodo.org/records/6814919/files/cdraw_v1.4_manual.pdf#page=14",
-      "note": "Get IUPAC Name failed: missing jniinchi-1.03_1-UNKNOWN library."
+      "note": "Get IUPAC Name failed: missing jniinchi-1.03_1-UNKNOWN library.",
+      "testedVersion": "1.4.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -334,7 +350,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No 3D view command in menus or toolbars."
+      "note": "No 3D view command in menus or toolbars.",
+      "testedVersion": "1.4.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "crystals": {
       "status": "unknown",
@@ -362,7 +379,7 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://zenodo.org/records/6814919/files/cdraw_v1.4.1_source.jar",
-      "note": "MOL selection blocked by automation; Save offers SDF only.",
+      "note": "Paclitaxel retained connectivity but differed in stereochemistry.",
       "engine": {
         "library": "In-house SDFparser/SDFgenerator (Java; MOL/SDF input, SDF output)",
         "source": "https://zenodo.org/records/6814919/files/cdraw_v1.4.1_source.jar"
@@ -372,7 +389,7 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://zenodo.org/records/6814919/files/cdraw_v1.4_manual.pdf#page=3",
-      "note": "Both fixtures imported; output failed because JNI-InChI library was missing.",
+      "note": "Import tested. Paclitaxel export differed in stereochemistry.",
       "engine": {
         "library": "Ported from CDK SmilesParser/CDKToBeam/InChINumbersTools (Java); Beam 1.3.2 (bundled Java); JNI-InChI 0.7 (local native canonical numbering); MCDL 1.00 (bundled Java coordinate generation)",
         "source": "https://zenodo.org/records/6814919/files/cdraw_v1.4.1_source.jar"
@@ -398,19 +415,21 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://zenodo.org/records/6814919/files/cdraw_v1.4_manual.pdf#page=11",
-      "note": "Caffeine SVG exported successfully with default settings."
+      "note": null
     },
     "pdf-export": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://zenodo.org/records/6814919/files/cdraw_v1.4.1_source.jar",
-      "note": "Export opened Save panel; automation could not enter filename."
+      "note": "Export opened Save panel; automation could not enter filename.",
+      "testedVersion": "1.4.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "png-export": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://zenodo.org/records/6814919/files/cdraw_v1.4_manual.pdf#page=15",
-      "note": "Command invoked on empty canvas; no PNG produced; meaningful export unverified."
+      "note": "Command invoked on empty canvas; no PNG produced; meaningful export unverified.",
+      "testedVersion": "1.4.1 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "clipboard-chemdraw": {
       "status": "no",
@@ -481,49 +500,44 @@
   "github": null,
   "hands": {
     "testedVersion": "1.4.1",
-    "testedOn": "2026-11-05",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "jar",
-    "artifact": "https://zenodo.org/records/6814919/files/cdraw_v1.4.1.jar",
+    "artifact": "https://zenodo.org/api/records/6814919/files/cdraw_v1.4.1.jar/content",
     "ran": true,
-    "failure": "Automation lost keyboard and canvas input focus; complex export and file round-trips remain unverified.",
+    "failure": null,
     "downloadBytes": 9633851,
-    "installedBytes": 9789440,
+    "installedBytes": 10493952,
     "captures": [
       {
         "fixture": "simple",
         "result": "ok",
         "input": "smiles",
         "image": "evidence/cdraw/simple.svg",
-        "note": "Current Kekule SMILES; default layout retained; SVG saved; structure output unavailable.",
-        "structure": null
+        "note": null,
+        "structure": "match"
       },
       {
         "fixture": "complex",
         "result": "ok",
         "input": "smiles",
         "image": "evidence/cdraw/complex.svg",
-        "note": "Current Kekule SMILES; overlapping bonds and labels retained; SVG saved; stereo warning.",
-        "structure": null
+        "note": "Paclitaxel has overlapping bonds and labels. The exported stereochemistry differs.",
+        "structure": "stereo"
       },
       {
         "fixture": "threed",
         "result": "unsupported",
-        "input": null,
+        "input": "smiles",
         "image": null,
-        "note": "No rotatable 3D view; cholesterol skipped.",
+        "note": "No rotatable 3D view in the tested editor.",
         "structure": null
       }
     ],
-    "canvas": "evidence/cdraw/canvas.webp",
+    "canvas": null,
     "canvasLight": "evidence/cdraw/canvas-light.webp",
     "canvasDark": "evidence/cdraw/canvas-dark.webp",
-    "themes": {
-      "light": true,
-      "dark": true,
-      "how": "follows system",
-      "note": "Dark titlebar and menus; canvas and toolbars remain light."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 198.63,
       "paclitaxelMb": 562.85,
@@ -536,13 +550,16 @@
       "note": "Two complete GUI runs; three import attempts failed from intermittent keyboard focus."
     },
     "observations": [
-      "Default heteroatom labels are blue for nitrogen and red for oxygen.",
-      "Generated structures appear near the upper-left canvas corner at 200% zoom.",
-      "Paclitaxel default layout contains overlapping bonds and atom labels.",
-      "Isomeric SMILES import warns users to check chiral-centre depiction.",
-      "Default SVG exports a 215.9 by 279.4 mm page.",
-      "Redraw successfully saved both current Kekule-SMILES fixtures as default SVG exports; paclitaxel overlaps remain."
-    ]
+      "SmilesParser, StructureGenerator and Kekulise ran with the default ACS style, fonts and automatic colors.",
+      "SVGgenerator exported the drawing selection offscreen. The application frame requires a desktop.",
+      "SDFgenerator exported caffeine with the full fixture InChIKey.",
+      "Paclitaxel triggered a chiral-center warning. Its export retained connectivity but differed in stereochemistry."
+    ],
+    "canvasFromRun": {
+      "light": "1.4.1 on 5 Nov 2026, macOS 27.0.1 arm64",
+      "dark": "1.4.1 on 5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "1.4.1 on 5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": null,
   "downloadBytes": 9633851,

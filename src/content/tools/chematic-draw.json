@@ -2,7 +2,7 @@
   "id": "p71",
   "slug": "chematic-draw",
   "name": "Chematic Draw",
-  "rank": 13,
+  "rank": 15,
   "tier": "alternative",
   "tierReason": "A substantive desktop editor draws molecules, annotations and reaction documents with vector exports, although publication layout and ChemDraw interchange have limits.",
   "summary": "Desktop chemical structure editor for drawing molecules and reaction schemes and exporting chemical files and figures.",
@@ -30,9 +30,10 @@
     "offline": true
   },
   "version": {
-    "name": "v1.0.14",
-    "date": "2026-10-03",
-    "source": "https://github.com/kent-tokyo/chematic-draw/releases/tag/v1.0.14"
+    "name": "v3.7.0",
+    "date": "2026-12-27",
+    "source": "https://github.com/kent-tokyo/chematic-draw/releases/tag/v3.7.0",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Custom HTML Canvas 2D on screen; chematic SVG depiction for exports, with Electron printToPDF for PDF.",
@@ -54,14 +55,17 @@
       "note": "Keyboard added nitrogen bonded to carbon; templates contained multiple bonds.",
       "shot": {
         "image": "evidence/chematic-draw/f-bonds-core.webp",
-        "caption": "Bond tools and a structure with single and double bonds."
-      }
+        "caption": "Bond tools and a structure with single and double bonds.",
+        "fromRun": "chematic 1.0.38 (build inde… on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "chematic 1.0.38 (build inde…"
     },
     "stereo-bonds": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/kent-tokyo/chematic-draw/blob/93457396bb158d8d2b402e0b11b518431ac15c09/electron/src/renderer/components/canvas/CanvasRenderer.ts#L247",
-      "note": "Wedge tool selected; stereochemical SMILES exported without stereo."
+      "note": "Wedge tool selected; stereochemical SMILES exported without stereo.",
+      "testedVersion": "chematic 1.0.38 (build inde…"
     },
     "special-bonds": {
       "status": "no",
@@ -82,8 +86,10 @@
       "note": "Benzene template inserted a six-membered ring.",
       "shot": {
         "image": "evidence/chematic-draw/f-rings.webp",
-        "caption": "Ring tools beside a structure containing several rings."
-      }
+        "caption": "Ring tools beside a structure containing several rings.",
+        "fromRun": "chematic 1.0.38 (build inde… on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "chematic 1.0.38 (build inde…"
     },
     "conformers": {
       "status": "unknown",
@@ -101,7 +107,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/kent-tokyo/chematic-draw/blob/93457396bb158d8d2b402e0b11b518431ac15c09/docs/TUTORIAL.md#draw-or-import",
-      "note": "Inserted benzene from Templates panel."
+      "note": "Inserted benzene from Templates panel.",
+      "testedVersion": "chematic 1.0.38 (build inde…"
     },
     "custom-templates": {
       "status": "unknown",
@@ -122,8 +129,10 @@
       "note": "Keyboard added a nitrogen atom.",
       "shot": {
         "image": "evidence/chematic-draw/f-atom-labels.webp",
-        "caption": "Atom properties show element, charge, and isotope controls."
-      }
+        "caption": "Atom properties show element, charge, and isotope controls.",
+        "fromRun": "chematic 1.0.38 (build inde… on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "chematic 1.0.38 (build inde…"
     },
     "radicals": {
       "status": "unknown",
@@ -135,7 +144,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/kent-tokyo/chematic-draw/blob/93457396bb158d8d2b402e0b11b518431ac15c09/electron/src/renderer/hooks/useCanvasInteraction.ts#L427",
-      "note": "Shift+N added a bonded atom."
+      "note": "Shift+N added a bonded atom.",
+      "testedVersion": "chematic 1.0.38 (build inde…"
     },
     "selection-tools": {
       "status": "partial",
@@ -153,13 +163,15 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/kent-tokyo/chematic-draw/blob/93457396bb158d8d2b402e0b11b518431ac15c09/electron/src/renderer/components/sidebar/ReactionStepEditor.tsx#L72",
-      "note": "Selected arrow tool; canvas click did not place an arrow."
+      "note": "Selected arrow tool; canvas click did not place an arrow.",
+      "testedVersion": "chematic 1.0.38 (build inde…"
     },
     "mechanism-arrows": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/kent-tokyo/chematic-draw/blob/93457396bb158d8d2b402e0b11b518431ac15c09/electron/src/renderer/components/sidebar/MechanismPanel.tsx#L64",
-      "note": "Add Arrow entered source selection; no completed arrow verified."
+      "note": "Add Arrow entered source selection; no completed arrow verified.",
+      "testedVersion": "chematic 1.0.38 (build inde…"
     },
     "reaction-data": {
       "status": "yes",
@@ -174,8 +186,8 @@
       "note": "Atom-map numbers can be assigned manually."
     },
     "orbitals": {
-      "status": "unknown",
-      "evidence": "none",
+      "status": "yes",
+      "evidence": "ui",
       "source": null,
       "note": null
     },
@@ -256,7 +268,8 @@
       "note": "Validates chemical valence and reports structure errors.",
       "shot": {
         "image": "evidence/chematic-draw/f-valence-check.webp",
-        "caption": "The validation panel reports no errors beside a structure."
+        "caption": "The validation panel reports no errors beside a structure.",
+        "fromRun": "chematic 1.0.38 (build inde… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (chematic-core and chematic-perception, Rust/WebAssembly; bridge structural validation)",
@@ -281,7 +294,8 @@
       "engine": {
         "library": "In-house (chematic-core and chematic-chem, Rust/WebAssembly)",
         "source": "https://github.com/kent-tokyo/chematic-draw/blob/fcd174480895fdb39861dd67434406ab7c2cc254/crates/chem-wasm/src/lib.rs#L432"
-      }
+      },
+      "testedVersion": "chematic 1.0.38 (build inde…"
     },
     "properties": {
       "status": "yes",
@@ -291,7 +305,8 @@
       "engine": {
         "library": "Ported from RDKit (Crippen SMARTS data in chematic-chem, Rust/WebAssembly); In-house (Ertl TPSA)",
         "source": "https://github.com/kent-tokyo/chematic/blob/698b9aede83ed5b64534c4660505fcc10c35150e/crates/chematic-chem/src/descriptors.rs#L1214"
-      }
+      },
+      "testedVersion": "chematic 1.0.38 (build inde…"
     },
     "name-to-structure": {
       "status": "yes",
@@ -311,7 +326,8 @@
       "engine": {
         "library": "In-house (chematic-iupac, Rust/WebAssembly; limited-scope IUPAC naming)",
         "source": "https://github.com/kent-tokyo/chematic-draw/blob/fcd174480895fdb39861dd67434406ab7c2cc254/crates/chem-wasm/src/lib.rs#L483"
-      }
+      },
+      "testedVersion": "chematic 1.0.38 (build inde…"
     },
     "nmr-prediction": {
       "status": "no",
@@ -354,13 +370,14 @@
       }
     },
     "model-3d": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/kent-tokyo/chematic-draw/blob/93457396bb158d8d2b402e0b11b518431ac15c09/electron/src/renderer/components/sidebar/Viewer3DPanel.tsx#L51",
-      "note": "Generated cholesterol model; viewport clipped it severely.",
+      "note": null,
       "shot": {
         "image": "evidence/chematic-draw/f-model-3d.webp",
-        "caption": "The 3D panel displays a clipped molecular model."
+        "caption": "The 3D panel displays a clipped molecular model.",
+        "fromRun": "chematic 1.0.38 (build inde… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (chematic-3d, Rust/WebAssembly rule-based coordinates and minimization; TypeScript Canvas viewer)",
@@ -384,19 +401,20 @@
       }
     },
     "cdx": {
-      "status": "unknown",
-      "evidence": "none",
+      "status": "yes",
+      "evidence": "ui",
       "source": null,
       "note": null
     },
     "mol-sdf": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/kent-tokyo/chematic-draw/blob/93457396bb158d8d2b402e0b11b518431ac15c09/docs/INTEROP.md",
-      "note": "MOL export worked; Open dialog disabled fixture MOL and SDF.",
+      "note": null,
       "shot": {
         "image": "evidence/chematic-draw/f-mol-sdf.webp",
-        "caption": "The downloads list includes a completed MOL file."
+        "caption": "The downloads list includes a completed MOL file.",
+        "fromRun": "chematic 1.0.38 (build inde… on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (chematic-mol, Rust/WebAssembly MOL V2000/V3000 and SDF; first SDF record imported)",
@@ -404,10 +422,10 @@
       }
     },
     "smiles": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/kent-tokyo/chematic-draw/blob/93457396bb158d8d2b402e0b11b518431ac15c09/docs/INTEROP.md",
-      "note": "Paste and export worked; cholesterol export lost stereochemistry.",
+      "note": null,
       "engine": {
         "library": "In-house (chematic-smiles, Rust/WebAssembly parser and standard/canonical writers)",
         "source": "https://github.com/kent-tokyo/chematic-draw/blob/fcd174480895fdb39861dd67434406ab7c2cc254/crates/chem-wasm/src/lib.rs#L318"
@@ -421,7 +439,8 @@
       "engine": {
         "library": "In-house (chematic-inchi, Rust/WebAssembly InChI-like approximation; not reference InChI)",
         "source": "https://github.com/kent-tokyo/chematic-draw/blob/fcd174480895fdb39861dd67434406ab7c2cc254/crates/chem-wasm/src/lib.rs#L763"
-      }
+      },
+      "testedVersion": "chematic 1.0.38 (build inde…"
     },
     "rxn": {
       "status": "yes",
@@ -433,17 +452,19 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/kent-tokyo/chematic-draw/blob/93457396bb158d8d2b402e0b11b518431ac15c09/docs/INTEROP.md",
-      "note": "SVG downloaded for caffeine, paclitaxel, and cholesterol.",
+      "note": null,
       "shot": {
         "image": "evidence/chematic-draw/f-svg-export.webp",
-        "caption": "The downloads list includes completed SVG files."
+        "caption": "The downloads list includes completed SVG files.",
+        "fromRun": "chematic 1.0.38 (build inde… on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "pdf-export": {
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/kent-tokyo/chematic-draw/blob/93457396bb158d8d2b402e0b11b518431ac15c09/electron/src/lib/ipcFileHandlers.ts#L92",
-      "note": "Export shortcut referred to unavailable File menu; no PDF control."
+      "note": "Export shortcut referred to unavailable File menu; no PDF control.",
+      "testedVersion": "chematic 1.0.38 (build inde…"
     },
     "png-export": {
       "status": "yes",
@@ -452,8 +473,10 @@
       "note": "PNG downloaded for caffeine.",
       "shot": {
         "image": "evidence/chematic-draw/f-png-export.webp",
-        "caption": "The downloads list includes a completed PNG file."
-      }
+        "caption": "The downloads list includes a completed PNG file.",
+        "fromRun": "chematic 1.0.38 (build inde… on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "chematic 1.0.38 (build inde…"
     },
     "clipboard-chemdraw": {
       "status": "no",
@@ -532,8 +555,8 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": "chematic 1.0.38 (build inde…",
-    "testedOn": "2026-11-05",
+    "testedVersion": "3.7.0",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "hosted",
     "artifact": "https://kent-tokyo.github.io/chematic-draw/playground/",
@@ -547,7 +570,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chematic-draw/simple.svg",
-        "note": "Caffeine connectivity survived MOL export; default dark canvas has low-contrast labels.",
+        "note": null,
         "structure": "match"
       },
       {
@@ -555,27 +578,22 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chematic-draw/complex.svg",
-        "note": "MOL export omitted input stereochemistry; drawing contains no stereo wedges.",
-        "structure": "stereo"
+        "note": "Crowded labels and crossing bonds near the central rings.",
+        "structure": "match"
       },
       {
         "fixture": "threed",
-        "result": "failed",
+        "result": "ok",
         "input": "smiles",
         "image": "evidence/chematic-draw/threed.png",
-        "note": "Generated model is severely clipped in 3D viewport; stereochemistry omitted from exports.",
-        "structure": "stereo"
+        "note": "Full model visible. Rotation verified after capture.",
+        "structure": "match"
       }
     ],
     "canvas": "evidence/chematic-draw/canvas.webp",
-    "canvasLight": "evidence/chematic-draw/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": "evidence/chematic-draw/canvas-dark.webp",
-    "themes": {
-      "light": true,
-      "dark": true,
-      "how": "in-app setting",
-      "note": null
-    },
+    "themes": null,
     "memory": {
       "idleMb": 297,
       "paclitaxelMb": 308,
@@ -588,12 +606,14 @@
       "note": null
     },
     "observations": [
-      "Tested the hosted playground, not the richer desktop application.",
-      "Default dark canvas used black labels with poor contrast.",
-      "Fit enlarged caffeine enough to clip a label; zooming out revealed it.",
-      "Paclitaxel and cholesterol MOL exports lost input stereochemistry.",
-      "Cholesterol SMILES export also lost stereochemistry; 3D viewport clipped the model."
-    ]
+      "Each SMILES was entered in a new editor document. Fit changed only the viewport.",
+      "The 3D panel fitted the full cholesterol model. Dragging rotated it.",
+      "The MOL contains the 2D structure. Export XYZ supplied the 3D coordinates."
+    ],
+    "canvasFromRun": {
+      "dark": "chematic 1.0.38 (build inde… on 5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "chematic 1.0.38 (build inde…"
   },
   "perf": {
     "kind": "web",

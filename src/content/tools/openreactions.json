@@ -2,7 +2,7 @@
   "id": "p98",
   "slug": "openreactions",
   "name": "OpenReactions",
-  "rank": 34,
+  "rank": 38,
   "tier": "alternative",
   "tierReason": "Standalone drawing and figure workspaces implement editable chemistry, page composition, and vector SVG/PDF export.",
   "summary": "Browser editor for chemical structures, reaction mechanisms, animations, and composed scientific figures.",
@@ -32,7 +32,8 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://openreactions.com/"
+    "source": "https://openreactions.com/draw/",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "HTML Canvas 2D for drawings; SVG for figures and vector export; jsPDF/svg2pdf for PDF.",
@@ -53,8 +54,10 @@
       "note": "Drew single and triple; clicked single to make double.",
       "shot": {
         "image": "evidence/openreactions/f-bonds-core.webp",
-        "caption": "Bond tools and a structure with single and double bonds"
-      }
+        "caption": "Bond tools and a structure with single and double bonds",
+        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -63,8 +66,10 @@
       "note": "Placed solid, hashed, and wavy bonds.",
       "shot": {
         "image": "evidence/openreactions/f-stereo-bonds.webp",
-        "caption": "Stereo bond tools and a structure with wedge and hashed bonds"
-      }
+        "caption": "Stereo bond tools and a structure with wedge and hashed bonds",
+        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "unknown",
@@ -85,8 +90,10 @@
       "note": "Placed benzene; several ring sizes appear in toolbar.",
       "shot": {
         "image": "evidence/openreactions/f-rings.webp",
-        "caption": "Ring tools and aromatic rings on the canvas"
-      }
+        "caption": "Ring tools and aromatic rings on the canvas",
+        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "yes",
@@ -104,7 +111,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://openreactions.com/draw/assets/index-CoJdvsa_.js",
-      "note": "Placed a morpholine fragment from the library."
+      "note": "Placed a morpholine fragment from the library.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "custom-templates": {
       "status": "yes",
@@ -125,7 +133,8 @@
       "note": "Charges and labels editable; isotopes imported through SMILES/MOL.",
       "shot": {
         "image": "evidence/openreactions/f-atom-labels.webp",
-        "caption": "Element and charge controls beside a labeled structure"
+        "caption": "Element and charge controls beside a labeled structure",
+        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "radicals": {
@@ -159,8 +168,10 @@
       "note": "Placed forward and equilibrium arrows.",
       "shot": {
         "image": "evidence/openreactions/f-reaction-arrows.webp",
-        "caption": "Forward and equilibrium arrow tools in the reaction toolbar"
-      }
+        "caption": "Forward and equilibrium arrow tools in the reaction toolbar",
+        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "mechanism-arrows": {
       "status": "partial",
@@ -169,8 +180,10 @@
       "note": "Placed a curved electron-pair arrow; editing unverified.",
       "shot": {
         "image": "evidence/openreactions/f-mechanism-arrows.webp",
-        "caption": "Curved arrow tools in the reaction toolbar"
-      }
+        "caption": "Curved arrow tools in the reaction toolbar",
+        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "yes",
@@ -225,8 +238,8 @@
       }
     },
     "journal-styles": {
-      "status": "unknown",
-      "evidence": "none",
+      "status": "yes",
+      "evidence": "ui",
       "source": null,
       "note": null
     },
@@ -284,7 +297,8 @@
       "engine": {
         "library": "OpenChemLib (JavaScript) + In-house JavaScript isotope and charge corrections",
         "source": "https://openreactions.com/draw/assets/index-CoJdvsa_.js"
-      }
+      },
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "properties": {
       "status": "unknown",
@@ -296,13 +310,15 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Caffeine entered as SMILES produced a parse error."
+      "note": "Caffeine entered as SMILES produced a parse error.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "Info and menus showed no naming command."
+      "note": "Info and menus showed no naming command.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -314,7 +330,8 @@
       "status": "partial",
       "evidence": "ui",
       "source": null,
-      "note": "R atom tool appears; query behavior unverified."
+      "note": "R atom tool appears; query behavior unverified.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "polymers": {
       "status": "no",
@@ -344,10 +361,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://openreactions.com/draw/assets/MoleculeViewer-DqqJ3BPE.js",
-      "note": "Generated cholesterol model and rotated it.",
+      "note": null,
       "shot": {
         "image": "evidence/openreactions/f-model-3d.webp",
-        "caption": "3D molecular model with hydrogen and rotation controls"
+        "caption": "3D molecular model with hydrogen and rotation controls",
+        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "Three.js (JavaScript WebGL viewer) + OpenChemLib (JavaScript conformer-generation Web Worker)",
@@ -364,7 +382,8 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "CDXML probe rejected; no CDXML export shown."
+      "note": "CDXML probe rejected; no CDXML export shown.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "unknown",
@@ -376,7 +395,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://openreactions.com/draw/assets/index-CoJdvsa_.js",
-      "note": "Imported MOL and SDF; exported both formats.",
+      "note": null,
       "engine": {
         "library": "OpenChemLib (JavaScript)",
         "source": "https://openreactions.com/draw/assets/index-CoJdvsa_.js"
@@ -386,7 +405,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://openreactions.com/draw/assets/index-CoJdvsa_.js",
-      "note": "Imported SMILES and copied generated SMILES.",
+      "note": null,
       "engine": {
         "library": "OpenChemLib (JavaScript)",
         "source": "https://openreactions.com/draw/assets/index-CoJdvsa_.js"
@@ -408,13 +427,14 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://openreactions.com/draw/assets/index-CoJdvsa_.js",
-      "note": "Exported SVG drawings."
+      "note": null
     },
     "pdf-export": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://openreactions.com/draw/assets/pdfExport-W_f_5toa.js",
-      "note": "Exported PDF; no raster images found inside."
+      "note": "Exported PDF; no raster images found inside.",
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "png-export": {
       "status": "partial",
@@ -423,8 +443,10 @@
       "note": "PNG exported at 760×812; no 300 dpi setting found.",
       "shot": {
         "image": "evidence/openreactions/f-png-export.webp",
-        "caption": "PNG output showing the caffeine structure"
-      }
+        "caption": "PNG output showing the caffeine structure",
+        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -494,8 +516,8 @@
   ],
   "github": null,
   "hands": {
-    "testedVersion": null,
-    "testedOn": "2026-11-05",
+    "testedVersion": "B7p6uWYY",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "hosted",
     "artifact": "https://openreactions.com/draw/",
@@ -509,7 +531,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/openreactions/simple.svg",
-        "note": "Automatically laid out caffeine; MOL also saved.",
+        "note": "Automatic SMILES layout.",
         "structure": "match"
       },
       {
@@ -517,7 +539,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/openreactions/complex.svg",
-        "note": "Automatically laid out 62 atoms; MOL also saved.",
+        "note": "Automatic SMILES layout.",
         "structure": "match"
       },
       {
@@ -525,19 +547,14 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/openreactions/threed.png",
-        "note": "Generated rotatable model; 2D SVG and MOL also saved.",
+        "note": "Default rotatable cholesterol model.",
         "structure": "match"
       }
     ],
     "canvas": "evidence/openreactions/canvas.webp",
-    "canvasLight": "evidence/openreactions/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": "evidence/openreactions/canvas-dark.webp",
-    "themes": {
-      "light": true,
-      "dark": true,
-      "how": "in-app setting",
-      "note": null
-    },
+    "themes": null,
     "memory": {
       "idleMb": 483,
       "paclitaxelMb": 499,
@@ -550,12 +567,14 @@
       "note": null
     },
     "observations": [
-      "SMILES imports generated 2D layouts without a cleanup command.",
-      "Caffeine, paclitaxel, and cholesterol MOL exports retained fixture stereochemistry in RDKit.",
-      "The 3D viewer generated a ball-and-stick model with hydrogens shown.",
-      "Image exports cropped to the drawing; PNG used a 2× canvas scale.",
-      "No app version was shown in About; the served JavaScript filename supplies the build ID."
-    ]
+      "The chemistry import panel reported 14 atoms for caffeine and 62 for paclitaxel.",
+      "Two zoom-out steps fitted paclitaxel in the editor. SVG exports cropped to the structure.",
+      "The 3D preview generated cholesterol with hydrogens and offered arrow-key rotation."
+    ],
+    "canvasFromRun": {
+      "dark": "5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": {
     "kind": "web",

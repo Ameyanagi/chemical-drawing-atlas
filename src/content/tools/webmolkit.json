@@ -2,7 +2,7 @@
   "id": "p33",
   "slug": "webmolkit",
   "name": "WebMolKit",
-  "rank": 67,
+  "rank": 70,
   "tier": "embeddable",
   "tierReason": "It primarily provides a reusable molecular sketcher and chemistry library for embedding in web or Electron applications.",
   "summary": "A TypeScript toolkit for embedding molecular sketching, chemical rendering, file conversion, and cheminformatics in web applications.",
@@ -30,9 +30,11 @@
     "offline": true
   },
   "version": {
-    "name": null,
-    "date": null,
-    "source": "https://github.com/aclarkxyz/web_molkit/releases"
+    "name": "2.0.13",
+    "date": "2026-11-03",
+    "source": "https://www.npmjs.com/package/webmolkit/v/2.0.13",
+    "note": "Published webmolkit package.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "In-house MetaVector renderer using HTML Canvas 2D and SVG.",
@@ -51,8 +53,10 @@
       "note": "Drew single, double, and triple bonds.",
       "shot": {
         "image": "evidence/webmolkit/f-bonds-core.webp",
-        "caption": "Single, double, and triple bonds drawn on the canvas."
-      }
+        "caption": "Single, double and triple bond tools above wedge bonds.",
+        "fromRun": "2.0.13 on 31 Dec 2026, macOS 27.0.1 arm64, Chromium"
+      },
+      "testedVersion": "2.0.11 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -61,8 +65,10 @@
       "note": "Drew solid wedge, hashed wedge, and wavy bonds.",
       "shot": {
         "image": "evidence/webmolkit/f-stereo-bonds.webp",
-        "caption": "Solid wedge, hashed wedge, and wavy bonds on the canvas."
-      }
+        "caption": "Solid wedge, hashed wedge, and wavy bonds on the canvas.",
+        "fromRun": "2.0.11 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "2.0.11 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "yes",
@@ -71,7 +77,8 @@
       "note": "Zero-order coordination and quadruple bonds.",
       "shot": {
         "image": "evidence/webmolkit/f-special-bonds.webp",
-        "caption": "Bond context menu includes bond orders zero through four."
+        "caption": "Bond context menu includes bond orders zero through four.",
+        "fromRun": "2.0.11 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "double-bond-side": {
@@ -87,8 +94,10 @@
       "note": "Drew aliphatic and aromatic six-membered rings.",
       "shot": {
         "image": "evidence/webmolkit/f-rings.webp",
-        "caption": "A benzene ring and the ring template palette."
-      }
+        "caption": "A benzene ring and the ring template palette.",
+        "fromRun": "2.0.11 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "2.0.11 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "yes",
@@ -97,8 +106,10 @@
       "note": "Chair-shaped ring template visible.",
       "shot": {
         "image": "evidence/webmolkit/f-conformers.webp",
-        "caption": "Ring template palette with a chair-shaped ring."
-      }
+        "caption": "Ring template palette with a chair-shaped ring.",
+        "fromRun": "2.0.11 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "2.0.11 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "chains": {
       "status": "unknown",
@@ -108,12 +119,12 @@
     },
     "templates": {
       "status": "yes",
-      "evidence": "source",
+      "evidence": "ui",
       "source": "https://github.com/aclarkxyz/web_molkit/blob/54aec015006da944bf90e8ebe3c2fc277fe98aeb/src/data/AbbrevContainer.ts#L24-L56",
-      "note": "Functional groups, protecting groups, ligands, biomolecules, and other structures.",
+      "note": null,
       "shot": {
         "image": "evidence/webmolkit/f-templates.webp",
-        "caption": "Functional group template palette beside the drawing canvas."
+        "caption": "WebMolKit’s template palette for molecular fragments."
       }
     },
     "custom-templates": {
@@ -129,7 +140,8 @@
       "note": null,
       "shot": {
         "image": "evidence/webmolkit/f-abbreviations.webp",
-        "caption": "A Bu group label and abbreviation controls in the toolbar."
+        "caption": "A Bu group label and abbreviation controls in the toolbar.",
+        "fromRun": "2.0.11 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "atom-labels": {
@@ -139,7 +151,8 @@
       "note": null,
       "shot": {
         "image": "evidence/webmolkit/f-atom-labels.webp",
-        "caption": "Edit Atom dialog with symbol, charge, and isotope settings."
+        "caption": "Edit Atom dialog with symbol, charge, and isotope settings.",
+        "fromRun": "2.0.11 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "radicals": {
@@ -149,7 +162,8 @@
       "note": "Unpaired-electron counts produce radical dots.",
       "shot": {
         "image": "evidence/webmolkit/f-radicals.webp",
-        "caption": "Edit Atom dialog with an unpaired electron setting."
+        "caption": "Edit Atom dialog with an unpaired electron setting.",
+        "fromRun": "2.0.11 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "keyboard-drawing": {
@@ -180,7 +194,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No curved arrow tool found in sketcher demo."
+      "note": "No curved arrow tool found in sketcher demo.",
+      "testedVersion": "2.0.11 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "yes",
@@ -195,7 +210,8 @@
       "note": "Manual atom-map numbers; reaction renderer displays mapping labels.",
       "shot": {
         "image": "evidence/webmolkit/f-atom-mapping.webp",
-        "caption": "Edit Atom dialog with a mapping field."
+        "caption": "Edit Atom dialog with a mapping field.",
+        "fromRun": "2.0.11 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "orbitals": {
@@ -277,13 +293,13 @@
       "note": null
     },
     "stereo-perception": {
-      "status": "yes",
+      "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/aclarkxyz/web_molkit/blob/54aec015006da944bf90e8ebe3c2fc277fe98aeb/src/sketcher/DrawCanvas.ts#L1180-L1204",
-      "note": "R/S descriptors appeared on imported paclitaxel.",
+      "note": "Green R/S labels appeared on paclitaxel. E/Z was not tested.",
       "shot": {
         "image": "evidence/webmolkit/f-stereo-perception.webp",
-        "caption": "Molecular structure annotated with R and S stereochemical labels."
+        "caption": "Small green R/S labels mark the paclitaxel stereocenters."
       },
       "engine": {
         "library": "In-house (WebMolKit Stereochemistry; TypeScript compiled to JavaScript)",
@@ -294,10 +310,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/aclarkxyz/web_molkit/blob/54aec015006da944bf90e8ebe3c2fc277fe98aeb/src/sketcher/DrawCanvas.ts#L300-L317",
-      "note": "Caffeine displayed C8H10N4O2 and 194.19.",
+      "note": "The canvas displayed molecular formula and weight.",
       "shot": {
         "image": "evidence/webmolkit/f-formula-mass.webp",
-        "caption": "Caffeine structure with molecular formula and mass at upper right."
+        "caption": "Caffeine structure with molecular formula and mass at upper right.",
+        "fromRun": "2.0.11 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (WebMolKit MolUtil; TypeScript compiled to JavaScript)",
@@ -314,13 +331,15 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Pasting caffeine was rejected; no name input found."
+      "note": "Pasting caffeine was rejected; no name input found.",
+      "testedVersion": "2.0.11 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No naming command found in sketcher demo."
+      "note": "No naming command found in sketcher demo.",
+      "testedVersion": "2.0.11 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -360,9 +379,9 @@
     },
     "model-3d": {
       "status": "no",
-      "evidence": "ui",
+      "evidence": "tested",
       "source": null,
-      "note": "No rotatable 3D view found in sketcher demo."
+      "note": "The sketcher displayed SDF coordinates as a flat projection."
     },
     "crystals": {
       "status": "unknown",
@@ -374,7 +393,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No CDXML import or export command found."
+      "note": "No CDXML import or export command found.",
+      "testedVersion": "2.0.11 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "unknown",
@@ -386,7 +406,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/aclarkxyz/web_molkit/blob/54aec015006da944bf90e8ebe3c2fc277fe98aeb/src/io/MoleculeStream.ts#L465-L478",
-      "note": "Pasted MOL and SDF; copied MDL MOL.",
+      "note": "Pasted both MOL files and cholesterol SDF. Exported MOL V2000.",
       "engine": {
         "library": "In-house (WebMolKit MDLMOLReader/Writer and MDLSDFReader/Writer; TypeScript compiled to JavaScript)",
         "source": "https://github.com/aclarkxyz/web_molkit/blob/54aec015006da944bf90e8ebe3c2fc277fe98aeb/src/io/MDLReader.ts"
@@ -396,7 +416,7 @@
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/aclarkxyz/web_molkit/blob/54aec015006da944bf90e8ebe3c2fc277fe98aeb/src/calc/BuildSMILES.ts#L18-L53",
-      "note": "SMILES paste rejected; no SMILES export control found."
+      "note": "Both SMILES strings triggered an invalid molecule alert."
     },
     "inchi": {
       "status": "unknown",
@@ -414,19 +434,21 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/aclarkxyz/web_molkit/blob/54aec015006da944bf90e8ebe3c2fc277fe98aeb/src/gfx/MetaVector.ts#L609-L629",
-      "note": "Copy SVG button produced SVG text."
+      "note": "MetaVector.createSVG rendered the sketcher's molecules using its default colors."
     },
     "pdf-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No PDF export command found in sketcher demo."
+      "note": "No PDF export command found in sketcher demo.",
+      "testedVersion": "2.0.11 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "png-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No PNG export command found in sketcher demo."
+      "note": "No PNG export command found in sketcher demo.",
+      "testedVersion": "2.0.11 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -448,9 +470,9 @@
     },
     "ts-api": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://github.com/aclarkxyz/web_molkit/blob/54aec015006da944bf90e8ebe3c2fc277fe98aeb/README.md#simple-embed",
-      "note": "Documented sketcher and clipboard API examples."
+      "note": "Used Sketcher, MoleculeStream, ArrangeMolecule, DrawMolecule and MetaVector."
     },
     "cli": {
       "status": "unknown",
@@ -505,22 +527,22 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": "2.0.11",
-    "testedOn": "2026-11-05",
-    "platform": "macOS 27.0.1 arm64",
-    "route": "hosted",
-    "artifact": "https://github.com/aclarkxyz/web_molkit",
+    "testedVersion": "2.0.13",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium",
+    "route": "npm",
+    "artifact": "webmolkit-2.0.13.tgz",
     "ran": true,
     "failure": null,
-    "downloadBytes": null,
-    "installedBytes": null,
+    "downloadBytes": 657551,
+    "installedBytes": 5476352,
     "captures": [
       {
         "fixture": "simple",
         "result": "ok",
         "input": "mol",
         "image": "evidence/webmolkit/simple.svg",
-        "note": "SMILES rejected; MOL imported, fitted, and SVG copied.",
+        "note": "SMILES was rejected. Used the supplied MOL coordinates.",
         "structure": "match"
       },
       {
@@ -528,7 +550,7 @@
         "result": "ok",
         "input": "mol",
         "image": "evidence/webmolkit/complex.svg",
-        "note": "SMILES rejected; MOL imported, fitted, and SVG copied.",
+        "note": "SMILES was rejected. Used the supplied MOL coordinates.",
         "structure": "match"
       },
       {
@@ -541,14 +563,9 @@
       }
     ],
     "canvas": "evidence/webmolkit/canvas.webp",
-    "canvasLight": "evidence/webmolkit/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": null
-    },
+    "themes": null,
     "memory": {
       "idleMb": 143.17,
       "paclitaxelMb": 139.51,
@@ -561,12 +578,13 @@
       "note": null
     },
     "observations": [
-      "The repository's sketcher example was served locally after a Bun build.",
-      "The demo and research file did not show a version; package metadata says 2.0.11.",
-      "The demo copies SVG and MOL text to the clipboard rather than downloading files.",
-      "The default editor shows molecular formula and mass in the upper right.",
-      "Imported paclitaxel displayed colored atom labels and stereochemistry descriptors."
-    ]
+      "Bun bundled the published Sketcher component with its default drawing policy.",
+      "Both SMILES pastes failed with an invalid molecule alert.",
+      "The MOL files supplied the 2D coordinates.",
+      "The editor showed formula and mass at the upper right.",
+      "The toolkit’s MetaVector renderer generated SVGs from Sketcher.getMolecule()."
+    ],
+    "measuredVersion": "2.0.11 on 5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": {
     "kind": "web",
@@ -575,7 +593,7 @@
     "loadMs": 291,
     "transferBytes": 2211344
   },
-  "downloadBytes": null,
+  "downloadBytes": 657551,
   "references": [
     "https://github.com/aclarkxyz/web_molkit"
   ],

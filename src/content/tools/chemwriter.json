@@ -2,7 +2,7 @@
   "id": "p100",
   "slug": "chemwriter",
   "name": "ChemWriter",
-  "rank": 77,
+  "rank": 95,
   "tier": "embeddable",
   "tierReason": "Its documented purpose is embedding molecular structure editing and input into web applications.",
   "summary": "JavaScript component for drawing and editing molecular structures inside web applications.",
@@ -32,7 +32,9 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://depth-first.com/articles/2019/05/01/javascript-for-cheminformatics-part-2/"
+    "source": "https://search.emolecules.com/resources/js/chemwriter.1629951083.js",
+    "note": "The eMolecules editor still uses ChemWriter 2.15.7.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Custom JavaScript renderer using SVG",

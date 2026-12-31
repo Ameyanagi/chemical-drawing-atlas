@@ -2,7 +2,7 @@
   "id": "p79",
   "slug": "chemable",
   "name": "Chemable",
-  "rank": 42,
+  "rank": 47,
   "tier": "alternative",
   "tierReason": "Implemented desktop drawing, captions, reaction graphics and PNG export support standalone chemical figures, with incomplete vector export and UI connections.",
   "summary": "A desktop application for drawing chemical structures, reaction graphics and annotated molecular figures.",
@@ -30,9 +30,10 @@
     "offline": true
   },
   "version": {
-    "name": "v1.1.9",
-    "date": "2026-08-18",
-    "source": "https://github.com/joreitz/chemable/releases/tag/v1.1.9"
+    "name": "v1.3.2",
+    "date": "2026-12-24",
+    "source": "https://github.com/joreitz/chemable/releases/tag/v1.3.2",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Custom HTML Canvas 2D renderer and SVG exporter; 3Dmol.js for 3D views.",
@@ -52,8 +53,10 @@
       "note": "Drew single bond and cycled through double and triple.",
       "shot": {
         "image": "evidence/chemable/f-bonds-core.webp",
-        "caption": "A triple bond on the drawing canvas."
-      }
+        "caption": "A triple bond on the drawing canvas.",
+        "fromRun": "1.1.9 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.1.9"
     },
     "stereo-bonds": {
       "status": "partial",
@@ -62,8 +65,10 @@
       "note": "Drew solid and hashed wedges; no wavy tool found.",
       "shot": {
         "image": "evidence/chemable/f-stereo-bonds.webp",
-        "caption": "Solid and hashed wedge bonds on the canvas."
-      }
+        "caption": "Solid and hashed wedge bonds on the canvas.",
+        "fromRun": "1.1.9 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.1.9"
     },
     "special-bonds": {
       "status": "unknown",
@@ -81,7 +86,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/joreitz/chemable/blob/e1c03d64d3f2526ca2996b60b46e60e821617fef/src/templates.ts",
-      "note": "Inserted benzene from Templates."
+      "note": "Inserted benzene from Templates.",
+      "testedVersion": "1.1.9"
     },
     "conformers": {
       "status": "unknown",
@@ -150,8 +156,10 @@
       "note": "Drew forward and equilibrium arrows.",
       "shot": {
         "image": "evidence/chemable/f-reaction-arrows.webp",
-        "caption": "Forward and equilibrium arrows on the canvas."
-      }
+        "caption": "Forward and equilibrium arrows on the canvas.",
+        "fromRun": "1.1.9 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.1.9"
     },
     "mechanism-arrows": {
       "status": "yes",
@@ -160,8 +168,10 @@
       "note": "Drew a curved electron-pair arrow.",
       "shot": {
         "image": "evidence/chemable/f-mechanism-arrows.webp",
-        "caption": "A curved arrow on the drawing canvas."
-      }
+        "caption": "A curved arrow on the drawing canvas.",
+        "fromRun": "1.1.9 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.1.9"
     },
     "reaction-data": {
       "status": "unknown",
@@ -274,12 +284,14 @@
       "note": "Cholesterol: C27H46O and 386.618 g/mol.",
       "shot": {
         "image": "evidence/chemable/f-formula-mass.webp",
-        "caption": "Analysis dialog showing C27H46O and 386.618 g/mol."
+        "caption": "Analysis dialog showing C27H46O and 386.618 g/mol.",
+        "fromRun": "1.1.9 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (TypeScript element counting, implicit hydrogens and atomic-mass table)",
         "source": "https://github.com/joreitz/chemable/blob/e1c03d64d3f2526ca2996b60b46e60e821617fef/src/plugins/analyzer.ts#L155-L197"
-      }
+      },
+      "testedVersion": "1.1.9"
     },
     "properties": {
       "status": "unknown",
@@ -295,13 +307,15 @@
       "engine": {
         "library": "PubChem PUG REST (remote server name-to-SMILES lookup); RDKit (local Python/PyInstaller sidecar; SMILES-to-2D conversion)",
         "source": "https://github.com/joreitz/chemable/blob/e1c03d64d3f2526ca2996b60b46e60e821617fef/src/plugins/knowitall.ts#L155-L179"
-      }
+      },
+      "testedVersion": "1.1.9"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No naming command found in menus, analyzer, or data hub."
+      "note": "No naming command found in menus, analyzer, or data hub.",
+      "testedVersion": "1.1.9"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -341,16 +355,17 @@
       "engine": {
         "library": "PubChem autocomplete and PUG REST (remote server APIs); RDKit (local Python/PyInstaller sidecar for importing results)",
         "source": "https://github.com/joreitz/chemable/blob/e1c03d64d3f2526ca2996b60b46e60e821617fef/src/plugins/knowitall.ts#L113-L179"
-      }
+      },
+      "testedVersion": "1.1.9"
     },
     "model-3d": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/joreitz/chemable/blob/e1c03d64d3f2526ca2996b60b46e60e821617fef/src/viewer3d.ts#L46-L75",
-      "note": "Cholesterol generated from SMILES and rotated in depth.",
+      "source": "https://github.com/joreitz/chemable/releases/tag/v1.3.2",
+      "note": "Opened the 3D Structure viewer and turned cholesterol with a drag.",
       "shot": {
         "image": "evidence/chemable/f-model-3d.webp",
-        "caption": "A ball-and-stick model in the 3D structure viewer."
+        "caption": "Cholesterol after rotating the model in the 3D Structure viewer."
       },
       "engine": {
         "library": "3Dmol.js (JavaScript/WebGL viewer loaded from CDN); RDKit (local Python/PyInstaller sidecar; ETKDGv3 conformers and UFF optimization)",
@@ -367,7 +382,8 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Opening minimal CDXML produced Error while loading file."
+      "note": "Opening minimal CDXML produced Error while loading file.",
+      "testedVersion": "1.1.9"
     },
     "cdx": {
       "status": "unknown",
@@ -379,16 +395,21 @@
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/joreitz/chemable/blob/e1c03d64d3f2526ca2996b60b46e60e821617fef/src/io/file-manager.ts",
-      "note": "Opening simple.mol produced Error while loading file."
+      "note": "Opening simple.mol produced Error while loading file.",
+      "testedVersion": "1.1.9"
     },
     "smiles": {
       "status": "partial",
       "evidence": "tested",
-      "source": "https://github.com/joreitz/chemable/blob/e1c03d64d3f2526ca2996b60b46e60e821617fef/src/smiles.ts",
-      "note": "Imported and exported all fixtures; stereochemistry markers were lost.",
+      "source": "https://github.com/joreitz/chemable/releases/tag/v1.3.2",
+      "note": "Imported all three structures. The returned SMILES dropped stereochemistry for paclitaxel and cholesterol.",
       "engine": {
         "library": "In-house (TypeScript SMILES export without stereochemistry); RDKit (local Python/PyInstaller sidecar for SMILES import)",
         "source": "https://github.com/joreitz/chemable/blob/e1c03d64d3f2526ca2996b60b46e60e821617fef/src/plugins/knowitall.ts#L67-L161"
+      },
+      "shot": {
+        "image": "evidence/chemable/f-smiles.webp",
+        "caption": "Paclitaxel after SMILES import. The drawing shows wedges even though the returned SMILES lost them."
       }
     },
     "inchi": {
@@ -404,22 +425,24 @@
       "note": null
     },
     "svg-export": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/joreitz/chemable/blob/e1c03d64d3f2526ca2996b60b46e60e821617fef/src/export.ts#L37-L245",
-      "note": "Caffeine SVG has 32 NaN coordinates in 16 line elements."
+      "source": "https://github.com/joreitz/chemable/releases/tag/v1.3.2",
+      "note": "Saved caffeine and paclitaxel as SVG files."
     },
     "pdf-export": {
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/joreitz/chemable/blob/e1c03d64d3f2526ca2996b60b46e60e821617fef/src/io/file-manager.ts#L115-L145",
-      "note": "Command-P did nothing; File offers SVG and PNG only."
+      "note": "Command-P did nothing; File offers SVG and PNG only.",
+      "testedVersion": "1.1.9"
     },
     "png-export": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/joreitz/chemable/blob/e1c03d64d3f2526ca2996b60b46e60e821617fef/src/export.ts#L274-L336",
-      "note": "Large transparent PNG exports; no DPI metadata or resolution control."
+      "note": "Large transparent PNG exports; no DPI metadata or resolution control.",
+      "testedVersion": "1.1.9"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -498,30 +521,30 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": "1.1.9",
-    "testedOn": "2026-11-05",
+    "testedVersion": "1.3.2",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "dmg",
-    "artifact": "Chemable-1.1.9-arm64.dmg",
+    "artifact": "https://github.com/joreitz/chemable/releases/download/v1.3.2/Chemable-1.3.2-arm64.dmg",
     "ran": true,
     "failure": null,
-    "downloadBytes": 179326133,
-    "installedBytes": 499785728,
+    "downloadBytes": 179485963,
+    "installedBytes": 481296384,
     "captures": [
       {
         "fixture": "simple",
         "result": "ok",
         "input": "smiles",
-        "image": "evidence/chemable/simple.png",
-        "note": "Default PNG retained; SVG contains NaN bond coordinates.",
+        "image": "evidence/chemable/simple.svg",
+        "note": null,
         "structure": "match"
       },
       {
         "fixture": "complex",
         "result": "ok",
         "input": "smiles",
-        "image": "evidence/chemable/complex.png",
-        "note": "Automatic layout retained; input stereochemistry annotations were dropped.",
+        "image": "evidence/chemable/complex.svg",
+        "note": "The drawing contains wedges and hashed bonds. The SMILES copied back from the editor omitted stereochemistry.",
         "structure": "stereo"
       },
       {
@@ -529,19 +552,14 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chemable/threed.png",
-        "note": "Rotatable model generated from SMILES; default viewport saved as threed-view.png.",
+        "note": "Rotated cholesterol in 3D Structure. The SMILES check covers the 2D editor and lost the stereocentres.",
         "structure": "stereo"
       }
     ],
     "canvas": "evidence/chemable/canvas.webp",
-    "canvasLight": "evidence/chemable/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": "Editor stays light; native title bar remains dark under both overrides."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 196.69,
       "paclitaxelMb": 227.13,
@@ -554,12 +572,10 @@
       "note": "Electron main, renderer, GPU, network included; isolated profiles; CDP automation; RSS cross-check."
     },
     "observations": [
-      "Default floating toolbar covers the menu bar; moved panels to access commands.",
-      "SMILES imports automatically generate black 2D drawings without cleanup.",
-      "Paclitaxel and cholesterol imports and output SMILES lose stereo annotations.",
-      "Default PNG exports are transparent; caffeine SVG has invalid bond coordinates.",
-      "Cholesterol opens as a rotatable ball-and-stick model with explicit hydrogens."
-    ]
+      "Imported each SMILES in a new document and saved the native SVG for both 2D drawings. Panned the paclitaxel view to clear the toolbar.",
+      "The returned SMILES matched caffeine. Both chiral structures kept their connectivity but lost all tetrahedral markers in the returned text."
+    ],
+    "measuredVersion": "1.1.9"
   },
   "perf": {
     "kind": "desktop",
@@ -568,7 +584,7 @@
     "loadMs": null,
     "transferBytes": null
   },
-  "downloadBytes": 179326133,
+  "downloadBytes": 179485963,
   "references": [
     "https://github.com/joreitz/chemable",
     "https://github.com/joreitz/chemable/blob/main/index.html"

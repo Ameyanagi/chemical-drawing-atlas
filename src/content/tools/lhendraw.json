@@ -2,7 +2,7 @@
   "id": "p65",
   "slug": "lhendraw",
   "name": "Lhendraw",
-  "rank": 103,
+  "rank": 127,
   "tier": "alternative",
   "tierReason": "It creates editable chemical drawing documents with structures, reaction arrows, text, shapes and vector export.",
   "summary": "Desktop editor for drawing chemical structures, reaction schemes, and figures with ChemDraw CDX/CDXML file exchange.",
@@ -30,9 +30,11 @@
     "offline": true
   },
   "version": {
-    "name": "v0.4.5",
+    "name": "0.6.1",
     "date": null,
-    "source": "https://github.com/Wasserthal/lhendraw/tree/v0.4.5"
+    "source": "https://lennardwasserthal.de/lhendraw.html",
+    "note": "The author distributes 0.6.1. The repository’s tag 6.1.2 also reports 0.6.1 in the source.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Custom software rasterizer using SDL surfaces or Win32/GDI; custom SVG, PostScript and PNG writers.",

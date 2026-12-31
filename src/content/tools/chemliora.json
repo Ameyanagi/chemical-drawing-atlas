@@ -2,7 +2,7 @@
   "id": "p120",
   "slug": "chemliora",
   "name": "Chemliora",
-  "rank": 22,
+  "rank": 24,
   "tier": "alternative",
   "tierReason": "It creates styled 2D structures and reaction figures with vector SVG export for publication.",
   "summary": "A browser editor for drawing chemical structures, reaction schemes and polymers, with image export and approximate spectral predictions.",
@@ -30,9 +30,10 @@
     "offline": false
   },
   "version": {
-    "name": "15.19.0",
-    "date": "2026-11-05",
-    "source": "https://chem-analyses.com/updates/"
+    "name": "15.52.0",
+    "date": null,
+    "source": "https://chem-analyses.com/tools/structure-editor/",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Custom SVG renderer; HTML canvas for PNG export",
@@ -51,8 +52,10 @@
       "note": "Drew single; changed it to double and triple.",
       "shot": {
         "image": "evidence/chemliora/f-bonds-core.webp",
-        "caption": "Single, double, and triple bond tools in the drawing palette."
-      }
+        "caption": "Single, double, and triple bond tools in the drawing palette.",
+        "fromRun": "15.19.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "15.19.0"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -61,8 +64,10 @@
       "note": "Converted a bond to solid wedge, hashed wedge, and wavy.",
       "shot": {
         "image": "evidence/chemliora/f-stereo-bonds.webp",
-        "caption": "Wedge, hashed wedge, and wavy bond tools in the palette."
-      }
+        "caption": "Wedge, hashed wedge, and wavy bond tools in the palette.",
+        "fromRun": "15.19.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "15.19.0"
     },
     "special-bonds": {
       "status": "partial",
@@ -83,12 +88,14 @@
       "note": "Placed benzene and cyclohexane rings.",
       "shot": {
         "image": "evidence/chemliora/f-rings.webp",
-        "caption": "Ring tools beside benzene and cyclohexane drawings."
-      }
+        "caption": "Ring tools beside benzene and cyclohexane drawings.",
+        "fromRun": "15.19.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "15.19.0"
     },
     "conformers": {
-      "status": "unknown",
-      "evidence": "none",
+      "status": "yes",
+      "evidence": "ui",
       "source": null,
       "note": null
     },
@@ -102,7 +109,8 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://chem-analyses.com/tools/structure-editor/help",
-      "note": "Placed anthracene from the template library."
+      "note": "Placed anthracene from the template library.",
+      "testedVersion": "15.19.0"
     },
     "custom-templates": {
       "status": "yes",
@@ -117,7 +125,8 @@
       "note": null,
       "shot": {
         "image": "evidence/chemliora/f-abbreviations.webp",
-        "caption": "Substituent palette lists Ph, Boc, OMe, and other labels."
+        "caption": "Substituent palette lists Ph, Boc, OMe, and other labels.",
+        "fromRun": "15.19.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "atom-labels": {
@@ -127,7 +136,8 @@
       "note": null,
       "shot": {
         "image": "evidence/chemliora/f-atom-labels.webp",
-        "caption": "Element palette and nitrogen and oxygen labels on the canvas."
+        "caption": "Element palette and nitrogen and oxygen labels on the canvas.",
+        "fromRun": "15.19.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "radicals": {
@@ -137,7 +147,8 @@
       "note": "Lone pairs are drawing annotations.",
       "shot": {
         "image": "evidence/chemliora/f-radicals.webp",
-        "caption": "Charge and electron tools include single and paired dots."
+        "caption": "Charge and electron tools include single and paired dots.",
+        "fromRun": "15.19.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "keyboard-drawing": {
@@ -165,8 +176,10 @@
       "note": "Drew forward and equilibrium arrows.",
       "shot": {
         "image": "evidence/chemliora/f-reaction-arrows.webp",
-        "caption": "Forward and equilibrium arrows on the drawing canvas."
-      }
+        "caption": "Forward and equilibrium arrows on the drawing canvas.",
+        "fromRun": "15.19.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "15.19.0"
     },
     "mechanism-arrows": {
       "status": "yes",
@@ -175,8 +188,10 @@
       "note": "Drew curved arrow; selection exposed endpoints and bend controls.",
       "shot": {
         "image": "evidence/chemliora/f-mechanism-arrows.webp",
-        "caption": "Curved arrow on the canvas beside the reaction tools."
-      }
+        "caption": "Curved arrow on the canvas beside the reaction tools.",
+        "fromRun": "15.19.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "15.19.0"
     },
     "reaction-data": {
       "status": "unknown",
@@ -209,7 +224,8 @@
       "note": "Polymer brackets and curved arrows only; no general shape objects.",
       "shot": {
         "image": "evidence/chemliora/f-shapes.webp",
-        "caption": "Polymer bracket tool in the advanced toolbar."
+        "caption": "Polymer bracket tool in the advanced toolbar.",
+        "fromRun": "15.19.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "align": {
@@ -231,7 +247,8 @@
       "note": null,
       "shot": {
         "image": "evidence/chemliora/f-cleanup.webp",
-        "caption": "Tidy structure button above the drawing canvas."
+        "caption": "Tidy structure button above the drawing canvas.",
+        "fromRun": "15.19.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "OpenChemLib JS (JavaScript, inventCoordinates)",
@@ -291,7 +308,8 @@
       "note": "Labels omit structures exceeding 200 atoms.",
       "shot": {
         "image": "evidence/chemliora/f-stereo-perception.webp",
-        "caption": "Structure drawing with a Z label beside the double bond."
+        "caption": "Structure drawing with a Z label beside the double bond.",
+        "fromRun": "15.19.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "OpenChemLib JS (JavaScript CIP parity calculation)",
@@ -299,13 +317,14 @@
       }
     },
     "formula-mass": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
       "source": "https://chem-analyses.com/articles/chemliora-ethyl-acetate-structure-guide/",
-      "note": "Canvas correct; explicit-hydrogen SDF property table overcounts hydrogens.",
+      "note": null,
       "shot": {
         "image": "evidence/chemliora/f-formula-mass.webp",
-        "caption": "Property table showing molecular formula, exact mass, and molecular weight."
+        "caption": "Property table showing molecular formula, exact mass, and molecular weight.",
+        "fromRun": "15.19.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (JavaScript formula counting and mass sums); OpenChemLib JS (JavaScript implicit-hydrogen analysis, with In-house fallback)",
@@ -319,18 +338,21 @@
       "note": "logP and TPSA shown; explicit-hydrogen formula was incorrect.",
       "shot": {
         "image": "evidence/chemliora/f-properties.webp",
-        "caption": "Property estimates table with formula, molecular weight, and logP."
+        "caption": "Property estimates table with formula, molecular weight, and logP.",
+        "fromRun": "15.19.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "OpenChemLib JS (JavaScript, MoleculeProperties logP and polarSurfaceArea)",
         "source": "https://chem-analyses.com/tools/structure-editor/js/property-estimates.js"
-      }
+      },
+      "testedVersion": "15.19.0"
     },
     "name-to-structure": {
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "No name input found; SMILES field rejected caffeine."
+      "note": "No name input found; SMILES field rejected caffeine.",
+      "testedVersion": "15.19.0"
     },
     "structure-to-name": {
       "status": "yes",
@@ -340,7 +362,8 @@
       "engine": {
         "library": "PubChem PUG REST web service (remote IUPACName lookup by SMILES)",
         "source": "https://chem-analyses.com/tools/structure-editor/js/molecular-identity.js"
-      }
+      },
+      "testedVersion": "15.19.0"
     },
     "nmr-prediction": {
       "status": "yes",
@@ -365,7 +388,8 @@
       "note": "Monomer-based repeat-unit generation; save JSON for re-editing.",
       "shot": {
         "image": "evidence/chemliora/f-polymers.webp",
-        "caption": "Polymer bracket and A–B controls in the advanced toolbar."
+        "caption": "Polymer bracket and A–B controls in the advanced toolbar.",
+        "fromRun": "15.19.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "biomolecules": {
@@ -390,10 +414,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://chem-analyses.com/tools/structure-editor/help",
-      "note": "Generated ten conformers and rotated cholesterol in depth.",
+      "note": null,
       "shot": {
         "image": "evidence/chemliora/f-model-3d.webp",
-        "caption": "3D ball-and-stick model with conformer and rotation controls."
+        "caption": "3D ball-and-stick model with conformer and rotation controls.",
+        "fromRun": "15.19.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (JavaScript Canvas viewer); OpenChemLib JS (JavaScript conformer generation and MMFF94S optimization)",
@@ -414,7 +439,8 @@
       "engine": {
         "library": "In-house (JavaScript CDXML parser and exporter)",
         "source": "https://chem-analyses.com/tools/structure-editor/js/cdxml-format.js"
-      }
+      },
+      "testedVersion": "15.19.0"
     },
     "cdx": {
       "status": "partial",
@@ -430,7 +456,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://chem-analyses.com/tools/structure-editor/help",
-      "note": "MOL and SDF imports and exports worked.",
+      "note": null,
       "engine": {
         "library": "OpenChemLib JS (JavaScript MOL parser/writer); In-house (JavaScript SDF record handling)",
         "source": "https://chem-analyses.com/tools/structure-editor/js/structure-formats.js"
@@ -440,10 +466,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://chem-analyses.com/tools/structure-editor/help",
-      "note": "Imported SMILES and copied a generated SMILES.",
+      "note": null,
       "shot": {
         "image": "evidence/chemliora/f-smiles.webp",
-        "caption": "Structure on the canvas with a SMILES generation confirmation."
+        "caption": "Structure on the canvas with a SMILES generation confirmation.",
+        "fromRun": "15.19.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "OpenChemLib JS (JavaScript SMILES parser and isomeric SMILES writer)",
@@ -466,13 +493,14 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://chem-analyses.com/tools/structure-editor/help",
-      "note": "Saved default SVG images for all three structures."
+      "note": null
     },
     "pdf-export": {
       "status": "no",
       "evidence": "tested",
       "source": "https://chem-analyses.com/tools/structure-editor/help",
-      "note": "No PDF export; browser print preview included interface and clipped drawing."
+      "note": "No PDF export; browser print preview included interface and clipped drawing.",
+      "testedVersion": "15.19.0"
     },
     "png-export": {
       "status": "partial",
@@ -481,8 +509,10 @@
       "note": "4× PNG exported; file reports 72 dpi metadata.",
       "shot": {
         "image": "evidence/chemliora/f-png-export.webp",
-        "caption": "PNG output showing a cholesterol structure."
-      }
+        "caption": "PNG output showing a cholesterol structure.",
+        "fromRun": "15.19.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "15.19.0"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -552,8 +582,8 @@
   ],
   "github": null,
   "hands": {
-    "testedVersion": "15.19.0",
-    "testedOn": "2026-11-05",
+    "testedVersion": "15.52.0",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "hosted",
     "artifact": "https://chem-analyses.com/tools/structure-editor/",
@@ -567,7 +597,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chemliora/simple.svg",
-        "note": "Generated automatically; MOL output saved.",
+        "note": "Automatic SMILES layout.",
         "structure": "match"
       },
       {
@@ -575,7 +605,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chemliora/complex.svg",
-        "note": "Generated automatically; MOL output saved.",
+        "note": "Automatic SMILES layout.",
         "structure": "match"
       },
       {
@@ -583,19 +613,14 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chemliora/threed.png",
-        "note": "Rotatable 3D conformer captured separately in threed-view.png.",
+        "note": "Default rotatable cholesterol model.",
         "structure": "match"
       }
     ],
     "canvas": "evidence/chemliora/canvas.webp",
-    "canvasLight": "evidence/chemliora/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": "evidence/chemliora/canvas-dark.webp",
-    "themes": {
-      "light": true,
-      "dark": true,
-      "how": "in-app setting",
-      "note": "Hosted version now reports 15.20.0."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 689,
       "paclitaxelMb": 711,
@@ -608,12 +633,14 @@
       "note": null
     },
     "observations": [
-      "The default canvas used a dark background and coloured heteroatom labels.",
-      "SMILES imports generated layouts automatically without cleanup.",
-      "RDKit canonical isomeric SMILES matched all three exported MOL structures.",
-      "For explicit-hydrogen caffeine SDF, the property table showed C8H20N4O2 instead of C8H10N4O2.",
-      "The default 3D view used ball-and-stick with hydrogens."
-    ]
+      "Imported both SMILES and saved default SVG previews and MOL files.",
+      "The footer showed 62 atoms and 68 bonds for paclitaxel.",
+      "The 3D panel generated ten cholesterol conformers and showed the first."
+    ],
+    "canvasFromRun": {
+      "dark": "15.19.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "15.19.0"
   },
   "perf": {
     "kind": "web",

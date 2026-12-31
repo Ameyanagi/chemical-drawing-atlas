@@ -2,7 +2,7 @@
   "id": "p114",
   "slug": "atomlens",
   "name": "AtomLens",
-  "rank": 101,
+  "rank": 125,
   "tier": "alternative",
   "tierReason": "Its standalone molecule and reaction editor with vector exports can produce publication-grade 2D chemical figures.",
   "summary": "A Mac and iPad workbench for drawing, inspecting, organizing, and exporting molecular structures and reactions.",
@@ -30,9 +30,10 @@
     "offline": true
   },
   "version": {
-    "name": "3.1",
-    "date": "2026-10-18",
-    "source": "https://apps.apple.com/de/app/atomlens/id6759559963"
+    "name": "3.2",
+    "date": "2026-11-22",
+    "source": "https://itunes.apple.com/lookup?id=6759559963&country=de",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": null,

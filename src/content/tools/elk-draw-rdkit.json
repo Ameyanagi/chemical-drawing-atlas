@@ -2,7 +2,7 @@
   "id": "p50",
   "slug": "elk-draw-rdkit",
   "name": "Elk_Draw RDKit",
-  "rank": 116,
+  "rank": 138,
   "tier": "alternative",
   "tierReason": "A standalone editor creates chemical drawing documents with structures, reactions, text and shapes, and supports editable Word objects.",
   "summary": "A Windows editor for chemical structures and reactions with RDKit descriptors, QSAR modeling, and editable Word integration.",
@@ -32,7 +32,10 @@
   "version": {
     "name": "v0.9.7",
     "date": "2026-10-24",
-    "source": "https://github.com/AllexSpectra/Elk_Draw_RDKit/releases/tag/v0.9.7"
+    "source": "https://github.com/AllexSpectra/Elk_Draw_RDKit/releases/tag/v0.9.7",
+    "current": false,
+    "note": "The RDKit edition’s repository is unavailable. The current Elk_Draw downloads continue the former ELG edition.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "SkiaSharp (Skia)",
@@ -446,9 +449,8 @@
     }
   },
   "caveats": [
-    "Windows 10/11, 64-bit only.",
-    "Commercial use requires the author's prior permission.",
-    "NMR prediction and full-edition quantum calculations are excluded."
+    "The original Windows release is no longer publicly accessible.",
+    "The separate Elk_Draw entry covers its author’s ELG edition and current downloads."
   ],
   "github": {
     "url": "https://github.com/AllexSpectra/Elk_Draw_RDKit",

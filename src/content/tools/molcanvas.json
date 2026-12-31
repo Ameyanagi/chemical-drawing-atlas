@@ -2,7 +2,7 @@
   "id": "p41",
   "slug": "molcanvas",
   "name": "MolCanvas",
-  "rank": 19,
+  "rank": 21,
   "tier": "alternative",
   "tierReason": "Its standalone editor combines molecular drawings, reaction arrows, text and polymer units with SVG export for publication figures.",
   "summary": "A chemical structure editor for drawing organic molecules, reaction schemes, and polymer repeat units.",
@@ -32,7 +32,10 @@
   "version": {
     "name": "untagged-db1f52e99abd1bd7cd7b",
     "date": "2026-11-04",
-    "source": "https://github.com/Ashif3hq/molCanvas/releases/tag/untagged-db1f52e99abd1bd7cd7b"
+    "source": "https://github.com/Ashif3hq/molCanvas/releases/tag/untagged-db1f52e99abd1bd7cd7b",
+    "current": false,
+    "note": "The original repository is no longer publicly accessible.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Custom SVG renderer for screen and vector export; HTML canvas rasterization for PNG",

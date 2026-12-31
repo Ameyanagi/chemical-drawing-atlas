@@ -2,7 +2,7 @@
   "id": "p46",
   "slug": "penzene",
   "name": "Penzene",
-  "rank": 4,
+  "rank": 6,
   "tier": "alternative",
   "tierReason": "Its desktop editor produces publication figures with reaction schemes, journal styles, page layout and vector exports.",
   "summary": "A native desktop editor for chemical structures, reaction schemes and publication figures.",
@@ -32,7 +32,8 @@
   "version": {
     "name": "v2.0.0",
     "date": "2026-10-22",
-    "source": "https://github.com/JamesOBrien2/penzene/releases/tag/v2.0.0"
+    "source": "https://github.com/JamesOBrien2/penzene/releases/tag/v2.0.0",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Custom Qt QPainter renderer; QSvgGenerator for SVG and QPdfWriter for PDF.",

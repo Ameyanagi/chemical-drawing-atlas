@@ -1,0 +1,153 @@
+{
+  "id": "p150",
+  "rank": 97,
+  "features": {
+    "smiles": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "tested"
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "tested"
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "tested"
+    },
+    "model-3d": {
+      "status": "yes",
+      "source": null,
+      "note": "Generated, rotated and exported cholesterol.",
+      "evidence": "tested"
+    }
+  },
+  "hands": {
+    "testedVersion": "1.3.2",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64",
+    "route": "jar",
+    "artifact": "https://github.com/Hooooooooonza/molboard/releases/download/v1.3.2/molboard.jar",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 36328841,
+    "installedBytes": 36696064,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/molboard/simple.svg",
+        "note": null,
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/molboard/complex.svg",
+        "note": "Paclitaxel has closely spaced labels above the right ring.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/molboard/threed.png",
+        "note": "The ball-and-stick model rotated in depth. The exported 3D MOL matched.",
+        "structure": "match"
+      }
+    ],
+    "canvas": null,
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "MolBoard’s Chem.fromSmiles and FileIO.svg ran headlessly with a fresh document and default painter.",
+      "Both MOL and SMILES exports retained the complete InChIKeys of both 2D fixtures.",
+      "Viewer3D generated cholesterol from SMILES. Scene3D rendered the default ball-and-stick view and rotated it.",
+      "The 3D MOL matched the full fixture InChIKey. The JFrame requires a desktop."
+    ]
+  },
+  "perf": null,
+  "downloadBytes": 36328841,
+  "slug": "molboard",
+  "name": "MolBoard",
+  "tierReason": null,
+  "summary": "A Java editor for multipage drawings, curved arrows, reaction calculations and 3D inspection.",
+  "website": "https://github.com/Hooooooooonza/molboard",
+  "repo": "https://github.com/Hooooooooonza/molboard",
+  "docs": "https://github.com/Hooooooooonza/molboard/blob/v1.3.2/README.md",
+  "vendor": null,
+  "license": {
+    "kind": "open-source",
+    "spdx": "MIT",
+    "text": "MIT",
+    "source": "https://github.com/Hooooooooonza/molboard/blob/v1.3.2/LICENSE"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/Hooooooooonza/molboard/blob/v1.3.2/README.md"
+  },
+  "platforms": {
+    "macos": true,
+    "windows": true,
+    "linux": true,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": null,
+    "chemistry": null,
+    "ui": null,
+    "source": null
+  },
+  "languages": [
+    "Java"
+  ],
+  "caveats": [
+    "The publisher provides desktop bundles for Windows and Linux. The standalone JAR rendered all three examples offline on macOS through its Java classes."
+  ],
+  "github": {
+    "url": "https://github.com/Hooooooooonza/molboard",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-28",
+    "commits": 9,
+    "contributors": 1,
+    "pushedAt": "2026-12-30T11:02:55Z",
+    "archived": false
+  },
+  "references": [
+    "https://github.com/Hooooooooonza/molboard/blob/v1.3.2/README.md",
+    "https://github.com/Hooooooooonza/molboard/commit/f9f11203e5373343f2a6d1e980a202965c495d4a"
+  ],
+  "builtOn": null,
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "v1.3.2",
+    "date": "2026-12-30",
+    "source": "https://github.com/Hooooooooonza/molboard/releases/tag/v1.3.2",
+    "checkedOn": "2026-12-31"
+  }
+}

@@ -2,7 +2,7 @@
   "id": "p04",
   "slug": "marvin-cloud",
   "name": "Marvin Cloud",
-  "rank": 99,
+  "rank": 123,
   "tier": "alternative",
   "tierReason": "Its standalone editor combines chemical structures, reaction schemes, rich text, shapes, journal styles and SVG export for publication figures.",
   "summary": "Browser-based chemical drawing software for publication figures, reaction schemes, and chemical property calculations.",
@@ -30,9 +30,11 @@
     "offline": false
   },
   "version": {
-    "name": null,
+    "name": "1.3.14",
     "date": null,
-    "source": "https://docs.chemaxon.com/latest/marvin_index.html"
+    "source": "https://marvincloud.marvin.cxn.io/assets/index-booFiRtB.js",
+    "note": "The web app reports 1.3.14 and uses Marvin 26.1.161.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": null,

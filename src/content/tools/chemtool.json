@@ -2,7 +2,7 @@
   "id": "p94",
   "slug": "chemtool",
   "name": "Chemtool",
-  "rank": 102,
+  "rank": 126,
   "tier": "alternative",
   "tierReason": "It is a standalone 2D editor with structures, text, templates and vector export for publication figures.",
   "summary": "A standalone editor for drawing organic molecular structures and exporting chemical figures.",
@@ -31,8 +31,10 @@
   },
   "version": {
     "name": "1.6.14",
-    "date": null,
-    "source": "https://packages.debian.org/en/source/trixie/chemtool"
+    "date": "2013-08-13",
+    "source": "http://ruby.chemie.uni-freiburg.de/~martin/chemtool/chemtool.html",
+    "note": "The project lists 1.6.15 as a release candidate.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Custom C drawing with GDK primitives and Pango text; custom SVG/XFig export; fig2dev for PNG/EPS.",

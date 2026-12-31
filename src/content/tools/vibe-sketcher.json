@@ -2,7 +2,7 @@
   "id": "p135",
   "slug": "vibe-sketcher",
   "name": "vibe-sketcher",
-  "rank": 16,
+  "rank": 17,
   "tier": "alternative",
   "tierReason": "It creates editable 2D structure and reaction documents with journal styles and publication SVG, PDF and high-resolution PNG exports.",
   "summary": "A 2D chemical structure and reaction editor for publication figures and computational chemistry input preparation.",
@@ -30,9 +30,10 @@
     "offline": true
   },
   "version": {
-    "name": "0.6.5",
-    "date": "2026-11-03",
-    "source": "https://vibyverse.com/vibe-sketcher/docs/changelog.html"
+    "name": "1.0.2",
+    "date": "2026-12-28",
+    "source": "https://vibyverse.com/vibe-sketcher/docs/changelog.html",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Ketcher's canvas renderer; RDKit and custom SVG exports; resvg PNG and svg2pdf PDF.",
@@ -52,8 +53,10 @@
       "note": "Drew single, double, triple bonds; changed an existing bond order.",
       "shot": {
         "image": "evidence/vibe-sketcher/f-bonds-core.webp",
-        "caption": "Single, double and triple bonds on the drawing canvas."
-      }
+        "caption": "Single, double and triple bonds on the drawing canvas.",
+        "fromRun": "0.6.5 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.6.5"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -62,8 +65,10 @@
       "note": "Drew solid wedge, hashed wedge and wavy bonds.",
       "shot": {
         "image": "evidence/vibe-sketcher/f-stereo-bonds.webp",
-        "caption": "Solid wedge, hashed wedge and wavy bonds on the canvas."
-      }
+        "caption": "Solid wedge, hashed wedge and wavy bonds on the canvas.",
+        "fromRun": "0.6.5 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.6.5"
     },
     "special-bonds": {
       "status": "no",
@@ -84,26 +89,30 @@
       "note": "Placed benzene; common ring-size tools also visible.",
       "shot": {
         "image": "evidence/vibe-sketcher/f-rings.webp",
-        "caption": "Benzene on the canvas with ring tools below."
-      }
+        "caption": "Benzene and other ring buttons below the drawing.",
+        "fromRun": "1.0.2 on 31 Dec 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.6.5"
     },
     "conformers": {
       "status": "yes",
       "evidence": "ui",
       "source": null,
-      "note": "Chair and boat templates visible in Structure Library."
+      "note": "Chair and boat templates visible in Structure Library.",
+      "testedVersion": "0.6.5"
     },
     "chains": {
       "status": "yes",
       "evidence": "ui",
       "source": null,
-      "note": "Dedicated Chain toolbar tool."
+      "note": null
     },
     "templates": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://vibyverse.com/vibe-sketcher/docs/reaction-library.html#compounds-and-fragments",
-      "note": "Searched aspirin and inserted its editable compound template."
+      "note": "Searched aspirin and inserted its editable compound template.",
+      "testedVersion": "0.6.5"
     },
     "custom-templates": {
       "status": "yes",
@@ -113,9 +122,13 @@
     },
     "abbreviations": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "ui",
       "source": "https://vibyverse.com/vibe-sketcher/docs/figures.html#abbreviations",
-      "note": "Ph, Boc and other groups contract and expand chemically."
+      "note": null,
+      "shot": {
+        "image": "evidence/vibe-sketcher/f-abbreviations.webp",
+        "caption": "An Abbreviate button appears in the species panel."
+      }
     },
     "atom-labels": {
       "status": "yes",
@@ -139,7 +152,8 @@
       "status": "partial",
       "evidence": "ui",
       "source": null,
-      "note": "Lasso and flip tools visible; resizing not checked."
+      "note": "Lasso and flip tools visible; resizing not checked.",
+      "testedVersion": "0.6.5"
     },
     "perspective": {
       "status": "unknown",
@@ -154,8 +168,10 @@
       "note": "Drew forward and equilibrium arrows.",
       "shot": {
         "image": "evidence/vibe-sketcher/f-reaction-arrows.webp",
-        "caption": "Forward and equilibrium arrows on the drawing canvas."
-      }
+        "caption": "Forward and equilibrium arrows on the drawing canvas.",
+        "fromRun": "0.6.5 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.6.5"
     },
     "mechanism-arrows": {
       "status": "yes",
@@ -164,8 +180,10 @@
       "note": "Drew a curved, filled-head elliptical arc arrow.",
       "shot": {
         "image": "evidence/vibe-sketcher/f-mechanism-arrows.webp",
-        "caption": "A curved arrow on the drawing canvas."
-      }
+        "caption": "A curved arrow on the drawing canvas.",
+        "fromRun": "0.6.5 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.6.5"
     },
     "reaction-data": {
       "status": "yes",
@@ -189,7 +207,8 @@
       "status": "yes",
       "evidence": "ui",
       "source": null,
-      "note": "Text editor offers bold, italic, subscript and superscript."
+      "note": "Text editor offers bold, italic, subscript and superscript.",
+      "testedVersion": "0.6.5"
     },
     "shapes": {
       "status": "yes",
@@ -211,12 +230,12 @@
     },
     "cleanup": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "ui",
       "source": "https://vibyverse.com/vibe-sketcher/docs/cleanup.html",
-      "note": "Standardizes bond lengths and angles while checking stereochemistry.",
+      "note": null,
       "shot": {
         "image": "evidence/vibe-sketcher/f-cleanup.webp",
-        "caption": "The Clean up command above structures on the canvas."
+        "caption": "Clean up and Tidy scheme commands appear in the toolbar."
       },
       "engine": {
         "library": "RDKit/CoordGen (Python, local server) + In-house NumPy/FIRE refinement",
@@ -225,9 +244,13 @@
     },
     "journal-styles": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "ui",
       "source": "https://vibyverse.com/vibe-sketcher/docs/figures.html#draw-once-in-the-document-s-style",
-      "note": "ACS 1996, RSC and Wiley JCC presets."
+      "note": null,
+      "shot": {
+        "image": "evidence/vibe-sketcher/f-journal-styles.webp",
+        "caption": "The document style selector shows ACS 1996."
+      }
     },
     "custom-styles": {
       "status": "unknown",
@@ -251,13 +274,17 @@
       "status": "yes",
       "evidence": "ui",
       "source": null,
-      "note": "Add Image toolbar button."
+      "note": null
     },
     "tlc-tables": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "ui",
       "source": "https://vibyverse.com/vibe-sketcher/docs/figures.html#shapes-and-tlc-plates",
-      "note": "TLC plate generator produces editable drawing objects."
+      "note": null,
+      "shot": {
+        "image": "evidence/vibe-sketcher/f-tlc-tables.webp",
+        "caption": "TLC plate appears in the Import menu."
+      }
     },
     "valence-check": {
       "status": "yes",
@@ -267,16 +294,22 @@
       "engine": {
         "library": "RDKit (Python sanitization, local server) + In-house structure checks",
         "source": "https://vibyverse.com/vibe-sketcher/docs/_modules/vibesketcher/document/ket.html#molecule_reason"
+      },
+      "testedVersion": "0.6.5",
+      "shot": {
+        "image": "evidence/vibe-sketcher/f-valence-check.webp",
+        "caption": "The checks section reports no problems.",
+        "fromRun": "1.0.2 on 31 Dec 2026, macOS 27.0.1 arm64"
       }
     },
     "stereo-perception": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://vibyverse.com/vibe-sketcher/docs/app.html#stereodescriptors",
-      "note": "Paclitaxel and cholesterol received computed R/S descriptors.",
+      "note": null,
       "shot": {
         "image": "evidence/vibe-sketcher/f-stereo-perception.webp",
-        "caption": "A molecular drawing alongside its calculated R and S descriptors."
+        "caption": "The properties panel lists paclitaxel stereocenters."
       },
       "engine": {
         "library": "RDKit rdCIPLabeler (Python bindings, local server)",
@@ -287,10 +320,10 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://vibyverse.com/vibe-sketcher/docs/tutorials/stereo-and-properties.html#draw-and-inspect",
-      "note": "Caffeine formula C8H10N4O2 and mass 194.19 g/mol computed.",
+      "note": null,
       "shot": {
         "image": "evidence/vibe-sketcher/f-formula-mass.webp",
-        "caption": "Caffeine structure with its molecular formula and mass."
+        "caption": "Caffeine formula and mass in the species panel."
       },
       "engine": {
         "library": "RDKit (Python bindings, local server)",
@@ -301,10 +334,10 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://vibyverse.com/vibe-sketcher/docs/app.html#elemental-analysis-and-descriptors",
-      "note": "Caffeine clogP, MR, TPSA and HBD/HBA computed.",
+      "note": null,
       "shot": {
         "image": "evidence/vibe-sketcher/f-properties.webp",
-        "caption": "Caffeine structure with calculated clogP, TPSA and other estimates."
+        "caption": "Caffeine estimates include clogP, molar refractivity and polar surface area."
       },
       "engine": {
         "library": "RDKit (Python bindings, local server)",
@@ -315,13 +348,15 @@
       "status": "no",
       "evidence": "tested",
       "source": "https://vibyverse.com/vibe-sketcher/docs/formats.html#supported-formats",
-      "note": "Name import reports missing naming engine or OPSIN with Java."
+      "note": "Name import reports missing naming engine or OPSIN with Java.",
+      "testedVersion": "0.6.5"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "tested",
       "source": "https://vibyverse.com/vibe-sketcher/docs/app.html#names",
-      "note": "Imported structures report naming engine not installed."
+      "note": "Imported structures report naming engine not installed.",
+      "testedVersion": "0.6.5"
     },
     "nmr-prediction": {
       "status": "partial",
@@ -347,9 +382,13 @@
     },
     "biomolecules": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "ui",
       "source": "https://vibyverse.com/vibe-sketcher/docs/formats.html#peptides-and-nucleic-acids",
-      "note": "Peptide, DNA, RNA sequence and HELM import/export."
+      "note": null,
+      "shot": {
+        "image": "evidence/vibe-sketcher/f-biomolecules.webp",
+        "caption": "Import options include peptide, DNA, RNA and HELM."
+      }
     },
     "image-to-structure": {
       "status": "unknown",
@@ -367,7 +406,7 @@
       "status": "no",
       "evidence": "tested",
       "source": "https://vibyverse.com/vibe-sketcher/docs/app.html#in-3d-in-vibe-viewer",
-      "note": "Coordinates generated; no rotatable viewport available in bundled app."
+      "note": "Generated coordinates. Rotation requires the separate vibe-viewer app."
     },
     "crystals": {
       "status": "no",
@@ -383,6 +422,12 @@
       "engine": {
         "library": "In-house Python drawing reader/writer + RDKit Python structure parser",
         "source": "https://vibyverse.com/vibe-sketcher/docs/_modules/vibesketcher/document/cdxml.html"
+      },
+      "testedVersion": "0.6.5",
+      "shot": {
+        "image": "evidence/vibe-sketcher/f-cdxml.webp",
+        "caption": "The Export menu includes CDXML.",
+        "fromRun": "1.0.2 on 31 Dec 2026, macOS 27.0.1 arm64"
       }
     },
     "cdx": {
@@ -396,23 +441,27 @@
       }
     },
     "mol-sdf": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
       "source": "https://vibyverse.com/vibe-sketcher/docs/formats.html#supported-formats",
-      "note": "Caffeine MOL/SDF round trips worked; cholesterol 3D SDF rejected.",
+      "note": "Exported MOL and SDF. Open lists both formats.",
       "engine": {
         "library": "RDKit (Python bindings, local server)",
         "source": "https://vibyverse.com/vibe-sketcher/docs/_modules/vibesketcher/document/formats.html"
+      },
+      "shot": {
+        "image": "evidence/vibe-sketcher/f-mol-sdf.webp",
+        "caption": "The Export menu lists MOL and SDF."
       }
     },
     "smiles": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://vibyverse.com/vibe-sketcher/docs/formats.html#supported-formats",
-      "note": "Imported all fixtures; exported caffeine SMILES.",
+      "note": null,
       "shot": {
         "image": "evidence/vibe-sketcher/f-smiles.webp",
-        "caption": "Caffeine structure and its SMILES in the species panel."
+        "caption": "SMILES appears first in the Import menu."
       },
       "engine": {
         "library": "RDKit (Python bindings, local server)",
@@ -421,37 +470,51 @@
     },
     "inchi": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "ui",
       "source": "https://vibyverse.com/vibe-sketcher/docs/formats.html#supported-formats",
       "note": null,
       "engine": {
         "library": "InChI (native library through RDKit Python bindings, local server)",
         "source": "https://vibyverse.com/vibe-sketcher/docs/_modules/vibesketcher/document/formats.html"
+      },
+      "shot": {
+        "image": "evidence/vibe-sketcher/f-inchi.webp",
+        "caption": "INCHI appears below SMILES in the Export menu."
       }
     },
     "rxn": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "ui",
       "source": "https://vibyverse.com/vibe-sketcher/docs/formats.html#supported-formats",
-      "note": "Read/write; export requires exactly one reaction."
+      "note": null,
+      "shot": {
+        "image": "evidence/vibe-sketcher/f-rxn.webp",
+        "caption": "The Export menu includes RXN."
+      }
     },
     "svg-export": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://vibyverse.com/vibe-sketcher/docs/formats.html#supported-formats",
-      "note": "Default SVG exports saved for all three structures."
+      "note": null,
+      "shot": {
+        "image": "evidence/vibe-sketcher/f-svg-export.webp",
+        "caption": "The Export menu lists SVG and other image formats."
+      }
     },
     "pdf-export": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://vibyverse.com/vibe-sketcher/docs/formats.html#png-and-pdf-publication-figures",
-      "note": "Default caffeine PDF saved; vector paths verified."
+      "note": "Default caffeine PDF saved; vector paths verified.",
+      "testedVersion": "0.6.5"
     },
     "png-export": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://vibyverse.com/vibe-sketcher/docs/formats.html#png-and-pdf-publication-figures",
-      "note": "Default caffeine PNG saved at 300 dpi."
+      "note": "Default caffeine PNG saved at 300 dpi.",
+      "testedVersion": "0.6.5"
     },
     "clipboard-chemdraw": {
       "status": "partial",
@@ -527,22 +590,22 @@
   ],
   "github": null,
   "hands": {
-    "testedVersion": "0.6.5",
-    "testedOn": "2026-11-05",
+    "testedVersion": "1.0.2",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
-    "route": "dmg",
-    "artifact": "https://vibyverse.com/updates/vibe-sketcher/releases/0.6.5/vibe-sketcher-0.6.5-arm64.dmg",
+    "route": "source",
+    "artifact": "https://vibyverse.com/updates/vibe-sketcher/current/source.tar.gz",
     "ran": true,
     "failure": null,
-    "downloadBytes": 510821544,
-    "installedBytes": 876380160,
+    "downloadBytes": 151133793,
+    "installedBytes": 206917632,
     "captures": [
       {
         "fixture": "simple",
         "result": "ok",
         "input": "smiles",
         "image": "evidence/vibe-sketcher/simple.svg",
-        "note": "Automatic SMILES layout retained; screenshot zoomed to 200%.",
+        "note": "Default SMILES layout. The editor screenshot was zoomed to 200% after export.",
         "structure": "match"
       },
       {
@@ -550,7 +613,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/vibe-sketcher/complex.svg",
-        "note": "Automatic SMILES layout retained without cleanup or repositioning.",
+        "note": "Default ACS 1996 SMILES layout retained without cleanup.",
         "structure": "match"
       },
       {
@@ -558,19 +621,14 @@
         "result": "unsupported",
         "input": "smiles",
         "image": null,
-        "note": "Coordinates generated; screenshot and export are 2D. No rotatable viewport was available.",
+        "note": "Generated 74 cholesterol coordinates. Rotation requires the separate vibe-viewer app.",
         "structure": "match"
       }
     ],
     "canvas": "evidence/vibe-sketcher/canvas.webp",
     "canvasLight": null,
     "canvasDark": "evidence/vibe-sketcher/canvas-dark.webp",
-    "themes": {
-      "light": false,
-      "dark": true,
-      "how": "fixed",
-      "note": "Fixed dark interface; drawing canvas stays white."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 410.83,
       "paclitaxelMb": 453.1,
@@ -583,12 +641,16 @@
       "note": "Includes main, renderer, GPU, network helper, bundled Python; CDP UI automation."
     },
     "observations": [
-      "SMILES imports produced automatic layouts without cleanup.",
-      "Canvas heteroatoms are colored; default SVG output is monochrome.",
-      "Paclitaxel imported with wedge and hashed stereobonds.",
-      "The desktop package reported its naming engine unavailable.",
-      "Cholesterol coordinates generated, but no rotatable viewport was available."
-    ]
+      "The official 1.0.2 source included the browser bundle. Its server reported Sharpless’s Balance.",
+      "The Import menu laid out both SMILES with the ACS 1996 document style. No cleanup was applied.",
+      "All three exported MOL and SMILES records matched their input InChIKeys.",
+      "The VSK retained 74 cholesterol coordinates from ETKDG and MMFF94. MOL and SDF exports remained 2D.",
+      "Rotating the structure requires a separate application, vibe-viewer."
+    ],
+    "canvasFromRun": {
+      "dark": "0.6.5 on 5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "0.6.5"
   },
   "perf": {
     "kind": "desktop",
@@ -597,7 +659,7 @@
     "loadMs": null,
     "transferBytes": null
   },
-  "downloadBytes": 510821544,
+  "downloadBytes": 151133793,
   "references": [
     "https://vibyverse.com/vibe-sketcher",
     "https://vibyverse.com/vibe-sketcher/docs/index.html"

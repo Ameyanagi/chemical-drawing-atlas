@@ -2,13 +2,13 @@
   "id": "p68",
   "slug": "chemifree",
   "name": "Chemifree",
-  "rank": 61,
+  "rank": 19,
   "tier": "alternative",
-  "tierReason": "This working drawing prototype lacks captions and scene export, so it cannot yet produce publication-grade chemical drawing documents.",
-  "summary": "An early-stage chemical drawing workspace for local structure editing, inspection and limited chemical file conversion.",
+  "tierReason": "Chemifree supports annotated figures and page layout. Complex stereochemical structures can still import on a grid and lose stereo information in picture exports.",
+  "summary": "A local browser editor with a Rust CLI for drawing structures, annotating figures and exporting multipage PDFs.",
   "website": "https://github.com/EunhakChoi/chemifree",
   "repo": "https://github.com/EunhakChoi/chemifree",
-  "docs": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/CONTRACT.md",
+  "docs": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md",
   "vendor": "EunhakChoi",
   "license": {
     "kind": "open-source",
@@ -32,13 +32,14 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://github.com/EunhakChoi/chemifree/releases"
+    "source": "https://github.com/EunhakChoi/chemifree/releases",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
-    "rendering": "SVG in the browser; scene/file rendering export is unimplemented.",
+    "rendering": "The browser uses SVG. The service exports SVG, rasterizes it with resvg for PNG and uses krilla for PDF.",
     "chemistry": "In-house Rust models for bounded valence, aromaticity, identity, stereochemistry and formula/mass calculations.",
     "ui": "React and TypeScript with shadcn/ui (Base UI), Tailwind CSS and Vite.",
-    "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/README.md"
+    "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/README.md#L325-L329"
   },
   "languages": [
     "Rust",
@@ -52,8 +53,10 @@
       "note": "Created a bond and cycled single, double and triple orders.",
       "shot": {
         "image": "evidence/chemifree/f-bonds-core.webp",
-        "caption": "Bond toolbar and structure with single and double bonds."
-      }
+        "caption": "Bond toolbar and structure with single and double bonds.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.0"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -62,8 +65,10 @@
       "note": "Applied solid wedge, hashed wedge and wavy marks.",
       "shot": {
         "image": "evidence/chemifree/f-stereo-bonds.webp",
-        "caption": "Stereo bond tools and a wavy bond on the canvas."
-      }
+        "caption": "Stereo bond tools and a wavy bond on the canvas.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.0"
     },
     "special-bonds": {
       "status": "partial",
@@ -78,10 +83,10 @@
       "note": null
     },
     "rings": {
-      "status": "no",
+      "status": "partial",
       "evidence": "docs",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/roadmap/implementation-roadmap.json#L1312",
-      "note": "Dedicated ring insertion remains planned."
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/README.md#L12-L56",
+      "note": "Five- and six-carbon rings can attach to atoms. Six-membered rings allow alternating bonds."
     },
     "conformers": {
       "status": "unknown",
@@ -98,20 +103,20 @@
     "templates": {
       "status": "no",
       "evidence": "docs",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/roadmap/implementation-roadmap.json#L1312",
-      "note": "Structure and substituent template insertion remains planned."
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/README.md#L20-L34",
+      "note": "Reusable fragments come from user files. No built-in template library is documented."
     },
     "custom-templates": {
-      "status": "no",
+      "status": "yes",
       "evidence": "docs",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/roadmap/implementation-roadmap.json#L1324",
-      "note": "User templates remain planned."
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/README.md#L20-L41",
+      "note": "Save selected components as native fragment files and insert or attach them later."
     },
     "abbreviations": {
-      "status": "no",
+      "status": "partial",
       "evidence": "docs",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/roadmap/implementation-roadmap.json#L1324",
-      "note": "Abbreviation collapse and expansion remain planned."
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L195-L205",
+      "note": "Collapse and expand terminal Et while retaining the underlying carbon atoms."
     },
     "atom-labels": {
       "status": "yes",
@@ -133,37 +138,38 @@
     },
     "selection-tools": {
       "status": "partial",
-      "evidence": "source",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/apps/web/src/editor/structure-canvas.tsx#L54",
-      "note": "Marquee selection and movement; rotation, flip and resize unavailable."
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/README.md#L84-L90",
+      "note": "Marquee selection supports movement, rotation and reflection."
     },
     "perspective": {
       "status": "no",
       "evidence": "docs",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/roadmap/implementation-roadmap.json#L1397",
-      "note": "3D coordinates and projected scene geometry remain planned."
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1424-L1435",
+      "note": "The 2D drawing stays independent of stored 3D coordinates."
     },
     "reaction-arrows": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/crates/domain/src/scene.rs#L50",
-      "note": "Inserted forward arrow; no alternate arrow types shown.",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1288-L1298",
+      "note": "Created a forward arrow and switched it to an equilibrium arrow.",
       "shot": {
         "image": "evidence/chemifree/f-reaction-arrows.webp",
-        "caption": "A forward arrow beside a structure on the canvas."
+        "caption": "A forward arrow beside a structure on the canvas.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "mechanism-arrows": {
-      "status": "no",
-      "evidence": "docs",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/roadmap/implementation-roadmap.json#L1370",
-      "note": "Electron-pushing arrows remain planned."
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1288-L1298",
+      "note": "Applied a half head to an editable cubic curve. Arrowheads carry no electron-flow data."
     },
     "reaction-data": {
       "status": "no",
       "evidence": "docs",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/CONTRACT.md#documents",
-      "note": "Chemical reaction documents remain unimplemented."
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1288-L1298",
+      "note": "Arrow styles do not assign reaction roles."
     },
     "atom-mapping": {
       "status": "no",
@@ -172,32 +178,33 @@
       "note": "Reaction atom mapping remains planned."
     },
     "orbitals": {
-      "status": "no",
+      "status": "yes",
       "evidence": "docs",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/roadmap/implementation-roadmap.json#L1381",
-      "note": "Orbital and scientific-symbol scene types remain planned."
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1312-L1349",
+      "note": "Place and rotate s, p, hybrid and d orbital shapes or scientific symbols."
     },
     "rich-text": {
-      "status": "no",
+      "status": "yes",
       "evidence": "docs",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/CONTRACT.md#documents",
-      "note": "Free-text captions remain unimplemented."
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L3478-L3509",
+      "note": "Single-line Unicode captions support subscripts, superscripts, emphasis, font, size and color by run."
     },
     "shapes": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/crates/domain/src/scene.rs#L50",
-      "note": "Forward arrow inserted; line and rectangle commands present.",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L2894-L2899",
+      "note": "Created a line, rectangle, ellipse and cubic curve in one drawing.",
       "shot": {
         "image": "evidence/chemifree/f-shapes.webp",
-        "caption": "A forward arrow beside a structure on the canvas."
+        "caption": "A forward arrow beside a structure on the canvas.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "align": {
-      "status": "no",
+      "status": "yes",
       "evidence": "docs",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/roadmap/implementation-roadmap.json#L1263",
-      "note": "Alignment and distribution remain planned."
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1538-L1548",
+      "note": "Align whole objects or groups and distribute them with equal gaps."
     },
     "groups": {
       "status": "yes",
@@ -206,10 +213,10 @@
       "note": "Group, ungroup and move scene objects together."
     },
     "cleanup": {
-      "status": "no",
+      "status": "partial",
       "evidence": "tested",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/CONTRACT.md#operation-contract-1",
-      "note": "CLI layout.structure reports operation_not_implemented."
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L2565-L2577",
+      "note": "Previewed caffeine cleanup. Supported layouts include chains, simple rings and some fused rings."
     },
     "journal-styles": {
       "status": "unknown",
@@ -224,22 +231,22 @@
       "note": "Save document styles; import settings or reuse new-document defaults."
     },
     "color": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1300-L1310",
+      "note": "Set stroke and fill colors on individual graphics."
     },
     "pages": {
-      "status": "no",
-      "evidence": "docs",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/CONTRACT.md#guarantees-and-known-limits",
-      "note": "One page; multipage documents unimplemented."
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L2783-L2808",
+      "note": "Exported two Letter pages from a two-column grid on one shared canvas."
     },
     "pictures": {
-      "status": "no",
+      "status": "yes",
       "evidence": "docs",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/roadmap/implementation-roadmap.json#L1370",
-      "note": "Image scene objects remain planned."
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L645-L663",
+      "note": "Embed static PNG images as independent drawing objects."
     },
     "tlc-tables": {
       "status": "no",
@@ -264,7 +271,8 @@
       "note": "Labels stored configurations; CIP Rules 4a–5 and pseudoasymmetry unsupported.",
       "shot": {
         "image": "evidence/chemifree/f-stereo-perception.webp",
-        "caption": "Stereo panel with atom and bond label switches."
+        "caption": "Stereo panel with atom and bond label switches.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (Rust chemifree-cip-1 R/S and E/Z labeler; bounded CIP rules)",
@@ -279,7 +287,8 @@
       "engine": {
         "library": "In-house (Rust formula and mass calculations with externally loaded mass-table data)",
         "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/crates/domain/src/mass.rs#L205"
-      }
+      },
+      "testedVersion": "0.1.0"
     },
     "properties": {
       "status": "no",
@@ -291,13 +300,15 @@
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/CONTRACT.md#operation-contract-1",
-      "note": "CLI name parser reports operation_not_implemented."
+      "note": "CLI name parser reports operation_not_implemented.",
+      "testedVersion": "0.1.0"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/CONTRACT.md#operation-contract-1",
-      "note": "CLI naming reports operation_not_implemented."
+      "note": "CLI naming reports operation_not_implemented.",
+      "testedVersion": "0.1.0"
     },
     "nmr-prediction": {
       "status": "no",
@@ -338,8 +349,8 @@
     "model-3d": {
       "status": "no",
       "evidence": "tested",
-      "source": null,
-      "note": "No 3D view; cholesterol SDF import refused."
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1424-L1435",
+      "note": "The cholesterol SDF failed to import. Stored XYZ coordinates do not provide a rotatable model view."
     },
     "crystals": {
       "status": "unknown",
@@ -350,52 +361,53 @@
     "cdxml": {
       "status": "partial",
       "evidence": "tested",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/CONTRACT.md#cdxml-interchange",
-      "note": "Exported and reimported caffeine; bounded profile reports losses.",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1736-L1753",
+      "note": "Exported editable caffeine and reimported all 14 atoms and 15 bonds. Only the first placement exports.",
       "engine": {
-        "library": "In-house (Rust CDXML reader and writer using roxmltree; interchange-tree export)",
-        "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/crates/providers/src/cdxml.rs#L104"
+        "library": "Chemifree Rust CDXML reader and writer",
+        "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1736-L1753"
       }
     },
     "cdx": {
       "status": "partial",
-      "evidence": "docs",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/CONTRACT.md#cdxml-interchange",
-      "note": "Bounded codec; edited drawings cannot be exported as CDX.",
+      "evidence": "tested",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1736-L1766",
+      "note": "Reimported all 14 caffeine atoms and 15 bonds. Export required consent to round coordinates.",
       "engine": {
-        "library": "In-house (Rust CDX binary reader and writer; interchange-tree export)",
-        "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/crates/providers/src/cdx/mod.rs#L1"
+        "library": "Chemifree Rust binary CDX reader and writer",
+        "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1736-L1766"
       }
     },
     "mol-sdf": {
-      "status": "yes",
+      "status": "partial",
       "evidence": "tested",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/CONTRACT.md#mol-and-sdf-subset",
-      "note": "2D MOL import/export and SDF export work; cholesterol SDF refused.",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1833-L1855",
+      "note": "The editor supports a subset of MOL and SDF. The supplied cholesterol SDF failed on an atom field at column 40.",
       "shot": {
         "image": "evidence/chemifree/f-mol-sdf.webp",
-        "caption": "MOL and SDF controls show a rejected 3D SDF import."
+        "caption": "MOL and SDF controls show a rejected 3D SDF import.",
+        "fromRun": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
-        "library": "In-house (Rust V2000Codec with V2000/V3000 MOL and SDF handling)",
-        "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/crates/providers/src/ctfile.rs#L939"
+        "library": "Chemifree Rust V2000 and V3000 codecs",
+        "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1833-L1855"
       }
     },
     "smiles": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/CONTRACT.md#smiles",
-      "note": "Fixture imports and writes work; directional stereo is refused.",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1856-L1864",
+      "note": "Imported caffeine and paclitaxel from SMILES. Paclitaxel used the fallback grid layout.",
       "engine": {
-        "library": "In-house (Rust OpenSmilesCodec; bounded SMILES reader and writers)",
-        "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/crates/providers/src/smiles/mod.rs#L34"
+        "library": "Chemifree Rust OpenSMILES reader and writers",
+        "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1856-L1864"
       }
     },
     "inchi": {
-      "status": "no",
+      "status": "partial",
       "evidence": "docs",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/CONTRACT.md#smiles",
-      "note": "InChI explicitly unimplemented."
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L2240-L2248",
+      "note": "Standard InChI and InChIKey generation requires a separately configured Linux library."
     },
     "rxn": {
       "status": "no",
@@ -404,28 +416,36 @@
       "note": "Reaction CTfiles are unsupported."
     },
     "svg-export": {
-      "status": "no",
+      "status": "partial",
       "evidence": "tested",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/crates/application/src/operations.rs#L893",
-      "note": "render.scene refuses SVG; no GUI image export command."
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L2108-L2118",
+      "note": "Caffeine exported as SVG. Paclitaxel required consent to omit stored stereochemistry."
     },
     "pdf-export": {
-      "status": "no",
+      "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/roadmap/implementation-roadmap.json#L1481",
-      "note": "render.scene refuses PDF; no GUI image export command."
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L2175-L2188",
+      "note": "Exported caffeine as a vector PDF and verified a two-page PDF with a page grid.",
+      "engine": {
+        "library": "krilla and krilla-svg",
+        "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L2175-L2188"
+      }
     },
     "png-export": {
-      "status": "no",
+      "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/roadmap/implementation-roadmap.json#L1457",
-      "note": "render.scene refuses PNG; no GUI image export command."
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L2218-L2225",
+      "note": "Exported caffeine at 600 dpi, producing a 1006 × 1326 pixel PNG.",
+      "engine": {
+        "library": "resvg",
+        "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L2218-L2225"
+      }
     },
     "clipboard-chemdraw": {
-      "status": "no",
+      "status": "unknown",
       "evidence": "docs",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/roadmap/implementation-roadmap.json#L1280",
-      "note": "Chemical clipboard exchange remains planned."
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/README.md#L96",
+      "note": "The web editor copies and imports CDXML text. Direct exchange with ChemDraw remains unverified."
     },
     "office": {
       "status": "no",
@@ -448,14 +468,14 @@
     "cli": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/CONTRACT.md#operation-contract-1",
-      "note": "CLI version, capabilities and operation requests executed."
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/README.md#L129-L166",
+      "note": "Used the JSON Lines operations interface to import, edit and export drawings."
     },
     "mcp-agents": {
       "status": "yes",
       "evidence": "docs",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/docs/CONTRACT.md#operation-contract-1",
-      "note": "Documented HTTP and JSON-lines operation interface for external agents."
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/README.md#L170-L176",
+      "note": "The chemifree-mcp adapter connects local clients to the running API over stdio."
     },
     "plugins": {
       "status": "yes",
@@ -477,15 +497,15 @@
     },
     "color-highlight": {
       "status": "partial",
-      "evidence": "docs",
-      "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/apps/web/src/editor/structure-canvas.tsx#L500-L518",
-      "note": "Selection and hover backgrounds only; scene export is unimplemented."
+      "evidence": "source",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/apps/web/src/editor/structure-canvas.tsx#L1084-L1103",
+      "note": "Selection and hover highlights are temporary canvas overlays."
     }
   },
   "caveats": [
-    "Early-stage source build; no tagged release, installer or hosted editor.",
-    "One graph and page; captions and SVG/PDF/PNG scene export are unimplemented.",
-    "CDXML/CDX imports have explicit losses; edited drawings cannot be exported to these formats."
+    "The tested build runs from source with a local service.",
+    "Paclitaxel imported on a grid. Its SVG export required consent to omit stored stereochemistry.",
+    "CDX and CDXML drawing exports use the first molecular placement. Extra placements, graphics and captions trigger loss warnings."
   ],
   "github": {
     "url": "https://github.com/EunhakChoi/chemifree",
@@ -498,71 +518,72 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": "0.1.0",
-    "testedOn": "2026-11-05",
+    "testedVersion": "0.1.0 (f6a7ae4d)",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
     "route": "source",
-    "artifact": "chemifree-9728a97.tar.gz",
+    "artifact": "https://codeload.github.com/EunhakChoi/chemifree/tar.gz/f6a7ae4d9216e76242bb6e078f12126e711f2e6a",
     "ran": true,
     "failure": null,
-    "downloadBytes": 2722060,
-    "installedBytes": 116031488,
+    "downloadBytes": 5977502,
+    "installedBytes": null,
     "captures": [
       {
         "fixture": "simple",
         "result": "ok",
         "input": "smiles",
-        "image": "evidence/chemifree/simple.png",
-        "note": "Default grid layout retained; image is a tight canvas screenshot crop.",
+        "image": "evidence/chemifree/simple.svg",
+        "note": "Caffeine received a ring layout.",
         "structure": "match"
       },
       {
         "fixture": "complex",
-        "result": "ok",
+        "result": "failed",
         "input": "smiles",
-        "image": "evidence/chemifree/complex.png",
-        "note": "Default grid retained; 11 stored configurations, no wedges; canvas screenshot crop.",
+        "image": "evidence/chemifree/complex.svg",
+        "note": "Grid layout with crossing bonds. The SVG omits stored stereochemistry.",
         "structure": "match"
       },
       {
         "fixture": "threed",
         "result": "unsupported",
-        "input": "sdf",
+        "input": "smiles",
         "image": null,
-        "note": "No 3D view; SDF rejected for nonzero atom field at column 40.",
+        "note": "No interactive 3D viewer in the tested drawing interface.",
         "structure": null
       }
     ],
-    "canvas": "evidence/chemifree/canvas.webp",
+    "canvas": null,
     "canvasLight": "evidence/chemifree/canvas-light.webp",
     "canvasDark": "evidence/chemifree/canvas-dark.webp",
-    "themes": {
-      "light": true,
-      "dark": true,
-      "how": "in-app setting",
-      "note": "Canvas and interface both change."
-    },
+    "themes": null,
     "memory": null,
     "observations": [
-      "SMILES imports use an input-order grid without chemical layout.",
-      "Bonds cross and labels overlap in both SMILES drawings.",
-      "Paclitaxel stores 11 stereo configurations without drawing wedges.",
-      "The default canvas uses a dark background and light bonds.",
-      "Image evidence uses canvas crops because scene export is unimplemented."
-    ]
+      "Built the unmodified Chemifree CLI from commit f6a7ae4d using Cargo with the locked dependencies.",
+      "Created fresh documents and used document.import and document.export in one local CLI session.",
+      "Caffeine received a ring layout. Paclitaxel fell back to an input-order grid.",
+      "The paclitaxel SVG omitted stored stereochemistry after the export warning. Both recorded SMILES preserved the full InChIKeys.",
+      "The command-line session had no editor window.",
+      "The CLI also exported a 600 dpi caffeine PNG and a two-page PDF. CDX and CDXML reimports retained 14 atoms and 15 bonds."
+    ],
+    "canvasFromRun": {
+      "light": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64",
+      "dark": "0.1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+    }
   },
   "perf": null,
-  "downloadBytes": 2722060,
+  "downloadBytes": 5977502,
   "references": [
     "https://github.com/EunhakChoi/chemifree",
-    "https://github.com/EunhakChoi/chemifree/blob/main/README.md"
+    "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/README.md",
+    "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md"
   ],
   "builtOn": {
     "id": "p68",
     "relation": "original",
     "editor": null,
     "libraries": [],
-    "source": "https://github.com/EunhakChoi/chemifree/blob/c5b475281f98782b64ff1086e5816d957f2ebea4/apps/web/src/editor/structure-canvas.tsx#L124",
+    "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/apps/web/src/editor/structure-canvas.tsx#L1333-L1357",
     "note": "Custom SVG canvas and in-house Rust chemistry."
   },
   "appKind": {
@@ -581,7 +602,7 @@
     "origin": "original",
     "name": "Chemifree SVG DrawingLayer",
     "language": "TypeScript",
-    "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/apps/web/src/editor/structure-canvas.tsx#L648"
+    "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/apps/web/src/editor/structure-canvas.tsx#L1333-L1357"
   },
   "otherLanguages": [
     {
@@ -592,9 +613,9 @@
   "enginesChecked": true,
   "languageNote": "JavaScript, Python and C support tests/tooling; HTML/CSS provide presentation.",
   "thirdParty": {
-    "summary": "MIT/ISC UI components and icons; OFL-1.1 font (Geist).",
-    "source": "https://github.com/EunhakChoi/chemifree/blob/dec69eb94c6c58a82584155473f223f98759f91c/THIRD_PARTY_NOTICES.md",
-    "notice": "https://github.com/EunhakChoi/chemifree/blob/main/THIRD_PARTY_NOTICES.md",
+    "summary": "MIT and ISC UI components, OFL Geist and Liberation fonts, resvg for PNG and krilla for PDF.",
+    "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/THIRD_PARTY_NOTICES.md",
+    "notice": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/THIRD_PARTY_NOTICES.md",
     "libraries": []
   }
 }

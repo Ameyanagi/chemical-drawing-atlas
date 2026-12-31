@@ -2,7 +2,7 @@
   "id": "p125",
   "slug": "easychem",
   "name": "EasyChem",
-  "rank": 112,
+  "rank": 135,
   "tier": "alternative",
   "tierReason": "A standalone 2D chemical drawing editor with text, layout tools and vector export for publication figures.",
   "summary": "A desktop editor for creating 2D chemical structure drawings and publication figures.",
@@ -32,7 +32,8 @@
   "version": {
     "name": "0.6",
     "date": "2005-05-04",
-    "source": "https://sourceforge.net/projects/easychem/files/EasyChem%20gtk%2B/easychem-0.6/"
+    "source": "https://sourceforge.net/projects/easychem/files/EasyChem%20gtk%2B/easychem-0.6/",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "GDK drawing primitives with Pango text; custom EPS/XFig export and Ghostscript PDF conversion",

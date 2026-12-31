@@ -1,0 +1,350 @@
+{
+  "id": "p152",
+  "rank": 46,
+  "features": {
+    "formula-mass": {
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": null,
+      "shot": {
+        "image": "evidence/opendraw-nanamiwww/f-formula-mass.webp",
+        "caption": "Caffeine formula and mass in the structure card."
+      }
+    },
+    "structure-to-name": {
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": "The naming workbench displayed names in English and Chinese.",
+      "shot": {
+        "image": "evidence/opendraw-nanamiwww/f-structure-to-name.webp",
+        "caption": "Cholesterol with Chinese and English names in the naming workbench."
+      }
+    },
+    "database-lookup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": "PubChem searches send the query to PubChem."
+    },
+    "cdxml": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": "The manual documents CDXML export. Import is unconfirmed."
+    },
+    "mol-sdf": {
+      "status": "partial",
+      "evidence": "tested",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": "MOL output and SDF input verified."
+    },
+    "svg-export": {
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": null
+    },
+    "png-export": {
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": null
+    },
+    "office": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": "Double-click editing reopens the object in OpenDraw and updates the Office document."
+    },
+    "office-ole": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": "The Windows integration registers editable objects for Word and PowerPoint."
+    },
+    "mcp-agents": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": "The optional MCP package includes a local server and a portable Node.js runtime."
+    },
+    "bonds-core": {
+      "status": "partial",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": "Drew single bond. Other bond orders visible.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/opendraw-nanamiwww/f-bonds-core.webp",
+        "caption": "A single bond next to a wedge."
+      }
+    },
+    "stereo-bonds": {
+      "status": "partial",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": "Solid wedge drawn. Other styles visible.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/opendraw-nanamiwww/f-stereo-bonds.webp",
+        "caption": "The solid wedge tool in a separate drawing test."
+      }
+    },
+    "rings": {
+      "status": "yes",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": null,
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/opendraw-nanamiwww/f-rings.webp",
+        "caption": "Cyclohexane and a pyridine ring."
+      }
+    },
+    "templates": {
+      "status": "yes",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": null,
+      "evidence": "tested"
+    },
+    "reaction-arrows": {
+      "status": "partial",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": "Drew forward arrow. Additional arrow styles visible.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/opendraw-nanamiwww/f-reaction-arrows.webp",
+        "caption": "A straight reaction arrow."
+      }
+    },
+    "mechanism-arrows": {
+      "status": "yes",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": null,
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/opendraw-nanamiwww/f-mechanism-arrows.webp",
+        "caption": "A curved arrow drawn in a new document."
+      }
+    },
+    "smiles": {
+      "status": "partial",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": "Pasted both 2D SMILES. The exported MOL files preserved their InChIKeys. SMILES output was not tested.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/opendraw-nanamiwww/f-smiles.webp",
+        "caption": "Paclitaxel after importing its SMILES in the Chinese-language desktop editor."
+      }
+    },
+    "model-3d": {
+      "status": "no",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": "The 3D cholesterol SDF was shown as a 2D projection. No rotatable model was available.",
+      "evidence": "tested"
+    },
+    "name-to-structure": {
+      "status": "yes",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "journal-styles": {
+      "status": "yes",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "custom-styles": {
+      "status": "yes",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "selection-tools": {
+      "status": "yes",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "special-bonds": {
+      "status": "yes",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "cleanup": {
+      "status": "yes",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "custom-templates": {
+      "status": "yes",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "align": {
+      "status": "yes",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "groups": {
+      "status": "yes",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "atom-labels": {
+      "status": "yes",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": null,
+      "evidence": "ui"
+    },
+    "chains": {
+      "status": "yes",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+      "note": null,
+      "evidence": "ui"
+    }
+  },
+  "hands": {
+    "testedVersion": "1.0.43",
+    "testedOn": "2026-12-31",
+    "platform": "Windows 11 Pro 10.0.26300 x64",
+    "route": "zip",
+    "artifact": "https://github.com/Nanamiwww/OpenDraw/releases/download/v1.0.43/OpenDraw-1.0.43-windows-x64.zip",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 12560071,
+    "installedBytes": 26268095,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/opendraw-nanamiwww/simple.svg",
+        "note": null,
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/opendraw-nanamiwww/complex.svg",
+        "note": null,
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": "sdf",
+        "image": null,
+        "note": "Opens the 3D file as a flat drawing",
+        "structure": null
+      }
+    ],
+    "canvas": "evidence/opendraw-nanamiwww/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "Nanamiwww OpenDraw, Chinese interface, default ACS 1996 document style.",
+      "About reports RDKit 2023.09.2.",
+      "Both 2D MOL exports match the fixture stereochemistry.",
+      "Naming workbench displayed Chinese and English results for cholesterol."
+    ]
+  },
+  "perf": null,
+  "downloadBytes": 12560071,
+  "slug": "opendraw-nanamiwww",
+  "name": "OpenDraw (Nanamiwww)",
+  "tierReason": "The Windows editor handles structures, reaction schemes and editable Office objects.",
+  "summary": "A Windows chemistry editor that generates Chinese and English names offline and can reopen structures embedded in Word and PowerPoint.",
+  "website": "https://nanamiwww.github.io/OpenDraw/index-en.html#download",
+  "repo": "https://github.com/Nanamiwww/OpenDraw",
+  "docs": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+  "vendor": null,
+  "license": {
+    "kind": "open-source",
+    "spdx": "MIT",
+    "text": "MIT",
+    "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/LICENSE"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": true,
+    "linux": false,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": null,
+    "chemistry": "RDKit 2023.09.2, as shown in About",
+    "ui": "Microsoft Edge WebView2",
+    "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/THIRD_PARTY_LICENSES.txt"
+  },
+  "languages": [
+    "JavaScript",
+    "Go"
+  ],
+  "caveats": [
+    "Requires Windows 10 or 11 x64 and WebView2. The desktop and MCP packages are separate downloads.",
+    "Opening the cholesterol SDF produced a flat projection.",
+    "The tests used the stable portable build, with its Chinese interface."
+  ],
+  "github": {
+    "url": "https://github.com/Nanamiwww/OpenDraw",
+    "stars": 3,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-11-03",
+    "commits": 20,
+    "contributors": 1,
+    "pushedAt": "2026-12-28T10:57:52Z",
+    "archived": false
+  },
+  "references": [
+    "https://nanamiwww.github.io/OpenDraw/index-en.html#download",
+    "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
+    "https://github.com/Nanamiwww/OpenDraw/releases/tag/v1.0.43",
+    "https://github.com/Nanamiwww/OpenDraw/releases/tag/v2.0.0-rc.16g3",
+    "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/THIRD_PARTY_LICENSES.txt"
+  ],
+  "builtOn": {
+    "relation": null,
+    "editor": null,
+    "libraries": [
+      "RDKit"
+    ],
+    "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/THIRD_PARTY_LICENSES.txt",
+    "note": "The desktop app reports RDKit 2023.09.2."
+  },
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "plans": [],
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": [],
+    "notice": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/THIRD_PARTY_LICENSES.txt"
+  },
+  "drawingStyle": "ACS Document 1996",
+  "tier": "alternative",
+  "version": {
+    "name": "v1.0.43",
+    "date": "2026-12-12",
+    "source": "https://github.com/Nanamiwww/OpenDraw/releases/tag/v1.0.43",
+    "note": "The download page also offers version 2.0.0, build 2301, as a preview.",
+    "checkedOn": "2026-12-31"
+  }
+}

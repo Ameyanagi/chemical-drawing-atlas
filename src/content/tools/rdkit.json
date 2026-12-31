@@ -2,7 +2,7 @@
   "id": "p36",
   "slug": "rdkit",
   "name": "RDKit / MolDraw2D",
-  "rank": 139,
+  "rank": 99,
   "tier": "related",
   "tierReason": "RDKit/MolDraw2D is a cheminformatics and depiction library without an interactive chemical drawing document editor.",
   "summary": "A cheminformatics library for generating 2D molecular depictions from code.",
@@ -30,9 +30,10 @@
     "offline": true
   },
   "version": {
-    "name": "Release_2026_09_2",
-    "date": "2026-11-05",
-    "source": "https://github.com/rdkit/rdkit/releases/tag/Release_2026_09_2"
+    "name": "Release_2026_09_3",
+    "date": "2026-11-26",
+    "source": "https://github.com/rdkit/rdkit/releases/tag/Release_2026_09_3",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "C++ MolDraw2D renderer with SVG and Cairo PNG backends",
@@ -44,7 +45,32 @@
     "C++",
     "Python"
   ],
-  "features": {},
+  "features": {
+    "python-api": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "tested"
+    },
+    "smiles": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "tested"
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "tested"
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "tested"
+    }
+  },
   "caveats": [
     "Requires programming; no standalone chemical drawing document editor.",
     "Current PyPI macOS wheels support Apple Silicon only.",
@@ -60,9 +86,55 @@
     "pushedAt": "2026-11-05T14:04:05Z",
     "archived": false
   },
-  "hands": null,
+  "hands": {
+    "testedVersion": "2026.09.3",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64",
+    "route": "pypi",
+    "artifact": "https://files.pythonhosted.org/packages/ce/e0/928f49f9fb0cb3d6ddd8cdc2c892deeec2c46edfac3dff164cb6ee14f224/rdkit-2026.9.3-cp312-cp312-macosx_11_0_arm64.whl",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 24690969,
+    "installedBytes": 76840960,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/rdkit/simple.svg",
+        "note": null,
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/rdkit/complex.svg",
+        "note": null,
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": "smiles",
+        "image": null,
+        "note": "No interactive 3D viewer in the tested drawing interface.",
+        "structure": null
+      }
+    ],
+    "canvas": null,
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "RDKit parsed each SMILES and MolDraw2DSVG drew it at its automatic canvas size.",
+      "No style or coordinate options were set. This API has no editor window.",
+      "MOL and canonical SMILES matched both full fixture InChIKeys."
+    ]
+  },
   "perf": null,
-  "downloadBytes": null,
+  "downloadBytes": 24690969,
   "references": [
     "https://github.com/rdkit/rdkit",
     "https://rdkit.org/docs/GettingStartedInPython.html"

@@ -2,7 +2,7 @@
   "id": "p47",
   "slug": "schrodinger-sketcher",
   "name": "Schrödinger Sketcher",
-  "rank": 40,
+  "rank": 43,
   "tier": "embeddable",
   "tierReason": "Its Qt widget and React wrapper provide chemical structure input for larger applications.",
   "summary": "An open-source editor for drawing molecules, reactions, and biomolecular sequences in desktop and web applications.",
@@ -32,7 +32,8 @@
   "version": {
     "name": "v2026-4",
     "date": "2026-10-30",
-    "source": "https://github.com/schrodinger/sketcher/releases/tag/v2026-4"
+    "source": "https://github.com/schrodinger/sketcher/releases/tag/v2026-4",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Qt QGraphicsScene and QPainter; QSvgGenerator for SVG and QImage for PNG",

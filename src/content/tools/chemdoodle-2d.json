@@ -2,7 +2,7 @@
   "id": "p03",
   "slug": "chemdoodle-2d",
   "name": "ChemDoodle 2D",
-  "rank": 83,
+  "rank": 109,
   "tier": "alternative",
   "tierReason": "It creates multipage chemical drawing documents with reactions, styled text, and publication-ready vector exports.",
   "summary": "Desktop software for drawing chemical structures, reactions, and publication figures.",
@@ -30,9 +30,10 @@
     "offline": true
   },
   "version": {
-    "name": "12.12.1",
-    "date": "2026-09-19",
-    "source": "https://www.ichemlabs.com/support/version-history?product=ChemDoodle"
+    "name": "13.0.1",
+    "date": "2026-12-19",
+    "source": "https://www.ichemlabs.com/support/version-history?product=ChemDoodle",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": null,

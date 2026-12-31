@@ -2,7 +2,7 @@
   "id": "p89",
   "slug": "structura",
   "name": "Structura (chem-structura)",
-  "rank": 52,
+  "rank": 53,
   "tier": "embeddable",
   "tierReason": "Primarily a React and standalone structure-input component, with a separate app workspace for Markush workflows.",
   "summary": "An embeddable 2D chemical structure editor for drawing molecules and patent Markush formulas.",
@@ -30,9 +30,11 @@
     "offline": true
   },
   "version": {
-    "name": "chem-structura@0.8.0",
-    "date": null,
-    "source": "https://github.com/wxyhgk/structura/tree/chem-structura%400.8.0"
+    "name": "0.10.1",
+    "date": "2026-11-25",
+    "source": "https://www.npmjs.com/package/chem-structura/v/0.10.1",
+    "note": "Published chem-structura package.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Custom SVG scene renderer; React SVG on screen, HTML canvas for PNG output",
@@ -51,8 +53,10 @@
       "note": "Drew single, double, and triple bonds.",
       "shot": {
         "image": "evidence/structura/f-bonds-core.webp",
-        "caption": "Single, double, and triple bonds on the canvas."
-      }
+        "caption": "Single, double, and triple bonds on the canvas.",
+        "fromRun": "0.8.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.8.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "yes",
@@ -61,8 +65,10 @@
       "note": "Drew solid wedge, hashed wedge, and wavy bonds.",
       "shot": {
         "image": "evidence/structura/f-stereo-bonds.webp",
-        "caption": "Solid wedge, hashed wedge, and wavy bonds on the canvas."
-      }
+        "caption": "Solid wedge, hashed wedge, and wavy bonds on the canvas.",
+        "fromRun": "0.8.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.8.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "no",
@@ -83,8 +89,10 @@
       "note": "Placed benzene; ring palette offers other sizes.",
       "shot": {
         "image": "evidence/structura/f-rings.webp",
-        "caption": "Benzene and quinoline structures on the canvas."
-      }
+        "caption": "Benzene and quinoline structures on the canvas.",
+        "fromRun": "0.8.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.8.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "yes",
@@ -105,8 +113,10 @@
       "note": "Placed quinoline from template library.",
       "shot": {
         "image": "evidence/structura/f-templates.webp",
-        "caption": "Quinoline template and benzene on the canvas."
-      }
+        "caption": "Quinoline template and benzene on the canvas.",
+        "fromRun": "0.8.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.8.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "custom-templates": {
       "status": "yes",
@@ -127,7 +137,8 @@
       "note": "Element labels and isotopes; charge tools documented on drawing page.",
       "shot": {
         "image": "evidence/structura/f-atom-labels.webp",
-        "caption": "Element palette and nitrogen label on a ring structure."
+        "caption": "Element palette and nitrogen label on a ring structure.",
+        "fromRun": "0.8.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "radicals": {
@@ -158,13 +169,15 @@
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/wxyhgk/structura/blob/17285b9401c79f31073bb18f0607c9c15f4721fa/packages/core/src/draw/svg.ts",
-      "note": "No arrow command found in menus or toolbar."
+      "note": "No arrow command found in menus or toolbar.",
+      "testedVersion": "0.8.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "mechanism-arrows": {
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "No curved-arrow tool found in menus or toolbar."
+      "note": "No curved-arrow tool found in menus or toolbar.",
+      "testedVersion": "0.8.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "unknown",
@@ -274,10 +287,10 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/wxyhgk/structura/blob/17285b9401c79f31073bb18f0607c9c15f4721fa/packages/react/src/guide/pages/select.tsx",
-      "note": "Caffeine displayed C8H10N4O2 and 194.19.",
+      "note": "The status bar showed molecular formula and weight.",
       "shot": {
         "image": "evidence/structura/f-formula-mass.webp",
-        "caption": "Caffeine structure with formula and mass in the status bar."
+        "caption": "Caffeine’s formula and molecular weight in the status bar."
       },
       "engine": {
         "library": "In-house",
@@ -294,13 +307,15 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "SMILES import rejected caffeine; no name command found."
+      "note": "SMILES import rejected caffeine; no name command found.",
+      "testedVersion": "0.8.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "No naming command found for imported caffeine."
+      "note": "No naming command found for imported caffeine.",
+      "testedVersion": "0.8.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -346,7 +361,7 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "SDF projected to plane; no 3D view found."
+      "note": "setMolfile reported that 3D coordinates were projected onto the page."
     },
     "crystals": {
       "status": "unknown",
@@ -361,12 +376,14 @@
       "note": "Own export reopens; removing embedded record causes rejection.",
       "shot": {
         "image": "evidence/structura/f-cdxml.webp",
-        "caption": "CDXML import warning describes supported Structura-exported files."
+        "caption": "CDXML import warning describes supported Structura-exported files.",
+        "fromRun": "0.8.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house",
         "source": "https://github.com/wxyhgk/structura/blob/17285b9401c79f31073bb18f0607c9c15f4721fa/packages/react/src/editor/cdxml.ts"
-      }
+      },
+      "testedVersion": "0.8.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "unknown",
@@ -378,7 +395,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/wxyhgk/structura/blob/17285b9401c79f31073bb18f0607c9c15f4721fa/packages/react/README.md#chemistry-without-the-editor",
-      "note": "Imported MOL and SDF; exported MOL.",
+      "note": "Exported both MOL files and opened cholesterol SDF.",
       "engine": {
         "library": "In-house",
         "source": "https://github.com/wxyhgk/structura/blob/17285b9401c79f31073bb18f0607c9c15f4721fa/packages/core/src/molfile.ts"
@@ -388,10 +405,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/wxyhgk/structura/blob/17285b9401c79f31073bb18f0607c9c15f4721fa/packages/react/README.md#handle-ref",
-      "note": "Imported through dialog; standalone API returned SMILES.",
+      "note": "Imported both SMILES. getSmiles returned paclitaxel with stereochemistry.",
       "shot": {
         "image": "evidence/structura/f-smiles.webp",
-        "caption": "SMILES import dialog with example strings."
+        "caption": "SMILES import dialog with example strings.",
+        "fromRun": "0.8.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit.js (@rdkit/rdkit 2026.3.6, WebAssembly)",
@@ -418,19 +436,25 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/wxyhgk/structura/blob/17285b9401c79f31073bb18f0607c9c15f4721fa/packages/react/src/guide/pages/files.tsx",
-      "note": "Exported SVG from both SMILES fixtures."
+      "note": "getSvg returned vector drawings from both SMILES imports.",
+      "shot": {
+        "image": "evidence/structura/f-svg-export.webp",
+        "caption": "The File menu lists SVG, MOL and CDXML exports."
+      }
     },
     "pdf-export": {
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "No PDF command found in file menu."
+      "note": "No PDF command found in file menu.",
+      "testedVersion": "0.8.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "png-export": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/wxyhgk/structura/blob/17285b9401c79f31073bb18f0607c9c15f4721fa/packages/react/README.md#handle-ref",
-      "note": "Standalone API generated PNG; no DPI setting found."
+      "note": "Standalone API generated PNG; no DPI setting found.",
+      "testedVersion": "0.8.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -452,9 +476,9 @@
     },
     "ts-api": {
       "status": "yes",
-      "evidence": "docs",
+      "evidence": "tested",
       "source": "https://github.com/wxyhgk/structura/blob/17285b9401c79f31073bb18f0607c9c15f4721fa/packages/react/README.md#handle-ref",
-      "note": null
+      "note": "Used the documented standalone editor handle to import and export."
     },
     "cli": {
       "status": "unknown",
@@ -515,15 +539,15 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": "0.8.0",
-    "testedOn": "2026-11-05",
-    "platform": "macOS 27.0.1 arm64",
+    "testedVersion": "0.10.1",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium",
     "route": "npm",
-    "artifact": "chem-structura-0.8.0.tgz",
+    "artifact": "chem-structura-0.10.1.tgz",
     "ran": true,
     "failure": null,
-    "downloadBytes": 1318920,
-    "installedBytes": 81371136,
+    "downloadBytes": 1412490,
+    "installedBytes": 5029888,
     "captures": [
       {
         "fixture": "simple",
@@ -551,14 +575,9 @@
       }
     ],
     "canvas": "evidence/structura/canvas.webp",
-    "canvasLight": "evidence/structura/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": "evidence/structura/canvas-dark.webp",
-    "themes": {
-      "light": true,
-      "dark": true,
-      "how": "in-app setting",
-      "note": "Theme selector enabled via documented embedding API; hidden by default."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 473.53,
       "paclitaxelMb": 527.46,
@@ -571,15 +590,19 @@
       "note": null
     },
     "observations": [
-      "Default drawing colors heteroatoms red and blue.",
-      "SMILES import generated 2D layouts without cleanup.",
-      "Imported 3D coordinates triggered a projection warning.",
-      "The interface is in Chinese.",
-      "Installed size includes package dependencies but excludes the browser test harness."
-    ]
+      "The standalone component was mounted without custom editor options.",
+      "The Chinese interface displayed formula and molecular weight in its status bar.",
+      "Both SMILES imports were fitted without adjusting atom positions.",
+      "The SDF import explicitly warned that three-dimensional coordinates had been projected onto the page.",
+      "Installed size covers the unpacked standalone package and excludes the on-demand RDKit download."
+    ],
+    "canvasFromRun": {
+      "dark": "0.8.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+    },
+    "measuredVersion": "0.8.0 on 5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": null,
-  "downloadBytes": 1318920,
+  "downloadBytes": 1412490,
   "references": [
     "https://github.com/wxyhgk/structura",
     "https://www.npmjs.com/package/chem-structura"

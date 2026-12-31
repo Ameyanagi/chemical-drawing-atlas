@@ -2,7 +2,7 @@
   "id": "p87",
   "slug": "molecule-clipboard",
   "name": "Molecule Clipboard",
-  "rank": 48,
+  "rank": 56,
   "tier": "alternative",
   "tierReason": "Its JSME structure-input editor and RDKit inspector export individual structures rather than compose publication drawing documents.",
   "summary": "Browser tool for drawing, editing, inspecting, and sharing individual molecules.",
@@ -32,7 +32,8 @@
   "version": {
     "name": "v0.4.0",
     "date": "2026-01-05",
-    "source": "https://github.com/Ruibin-Liu/molecule-clipboard/releases/tag/v0.4.0"
+    "source": "https://github.com/Ruibin-Liu/molecule-clipboard/releases/tag/v0.4.0",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "JSME SVG editor; RDKit.js SVG depiction/export; HTML Canvas 2D for PNG.",
@@ -51,8 +52,10 @@
       "note": "Single, double and triple bonds drawn in editor.",
       "shot": {
         "image": "evidence/molecule-clipboard/f-bonds-core.webp",
-        "caption": "Single, double and triple bond tools in the editor."
-      }
+        "caption": "Single, double and triple bond tools in the editor.",
+        "fromRun": "6e00a7d on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "6e00a7d on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "partial",
@@ -61,8 +64,10 @@
       "note": "Imported stereochemistry rendered wedges and hashes; manual attempt inconclusive.",
       "shot": {
         "image": "evidence/molecule-clipboard/f-stereo-bonds.webp",
-        "caption": "Molecular structure with solid and hashed wedge bonds."
-      }
+        "caption": "Molecular structure with solid and hashed wedge bonds.",
+        "fromRun": "6e00a7d on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "6e00a7d on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "no",
@@ -83,8 +88,10 @@
       "note": "Aromatic ring inserted; multiple ring sizes visible.",
       "shot": {
         "image": "evidence/molecule-clipboard/f-rings.webp",
-        "caption": "Ring tools in the editor toolbar."
-      }
+        "caption": "Ring tools in the editor toolbar.",
+        "fromRun": "6e00a7d on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "6e00a7d on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "unknown",
@@ -99,14 +106,16 @@
       "note": "JSME chain drawing tool.",
       "shot": {
         "image": "evidence/molecule-clipboard/f-chains.webp",
-        "caption": "Zigzag chain on the editor canvas."
+        "caption": "Zigzag chain on the editor canvas.",
+        "fromRun": "6e00a7d on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "templates": {
       "status": "yes",
       "evidence": "tested",
       "source": "https://jsme-editor.github.io/help.html",
-      "note": "Functional-group menu inserted a carboxyl group."
+      "note": "Functional-group menu inserted a carboxyl group.",
+      "testedVersion": "6e00a7d on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "custom-templates": {
       "status": "unknown",
@@ -127,7 +136,8 @@
       "note": "JSME supports charges, isotopic atoms and X atom entry.",
       "shot": {
         "image": "evidence/molecule-clipboard/f-atom-labels.webp",
-        "caption": "Element palette and charge control in the editor."
+        "caption": "Element palette and charge control in the editor.",
+        "fromRun": "6e00a7d on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "radicals": {
@@ -158,13 +168,15 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No reaction-arrow tools found in editor."
+      "note": "No reaction-arrow tools found in editor.",
+      "testedVersion": "6e00a7d on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "mechanism-arrows": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No curved-arrow tools found in editor."
+      "note": "No curved-arrow tools found in editor.",
+      "testedVersion": "6e00a7d on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "unknown",
@@ -274,10 +286,11 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/Ruibin-Liu/molecule-clipboard/blob/6e00a7d2d79a484f152b3e4dac5eb61f3ff205f6/index.html#L837-L879",
-      "note": "Molecular weight displayed; no dedicated formula field found.",
+      "note": "The property panel displayed molecular weight.",
       "shot": {
         "image": "evidence/molecule-clipboard/f-formula-mass.webp",
-        "caption": "Caffeine structure and molecular weight in the properties panel."
+        "caption": "Caffeine structure and molecular weight in the properties panel.",
+        "fromRun": "6e00a7d on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit.js (WebAssembly; molecular weights only)",
@@ -288,10 +301,10 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/Ruibin-Liu/molecule-clipboard/blob/6e00a7d2d79a484f152b3e4dac5eb61f3ff205f6/index.html#L837-L845",
-      "note": "Displays cLogP, TPSA and other properties.",
+      "note": "The results included cLogP and TPSA.",
       "shot": {
         "image": "evidence/molecule-clipboard/f-properties.webp",
-        "caption": "Caffeine structure with cLogP and TPSA values."
+        "caption": "Caffeine properties and Lipinski and Veber rule results."
       },
       "engine": {
         "library": "RDKit.js (WebAssembly)",
@@ -302,13 +315,15 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "Entering caffeine returned Unable to parse molecule."
+      "note": "Entering caffeine returned Unable to parse molecule.",
+      "testedVersion": "6e00a7d on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "tested",
       "source": "https://github.com/Ruibin-Liu/molecule-clipboard/blob/6e00a7d2d79a484f152b3e4dac5eb61f3ff205f6/index.html#L730-L780",
-      "note": "SMILES inputs received generated identifiers, not systematic names."
+      "note": "SMILES inputs received generated identifiers, not systematic names.",
+      "testedVersion": "6e00a7d on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -350,7 +365,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No 3D model view control found."
+      "note": "No 3D model view control found.",
+      "testedVersion": "6e00a7d on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "crystals": {
       "status": "unknown",
@@ -362,7 +378,8 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "CDXML sample rejected; no CDXML export command found."
+      "note": "CDXML sample rejected; no CDXML export command found.",
+      "testedVersion": "6e00a7d on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "unknown",
@@ -374,7 +391,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/Ruibin-Liu/molecule-clipboard/blob/6e00a7d2d79a484f152b3e4dac5eb61f3ff205f6/index.html#L824-L960",
-      "note": "MOL block imported; SDF downloaded.",
+      "note": "Saved both MolBlocks. The input also accepts MOL and SDF.",
       "engine": {
         "library": "RDKit.js (WebAssembly); In-house SDF record framing",
         "source": "https://github.com/Ruibin-Liu/molecule-clipboard/blob/6e00a7d2d79a484f152b3e4dac5eb61f3ff205f6/index.html#L783-L960"
@@ -384,10 +401,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/Ruibin-Liu/molecule-clipboard/blob/6e00a7d2d79a484f152b3e4dac5eb61f3ff205f6/index.html#L700-L720",
-      "note": "SMILES input produced canonical SMILES output.",
+      "note": "Entered both SMILES and saved the canonical outputs.",
       "shot": {
         "image": "evidence/molecule-clipboard/f-smiles.webp",
-        "caption": "Canonical SMILES and InChI in the representations panel."
+        "caption": "Canonical SMILES and InChI in the representations panel.",
+        "fromRun": "6e00a7d on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit.js (WebAssembly); JSME (Java compiled to JavaScript, editor SMILES)",
@@ -398,10 +416,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/Ruibin-Liu/molecule-clipboard/blob/6e00a7d2d79a484f152b3e4dac5eb61f3ff205f6/index.html#L832-L835",
-      "note": "InChI and InChIKey displayed for caffeine.",
+      "note": "The page displayed InChI and InChIKey values.",
       "shot": {
         "image": "evidence/molecule-clipboard/f-inchi.webp",
-        "caption": "InChI in the representations panel."
+        "caption": "InChI in the representations panel.",
+        "fromRun": "6e00a7d on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit.js (WebAssembly)",
@@ -418,26 +437,28 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/Ruibin-Liu/molecule-clipboard/blob/6e00a7d2d79a484f152b3e4dac5eb61f3ff205f6/index.html#L992-L1001",
-      "note": "Downloaded SVG files contain vector paths.",
+      "note": "Downloaded native SVGs with automatic captions.",
       "shot": {
         "image": "evidence/molecule-clipboard/f-svg-export.webp",
-        "caption": "Structure preview and Download SVG button."
+        "caption": "The structure and Download SVG control for caffeine."
       }
     },
     "pdf-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No PDF export command found."
+      "note": "No PDF export command found.",
+      "testedVersion": "6e00a7d on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "png-export": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/Ruibin-Liu/molecule-clipboard/blob/6e00a7d2d79a484f152b3e4dac5eb61f3ff205f6/index.html#L1004-L1077",
-      "note": "Downloaded 1200 by 1200 PNG; no resolution controls found.",
+      "note": "Both downloads measured 1200 × 1200 pixels without DPI metadata.",
       "shot": {
         "image": "evidence/molecule-clipboard/f-png-export.webp",
-        "caption": "Structure preview and Download PNG button."
+        "caption": "Structure preview and Download PNG button.",
+        "fromRun": "6e00a7d on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "clipboard-chemdraw": {
@@ -517,14 +538,14 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": "6e00a7d",
-    "testedOn": "2026-11-05",
-    "platform": "macOS 27.0.1 arm64",
+    "testedVersion": "6e00a7d (RDKit 2026.09.3)",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium",
     "route": "hosted",
     "artifact": "https://ruibin-liu.github.io/molecule-clipboard/",
     "ran": true,
     "failure": null,
-    "downloadBytes": 44470,
+    "downloadBytes": null,
     "installedBytes": null,
     "captures": [
       {
@@ -532,7 +553,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/molecule-clipboard/simple.svg",
-        "note": "Canonical SMILES saved separately.",
+        "note": null,
         "structure": "match"
       },
       {
@@ -540,27 +561,22 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/molecule-clipboard/complex.svg",
-        "note": "Canonical SMILES saved separately.",
+        "note": null,
         "structure": "match"
       },
       {
         "fixture": "threed",
         "result": "unsupported",
-        "input": "smiles",
+        "input": null,
         "image": null,
-        "note": "No rotatable 3D view found; skipped.",
+        "note": "No rotatable 3D view was visible.",
         "structure": null
       }
     ],
     "canvas": "evidence/molecule-clipboard/canvas.webp",
-    "canvasLight": "evidence/molecule-clipboard/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": null
-    },
+    "themes": null,
     "memory": {
       "idleMb": 505.9,
       "paclitaxelMb": 535.9,
@@ -573,11 +589,13 @@
       "note": null
     },
     "observations": [
-      "Default depictions use colored heteroatoms and autogenerated molecule captions.",
-      "The SVG exports include the autogenerated captions.",
-      "Hosted HTML is 44,470 bytes; CDN dependencies are additional.",
-      "The page displayed RDKit 2026.09.1; application build matches commit 6e00a7d."
-    ]
+      "The live page matched commit 6e00a7d byte for byte and reported RDKit 2026.09.3.",
+      "Each SMILES generated a drawing when the input lost focus.",
+      "The SVG downloads included an automatically assigned molecule ID.",
+      "Both MolBlocks and both canonical SMILES matched the reference InChIKeys.",
+      "The PNG downloads measured 1200 × 1200 pixels."
+    ],
+    "measuredVersion": "6e00a7d on 5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": {
     "kind": "web",

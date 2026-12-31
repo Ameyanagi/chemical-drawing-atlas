@@ -2,7 +2,7 @@
   "id": "p18",
   "slug": "molview-org",
   "name": "MolView.org",
-  "rank": 136,
+  "rank": 103,
   "tier": "related",
   "tierReason": "MolView.org focuses on 3D visualization, and its basic sketcher lacks reaction mechanisms, custom styles and SVG export for publication document work.",
   "summary": "A browser-based tool for sketching molecules, exploring chemical databases and visualizing structures in 3D.",
@@ -32,7 +32,8 @@
   "version": {
     "name": "v2.4.6",
     "date": "2015-07-13",
-    "source": "https://github.com/molview/molview/releases/tag/v2.4.6"
+    "source": "https://github.com/molview/molview/releases/tag/v2.4.6",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "HTML canvas 2D through MolPad; GLmol and ChemDoodle WebGL viewers, with JSmol as another 3D renderer.",
@@ -46,9 +47,30 @@
     "HTML",
     "Less"
   ],
-  "features": {},
+  "features": {
+    "mol-sdf": {
+      "status": "yes",
+      "source": "https://github.com/molview/molview/releases/tag/v2.4.6",
+      "note": "Loaded the supplied MOL and SDF files and saved both MOL files. SDF export was not tested.",
+      "evidence": "tested"
+    },
+    "model-3d": {
+      "status": "yes",
+      "source": "https://github.com/molview/molview/releases/tag/v2.4.6",
+      "note": "A drag rotated the supplied cholesterol model in GLmol.",
+      "evidence": "tested"
+    },
+    "smiles": {
+      "status": "partial",
+      "source": "https://github.com/molview/molview/releases/tag/v2.4.6",
+      "note": "Caffeine exported correctly. Paclitaxel SMILES changed connectivity on two runs.",
+      "evidence": "tested"
+    }
+  },
   "caveats": [
     "Legacy app is deprecated and receives only critical bug fixes.",
+    "These drawings come from the v2.4.6 MolPad and GLmol components running locally. The hosted service was not tested.",
+    "The paclitaxel MOL preserved the full structure, but its SMILES export changed connectivity.",
     "Structure images export as PNG; SVG export, reaction mechanisms and custom styles are unavailable.",
     "The newer MolView at molview.com has separate features and pricing."
   ],
@@ -62,9 +84,57 @@
     "pushedAt": "2026-07-06T00:19:27Z",
     "archived": false
   },
-  "hands": null,
+  "hands": {
+    "testedVersion": "v2.4.6",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium",
+    "route": "source",
+    "artifact": "https://codeload.github.com/molview/molview/tar.gz/df4cf81c8ef062560c29b907a9ba0ef171ad8fca",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 770329,
+    "installedBytes": 2826240,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "mol",
+        "image": "evidence/molview-org/simple.png",
+        "note": "Supplied MOL coordinates. The exported MOL matched the full reference InChIKey.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "mol",
+        "image": "evidence/molview-org/complex.png",
+        "note": "Supplied MOL coordinates. The MOL preserved paclitaxel, but the separate SMILES export changed connectivity.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "ok",
+        "input": "sdf",
+        "image": "evidence/molview-org/threed.png",
+        "note": "GLmol rotated cholesterol using all 74 supplied atom coordinates.",
+        "structure": null
+      }
+    ],
+    "canvas": "evidence/molview-org/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "Ran the original v2.4.6 Sketcher and GLmol components locally. The hosted app was not used.",
+      "The local loader rejected SMILES. The online resolver was disabled.",
+      "MolPad drew supplied MOL coordinates and exported native transparent PNGs.",
+      "Both MOL files matched the full reference keys. The separate paclitaxel SMILES export changed connectivity.",
+      "GLmol displayed the supplied 3D SDF. The saved PNG precedes the rotation check."
+    ]
+  },
   "perf": null,
-  "downloadBytes": null,
+  "downloadBytes": 770329,
   "references": [
     "https://github.com/molview/molview",
     "https://molview.org/",

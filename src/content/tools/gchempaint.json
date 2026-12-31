@@ -2,7 +2,7 @@
   "id": "p95",
   "slug": "gchempaint",
   "name": "GChemPaint",
-  "rank": 94,
+  "rank": 119,
   "tier": "alternative",
   "tierReason": "A standalone document editor with structures, reaction schemes, text, printing and vector export can produce publication figures.",
   "summary": "Desktop editor for drawing two-dimensional chemical structures, reaction schemes and mechanisms.",
@@ -32,7 +32,8 @@
   "version": {
     "name": "v0.14.17",
     "date": "2020-10-29",
-    "source": "https://github.com/dleidert/gnome-chemistry-utils/releases/tag/v0.14.17"
+    "source": "https://github.com/dleidert/gnome-chemistry-utils/releases/tag/v0.14.17",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Cairo through the custom GCCV canvas",

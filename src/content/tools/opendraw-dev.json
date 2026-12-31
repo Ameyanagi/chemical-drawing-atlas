@@ -1,0 +1,307 @@
+{
+  "id": "p144",
+  "rank": 49,
+  "features": {
+    "cli": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/opendraw-dev/opendraw/blob/v4.7.3/cli/README.md",
+      "note": "The Node.js command line converts structures to images."
+    },
+    "bonds-core": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui",
+      "shot": {
+        "image": "evidence/opendraw-dev/f-bonds-core.webp",
+        "caption": "OpenDraw’s single, double, triple and wedge bond tools."
+      }
+    },
+    "rings": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "templates": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "mechanism-arrows": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "orbitals": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "rich-text": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "shapes": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "cleanup": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "color": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "name-to-structure": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "image-to-structure": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "database-lookup": {
+      "status": "yes",
+      "source": null,
+      "note": null,
+      "evidence": "ui"
+    },
+    "formula-mass": {
+      "status": "yes",
+      "source": null,
+      "note": "getInfo returned formulas, molecular weights and exact masses.",
+      "evidence": "tested"
+    },
+    "structure-to-name": {
+      "status": "partial",
+      "source": null,
+      "note": "Caffeine received a systematic name. Paclitaxel returned no name.",
+      "evidence": "tested"
+    },
+    "smiles": {
+      "status": "yes",
+      "source": null,
+      "note": "setStructure loaded SMILES and getInfo returned isomeric SMILES.",
+      "evidence": "tested"
+    },
+    "mol-sdf": {
+      "status": "partial",
+      "source": null,
+      "note": "Both fixtures exported as MOL. SDF input was not tested.",
+      "evidence": "tested"
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": null,
+      "note": "getStructure returned SVG for both molecular drawings.",
+      "evidence": "tested"
+    },
+    "cdxml": {
+      "status": "partial",
+      "source": null,
+      "note": "getStructure returned CDXML for paclitaxel. Import was not tested.",
+      "evidence": "tested"
+    },
+    "cdx": {
+      "status": "partial",
+      "source": null,
+      "note": "getStructure returned binary CDX as Base64. Import was not tested.",
+      "evidence": "tested"
+    },
+    "inchi": {
+      "status": "yes",
+      "source": null,
+      "note": "getInfo returned InChI and InChIKey for both structures.",
+      "evidence": "tested"
+    },
+    "stereo-perception": {
+      "status": "partial",
+      "source": null,
+      "note": "Paclitaxel showed R/S labels. E/Z was not tested.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/opendraw-dev/f-stereo-perception.webp",
+        "caption": "Paclitaxel with R/S assignments around the central ring system."
+      }
+    },
+    "png-export": {
+      "status": "partial",
+      "source": null,
+      "note": "getStructure produced PNG. Physical print resolution was not checked.",
+      "evidence": "tested"
+    },
+    "ts-api": {
+      "status": "yes",
+      "source": null,
+      "note": "Used the included OpenDraw.embed helper with setStructure and getStructure.",
+      "evidence": "tested"
+    },
+    "embed": {
+      "status": "yes",
+      "source": "https://github.com/opendraw-dev/opendraw/releases/tag/v4.7.3",
+      "note": "The packaged helper mounted the web editor inside an iframe.",
+      "evidence": "tested"
+    },
+    "stereo-bonds": {
+      "status": "partial",
+      "source": null,
+      "note": "The toolbar includes solid, hashed and hollow wedges.",
+      "evidence": "ui"
+    }
+  },
+  "hands": {
+    "testedVersion": "4.7.3",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium",
+    "route": "zip",
+    "artifact": "OpenDraw-Web-v4.7.3.zip",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 78450748,
+    "installedBytes": 136327168,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/opendraw-dev/simple.svg",
+        "note": null,
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/opendraw-dev/complex.svg",
+        "note": "R/S labels and oxygen labels crowd the central ring system.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": null,
+        "image": null,
+        "note": "No rotatable model viewer was visible.",
+        "structure": null
+      }
+    ],
+    "canvas": "evidence/opendraw-dev/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "The published web editor was embedded through the included OpenDraw.embed helper.",
+      "The embedded editor reported version 4.7.3.",
+      "Both SMILES opened with default atom positions and R/S labeling enabled.",
+      "getInfo returned a systematic name for caffeine but no name for paclitaxel.",
+      "The toolbar mixed Chinese and English labels."
+    ]
+  },
+  "perf": null,
+  "downloadBytes": 78450748,
+  "slug": "opendraw-dev",
+  "name": "OpenDraw (opendraw-dev)",
+  "tierReason": null,
+  "summary": "A structure editor with RDKit chemistry, desktop and browser versions, a command line and an embeddable web package.",
+  "website": "https://github.com/opendraw-dev/opendraw",
+  "repo": "https://github.com/opendraw-dev/opendraw",
+  "docs": "https://github.com/opendraw-dev/opendraw/blob/v4.7.3/README.md",
+  "vendor": null,
+  "license": {
+    "kind": "open-source",
+    "spdx": "MIT",
+    "text": "MIT",
+    "source": "https://github.com/opendraw-dev/opendraw/blob/v4.7.3/LICENSE"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/opendraw-dev/opendraw/blob/v4.7.3/README.md"
+  },
+  "platforms": {
+    "macos": true,
+    "windows": true,
+    "linux": false,
+    "web": true,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": null,
+    "chemistry": "RDKit",
+    "ui": "Electron for the desktop version",
+    "source": "https://github.com/opendraw-dev/opendraw/blob/v4.7.3/README.md"
+  },
+  "languages": [
+    "HTML"
+  ],
+  "caveats": [],
+  "github": {
+    "url": "https://github.com/opendraw-dev/opendraw",
+    "stars": 2,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-16",
+    "commits": 11,
+    "contributors": 2,
+    "pushedAt": "2026-12-30T09:11:30Z",
+    "archived": false
+  },
+  "references": [
+    "https://github.com/opendraw-dev/opendraw/blob/v4.7.3/README.md",
+    "https://github.com/opendraw-dev/opendraw/blob/v4.7.3/cli/README.md",
+    "https://github.com/opendraw-dev/opendraw/commit/d127a650a260f902460eb820c1620307e3e3d723"
+  ],
+  "builtOn": null,
+  "appKind": {
+    "desktop": true,
+    "web": true
+  },
+  "embedding": {
+    "methods": [
+      "iframe",
+      "script tag"
+    ],
+    "package": null,
+    "limit": "Serve the web distribution with its bundled assets.",
+    "how": "Load opendraw-embed.js and call OpenDraw.embed with a container and the editor URL."
+  },
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "v4.7.3",
+    "date": "2026-12-27",
+    "source": "https://github.com/opendraw-dev/opendraw/releases/tag/v4.7.3",
+    "checkedOn": "2026-12-31"
+  }
+}

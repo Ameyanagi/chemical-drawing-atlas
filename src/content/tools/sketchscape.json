@@ -2,7 +2,7 @@
   "id": "p133",
   "slug": "sketchscape",
   "name": "SketchScape",
-  "rank": 50,
+  "rank": 58,
   "tier": "alternative",
   "tierReason": "A standalone 2D editor with structure cleanup, reaction arrows, captions and PNG output can produce simple chemical figures.",
   "summary": "A local browser editor for drawing molecules and reactions, with basic naming and rotatable 3D models.",
@@ -32,7 +32,8 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://github.com/saparicioubu/sketchscape/releases"
+    "source": "https://github.com/saparicioubu/sketchscape/releases",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "SVG for 2D drawing; HTML Canvas 2D for PNG export and 3D viewing",
@@ -46,20 +47,21 @@
   ],
   "features": {
     "bonds-core": {
-      "status": "yes",
+      "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/saparicioubu/sketchscape/blob/34b18f59f5b398abe654fb6da40cac7022e6c961/README.md#what-it-does",
-      "note": "Drew a bond and cycled single, double, triple.",
+      "note": "Drew single and double bonds. Triple was visible.",
       "shot": {
         "image": "evidence/sketchscape/f-bonds-core.webp",
-        "caption": "Bond order controls beside a benzene drawing."
+        "caption": "Bond order controls beside a benzene drawing.",
+        "fromRun": "1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "stereo-bonds": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/saparicioubu/sketchscape/blob/34b18f59f5b398abe654fb6da40cac7022e6c961/static/app.js#L441-L469",
-      "note": "Wedge and dashed bonds work; no wavy tool visible."
+      "note": "Placed wedge and dashed bonds. Canvas SMILES omitted stereo."
     },
     "special-bonds": {
       "status": "no",
@@ -80,8 +82,10 @@
       "note": "Benzene stamp worked; other ring buttons visible.",
       "shot": {
         "image": "evidence/sketchscape/f-rings.webp",
-        "caption": "Ring template buttons beside a benzene drawing."
-      }
+        "caption": "Ring template buttons beside a benzene drawing.",
+        "fromRun": "1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "unknown",
@@ -99,7 +103,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "Only four simple ring templates visible."
+      "note": "Only four simple ring templates visible.",
+      "testedVersion": "1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "custom-templates": {
       "status": "unknown",
@@ -120,7 +125,8 @@
       "note": "Element labels editable; charges backend-only; no isotope field.",
       "shot": {
         "image": "evidence/sketchscape/f-atom-labels.webp",
-        "caption": "Element buttons and an Other element field."
+        "caption": "Element buttons and an Other element field.",
+        "fromRun": "1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "radicals": {
@@ -151,13 +157,15 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/saparicioubu/sketchscape/blob/34b18f59f5b398abe654fb6da40cac7022e6c961/static/app.js#L530-L538",
-      "note": "Drew forward arrow; other arrow types not visible."
+      "note": "Drew forward arrow; other arrow types not visible.",
+      "testedVersion": "1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "mechanism-arrows": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No curved arrow control visible."
+      "note": "No curved arrow control visible.",
+      "testedVersion": "1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "reaction-data": {
       "status": "yes",
@@ -208,7 +216,8 @@
       "note": null,
       "shot": {
         "image": "evidence/sketchscape/f-cleanup.webp",
-        "caption": "Edit panel with a Clean up 2D structure button."
+        "caption": "Edit panel with a Clean up 2D structure button.",
+        "fromRun": "1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit (Python, local server)",
@@ -234,7 +243,8 @@
       "note": null,
       "shot": {
         "image": "evidence/sketchscape/f-color.webp",
-        "caption": "Color picker with instructions for coloring atoms and bonds."
+        "caption": "Color picker with instructions for coloring atoms and bonds.",
+        "fromRun": "1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "pages": {
@@ -275,10 +285,10 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/saparicioubu/sketchscape/blob/34b18f59f5b398abe654fb6da40cac7022e6c961/README.md#what-it-does",
-      "note": "Benzene returned C6H6 and 78.11 g/mol.",
+      "note": "Compute structure reported formula and molecular weight.",
       "shot": {
         "image": "evidence/sketchscape/f-formula-mass.webp",
-        "caption": "Computed benzene formula and molecular weight."
+        "caption": "Caffeine identifiers, formula and molecular weight computed from the canvas."
       },
       "engine": {
         "library": "RDKit (Python)",
@@ -299,7 +309,8 @@
       "engine": {
         "library": "In-house (Python naming rules); RDKit (Python SMILES validation)",
         "source": "https://github.com/saparicioubu/sketchscape/blob/34b18f59f5b398abe654fb6da40cac7022e6c961/backend/naming.py#L403-L421"
-      }
+      },
+      "testedVersion": "1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "structure-to-name": {
       "status": "partial",
@@ -308,12 +319,14 @@
       "note": "Benzene named correctly; interface states limited scope.",
       "shot": {
         "image": "evidence/sketchscape/f-structure-to-name.webp",
-        "caption": "Naming panel displays benzene as the drawn structure’s name."
+        "caption": "Naming panel displays benzene as the drawn structure’s name.",
+        "fromRun": "1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (Python naming rules); RDKit (Python molecular graph)",
         "source": "https://github.com/saparicioubu/sketchscape/blob/34b18f59f5b398abe654fb6da40cac7022e6c961/backend/naming.py#L52-L64"
-      }
+      },
+      "testedVersion": "1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -355,10 +368,10 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/saparicioubu/sketchscape/blob/34b18f59f5b398abe654fb6da40cac7022e6c961/README.md#what-it-does",
-      "note": "Generated and rotated benzene ball-and-stick model.",
+      "note": "The native viewer rendered the cholesterol conformer from SMILES.",
       "shot": {
         "image": "evidence/sketchscape/f-model-3d.webp",
-        "caption": "3D structure panel showing part of a ball-and-stick model."
+        "caption": "The SketchScape viewer shows cholesterol at the default ball-and-stick setting."
       },
       "engine": {
         "library": "RDKit (Python conformers and MMFF); In-house (JavaScript Canvas viewer)",
@@ -375,7 +388,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No file import or export controls visible."
+      "note": "No file import or export controls visible.",
+      "testedVersion": "1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "cdx": {
       "status": "unknown",
@@ -387,16 +401,18 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No structure-file import or export controls visible."
+      "note": "No structure-file import or export controls visible.",
+      "testedVersion": "1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "smiles": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/saparicioubu/sketchscape/blob/34b18f59f5b398abe654fb6da40cac7022e6c961/backend/mol_builder.py#L171-L192",
-      "note": "Computed SMILES displayed; pasted SMILES did not import.",
+      "note": "The API read SMILES. Canvas export omitted stereochemistry.",
       "shot": {
         "image": "evidence/sketchscape/f-smiles.webp",
-        "caption": "Computed SMILES and identifiers for benzene."
+        "caption": "Computed SMILES and identifiers for benzene.",
+        "fromRun": "1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit (Python)",
@@ -407,10 +423,11 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/saparicioubu/sketchscape/blob/34b18f59f5b398abe654fb6da40cac7022e6c961/README.md#what-it-does",
-      "note": "Computed InChI and InChIKey for benzene.",
+      "note": "Compute structure returned InChI and InChIKey.",
       "shot": {
         "image": "evidence/sketchscape/f-inchi.webp",
-        "caption": "Computed InChI and InChIKey for benzene."
+        "caption": "Computed InChI and InChIKey for benzene.",
+        "fromRun": "1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "RDKit (Python; InChI and InChIKey export)",
@@ -427,22 +444,25 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "Image export offers PNG only."
+      "note": "Image export offers PNG only.",
+      "testedVersion": "1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "pdf-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "Image export offers PNG only."
+      "note": "Image export offers PNG only.",
+      "testedVersion": "1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "png-export": {
       "status": "partial",
       "evidence": "tested",
       "source": "https://github.com/saparicioubu/sketchscape/blob/34b18f59f5b398abe654fb6da40cac7022e6c961/static/app.js#L780-L811",
-      "note": "Saved viewport-sized 843 by 897 PNG; no resolution controls.",
+      "note": "Saved both PNGs at canvas resolution.",
       "shot": {
         "image": "evidence/sketchscape/f-png-export.webp",
-        "caption": "PNG export controls and saved-file confirmation."
+        "caption": "PNG export controls and saved-file confirmation.",
+        "fromRun": "1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "clipboard-chemdraw": {
@@ -523,48 +543,48 @@
   },
   "hands": {
     "testedVersion": "1.0",
-    "testedOn": "2026-11-05",
-    "platform": "macOS 27.0.1 arm64",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium",
     "route": "source",
-    "artifact": "https://github.com/saparicioubu/sketchscape.git",
+    "artifact": "https://codeload.github.com/saparicioubu/sketchscape/tar.gz/34b18f59f5b398abe654fb6da40cac7022e6c961",
     "ran": true,
     "failure": null,
-    "downloadBytes": null,
-    "installedBytes": 134914048,
+    "downloadBytes": 212216,
+    "installedBytes": 315392,
     "captures": [
       {
         "fixture": "simple",
-        "result": "failed",
-        "input": "smiles",
-        "image": null,
-        "note": "Paste did not populate canvas; no MOL import control.",
-        "structure": null
+        "result": "ok",
+        "input": "mol",
+        "image": "evidence/sketchscape/simple.png",
+        "note": "Entered the MOL coordinates and bonds with drawing tools. The exported SMILES matched.",
+        "structure": "match"
       },
       {
         "fixture": "complex",
-        "result": "failed",
-        "input": "smiles",
-        "image": null,
-        "note": "Paste did not populate canvas; no MOL import control.",
-        "structure": null
+        "result": "ok",
+        "input": "mol",
+        "image": "evidence/sketchscape/complex.png",
+        "note": "Wedges and hashes are visible. The canvas SMILES lost stereochemistry.",
+        "structure": "stereo"
       },
       {
         "fixture": "threed",
-        "result": "failed",
+        "result": "ok",
         "input": "smiles",
-        "image": null,
-        "note": "No SMILES or SDF import control for cholesterol.",
-        "structure": null
+        "image": "evidence/sketchscape/threed.png",
+        "note": "The native viewer needed a larger canvas to show the whole conformer.",
+        "structure": "match"
       }
     ],
-    "canvas": null,
+    "canvas": "evidence/sketchscape/canvas.webp",
     "canvasLight": null,
     "canvasDark": "evidence/sketchscape/canvas-dark.webp",
     "themes": {
       "light": false,
       "dark": true,
       "how": "fixed",
-      "note": "Paclitaxel import failed; benzene ring placed using built-in template."
+      "note": "The drawing canvas was dark. No light option was found."
     },
     "memory": {
       "idleMb": 542.89,
@@ -578,15 +598,16 @@
       "note": "SMILES paste produced zero atoms/bonds; README advertises typed SMILES; editor provides no SMILES input."
     },
     "observations": [
-      "Default drawing uses pale lines on a near-black canvas.",
-      "Clear canvas left earlier computed results and 3D model visible.",
-      "README mentions typed SMILES; the editor exposes no SMILES input.",
-      "Git clone transfer size was unavailable; installed size includes source and Python environment.",
-      "Supplementary benzene screenshots document the hand-drawn feature test."
-    ]
+      "The SMILES API returned identifiers without populating the 2D canvas.",
+      "Drawing controls reproduced each MOL atom, bond and wedge at the supplied coordinates.",
+      "Save PNG produced both images. The canvas calculation omitted paclitaxel stereochemistry.",
+      "The 3D endpoint accepted cholesterol SMILES and generated a conformer with explicit hydrogens.",
+      "The fixed sidebar clipped the model. The same viewer ran in a larger canvas at default style."
+    ],
+    "measuredVersion": "1.0 on 5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": null,
-  "downloadBytes": null,
+  "downloadBytes": 212216,
   "references": [
     "https://github.com/saparicioubu/sketchscape",
     "https://github.com/saparicioubu/sketchscape",

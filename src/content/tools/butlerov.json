@@ -2,7 +2,7 @@
   "id": "p56",
   "slug": "butlerov",
   "name": "Butlerov",
-  "rank": 64,
+  "rank": 71,
   "tier": "embeddable",
   "tierReason": "Butlerov primarily supplies a single-structure input component for embedding in web applications.",
   "summary": "An embeddable 2D chemical structure editor for drawing molecules in web applications.",
@@ -32,7 +32,8 @@
   "version": {
     "name": "vue-0.1.7",
     "date": "2026-04-03",
-    "source": "https://github.com/eizemazal/butlerov/releases/tag/vue-0.1.7"
+    "source": "https://github.com/eizemazal/butlerov/releases/tag/vue-0.1.7",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "Konva.js on HTML canvas",
@@ -51,8 +52,10 @@
       "note": "Changed a bond to single, double, and triple.",
       "shot": {
         "image": "evidence/butlerov/f-bonds-core.webp",
-        "caption": "Bond menu lists single, double, and triple options."
-      }
+        "caption": "Bond menu lists single, double, and triple options.",
+        "fromRun": "0.1.6 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.6"
     },
     "stereo-bonds": {
       "status": "partial",
@@ -61,8 +64,10 @@
       "note": "Solid, hollow down wedge and wavy; no hashed wedge.",
       "shot": {
         "image": "evidence/butlerov/f-stereo-bonds.webp",
-        "caption": "Molecule with solid and hollow wedge bonds."
-      }
+        "caption": "Molecule with solid and hollow wedge bonds.",
+        "fromRun": "0.1.6 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.6"
     },
     "special-bonds": {
       "status": "unknown",
@@ -83,8 +88,10 @@
       "note": "Created cyclohexane and phenyl using context menus.",
       "shot": {
         "image": "evidence/butlerov/f-rings.webp",
-        "caption": "Ring menu lists phenyl and cycloalkane sizes."
-      }
+        "caption": "Ring menu lists phenyl and cycloalkane sizes.",
+        "fromRun": "0.1.6 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.6"
     },
     "conformers": {
       "status": "unknown",
@@ -99,14 +106,17 @@
       "note": "Menu adds chosen chain length; no drag tool observed.",
       "shot": {
         "image": "evidence/butlerov/f-chains.webp",
-        "caption": "Atom menu includes an Add normal chain option."
-      }
+        "caption": "Atom menu includes an Add normal chain option.",
+        "fromRun": "0.1.6 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.6"
     },
     "templates": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No library beyond rings found in inspected menus."
+      "note": "No library beyond rings found in inspected menus.",
+      "testedVersion": "0.1.6"
     },
     "custom-templates": {
       "status": "unknown",
@@ -127,7 +137,8 @@
       "note": "Element/custom labels, charge shortcuts and isotope selection.",
       "shot": {
         "image": "evidence/butlerov/f-atom-labels.webp",
-        "caption": "Atom menu includes Edit and Isotopes options."
+        "caption": "Atom menu includes Edit and Isotopes options.",
+        "fromRun": "0.1.6 on 5 Nov 2026, macOS 27.0.1 arm64"
       }
     },
     "radicals": {
@@ -143,8 +154,10 @@
       "note": "Keyboard shortcuts changed bond orders and inserted rings.",
       "shot": {
         "image": "evidence/butlerov/f-keyboard-drawing.webp",
-        "caption": "Bond menu displays keyboard shortcuts for bond types."
-      }
+        "caption": "Bond menu displays keyboard shortcuts for bond types.",
+        "fromRun": "0.1.6 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "0.1.6"
     },
     "selection-tools": {
       "status": "partial",
@@ -162,13 +175,15 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No arrow command found in inspected editor menus."
+      "note": "No arrow command found in inspected editor menus.",
+      "testedVersion": "0.1.6"
     },
     "mechanism-arrows": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No curved-arrow command found in inspected menus."
+      "note": "No curved-arrow command found in inspected menus.",
+      "testedVersion": "0.1.6"
     },
     "reaction-data": {
       "status": "unknown",
@@ -270,7 +285,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/eizemazal/butlerov/blob/e4e64ae461832ce63bfeb5ff260ac8501edbac80/packages/vue/README.md#descriptor-api-lazy--debounced",
-      "note": "Adapter displayed formula and molecular weight from editor API.",
+      "note": null,
       "engine": {
         "library": "In-house",
         "source": "https://github.com/eizemazal/butlerov/blob/e4e64ae461832ce63bfeb5ff260ac8501edbac80/packages/core/src/descriptor/mw.ts"
@@ -286,13 +301,15 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No name conversion command found in inspected menus."
+      "note": "No name conversion command found in inspected menus.",
+      "testedVersion": "0.1.6"
     },
     "structure-to-name": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No naming command found in inspected menus."
+      "note": "No naming command found in inspected menus.",
+      "testedVersion": "0.1.6"
     },
     "nmr-prediction": {
       "status": "unknown",
@@ -334,7 +351,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No 3D view command found in inspected menus."
+      "note": "No 3D view command found in inspected menus.",
+      "testedVersion": "0.1.6"
     },
     "crystals": {
       "status": "unknown",
@@ -346,7 +364,8 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No CDXML command found in inspected menus."
+      "note": "No CDXML command found in inspected menus.",
+      "testedVersion": "0.1.6"
     },
     "cdx": {
       "status": "unknown",
@@ -358,20 +377,21 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/eizemazal/butlerov/blob/e4e64ae461832ce63bfeb5ff260ac8501edbac80/packages/core/src/converter/MolConverter.ts",
-      "note": "Adapter read and wrote MOL; one SDF record loaded.",
+      "note": null,
       "engine": {
         "library": "In-house (MOL V2000; first SDF record only)",
         "source": "https://github.com/eizemazal/butlerov/blob/e4e64ae461832ce63bfeb5ff260ac8501edbac80/packages/core/src/converter/MolConverter.ts"
       }
     },
     "smiles": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
       "source": "https://github.com/eizemazal/butlerov/blob/e4e64ae461832ce63bfeb5ff260ac8501edbac80/packages/core/src/converter/SmilesConverter.ts#L18-L32",
-      "note": "Import corrupted both fixtures; SMILES export reports unimplemented.",
+      "note": null,
       "shot": {
         "image": "evidence/butlerov/f-smiles.webp",
-        "caption": "Loaded SMILES appears above an overlapping molecular drawing."
+        "caption": "Loaded SMILES appears above an overlapping molecular drawing.",
+        "fromRun": "0.1.6 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (SMILES import only)",
@@ -394,19 +414,22 @@
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No SVG export command found in inspected menus."
+      "note": "No SVG export command found in inspected menus.",
+      "testedVersion": "0.1.6"
     },
     "pdf-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No PDF export command found in inspected menus."
+      "note": "No PDF export command found in inspected menus.",
+      "testedVersion": "0.1.6"
     },
     "png-export": {
       "status": "no",
       "evidence": "ui",
       "source": null,
-      "note": "No PNG export command found in inspected menus."
+      "note": "No PNG export command found in inspected menus.",
+      "testedVersion": "0.1.6"
     },
     "clipboard-chemdraw": {
       "status": "unknown",
@@ -485,50 +508,45 @@
     "archived": false
   },
   "hands": {
-    "testedVersion": "0.1.6",
-    "testedOn": "2026-11-05",
+    "testedVersion": "vue-0.1.7",
+    "testedOn": "2026-12-31",
     "platform": "macOS 27.0.1 arm64",
-    "route": "hosted",
-    "artifact": "index.html",
+    "route": "source",
+    "artifact": "https://github.com/eizemazal/butlerov/releases/tag/vue-0.1.7",
     "ran": true,
     "failure": null,
-    "downloadBytes": null,
-    "installedBytes": null,
+    "downloadBytes": 655068,
+    "installedBytes": 2256896,
     "captures": [
       {
         "fixture": "simple",
-        "result": "failed",
+        "result": "ok",
         "input": "smiles",
         "image": "evidence/butlerov/simple.png",
-        "note": "Local adapter SMILES produces a severely overlapping layout.",
+        "note": "The default SMILES layout overlaps ring bonds and labels.",
         "structure": "match"
       },
       {
         "fixture": "complex",
-        "result": "failed",
+        "result": "ok",
         "input": "smiles",
         "image": "evidence/butlerov/complex.png",
-        "note": "Local adapter SMILES overlaps severely and loses stereochemistry.",
+        "note": "SMILES produced flattened rings and many crossing bonds. No cleanup applied.",
         "structure": "stereo"
       },
       {
         "fixture": "threed",
         "result": "unsupported",
-        "input": "sdf",
+        "input": "smiles",
         "image": null,
-        "note": "Opens the 3D file as a flat drawing",
+        "note": "No 3D viewer found.",
         "structure": null
       }
     ],
     "canvas": "evidence/butlerov/canvas.webp",
-    "canvasLight": "evidence/butlerov/canvas-light.webp",
+    "canvasLight": null,
     "canvasDark": null,
-    "themes": {
-      "light": true,
-      "dark": false,
-      "how": "fixed",
-      "note": "SMILES import overlaps and loses stereochemistry."
-    },
+    "themes": null,
     "memory": {
       "idleMb": 169.28,
       "paclitaxelMb": 171.28,
@@ -541,16 +559,12 @@
       "note": "Local adapter renders overlapping structure and loses stereochemistry."
     },
     "observations": [
-      "CodePen returned a Cloudflare verification page in headless Chromium.",
-      "Local adapter used core package 0.1.6; buttons expose its API.",
-      "SMILES caffeine became C8H14N4O2 instead of C8H10N4O2.",
-      "MOL round trips preserved both fixtures' isomeric structures.",
-      "Down bonds display hollow wedges rather than hashed wedges.",
-      "Current Kekule caffeine SMILES preserves connectivity but produces an overlapping layout.",
-      "Current Kekule paclitaxel SMILES retains connectivity but loses stereochemistry.",
-      "Hosted demo canvas paste did not load either SMILES; its MOL text box has no load button.",
-      "New captures use the earlier local adapter; its core bundle matches the hosted demo bundle byte-for-byte."
-    ]
+      "The Vue 0.1.7 release playground uses @butlerov-chemistry/core 0.1.6 as specified by the package.",
+      "Read from text produced overlapping rings and bonds for both SMILES. No cleanup was applied.",
+      "The formula and mass panel reported C8H10N4O2 and C47H51NO14.",
+      "Canvas crops retain the default light theme. MolConverter wrote each native graph to MOL."
+    ],
+    "measuredVersion": "0.1.6"
   },
   "perf": {
     "kind": "web",
@@ -559,7 +573,7 @@
     "loadMs": 270,
     "transferBytes": 402464
   },
-  "downloadBytes": null,
+  "downloadBytes": 655068,
   "references": [
     "https://github.com/eizemazal/butlerov",
     "https://github.com/eizemazal/butlerov/blob/e4e64ae461832ce63bfeb5ff260ac8501edbac80/README.md"

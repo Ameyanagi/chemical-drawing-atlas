@@ -1,0 +1,281 @@
+{
+  "id": "p140",
+  "rank": 36,
+  "features": {
+    "smiles": {
+      "status": "yes",
+      "source": null,
+      "note": "Pasting a SMILES created an editable structure. All three MOL exports retained the reference InChIKeys.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/athanor/f-smiles.webp",
+        "caption": "Caffeine after pasting its SMILES into an empty document."
+      }
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": null,
+      "note": "Exported caffeine and paclitaxel as SVG. The files include a molecular formula and structure description.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/athanor/f-svg-export.webp",
+        "caption": "SVG selected in the export panel."
+      }
+    },
+    "pdf-export": {
+      "status": "yes",
+      "source": null,
+      "note": "The caffeine PDF contained vector paths and text for the atom labels.",
+      "evidence": "tested"
+    },
+    "png-export": {
+      "status": "yes",
+      "source": null,
+      "note": "Exported caffeine as a PNG with transparency.",
+      "evidence": "tested"
+    },
+    "model-3d": {
+      "status": "yes",
+      "source": null,
+      "note": "The ball-and-stick viewer built a rotatable, 74-atom model of cholesterol from SMILES.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/athanor/f-model-3d.webp",
+        "caption": "Cholesterol after rotation in the 3D viewer."
+      }
+    },
+    "inchi": {
+      "status": "yes",
+      "source": null,
+      "note": "Copied caffeine as both InChI and InChIKey. The key matched PubChem.",
+      "evidence": "tested"
+    },
+    "structure-to-name": {
+      "status": "yes",
+      "source": null,
+      "note": "Structure to name returned 1,3,7-trimethyl-3,7-dihydro-1H-purine-2,6-dione for caffeine.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/athanor/f-structure-to-name.webp",
+        "caption": "The systematic name returned for caffeine."
+      }
+    },
+    "formula-mass": {
+      "status": "yes",
+      "source": null,
+      "note": "The Layers panel identified caffeine as C₈H₁₀N₄O₂ with a mass of 194.19.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/athanor/f-formula-mass.webp",
+        "caption": "The Layers panel identifies caffeine and shows its formula and mass."
+      }
+    },
+    "properties": {
+      "status": "yes",
+      "source": null,
+      "note": "The compound panel reported hydrogen bond counts, polar surface area and ring counts for cholesterol.",
+      "evidence": "tested"
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "source": null,
+      "note": "The compound panel reported eight stereocentres and their configurations for cholesterol.",
+      "evidence": "tested"
+    },
+    "nmr-prediction": {
+      "status": "yes",
+      "source": null,
+      "note": "Generated a predicted carbon-13 spectrum for caffeine.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/athanor/f-nmr-prediction.webp",
+        "caption": "Predicted carbon-13 spectrum of caffeine."
+      }
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "source": null,
+      "note": "Exported caffeine as MOL and SDF and reopened it. The editable 14-atom structure retained the same SMILES.",
+      "evidence": "tested"
+    },
+    "cdx": {
+      "status": "yes",
+      "source": null,
+      "note": "Exported caffeine as binary CDX and reopened it. The editable 14-atom structure retained the same SMILES.",
+      "evidence": "tested"
+    },
+    "cdxml": {
+      "status": "yes",
+      "source": null,
+      "note": "Exported caffeine as CDXML and reopened it. The editable 14-atom structure retained the same SMILES.",
+      "evidence": "tested"
+    },
+    "cleanup": {
+      "status": "yes",
+      "source": null,
+      "note": "Clean up structure and Clean up reaction appear in the Structure menu.",
+      "evidence": "ui"
+    },
+    "align": {
+      "status": "yes",
+      "source": null,
+      "note": "The Structure menu offers Align and space.",
+      "evidence": "ui"
+    },
+    "groups": {
+      "status": "yes",
+      "source": null,
+      "note": "Group and Ungroup appear in the Structure menu.",
+      "evidence": "ui"
+    },
+    "markush": {
+      "status": "yes",
+      "source": null,
+      "note": "The Insert menu includes an R-group table.",
+      "evidence": "ui"
+    },
+    "tlc-tables": {
+      "status": "yes",
+      "source": null,
+      "note": "The Insert menu includes a table command.",
+      "evidence": "ui"
+    },
+    "valence-check": {
+      "status": "yes",
+      "source": null,
+      "note": "Check structure appears in the Analyze menu.",
+      "evidence": "ui"
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "source": null,
+      "note": "Wedge, hash and wavy bonds appear in the drawing toolbar.",
+      "evidence": "ui"
+    },
+    "bonds-core": {
+      "status": "yes",
+      "source": null,
+      "note": "The bond toolbar offers single, double and triple bonds.",
+      "evidence": "ui",
+      "shot": {
+        "image": "evidence/athanor/f-bonds-core.webp",
+        "caption": "Single, double and triple bond tools."
+      }
+    }
+  },
+  "hands": {
+    "testedVersion": "0.3.84",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium",
+    "route": "hosted",
+    "artifact": "https://getathanor.app/app/",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/athanor/simple.svg",
+        "note": null,
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/athanor/complex.svg",
+        "note": null,
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/athanor/threed.png",
+        "note": "Generated 3D coordinates from SMILES. The MOL check covers the linked structure.",
+        "structure": "match"
+      }
+    ],
+    "canvas": "evidence/athanor/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "Pasted the three PubChem SMILES into separate blank browser documents. The default layouts are unchanged.",
+      "The About dialog reported 0.3.84, built 29 December 2026, with RDKit 2026.9.1.",
+      "The molecular files exported from all three documents matched the reference InChIKeys. The ball-and-stick viewer rotated in depth."
+    ]
+  },
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "athanor",
+  "name": "Athanor",
+  "tierReason": null,
+  "summary": "A general-purpose editor for structures and reaction schemes, with a 3D viewer, calculated properties and predicted NMR spectra.",
+  "website": "https://getathanor.app/",
+  "repo": null,
+  "docs": "https://getathanor.app/docs",
+  "vendor": "arbastro",
+  "license": {
+    "kind": "free",
+    "spdx": null,
+    "text": "Proprietary. The publisher permits personal and commercial use.",
+    "source": "https://getathanor.app/terms"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://getathanor.app/industry"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": true,
+    "linux": true,
+    "web": true,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": null,
+    "chemistry": "RDKit 2026.9.1",
+    "ui": null,
+    "source": "https://getathanor.app/app/"
+  },
+  "languages": [],
+  "caveats": [
+    "The browser editor works without signing in. Its AI assistant prompts for an account."
+  ],
+  "github": null,
+  "references": [
+    "https://getathanor.app/industry",
+    "https://getathanor.app/terms",
+    "https://getathanor.app/docs",
+    "https://getathanor.app/app/",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/issues/4"
+  ],
+  "builtOn": null,
+  "appKind": {
+    "desktop": true,
+    "web": true
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "0.3.84",
+    "date": null,
+    "source": "https://getathanor.app/app/",
+    "note": "The About dialog gives a build date of 29 December 2026.",
+    "checkedOn": "2026-12-31"
+  }
+}

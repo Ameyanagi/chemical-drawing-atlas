@@ -2,7 +2,7 @@
   "id": "p101",
   "slug": "dotmatics-elemental",
   "name": "Dotmatics Elemental / Elemental Draw",
-  "rank": 55,
+  "rank": 62,
   "tier": "embeddable",
   "tierReason": "The vendor's standalone Elemental Draw release documents saving and printing structures and reactions for publications.",
   "summary": "Chemical structure and reaction drawing suite with desktop, web, and iOS editions.",
@@ -32,7 +32,9 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://www.dotmatics.com/webinars/whats-new-in-dotmatics-7-5"
+    "source": "https://www.hit2lead.com/elemental/elemental-obf.js",
+    "note": "Hit2Lead still uses Elemental 2016.4.49405.",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": null,

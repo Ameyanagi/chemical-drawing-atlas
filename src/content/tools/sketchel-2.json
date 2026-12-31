@@ -2,7 +2,7 @@
   "id": "p103",
   "slug": "sketchel-2",
   "name": "SketchEl 2",
-  "rank": 56,
+  "rank": 63,
   "tier": "alternative",
   "tierReason": "It is a standalone 2D molecule editor with vector SVG export, although its desktop workflow remains minimal and source-only.",
   "summary": "A standalone desktop application for drawing molecular structures and exporting vector diagrams.",
@@ -32,7 +32,8 @@
   "version": {
     "name": null,
     "date": null,
-    "source": "https://github.com/aclarkxyz/web_sketchel2/releases"
+    "source": "https://github.com/aclarkxyz/web_sketchel2/releases",
+    "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "WebMolKit DrawMolecule/MetaVector; HTML Canvas 2D on screen and SVG for export",
