@@ -34,7 +34,7 @@
         "result": "ok",
         "input": "SDF via MC",
         "image": "evidence/molecular-constructor/threed.png",
-        "note": "We copied the supplied SDF coordinates and bonds into the native MC format.",
+        "note": "We copied the supplied SDF coordinates and bonds into MC format. The model displayed in 3D. We could not verify pointer rotation.",
         "structure": null,
         "coordinateCheck": "match"
       }

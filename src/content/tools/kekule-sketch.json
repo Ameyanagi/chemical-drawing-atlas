@@ -1,6 +1,6 @@
 {
   "id": "p171",
-  "rank": 108,
+  "rank": 100,
   "features": {
     "smiles": {
       "status": "partial",
@@ -36,6 +36,12 @@
       "status": "partial",
       "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p171",
       "note": "Generate 3D minimized cholesterol with MMFF94. The resulting stereochemistry differed.",
+      "evidence": "tested"
+    },
+    "mol-sdf": {
+      "status": "partial",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p171",
+      "note": "Caffeine matched in MOL. The paclitaxel MOL kept the connectivity but lost all 11 stereocenters.",
       "evidence": "tested"
     },
     "bonds-core": {
@@ -109,12 +115,6 @@
       "evidence": "docs",
       "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L158",
       "note": "The Limits section explicitly states that binary formats such as ChemDraw CDX are not supported."
-    },
-    "mol-sdf": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L62-L63",
-      "note": "Opens and exports Molfiles and SD files, loading only the first record of an SD file."
     },
     "mol-v3000": {
       "status": "yes",

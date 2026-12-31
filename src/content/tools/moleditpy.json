@@ -2,7 +2,7 @@
   "id": "p70",
   "slug": "moleditpy",
   "name": "MoleditPy",
-  "rank": 33,
+  "rank": 34,
   "tier": "alternative",
   "tierReason": "It provides implemented 2D structure drawing and vector SVG export, with publication-figure layout tools available through Reaction Sketcher.",
   "summary": "A desktop editor for drawing chemical structures, editing 3D molecules, and preparing computational chemistry inputs.",

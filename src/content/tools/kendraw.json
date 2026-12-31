@@ -2,7 +2,7 @@
   "id": "p12",
   "slug": "kendraw",
   "name": "Kendraw",
-  "rank": 25,
+  "rank": 26,
   "tier": "alternative",
   "tierReason": "It provides a standalone drawing workspace with reaction tools, text, shapes, journal settings, and publication-ready SVG export.",
   "summary": "An open-source browser application for drawing chemical structures and reactions, calculating molecular properties, and predicting NMR spectra.",

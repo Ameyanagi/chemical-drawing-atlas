@@ -2,7 +2,7 @@
   "id": "p78",
   "slug": "molecule-builder",
   "name": "Molecule Builder (OvOHongYu)",
-  "rank": 43,
+  "rank": 44,
   "tier": "alternative",
   "tierReason": "A standalone 2D molecule editor with cleanup and vector figure export, despite its limited chemistry scope.",
   "summary": "A browser-based workbench for drawing small organic molecules and assembling reaction schemes.",

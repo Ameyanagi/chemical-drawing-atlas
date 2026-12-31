@@ -2,7 +2,7 @@
   "id": "p48",
   "slug": "chemcanvas",
   "name": "ChemCanvas",
-  "rank": 36,
+  "rank": 37,
   "tier": "alternative",
   "tierReason": "Standalone drawing tools, multipage documents, rich text and vector export support publication-grade 2D chemical figures.",
   "summary": "A desktop editor for drawing 2D chemical structures, reaction schemes and mechanisms.",

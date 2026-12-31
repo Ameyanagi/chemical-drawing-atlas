@@ -2,7 +2,7 @@
   "id": "p27",
   "slug": "openchemlib-js-editor",
   "name": "OpenChemLib JS editor",
-  "rank": 47,
+  "rank": 48,
   "tier": "embeddable",
   "tierReason": "It is primarily an embeddable browser structure and reaction editor with a documented JavaScript API.",
   "summary": "Embeddable browser editor for drawing molecular structures and reactions using the OpenChemLib chemistry library.",

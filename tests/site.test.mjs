@@ -725,3 +725,23 @@ test('An access check that never reached an editor shows one dated note with its
     assert(!page.includes('>Access checked</h2>'), tool.slug);
   }
 });
+
+test('Gallery tiles keep their real size, so section links land, and the counts keep tools and pictures apart', async () => {
+  const html = await fs.readFile(path.join(root, 'drawings/index.html'), 'utf8');
+  // Skipped rendering with a guessed tile height made long jumps such as #threed land among the paclitaxel tiles.
+  for (const [, sheet] of html.matchAll(/<link rel="stylesheet" href="([^"]+)"/g)) {
+    const css = await fs.readFile(path.join(root, sheet.split('?')[0].slice(sheet.indexOf('_astro/'))), 'utf8');
+    assert.doesNotMatch(css, /content-visibility:\s*auto/, sheet);
+  }
+  assert(html.includes('id="gallery-images"'), 'Images only filter');
+  const sections = [...html.matchAll(/<section[^>]*\bid="([^"]+)"[^>]*data-gallery-section[^>]*>([\s\S]*?)<\/section>/g)];
+  assert.deepEqual(sections.map(([, id]) => id), ['canvas', 'simple', 'complex', 'threed']);
+  for (const [, id, body] of sections) {
+    const tiles = body.split('<div class="tile').length - 1;
+    const pictures = body.split('<img').length - 1;
+    const tally = body.match(/data-section-tally>(\d+) tools, (\d+) with a (?:picture|screenshot)\.</);
+    assert.deepEqual([Number(tally?.[1]), Number(tally?.[2])], [tiles, pictures], id);
+    const link = html.match(new RegExp(`data-section-link="${id}">[^<]*<span class="count" data-section-count>(\\d+)<`));
+    assert.equal(Number(link?.[1]), tiles, `${id}: the section link counts tools`);
+  }
+});

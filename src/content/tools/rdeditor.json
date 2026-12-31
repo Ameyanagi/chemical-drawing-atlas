@@ -2,7 +2,7 @@
   "id": "p55",
   "slug": "rdeditor",
   "name": "rdEditor",
-  "rank": 86,
+  "rank": 87,
   "tier": "alternative",
   "tierReason": "Its reusable PySide molecule-editing widgets and automatic RDKit layout target structure input rather than publication drawing documents.",
   "summary": "A desktop molecule editor and reusable Python widget for editing RDKit structures.",

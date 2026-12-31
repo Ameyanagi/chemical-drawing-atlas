@@ -2,7 +2,7 @@
   "id": "p118",
   "slug": "chemeditor-lernprogramme",
   "name": "Chemeditor (Chemie-Lernprogramme)",
-  "rank": 99,
+  "rank": 101,
   "tier": "alternative",
   "tierReason": "It composes Unicode text formulas and relies on a word processor for document layout and assembled reaction figures.",
   "summary": "A browser editor for composing Unicode chemical formulas, simple structural formulas, and reaction equations for word processors.",

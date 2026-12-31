@@ -63,3 +63,38 @@ test('Ketcher Desktop records CDXML and SMARTS exchange independently', () => {
   assert.equal(smarts.status, 'partial');
   assert(smarts.shot.image && smarts.shot.caption.includes('[#6;x4]'));
 });
+
+test('Feature marks reflect tested exchange failures and unconfirmed rotation', () => {
+  for (const slug of ['kekule-sketch', 'chemdraw-rs']) {
+    const tool = bySlug.get(slug);
+    for (const key of ['mol-sdf', 'smiles']) {
+      assert.equal(tool.features[key].evidence, 'tested', slug);
+      assert.equal(tool.features[key].status, 'partial', slug);
+    }
+  }
+  const failed = bySlug.get('chemdraw-rs').features['model-3d'];
+  assert.equal(failed.status, 'no');
+  assert.equal(failed.evidence, 'tested');
+  const view = bySlug.get('ketcher-in-rust').features['model-3d'];
+  assert.equal(view.status, 'partial');
+  assert.equal(view.evidence, 'tested');
+  for (const slug of ['ketcher-in-rust', 'molecular-constructor']) {
+    const model = capture(slug, 'threed');
+    assert.equal(model.coordinateCheck, 'match');
+    assert.match(model.note, /rotation/i);
+  }
+});
+
+test('WA Chem separates the tested guest workspace from the native purchase', () => {
+  const tool = bySlug.get('wa-chem');
+  assert(tool.plans.some((plan) => plan.level === 'paid'));
+  for (const key of ['mol-sdf', 'multi-sdf', 'cdxml', 'formula-mass', 'stereo-bonds', 'chains', 'reaction-arrows']) {
+    const mark = tool.features[key];
+    assert.equal(mark.evidence, 'tested', key);
+    assert.equal(mark.planLevel, 'free', key);
+    assert.equal(mark.plan, 'Self-hosted web editor', key);
+  }
+  assert.match(tool.features['multi-sdf'].note, /Import SDF as new asset/);
+  assert.equal(tool.features['image-to-structure'].evidence, 'docs');
+  assert.equal(tool.features['png-export'].status, 'partial');
+});

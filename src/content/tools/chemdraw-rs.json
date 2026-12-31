@@ -1,6 +1,6 @@
 {
   "id": "p174",
-  "rank": 122,
+  "rank": 117,
   "features": {
     "svg-export": {
       "status": "yes",
@@ -9,9 +9,21 @@
       "evidence": "tested"
     },
     "model-3d": {
+      "status": "no",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p174",
+      "note": "Neither SMILES nor 3D SDF produced a usable cholesterol model. Both attempts returned invalid coordinates.",
+      "evidence": "tested"
+    },
+    "mol-sdf": {
       "status": "partial",
       "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p174",
-      "note": "Cholesterol produced invalid coordinates with both SMILES and 3D SDF.",
+      "note": "Caffeine matched in MOL. Paclitaxel retained its connectivity but lost all 11 stereocenters in MOL.",
+      "evidence": "tested"
+    },
+    "smiles": {
+      "status": "partial",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p174",
+      "note": "Both SMILES imports produced severely overlapping drawings. The paclitaxel MOL saved after import lost all 11 stereocenters.",
       "evidence": "tested"
     },
     "bonds-core": {
@@ -242,12 +254,6 @@
       "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-codecs/src/convert.rs#L630",
       "note": "Imports and exports binary CDX through chemdraw-codecs."
     },
-    "mol-sdf": {
-      "status": "yes",
-      "evidence": "source",
-      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-codecs/src/convert.rs#L490",
-      "note": "Imports and exports MOL and SDF files through chemdraw-codecs."
-    },
     "mol-v3000": {
       "status": "yes",
       "evidence": "source",
@@ -259,12 +265,6 @@
       "evidence": "source",
       "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-codecs/src/convert.rs#L509-L513",
       "note": "Splits multi-record SD files on $$$$ and lays out each structure in a grid on the document."
-    },
-    "smiles": {
-      "status": "yes",
-      "evidence": "source",
-      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-codecs/src/convert.rs#L537",
-      "note": "Imports and exports SMILES through chemdraw-codecs."
     },
     "rxn": {
       "status": "yes",

@@ -1,6 +1,6 @@
 {
   "id": "p173",
-  "rank": 115,
+  "rank": 104,
   "features": {
     "svg-export": {
       "status": "yes",
@@ -22,6 +22,12 @@
       "status": "yes",
       "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p173",
       "note": "Opened a 3D SDF and wrote MOL with nonzero depth coordinates.",
+      "evidence": "tested"
+    },
+    "model-3d": {
+      "status": "partial",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p173",
+      "note": "The viewer retained depth and all eight centers from SDF. We could not confirm a turn by dragging on this Mac.",
       "evidence": "tested"
     },
     "bonds-core": {
@@ -215,12 +221,6 @@
       "evidence": "docs",
       "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L33",
       "note": "PORTING.md explicitly notes that structure recognition from images is not included."
-    },
-    "model-3d": {
-      "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L32",
-      "note": "Includes an interactive 3D viewer with rotation, zoom, lines, ball-and-stick and licorice modes."
     },
     "cdxml": {
       "status": "yes",

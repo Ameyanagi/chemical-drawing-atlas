@@ -14,6 +14,11 @@ const moleculeTools = (fixture: Fixture) => tools.filter((tool) => {
 });
 const walls = molecules.map((molecule) => ({ ...molecule, tools: moleculeTools(molecule.id) }));
 const sections = [{ id: 'canvas', label: 'Main canvas', count: canvasTools.length }, ...walls.map(({ id, label, tools }) => ({ id, label, count: tools.length }))];
+// Tiles are tools; some show a picture and some only say why there is none. Both numbers are stated, never one for the other.
+const canvasPictures = canvasTools.filter((tool) => canvasImage(tool, canvasMode(tool))).length;
+const pictureCount = (fixture: Fixture, list: Tool[]) => list.filter((tool) => captureOf(tool, fixture)?.image).length;
+const totalPictures = canvasPictures + walls.reduce((sum, wall) => sum + pictureCount(wall.id, wall.tools), 0);
+const tally = (tools: number, pictures: number, noun: string) => `${tools} tools, ${pictures} with ${noun}.`;
 ---
 <Layout title="Drawings" description="Caffeine, paclitaxel and cholesterol drawn by the tools we ran, up to three molecules per tool and mostly with default settings. ChemDraw is shown in its ACS Document 1996 style.">
   <section class="page py-10">
@@ -25,19 +30,24 @@ const sections = [{ id: 'canvas', label: 'Main canvas', count: canvasTools.lengt
   <div class="gallery" id="gallery" data-size="m">
     <script is:inline>try { const size = localStorage.getItem('gallery-size'); if (size === 's' || size === 'l') document.currentScript.parentElement.dataset.size = size; } catch {}</script>
     <div class="gallery-bar">
-      <div class="page flex flex-col gap-2 py-2 lg:flex-row lg:items-center lg:gap-4">
-        <nav aria-label="Gallery sections" class="section-nav scroll-row -mx-4 px-4 pr-8 md:-mx-8 md:px-8 lg:m-0 lg:shrink-0 lg:p-0">
+      <div class="page flex flex-col gap-2 py-2 xl:flex-row xl:items-center xl:gap-4">
+        <nav aria-label="Gallery sections" class="section-nav scroll-row -mx-4 px-4 pr-8 md:-mx-8 md:px-8 xl:m-0 xl:shrink-0 xl:p-0">
           {sections.map((section) => (
             <a href={`#${section.id}`} data-section-link={section.id}>{section.label}{' '}<span class="count" data-section-count>{section.count}</span><span class="sr-only"> tools</span></a>
           ))}
         </nav>
-        <div class="js-only flex items-center gap-2 lg:flex-1">
-          <label class="search-field">
+        <div class="js-only flex flex-wrap items-center gap-2 xl:flex-1 xl:flex-nowrap">
+          <label class="search-field min-w-44">
             <span class="sr-only">Find a tool in the gallery</span>
             <input class="field" type="search" id="gallery-q" placeholder={`Find one of ${tools.length} tools`} autocomplete="off" spellcheck="false" aria-keyshortcuts="/" aria-describedby="gallery-status" />
             <kbd aria-hidden="true">/</kbd>
           </label>
-          <fieldset class="segmented" id="gallery-size">
+          <label class="chip gallery-toggle" title="Hide tiles that only explain why there is no picture">
+            <input type="checkbox" id="gallery-images" aria-describedby="gallery-status" />
+            <span>Images only</span>
+            <span class="count" data-picture-count>{totalPictures}</span><span class="sr-only"> pictures</span>
+          </label>
+          <fieldset class="segmented hidden sm:inline-flex" id="gallery-size">
             <legend class="sr-only">Tile size</legend>
             <label title="Small tiles"><input type="radio" name="gallery-size" value="s" /><span aria-hidden="true">S</span><span class="sr-only">Small</span></label>
             <label title="Medium tiles"><input type="radio" name="gallery-size" value="m" checked /><span aria-hidden="true">M</span><span class="sr-only">Medium</span></label>
@@ -47,15 +57,15 @@ const sections = [{ id: 'canvas', label: 'Main canvas', count: canvasTools.lengt
       </div>
       <div class="page js-only flex flex-wrap items-baseline gap-x-3 pb-2 text-[0.95rem]" data-gallery-filtering hidden>
         <p class="font-semibold" id="gallery-status"></p>
-        <button class="text-button" type="button" data-gallery-clear>Show every tool</button>
+        <button class="text-button" type="button" data-gallery-clear>Clear filters</button>
       </div>
       <p class="sr-only" aria-live="polite" data-gallery-live></p>
     </div>
 
     <section class="page mt-8 mb-14" id="canvas" data-gallery-section>
       <h2 class="text-3xl">Main canvas</h2>
-      <p class="text-muted mt-1 mb-4">The app as you see it while drawing. Select one to enlarge it.</p>
-      <div class="wall wall-lazy">
+      <p class="text-muted mt-1 mb-4">The app as you see it while drawing. Select one to enlarge it. <span class="whitespace-nowrap" data-section-tally>{tally(canvasTools.length, canvasPictures, 'a screenshot')}</span></p>
+      <div class="wall">
         {canvasTools.map((tool, index) => {
           const mode = canvasMode(tool);
           const fromRun = canvasFromRun(tool, mode);
@@ -75,8 +85,8 @@ const sections = [{ id: 'canvas', label: 'Main canvas', count: canvasTools.lengt
     {walls.map((molecule) => (
       <section class="page mb-14" id={molecule.id} data-gallery-section>
         <h2 class="text-3xl">{molecule.label}</h2>
-        <p class="text-muted mt-1 mb-4">{molecule.detail}</p>
-        <div class="wall wall-lazy">
+        <p class="text-muted mt-1 mb-4">{molecule.detail} <span class="whitespace-nowrap" data-section-tally>{tally(molecule.tools.length, pictureCount(molecule.id, molecule.tools), 'a picture')}</span></p>
+        <div class="wall">
           {molecule.tools.map((tool, index) => {
             const capture = captureOf(tool, molecule.id);
             const run = drawingRunLabel(tool) ?? testedVersion(tool);
@@ -114,6 +124,8 @@ const sections = [{ id: 'canvas', label: 'Main canvas', count: canvasTools.lengt
   const filtering = document.querySelector<HTMLElement>('[data-gallery-filtering]');
   const status = document.querySelector<HTMLElement>('#gallery-status');
   const live = document.querySelector<HTMLElement>('[data-gallery-live]');
+  const picturesOnly = document.querySelector<HTMLInputElement>('#gallery-images');
+  const pictureCount = document.querySelector<HTMLElement>('[data-picture-count]');
 
   // Latin accents fold away ("Mölecule" finds "Molecule"); every other script keeps its letters, digits and marks,
   // and full-width forms fold to their plain ones, so "構造式メーカー（Web版）" and "構造式メーカー (web版)" match each other.
@@ -128,7 +140,8 @@ const sections = [{ id: 'canvas', label: 'Main canvas', count: canvasTools.lengt
       tiles: tiles.map((tile) => {
         const tool = tile.querySelector<HTMLAnchorElement>('a[href]')?.pathname.split('/').filter(Boolean).pop() ?? '';
         const name = normalize(`${tile.querySelector('.tile-name')?.textContent ?? ''} ${tool}`);
-        return { tile, tool, key: `${name} ${name.replaceAll(' ', '')}` };
+        // A tile has a picture when it shows an image, including exports that came out wrong; the rest explain why there is none.
+        return { tile, tool, key: `${name} ${name.replaceAll(' ', '')}`, picture: Boolean(tile.querySelector('img')) };
       }),
       empty: section.querySelector<HTMLElement>('[data-gallery-empty]'),
       link: nav?.querySelector<HTMLElement>(`[data-section-link="${section.id}"]`) ?? null,
@@ -141,46 +154,58 @@ const sections = [{ id: 'canvas', label: 'Main canvas', count: canvasTools.lengt
   if (bar) new ResizeObserver(() => document.documentElement.style.setProperty('--gallery-bar', `${bar.offsetHeight}px`)).observe(bar);
 
   let announce = 0;
-  function apply(raw: string) {
-    const query = raw.trim();
+  function apply({ write = true } = {}) {
+    const query = input?.value.trim() ?? '';
+    const pictures = picturesOnly?.checked ?? false;
     const terms = normalize(query).split(' ').filter(Boolean);
     const matched = new Set<string>();
+    let picturesMatching = 0;
     for (const group of groups) {
       let shown = 0;
-      for (const { tile, tool, key } of group.tiles) {
-        const hit = terms.every((term) => key.includes(term));
+      for (const { tile, tool, key, picture } of group.tiles) {
+        const named = terms.every((term) => key.includes(term));
+        if (named && picture) picturesMatching += 1;
+        const hit = named && (!pictures || picture);
         tile.hidden = !hit;
         if (hit) { shown += 1; matched.add(tool); }
       }
       if (group.wall) group.wall.hidden = shown === 0;
       if (group.empty) {
         group.empty.hidden = shown > 0;
-        group.empty.textContent = `No tool matching “${query}” is in this section.`;
+        const who = terms.length ? `No tool matching “${query}”` : 'No tool';
+        group.empty.textContent = pictures ? `${who} has a picture in this section.` : `${who} is in this section.`;
       }
       if (group.count) group.count.textContent = String(shown);
     }
-    const message = terms.length ? `${matched.size} of ${totalTools} tools match “${query}”` : '';
-    if (filtering) filtering.hidden = !terms.length;
+    if (pictureCount) pictureCount.textContent = String(picturesMatching);
+    const filtered = terms.length > 0 || pictures;
+    const which = [terms.length ? `match “${query}”` : '', pictures ? 'have a picture' : ''].filter(Boolean).join(' and ');
+    const message = filtered ? `${matched.size} of ${totalTools} tools ${which}` : '';
+    if (filtering) filtering.hidden = !filtered;
     if (status) status.textContent = message;
     clearTimeout(announce);
     announce = window.setTimeout(() => { if (live) live.textContent = message; }, 500);
-    // The filter goes in the address, so a filtered gallery can be shared; the section anchor stays as it was.
+    // Filters go in the address, so a filtered gallery can be shared; the section anchor stays as it was.
+    // A state restored from history is shown as it is, without rewriting its address.
+    if (!write) return;
     const url = new URL(location.href);
     if (terms.length) url.searchParams.set('q', query); else url.searchParams.delete('q');
+    if (pictures) url.searchParams.set('images', '1'); else url.searchParams.delete('images');
     history.replaceState(history.state, '', url);
   }
 
-  input?.addEventListener('input', () => apply(input.value));
+  input?.addEventListener('input', () => apply());
+  picturesOnly?.addEventListener('change', () => apply());
   input?.addEventListener('keydown', (event) => {
     if (event.key !== 'Escape') return;
-    if (input.value) { input.value = ''; apply(''); } else input.blur();
+    if (input.value) { input.value = ''; apply(); } else input.blur();
     event.stopPropagation();
   });
   document.querySelector('[data-gallery-clear]')?.addEventListener('click', () => {
-    if (!input) return;
-    input.value = '';
-    apply('');
-    input.focus();
+    if (input) input.value = '';
+    if (picturesOnly) picturesOnly.checked = false;
+    apply();
+    input?.focus();
   });
 
   // "/" jumps to the filter from anywhere on the page, as on many reference sites.
@@ -218,12 +243,47 @@ const sections = [{ id: 'canvas', label: 'Main canvas', count: canvasTools.lengt
   }, { rootMargin: '-30% 0px -60% 0px' });
   for (const group of groups) observer.observe(group.section);
 
-  // A link from the home page (or a shared address) can arrive with a filter already set.
-  const initial = new URLSearchParams(location.search).get('q')?.trim() ?? '';
-  if (input && initial) {
-    input.value = initial;
-    apply(initial);
-    const target = location.hash ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : gallery;
-    target?.scrollIntoView({ behavior: 'instant', block: 'start' });
+  // The address is the source of truth for the filters. Setting the controls from it also overrides any value the
+  // browser restored into the form on its own. Returns whether the shown filters changed.
+  function readAddress() {
+    const params = new URLSearchParams(location.search);
+    const query = params.get('q')?.trim() ?? '';
+    const pictures = params.get('images') === '1';
+    const changed = (input?.value.trim() ?? '') !== query || (picturesOnly?.checked ?? false) !== pictures;
+    if (input) input.value = query;
+    if (picturesOnly) picturesOnly.checked = pictures;
+    return { query, pictures, changed };
+  }
+  const hashTarget = () => (location.hash ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null);
+
+  // A link from the home page (or a shared address) can arrive with filters already set.
+  const initial = readAddress();
+  if (initial.query || initial.pictures) {
+    apply();
+    (hashTarget() ?? gallery)?.scrollIntoView({ behavior: 'instant', block: 'start' });
+  } else if (initial.changed) {
+    apply({ write: false });
+  }
+
+  // Back and Forward between this page's own entries (section jumps) bring back that entry's filters too. When they
+  // are unchanged, nothing is touched and the browser's restored position stands; when they change, the tiles change
+  // under that position, so the page lands on the entry's section again.
+  addEventListener('popstate', () => {
+    if (!readAddress().changed) return;
+    apply({ write: false });
+    hashTarget()?.scrollIntoView({ behavior: 'instant', block: 'start' });
+  });
+
+  // Every tile keeps its real size (pictures load lazily into fixed 4:3 boxes), so section links land where they point.
+  // A fresh visit to an address with a section anchor lands once more after the web font settles, unless the reader has
+  // already moved; Back, Forward and reload keep the browser's own restored position.
+  const navigation = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined;
+  if (location.hash && (!navigation || navigation.type === 'navigate')) {
+    let moved = false;
+    const stop = () => { moved = true; };
+    for (const type of ['wheel', 'touchmove', 'keydown', 'pointerdown']) addEventListener(type, stop, { once: true, passive: true });
+    document.fonts?.ready.then(() => {
+      if (!moved) requestAnimationFrame(() => hashTarget()?.scrollIntoView({ behavior: 'instant', block: 'start' }));
+    });
   }
 </script>

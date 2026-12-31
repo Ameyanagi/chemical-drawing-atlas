@@ -2,7 +2,7 @@
   "id": "p53",
   "slug": "ketchdraw",
   "name": "KetchDraw",
-  "rank": 46,
+  "rank": 47,
   "tier": "embeddable",
   "tierReason": "Its main interface combines an embedded Ketcher structure-input editor with RDKit property cards.",
   "summary": "Browser-based molecular drawing editor combining Ketcher structure editing with RDKit property calculations.",

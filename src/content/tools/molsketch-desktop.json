@@ -2,7 +2,7 @@
   "id": "p20",
   "slug": "molsketch-desktop",
   "name": "Molsketch",
-  "rank": 50,
+  "rank": 51,
   "tier": "alternative",
   "tierReason": "A standalone 2D editor with reaction diagrams, captions, alignment, and vector output can produce publication figures.",
   "summary": "Desktop editor for drawing two-dimensional molecular structures, reaction schemes, and mechanism diagrams.",

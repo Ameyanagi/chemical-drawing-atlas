@@ -2,7 +2,7 @@
   "id": "p75",
   "slug": "molglidex",
   "name": "MolGLideX",
-  "rank": 62,
+  "rank": 63,
   "tier": "alternative",
   "tierReason": "It draws standalone 2D chemical figures and exports vectors, but remains an explicitly unstable prototype.",
   "summary": "An experimental desktop editor for drawing 2D chemical structures and reaction mechanisms.",

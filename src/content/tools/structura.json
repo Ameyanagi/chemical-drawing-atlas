@@ -2,7 +2,7 @@
   "id": "p89",
   "slug": "structura",
   "name": "Structura (chem-structura)",
-  "rank": 58,
+  "rank": 59,
   "tier": "embeddable",
   "tierReason": "Primarily a React and standalone structure-input component, with a separate app workspace for Markush workflows.",
   "summary": "An embeddable 2D chemical structure editor for drawing molecules and patent Markush formulas.",

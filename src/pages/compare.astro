@@ -291,6 +291,7 @@ const fragmentBase = href('data/compare/');
     display: flex;
     flex-direction: column;
     max-height: min(72vh, 29rem);
+    max-height: var(--picker-max-height, min(72dvh, 29rem));
     left: 0.625rem;
     right: 0.625rem;
     width: auto;
@@ -313,6 +314,7 @@ const fragmentBase = href('data/compare/');
     }
   }
   #compare-app .compare-picker-head {
+    flex-shrink: 0;
     padding: 0.625rem;
     border-bottom: 1px solid var(--color-line);
     background: var(--color-paper);
@@ -361,8 +363,20 @@ const fragmentBase = href('data/compare/');
   }
   #compare-app .compare-picker-list {
     overflow-y: auto;
+    overscroll-behavior: contain;
+    min-height: 0;
     padding: 0.375rem;
     flex: 1;
+  }
+  /* When the visual viewport is too short for both header and usable rows (e.g., landscape mobile keyboard),
+     scroll the whole popover so search stays reachable at the top and options are never clipped shut. */
+  #compare-app #tool-picker-menu[data-pop-scroll='all'] .compare-picker-pop {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  #compare-app #tool-picker-menu[data-pop-scroll='all'] .compare-picker-list {
+    overflow-y: visible;
+    flex: 0 0 auto;
   }
   #compare-app .compare-picker-item {
     display: flex;
@@ -524,12 +538,23 @@ const fragmentBase = href('data/compare/');
   }
   #compare-app .compare-sections {
     display: flex;
+    flex: 1 1 100%;
+    min-width: 0;
     align-items: center;
     gap: 0.25rem;
     overflow-x: auto;
+    overscroll-behavior-x: contain;
     max-width: 100%;
     padding-bottom: 2px;
     scrollbar-width: thin;
+  }
+  @media (min-width: 640px) {
+    #compare-app .compare-toolbar {
+      flex-wrap: nowrap;
+    }
+    #compare-app .compare-sections {
+      flex: 1 1 0%;
+    }
   }
   #compare-app .compare-section-pill {
     flex-shrink: 0;
@@ -542,6 +567,9 @@ const fragmentBase = href('data/compare/');
     font-weight: 600;
     cursor: pointer;
     white-space: nowrap;
+  }
+  #compare-app .compare-section-pill:focus-visible {
+    outline-offset: -3px;
   }
   #compare-app .compare-section-pill:hover:not(:disabled) {
     color: var(--color-ink);
@@ -603,7 +631,7 @@ const fragmentBase = href('data/compare/');
   #compare-app .compare-shell[data-scrolled-right='true']::after {
     content: '';
     position: absolute;
-    top: 2.85rem;
+    top: var(--compare-toolbar-height, 2.85rem);
     right: 1px;
     bottom: 1px;
     width: 1.25rem;

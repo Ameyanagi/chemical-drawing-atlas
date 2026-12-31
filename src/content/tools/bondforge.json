@@ -2,7 +2,7 @@
   "id": "p51",
   "slug": "bondforge",
   "name": "BondForge",
-  "rank": 31,
+  "rank": 32,
   "tier": "alternative",
   "tierReason": "It creates standalone 2D drawing documents with structures, reaction arrows, captions and vector exports.",
   "summary": "BondForge is a desktop application for drawing chemical structures, reaction schemes, and annotated figures.",

@@ -2,7 +2,7 @@
   "id": "p61",
   "slug": "glass",
   "name": "Glass",
-  "rank": 107,
+  "rank": 110,
   "tier": "embeddable",
   "tierReason": "Glass is primarily a JavaScript sketcher and viewer library intended for embedding in web pages.",
   "summary": "A JavaScript library for embedding chemical structure and reaction drawing in web pages.",

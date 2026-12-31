@@ -2,7 +2,7 @@
   "id": "p69",
   "slug": "chemvas",
   "name": "Chemvas",
-  "rank": 35,
+  "rank": 36,
   "tier": "alternative",
   "tierReason": "Its implemented desktop canvas, scheme layout, annotations and vector exports support publication-grade 2D chemical drawing documents.",
   "summary": "Desktop editor for drawing molecular structures and reaction schemes and exporting publication figures.",

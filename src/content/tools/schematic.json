@@ -2,7 +2,7 @@
   "id": "p81",
   "slug": "schematic",
   "name": "schematic",
-  "rank": 79,
+  "rank": 80,
   "tier": "alternative",
   "tierReason": "A standalone editor produces 2D structure and reaction drawings with ACS styling, vector SVG and print-resolution PNG export.",
   "summary": "Browser-based editor for drawing 2D chemical structures and simple reaction schemes with SVG and PNG export.",

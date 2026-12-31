@@ -2,7 +2,7 @@
   "id": "p26",
   "slug": "jsme-molecule-editor",
   "name": "JSME Molecule Editor",
-  "rank": 70,
+  "rank": 71,
   "tier": "embeddable",
   "tierReason": "JSME is primarily a browser component for entering molecules, reactions and search queries in other web applications.",
   "summary": "A browser-based editor for drawing molecules and reactions and entering chemical search queries in web applications.",

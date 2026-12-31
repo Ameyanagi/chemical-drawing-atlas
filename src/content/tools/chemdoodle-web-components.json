@@ -2,7 +2,7 @@
   "id": "p29",
   "slug": "chemdoodle-web-components",
   "name": "ChemDoodle Web Components",
-  "rank": 32,
+  "rank": 33,
   "tier": "embeddable",
   "tierReason": "Primarily a JavaScript component library for embedding chemical sketchers and molecular graphics in applications.",
   "summary": "JavaScript components for embedding chemical structure drawing, molecular visualization, and chemistry interfaces in websites.",

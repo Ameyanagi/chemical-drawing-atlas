@@ -2,7 +2,7 @@
   "id": "p54",
   "slug": "boltzdraw",
   "name": "BoltzDraw",
-  "rank": 26,
+  "rank": 27,
   "tier": "embeddable",
   "tierReason": "It is a Ketcher-based web structure editor centered on molecular input, analysis panels, and structure exports.",
   "summary": "A browser-based molecular editor combining Ketcher drawing, property calculations, peptide building, and protein–ligand visualization.",

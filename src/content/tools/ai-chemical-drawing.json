@@ -2,7 +2,7 @@
   "id": "p113",
   "slug": "ai-chemical-drawing",
   "name": "AI Chemical Drawing (CubicZnS)",
-  "rank": 39,
+  "rank": 40,
   "tier": "alternative",
   "tierReason": "The end-user app combines a full manual Ketcher editor, reaction drawing, styled text and SVG export for publication figures.",
   "summary": "A local web app for drafting molecules and reactions with AI, editing them in Ketcher, and exporting structures.",

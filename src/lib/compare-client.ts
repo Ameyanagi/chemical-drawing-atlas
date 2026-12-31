@@ -66,6 +66,7 @@ export function initComparePage() {
   const scrollLeftBtn = document.querySelector<HTMLButtonElement>('#scroll-left');
   const scrollRightBtn = document.querySelector<HTMLButtonElement>('#scroll-right');
   const scrollRange = document.querySelector<HTMLElement>('#scroll-range');
+  const toolbar = document.querySelector<HTMLElement>('#compare-nav');
   const sectionNav = document.querySelector<HTMLElement>('#section-nav');
 
   if (!matrix || !wrap || !picker) return;
@@ -160,6 +161,8 @@ export function initComparePage() {
   let trayExpanded = false;
   let scrollRaf = 0;
   let lastUnknownUrlMessage = '';
+  let lastActiveSectionId = '';
+  let pinnedSectionJump: { id: string; targetTop: number; settled: boolean; expiresAt: number } | null = null;
 
   const prefersReducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -452,8 +455,88 @@ export function initComparePage() {
     else delete pickerMenu.dataset.popAnchor;
   }
 
+  function fitPickerPopover(allowScroll: boolean, immediateScroll = false) {
+    if (!pickerMenu || !pickerMenu.open) return;
+    const pop = pickerMenu.querySelector<HTMLElement>('.compare-picker-pop');
+    if (!pop) return;
+    const summary = pickerMenu.querySelector<HTMLElement>('summary') ?? pickerMenu;
+    const vv = window.visualViewport;
+    const viewportHeight = vv?.height ?? window.innerHeight;
+    const viewportTop = vv?.offsetTop ?? 0;
+    const viewportBottom = viewportTop + viewportHeight;
+    const margin = 12;
+    const headHeight = pop.querySelector<HTMLElement>('.compare-picker-head')?.getBoundingClientRect().height ?? 128;
+    const summaryRect = summary.getBoundingClientRect();
+    const popRect = pop.getBoundingClientRect();
+    const triggerGap = Math.max(0, popRect.top - summaryRect.top);
+    const availableBelow = viewportBottom - popRect.top - margin;
+    const maxViewportPop = Math.max(110, viewportHeight - margin * 2);
+    const maxBelowTrigger = Math.max(110, viewportHeight - triggerGap - margin * 2);
+    const idealMax = Math.min(464, Math.max(Math.round(viewportHeight * 0.72), Math.min(280, maxBelowTrigger)));
+
+    let finalMaxHeight = idealMax;
+    if (availableBelow < idealMax) {
+      // Reserve room for controls + several rows (~180px of list) while never pushing the trigger above the viewport.
+      const desiredHeight = Math.min(idealMax, maxBelowTrigger);
+      const minComfortable = Math.min(desiredHeight, Math.max(headHeight + 180, 280));
+      let scrollByY = 0;
+
+      if (allowScroll && availableBelow < desiredHeight) {
+        const targetHeight = availableBelow < minComfortable ? desiredHeight : Math.min(desiredHeight, availableBelow);
+        const neededDelta = Math.max(0, targetHeight - availableBelow);
+        const maxScrollUp = Math.max(0, summaryRect.top - viewportTop - margin);
+        const maxScrollDown = Math.max(0, document.documentElement.scrollHeight - viewportHeight - window.scrollY);
+        scrollByY = Math.min(neededDelta, maxScrollUp, maxScrollDown);
+        if (scrollByY > 4) {
+          window.scrollBy({
+            top: scrollByY,
+            behavior: immediateScroll || prefersReducedMotion() ? 'auto' : 'smooth',
+          });
+        }
+      }
+
+      const effectiveAvailable = Math.max(110, Math.min(maxViewportPop, Math.floor(availableBelow + scrollByY)));
+      finalMaxHeight = Math.min(idealMax, effectiveAvailable);
+    }
+
+    pop.style.setProperty('--picker-max-height', `${finalMaxHeight}px`);
+    // If fewer than ~3 option rows fit below the sticky head (e.g., ~180px landscape keyboard viewport),
+    // let the entire popover scroll so options remain reachable while keeping search at the top.
+    if (finalMaxHeight - headHeight < 120) pickerMenu.dataset.popScroll = 'all';
+    else delete pickerMenu.dataset.popScroll;
+  }
+
+  function setActiveSection(activeId: string, revealPill = false) {
+    for (const [id, btn] of sectionButtons) {
+      const isCurrent = id === activeId && !btn.disabled;
+      btn.classList.toggle('is-active', isCurrent);
+      if (isCurrent) btn.setAttribute('aria-current', 'true');
+      else btn.removeAttribute('aria-current');
+    }
+    if (sectionNav && activeId && (revealPill || activeId !== lastActiveSectionId)) {
+      const activeBtn = sectionButtons.get(activeId);
+      if (activeBtn && !activeBtn.disabled && sectionNav.scrollWidth > sectionNav.clientWidth + 2) {
+        const navLeft = sectionNav.scrollLeft;
+        const navRight = navLeft + sectionNav.clientWidth;
+        const btnLeft = activeBtn.offsetLeft;
+        const btnRight = btnLeft + activeBtn.offsetWidth;
+        if (btnLeft < navLeft + 8 || btnRight > navRight - 8) {
+          const targetLeft = Math.max(0, btnLeft - 16);
+          sectionNav.scrollTo({
+            left: targetLeft,
+            behavior: prefersReducedMotion() ? 'auto' : 'smooth',
+          });
+        }
+      }
+    }
+    lastActiveSectionId = activeId;
+  }
+
   function updateScrollUI() {
     if (!wrap || !shell) return;
+    if (toolbar) {
+      shell.style.setProperty('--compare-toolbar-height', `${toolbar.offsetHeight}px`);
+    }
     const maxScrollLeft = Math.max(0, wrap.scrollWidth - wrap.clientWidth);
     const hasOverflow = maxScrollLeft > 4;
     const atStart = wrap.scrollLeft <= 2;
@@ -501,21 +584,39 @@ export function initComparePage() {
 
     // Track active vertical section inside #matrix-wrap.
     if (sectionButtons.size > 0) {
-      const headerHeight = headerRow!.getBoundingClientRect().height || 44;
+      const stickyHeader =
+        headerRow!.querySelector<HTMLElement>('th.compare-corner')
+        ?? (headerRow!.firstElementChild as HTMLElement | null)
+        ?? headerRow!;
+      const headerHeight = stickyHeader.getBoundingClientRect().height || 44;
       const wrapTop = wrap.getBoundingClientRect().top + headerHeight + 12;
-      let activeId = sectionBodies.find((b) => !b.hidden)?.dataset.sectionId ?? '';
-      for (const body of sectionBodies) {
-        if (body.hidden) continue;
-        if (body.getBoundingClientRect().top <= wrapTop) {
-          activeId = body.dataset.sectionId ?? activeId;
+      const visibleBodies = sectionBodies.filter((b) => !b.hidden);
+      const maxScrollTop = Math.max(0, wrap.scrollHeight - wrap.clientHeight);
+      let activeId = visibleBodies[0]?.dataset.sectionId ?? '';
+
+      if (pinnedSectionJump) {
+        const pinnedBody = visibleBodies.find((b) => b.dataset.sectionId === pinnedSectionJump!.id);
+        const nearTarget = Math.abs(wrap.scrollTop - pinnedSectionJump.targetTop) <= 8;
+        if (nearTarget) pinnedSectionJump.settled = true;
+        if (!pinnedBody || (pinnedSectionJump.settled && !nearTarget) || (!pinnedSectionJump.settled && performance.now() > pinnedSectionJump.expiresAt)) {
+          pinnedSectionJump = null;
+        } else {
+          activeId = pinnedSectionJump.id;
         }
       }
-      for (const [id, btn] of sectionButtons) {
-        const isCurrent = id === activeId && !btn.disabled;
-        btn.classList.toggle('is-active', isCurrent);
-        if (isCurrent) btn.setAttribute('aria-current', 'true');
-        else btn.removeAttribute('aria-current');
+
+      if (!pinnedSectionJump || activeId !== pinnedSectionJump.id) {
+        if (maxScrollTop > 4 && wrap.scrollTop >= maxScrollTop - 2 && visibleBodies.length > 0) {
+          activeId = visibleBodies[visibleBodies.length - 1].dataset.sectionId ?? activeId;
+        } else {
+          for (const body of visibleBodies) {
+            if (body.getBoundingClientRect().top <= wrapTop) {
+              activeId = body.dataset.sectionId ?? activeId;
+            }
+          }
+        }
       }
+      setActiveSection(activeId);
     }
   }
 
@@ -740,6 +841,13 @@ export function initComparePage() {
     const clampedTop = Math.min(targetTop, maxScrollTop);
     const clampedGap = Math.max(0, targetTop - clampedTop);
     const sectionAllowance = Math.min(96, tbody.getBoundingClientRect().height || 96);
+    pinnedSectionJump = {
+      id: sectionId,
+      targetTop: clampedTop,
+      settled: Math.abs(wrap.scrollTop - clampedTop) <= 8,
+      expiresAt: performance.now() + 900,
+    };
+    setActiveSection(sectionId, true);
     ensureTableVisible(stickyHeader, clampedGap + sectionAllowance);
     wrap.scrollTo({
       top: clampedTop,
@@ -771,12 +879,16 @@ export function initComparePage() {
   pickerSearch?.addEventListener('input', filterPickerList);
 
   pickerMenu?.addEventListener('toggle', () => {
+    const pop = pickerMenu.querySelector<HTMLElement>('.compare-picker-pop');
     if (pickerMenu.open) {
       updatePickerPopAlignment();
       filterPickerList();
+      fitPickerPopover(true);
       pickerSearch?.focus({ preventScroll: true });
     } else {
       delete pickerMenu.dataset.popAnchor;
+      delete pickerMenu.dataset.popScroll;
+      pop?.style.removeProperty('--picker-max-height');
       if (pickerSearch && pickerSearch.value) {
         pickerSearch.value = '';
         pickerTab = 'all';
@@ -887,19 +999,30 @@ export function initComparePage() {
     void syncSelection({ updateUrl: false });
   });
 
+  wrap.addEventListener('wheel', () => { pinnedSectionJump = null; }, { passive: true });
+  wrap.addEventListener('touchstart', () => { pinnedSectionJump = null; }, { passive: true });
   wrap.addEventListener('scroll', scheduleScrollUI, { passive: true });
   if (typeof ResizeObserver !== 'undefined') {
     const observer = new ResizeObserver(() => scheduleScrollUI());
     observer.observe(wrap);
+    if (toolbar) observer.observe(toolbar);
   }
   window.addEventListener(
     'resize',
     () => {
       scheduleScrollUI();
       updatePickerPopAlignment();
+      fitPickerPopover(false);
     },
     { passive: true },
   );
+  window.visualViewport?.addEventListener('resize', () => {
+    if (!pickerMenu?.open) return;
+    updatePickerPopAlignment();
+    const focusedInsidePicker =
+      document.activeElement instanceof Node && pickerMenu.contains(document.activeElement);
+    fitPickerPopover(focusedInsidePicker, true);
+  });
 
   // Apply initial URL state (?tools= and optional ?diff=1).
   const params = new URLSearchParams(location.search);

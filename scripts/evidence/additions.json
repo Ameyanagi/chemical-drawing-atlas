@@ -3806,7 +3806,7 @@
     "summary": "WA Chem draws structures and reaction schemes on Apple devices and in a self-hosted web editor. The Apple app also offers on-device image recognition.",
     "website": "https://wa-chem.fuluwa.top",
     "repo": null,
-    "docs": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md",
+    "docs": "https://github.com/huluxiaohuowa/wachem-web/blob/v0.1.81/README.md",
     "vendor": "建星 胡",
     "license": {
       "kind": "commercial",
@@ -3829,9 +3829,9 @@
     },
     "engine": {
       "rendering": "Metal and CoreGraphics on Apple devices, SVG on the web",
-      "chemistry": "Swift on Apple devices and a TypeScript editor core on the web",
+      "chemistry": "Swift on Apple devices. The web editor uses TypeScript and loads RDKit WebAssembly for file exchange.",
       "ui": "SwiftUI on Apple devices, React 19 on the web",
-      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/v0.1.81/README.md#L82-L84"
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p189"
     },
     "languages": [
       "Swift",
@@ -3842,27 +3842,31 @@
       "The native edition requires an Apple silicon Mac running macOS 13 or later, or iOS or iPadOS 16 or later.",
       "The drawings come from the self-hosted web editor in guest mode. Native Apple features can differ.",
       "On-device image recognition uses a self-trained Core ML model whose weights the publisher describes as still under active training and update.",
-      "The asset specification describes multiple SDF records. An older format overview describes only the first record. CDX import covers a limited subset and RXN supports export only."
+      "Import Document reads the first SDF record. Import SDF as new asset lets you choose among records. CDX import covers a limited subset and RXN supports export only.",
+      "The web edition requires a separate local service for name conversion and image recognition. The tests used the editor client alone."
     ],
     "references": [
       "https://apps.apple.com/us/app/wa-chem/id6809643025",
       "https://itunes.apple.com/lookup?country=us&id=6809643025",
       "https://wa-chem.fuluwa.top",
       "https://wa-chem.fuluwa.top/privacy/",
-      "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md",
-      "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md",
-      "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/asset-account-model.md",
-      "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/DEVELOPMENT.md",
+      "https://github.com/huluxiaohuowa/wachem-web/blob/v0.1.81/README.md",
+      "https://github.com/huluxiaohuowa/wachem-web/blob/v0.1.81/docs/chemdraw-parity.md",
+      "https://github.com/huluxiaohuowa/wachem-web/blob/v0.1.81/docs/asset-account-model.md",
+      "https://github.com/huluxiaohuowa/wachem-web/blob/v0.1.81/docs/DEVELOPMENT.md",
       "https://github.com/huluxiaohuowa/wachem-web/releases/tag/v0.1.81",
       "https://github.com/huluxiaohuowa/wachem-web/blob/v0.1.81/README.md#L82-L84",
+      "https://github.com/huluxiaohuowa/wachem-web/blob/v0.1.81/docs/iupac-conversion-plan.md#L71-L75",
       "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p189"
     ],
     "builtOn": {
       "relation": "original",
       "editor": null,
-      "libraries": [],
-      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/v0.1.81/README.md#L82-L84",
-      "note": "The Apple app uses WAChemAppleCanvas. The web editor uses React, TypeScript and SVG."
+      "libraries": [
+        "RDKit"
+      ],
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p189",
+      "note": "The Apple app uses WAChemAppleCanvas. The web client draws in SVG and loads RDKit 2026.03.6 for chemical file exchange."
     },
     "appKind": {
       "desktop": true,
@@ -3890,7 +3894,15 @@
     },
     "enginesChecked": false,
     "thirdParty": {
-      "libraries": []
+      "summary": "The web release bundles RDKit 2026.03.6. The native Apple client has a separate Swift implementation.",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p189",
+      "libraries": [
+        {
+          "name": "RDKit",
+          "license": "BSD-3-Clause",
+          "source": "https://github.com/rdkit/rdkit/blob/Release_2026_03_6/license.txt"
+        }
+      ]
     },
     "drawingStyle": "ACS 1996"
   },
