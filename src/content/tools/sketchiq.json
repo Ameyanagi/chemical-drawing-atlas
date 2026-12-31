@@ -2,7 +2,7 @@
   "id": "p44",
   "slug": "sketchiq",
   "name": "SketchIQ",
-  "rank": 9,
+  "rank": 13,
   "tier": "alternative",
   "tierReason": "The standalone editor produces reaction schemes and mechanisms with ACS styling and vector exports for publication figures.",
   "summary": "Browser editor for chemical structures, reaction schemes, mechanisms, and publication figures.",

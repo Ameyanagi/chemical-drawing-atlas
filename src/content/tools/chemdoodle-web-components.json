@@ -2,7 +2,7 @@
   "id": "p29",
   "slug": "chemdoodle-web-components",
   "name": "ChemDoodle Web Components",
-  "rank": 29,
+  "rank": 32,
   "tier": "embeddable",
   "tierReason": "Primarily a JavaScript component library for embedding chemical sketchers and molecular graphics in applications.",
   "summary": "JavaScript components for embedding chemical structure drawing, molecular visualization, and chemistry interfaces in websites.",
@@ -528,6 +528,54 @@
       "evidence": "docs",
       "source": "https://web.chemdoodle.com/libs/cwc/ChemDoodleWeb.js",
       "note": "Atom halos are tied to temporary selection and hover states."
+    },
+    "aromaticity": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://web.chemdoodle.com/docs/ichemlabs-cloud-services",
+      "note": "Cloud Services converts resonance bonds to a Kekulé representation. The reverse operation is unconfirmed."
+    },
+    "hydrogens": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://web.chemdoodle.com/downloads/ChemDoodleWeb-11.0.0.zip",
+      "note": "The JavaScript HydrogenDeducer removes explicit bonded hydrogens. Adding them is unconfirmed."
+    },
+    "reaction-balance": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://web.chemdoodle.com/downloads/ChemDoodleWeb-11.0.0.zip",
+      "note": "The 11.0.0 SDK calls iChemLabs Cloud Services to balance a drawing or typed equation with balanceReaction."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://web.chemdoodle.com/downloads/ChemDoodleWeb-11.0.0.zip",
+      "note": "The sketcher can assign and edit absolute, AND and OR stereo groups, with group numbers from 1 to 99."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://web.chemdoodle.com/docs/ichemlabs-cloud-services",
+      "note": "The simulateMassParentPeak call to iChemLabs Cloud Services returns the isotope distribution as a JCAMP spectrum."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://web.chemdoodle.com/downloads/ChemDoodleWeb-11.0.0.zip",
+      "note": "The browser’s MOLInterpreter reads and writes V3000 connection tables locally."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://web.chemdoodle.com/docs/ichemlabs-cloud-services",
+      "note": "The iChemLabs Cloud Services API reads and writes SMILES for single-arrow reactions."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://web.chemdoodle.com/tutorial/advanced/transparent-backgrounds",
+      "note": "Set the canvas background to transparent and call ChemDoodle.io.png."
     }
   },
   "caveats": [

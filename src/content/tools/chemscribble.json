@@ -2,7 +2,7 @@
   "id": "p83",
   "slug": "chemscribble",
   "name": "ChemScribble",
-  "rank": 142,
+  "rank": 143,
   "tier": "alternative",
   "tierReason": "This desktop handwriting recognizer hands interpreted chemistry to ChemDoodle and cannot independently export publication drawing documents.",
   "summary": "Desktop tool for drawing and interpreting chemical structures and reaction schemes with a stylus.",

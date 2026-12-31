@@ -2,7 +2,7 @@
   "id": "p31",
   "slug": "jsdraw",
   "name": "JSDraw",
-  "rank": 128,
+  "rank": 127,
   "tier": "embeddable",
   "tierReason": "JSDraw is primarily a JavaScript framework for embedding chemical and biological structure editing in other applications.",
   "summary": "A commercial JavaScript SDK for embedding chemical and biological structure editors in web applications.",
@@ -498,6 +498,30 @@
       "evidence": "none",
       "source": null,
       "note": null
+    },
+    "hydrogens": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://www.scilligence.com/sdk/jsdraw/logical/scilligence/JSDraw2/Mol.html#___removeHydrogens",
+      "note": "The 7.0.0 SDK removes explicit hydrogen atoms through removeHydrogens. Adding them is unconfirmed."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.scilligence.com/sdk/jsdraw/logical/scilligence/JSDraw2/Editor.html#___cleanupRxn",
+      "note": "The 7.0.0 SDK provides cleanupRxn on the editor and molecule to arrange a reaction."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.scilligence.com/sdk/jsdraw/logical/scilligence/JSDraw2/Editor.html#___getMolfile",
+      "note": "The 7.0.0 SDK can write V3000 with getMolfile(true)."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.scilligence.com/sdk/jsdraw/logical/scilligence/JSDraw2/Table.html#___setSdf",
+      "note": "The 7.0.0 SDK includes JSDraw.Table for viewing several SD records in a table."
     }
   },
   "caveats": [

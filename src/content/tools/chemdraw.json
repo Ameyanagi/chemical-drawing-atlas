@@ -172,9 +172,9 @@
     },
     "reaction-data": {
       "status": "yes",
-      "evidence": "docs",
-      "source": "https://assets.revvitysignals.com/asset/0b9656e8-339d-47ab-9834-6c08beb6abee/Full-Dot-Chart-ChemDraw-Suite-of-Products.pdf#page=10",
-      "note": "Reads and writes chemically interpreted RXN reactions; all editions.",
+      "evidence": "tested",
+      "source": "help:Drawing Reactions.htm",
+      "note": "The saved CDXML step identified the reactant, product and arrow by object ID. Reading the file returned ethanol and acetaldehyde.",
       "plan": "ChemDraw Prime",
       "planLevel": "paid"
     },
@@ -561,6 +561,94 @@
       "source": "https://assets.revvitysignals.com/asset/0b9656e8-339d-47ab-9834-6c08beb6abee/Full-Dot-Chart-ChemDraw-Suite-of-Products.pdf#page=5",
       "note": "Atom/bond highlighting and ring fills; unavailable in Prime.",
       "plan": "ChemDraw Professional",
+      "planLevel": "paid"
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "tested",
+      "source": "help:Atom Numbering.htm",
+      "note": "The apostrophe shortcut numbered the three atoms of each molecule 1–3. The CDXML stored AtomNumber on each atom without setting reaction maps.",
+      "plan": "ChemDraw Prime",
+      "planLevel": "paid"
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "tested",
+      "source": "help:Drawing Reactions.htm",
+      "note": "Clean Up Reaction adjusted the arrow and product positions in a single-step scheme. Both molecular structures and their roles stayed intact.",
+      "plan": "ChemDraw Prime",
+      "planLevel": "paid"
+    },
+    "enhanced-stereo": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://assets.revvitysignals.com/asset/0b9656e8-339d-47ab-9834-6c08beb6abee/Full-Dot-Chart-ChemDraw-Suite-of-Products.pdf#page=6",
+      "note": "Assign and edit absolute, AND and OR groups in ChemDraw Professional or Signals ChemDraw. Prime lacks this command.",
+      "plan": "ChemDraw Professional",
+      "planLevel": "paid"
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "help:6a-Chem.htm",
+      "note": "The Analysis window shows m/z values and relative abundance for the most common isotope combinations.",
+      "plan": "ChemDraw Prime",
+      "planLevel": "paid"
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://assets.revvitysignals.com/asset/0b9656e8-339d-47ab-9834-6c08beb6abee/Full-Dot-Chart-ChemDraw-Suite-of-Products.pdf#page=3",
+      "note": "Expand Generic Structure creates up to 500 structures in a document. Larger sets can be exported to SDF.",
+      "plan": "ChemDraw Prime",
+      "planLevel": "paid"
+    },
+    "geometry-optimization": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "help:Introducing_the_ChemScri.htm",
+      "note": "The Windows ChemScript component supports MM2 minimization in higher editions. We tested Prime on Mac.",
+      "plan": "ChemDraw Professional",
+      "planLevel": "paid"
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://assets.revvitysignals.com/asset/0b9656e8-339d-47ab-9834-6c08beb6abee/Full-Dot-Chart-ChemDraw-Suite-of-Products.pdf#page=10",
+      "note": "The desktop editions read and write V3000 MOL files and clipboard text.",
+      "plan": "ChemDraw Prime",
+      "planLevel": "paid"
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "help:Expand Generic Structure To SDF.htm",
+      "note": "ChemDraw can load multiple structures from one SD file. Browsing SD properties requires Signals ChemDraw.",
+      "plan": "ChemDraw Prime",
+      "planLevel": "paid"
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "help:9-Sharing_Info.htm",
+      "note": "PNG Options lets you set transparency and resolution. Copy As PNG uses the same settings.",
+      "plan": "ChemDraw Prime",
+      "planLevel": "paid"
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "source": "help:9-Sharing_Info.htm",
+      "note": "Pasting CCO>>CC=O into ChemDraw Prime created ethanol, acetaldehyde and a reaction arrow. The CDXML identified the two sides separately.",
+      "evidence": "tested",
+      "plan": "ChemDraw Prime",
+      "planLevel": "paid"
+    },
+    "aromaticity": {
+      "status": "yes",
+      "source": "help:Rings.htm",
+      "note": "Toggle Aromatic Display changed benzene’s alternating bond orders to six bonds of order 1.5 in CDXML. Applying it again restored alternating single and double bonds.",
+      "evidence": "tested",
+      "plan": "ChemDraw Prime",
       "planLevel": "paid"
     }
   },

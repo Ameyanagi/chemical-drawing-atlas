@@ -2,7 +2,7 @@
   "id": "p14",
   "slug": "moldraw",
   "name": "MolDraw",
-  "rank": 5,
+  "rank": 10,
   "tier": "alternative",
   "tierReason": "Its standalone editor produces styled 2D structures, reaction schemes, and publication-size SVG and PNG figures.",
   "summary": "MolDraw is a browser editor for chemical structures, reaction schemes, mechanisms, and publication figures.",
@@ -737,6 +737,86 @@
       "note": "MolScript supports atom and bond highlighter fills.",
       "plan": "Free",
       "planLevel": "free"
+    },
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.moldraw.com/docs/get-started/moldraw-glossary-of-chemical-drawing-terms/",
+      "note": "Home tab and command palette offer Aromatize and Dearomatize (Kekulize) commands to switch aromatic rings between inner circles and alternating double bonds."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://www.moldraw.com/assets/i18n-CXOZoyw8.js",
+      "note": "Top bar provides Add explicit H (H+) and Remove explicit H (H-) commands for selected atoms, preserving isotopic, charged, H2 and stereo hydrogens."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://www.moldraw.com/assets/i18n-CXOZoyw8.js",
+      "note": "Context menu offers Number atoms, Number from this atom, Number in click order and Clear atom numbers independently of reaction maps."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.moldraw.com/updates",
+      "note": "Right-click Stereo group assigns Absolute (abs), And (and1) and Or (or1) groups across stereocenters and saves them to MOL V3000, CDXML and CDX."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.moldraw.com/updates/october-2026-mass-spec-plugin-exact-mass-adducts-and-isotope-patterns/",
+      "note": "The Mass Spec plugin displays an isotope pattern with peak masses and relative intensities for the selected structure."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.moldraw.com/updates",
+      "note": "Supports R-group tables (R1 to R32) with R-logic and Enumerate R-groups onto the canvas or into Sheets, plus library enumeration with duplicate removal."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.moldraw.com/docs/drawing/how-to-clean-up-2d-and-3d-structure-drawings/",
+      "note": "3D Clean Up (Shift+Ctrl+D) embeds and minimizes 3D coordinates with UFF and MMFF94, and re-running it in 3D mode re-minimizes the structure."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.moldraw.com/docs/import-export/how-to-copy-and-paste-smiles-inchi-and-mol/",
+      "note": "Reads and writes MOL V3000 connection tables, including Copy as MOL V3000, enhanced stereo groups and Markush rgfile data."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.moldraw.com/updates",
+      "note": "Opening a multi-record SDF prompts to place up to 200 records on the canvas, open all records in Sheets, or open only the first record."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.moldraw.com/docs/import-export/how-to-export-png-svg-pdf-mol-and-cdxml-files/",
+      "note": "Reads and writes SMARTS query patterns, including recursive SMARTS for R-groups and .sma download."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.moldraw.com/docs/reactions/how-to-make-a-chemical-reaction-scheme/",
+      "note": "Reads reaction SMILES (A>>B) via Paste SMILES and writes reaction SMILES for a scheme through SMILES (.smi) export."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.moldraw.com/docs/import-export/how-to-make-publication-ready-figures-dpi-size-and-journal-styles/",
+      "note": "A free account can download a transparent PNG at 1× resolution. The 3D viewer also exports a transparent PNG.",
+      "plan": "Free account",
+      "planLevel": "account"
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.moldraw.com/docs/devices/moldraw-desktop-app-for-windows-and-offline-use/",
+      "note": "Exported PNG, SVG, JPEG and PDF files embed the full MolDraw design and reopen as editable structures via File → Open, paste or drag onto the canvas."
     }
   },
   "caveats": [

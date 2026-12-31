@@ -2,7 +2,7 @@
   "id": "p129",
   "slug": "molecule-lab",
   "name": "Molecule Lab (The Freshman Mole)",
-  "rank": 13,
+  "rank": 16,
   "tier": "alternative",
   "tierReason": "It supports 2D reaction figures with captions, layout tools, editable projects and vector SVG export.",
   "summary": "A free browser editor for 2D chemical structures, reaction schemes and interactive 3D molecular models.",

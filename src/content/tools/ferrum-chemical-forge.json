@@ -2,7 +2,7 @@
   "id": "p52",
   "slug": "ferrum-chemical-forge",
   "name": "Ferrum Chemical Forge",
-  "rank": 90,
+  "rank": 92,
   "tier": "alternative",
   "tierReason": "A standalone 2D chemical document editor provides structure and reaction authoring, annotations, and vector SVG/PDF export.",
   "summary": "Pre-alpha desktop editor for drawing chemical structures, composing reaction documents, and exporting vector figures.",
@@ -458,6 +458,42 @@
       "evidence": "docs",
       "source": "https://github.com/vosslab/ferrum-chemical-forge/blob/349438dcb6eae37bed92a4158389b94161c92963/packages/ferrum-rust/crates/render/src/document/depiction_profile_resolution.rs#L93-L103",
       "note": "Per-atom colored label backgrounds through native CDML attributes."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/vosslab/ferrum-chemical-forge/blob/32b56fa043414ba58fcf0f4a42a5268d868e6637/docs/active_plans/audits/ferrum_qt_capability_matrix.md#L61",
+      "note": "Rust-owned atom numbering and mark visibility toggles persist across edit history and CDML save and reopen."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/vosslab/ferrum-chemical-forge/blob/32b56fa043414ba58fcf0f4a42a5268d868e6637/docs/FILE_FORMATS.md#L93-L101",
+      "note": "Reads and writes MDL molfile V3000 and SDF V3000 via ferrum convert, ferrum document export-sdf, and Qt chemistry import and export using the trusted chemistry runtime."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/vosslab/ferrum-chemical-forge/blob/32b56fa043414ba58fcf0f4a42a5268d868e6637/docs/FILE_FORMATS.md#L26-L38",
+      "note": "Imports bounded multi-record SDF input up to 100,000 records and writes multi-record SDF V2000 or V3000 output for two or more selected direct molecule roots."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/vosslab/ferrum-chemical-forge/blob/32b56fa043414ba58fcf0f4a42a5268d868e6637/docs/FERRUM_API_CONTRACT.md#L49",
+      "note": "The document query API reads SMARTS patterns and returns match summaries. Individual matched atoms are not highlighted."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/vosslab/ferrum-chemical-forge/blob/32b56fa043414ba58fcf0f4a42a5268d868e6637/docs/FILE_FORMATS.md#L133",
+      "note": "ferrum render and desktop Export produce transparent raster PNG output at one pixel per Rust page point."
+    },
+    "editable-images": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/vosslab/ferrum-chemical-forge/blob/32b56fa043414ba58fcf0f4a42a5268d868e6637/docs/FILE_FORMATS.md#L31-L35",
+      "note": "Accepts external CD-SVG input only and explicitly does not export editable CD-SVG or reopen its own exported SVG, PDF, or PNG artifacts as drawings."
     }
   },
   "caveats": [

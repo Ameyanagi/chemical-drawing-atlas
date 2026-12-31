@@ -2,7 +2,7 @@
   "id": "p62",
   "slug": "pychem-pro",
   "name": "PyChem-Pro",
-  "rank": 39,
+  "rank": 42,
   "tier": "alternative",
   "tierReason": "Its implemented 2D sketcher combines editable structures, reaction arrows, captions, and print-resolution raster export to create chemical figures.",
   "summary": "A desktop chemistry application and Python library for molecular visualization, structure sketching, geometry optimization, and cheminformatics.",

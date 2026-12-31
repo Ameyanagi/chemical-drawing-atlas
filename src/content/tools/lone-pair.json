@@ -1,0 +1,636 @@
+{
+  "id": "p155",
+  "rank": 4,
+  "features": {
+    "smiles": {
+      "status": "yes",
+      "source": "https://lonepair.app/tools/smiles-to-structure",
+      "note": "Pasting each SMILES generated a drawing. The two 2D MOL exports and the 3D SDF matched all three reference InChIKeys.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/lone-pair/f-smiles.webp",
+        "caption": "Paclitaxel after inserting its SMILES, with the generated identifiers in the Analysis panel."
+      }
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": "https://lonepair.app/help/files-and-sharing/export-png-svg-pdf",
+      "note": "Saved caffeine and paclitaxel as vector SVG. Both files also contain embedded drawing data.",
+      "evidence": "tested"
+    },
+    "pdf-export": {
+      "status": "yes",
+      "source": "https://lonepair.app/help/files-and-sharing/export-png-svg-pdf",
+      "note": "Saved caffeine as a one-page vector PDF.",
+      "evidence": "tested"
+    },
+    "png-export": {
+      "status": "yes",
+      "source": "https://lonepair.app/help/files-and-sharing/export-png-svg-pdf",
+      "note": "The 600 dpi caffeine PNG measured 631 × 593 pixels and included resolution metadata.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/lone-pair/f-png-export.webp",
+        "caption": "Image export options for PNG, TIFF, JPEG, WebP, GIF, SVG, PDF and EPS."
+      }
+    },
+    "transparent-png": {
+      "status": "yes",
+      "source": "https://lonepair.app/help/files-and-sharing/export-png-svg-pdf",
+      "note": "The exported caffeine PNG contained fully transparent background pixels and fully opaque strokes.",
+      "evidence": "tested"
+    },
+    "editable-images": {
+      "status": "yes",
+      "source": "https://lonepair.app/help/files-and-sharing/export-png-svg-pdf",
+      "note": "Reopened a 600 dpi PNG containing the drawing data, then numbered the atoms and added bonded hydrogens to the restored caffeine.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/lone-pair/f-editable-images.webp",
+        "caption": "The structure restored from PNG can be selected and edited."
+      }
+    },
+    "model-3d": {
+      "status": "yes",
+      "source": "https://lonepair.app/help/analysis/3d-view",
+      "note": "Built a cholesterol conformer and exported the viewer’s PNG and 3D SDF. The SDF contained 74 atoms and matched the full reference InChIKey.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/lone-pair/f-model-3d.webp",
+        "caption": "Cholesterol in the ball-and-stick viewer with SDF and PNG export controls."
+      }
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "source": "https://lonepair.app/tools/cdxml-to-mol",
+      "note": "Saved both 2D molecules as MOL and the 3D conformer as SDF. Read back V3000 caffeine and opened a separate two-record SDF.",
+      "evidence": "tested"
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "source": "https://lonepair.app/tools/cdxml-to-mol",
+      "note": "Saved and reopened a caffeine V3000 MOL file. Its full InChIKey survived the round trip.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/lone-pair/f-mol-v3000.webp",
+        "caption": "The V3000 import restored the editable caffeine structure."
+      }
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "source": "https://lonepair.app/help/troubleshooting/file-will-not-open",
+      "note": "A single SD file opened as two separate structures on the canvas, ethanol and caffeine.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/lone-pair/f-multi-sdf.webp",
+        "caption": "Ethanol and caffeine opened together from the two-record SD file."
+      }
+    },
+    "cdx": {
+      "status": "yes",
+      "source": "https://lonepair.app/help/from-chemdraw/open-cdx-cdxml",
+      "note": "Saved caffeine in binary CDX, opened it again and recovered the original InChIKey.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/lone-pair/f-cdx.webp",
+        "caption": "Caffeine after opening the exported binary CDX file."
+      }
+    },
+    "cdxml": {
+      "status": "yes",
+      "source": "https://lonepair.app/help/from-chemdraw/open-cdx-cdxml",
+      "note": "Saved caffeine as CDXML, reopened the file and recovered the original InChIKey.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/lone-pair/f-cdxml.webp",
+        "caption": "Caffeine after opening the exported CDXML file."
+      }
+    },
+    "formula-mass": {
+      "status": "yes",
+      "source": "https://lonepair.app/help/analysis/formula-and-mass",
+      "note": "The Analysis panel gave C₈H₁₀N₄O₂, 194.19 g/mol and an exact mass of 194.0804 Da for caffeine.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/lone-pair/f-formula-mass.webp",
+        "caption": "Caffeine with calculated formula, molecular weight and exact mass."
+      }
+    },
+    "properties": {
+      "status": "yes",
+      "source": "https://lonepair.app/help/analysis/formula-and-mass",
+      "note": "Caffeine analysis returned cLogP −0.18 and a topological polar surface area of 58.4 Å².",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/lone-pair/f-properties.webp",
+        "caption": "The Analysis panel reports cLogP and polar surface area for caffeine."
+      }
+    },
+    "inchi": {
+      "status": "yes",
+      "source": "https://lonepair.app/tools/inchi-to-structure",
+      "note": "The Analysis panel generated the full standard InChI and InChIKey for the selected molecule.",
+      "evidence": "tested"
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "source": "https://lonepair.app/help/analysis/mass-spectrum",
+      "note": "Protonated caffeine gave peaks at m/z 195.0877, 196.0902 and 197.0923 with relative intensities of 100%, 10.3% and 0.9%.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/lone-pair/f-isotope-pattern.webp",
+        "caption": "Calculated isotope peaks for protonated caffeine."
+      }
+    },
+    "nmr-prediction": {
+      "status": "yes",
+      "source": "https://lonepair.app/help/analysis/predict-nmr",
+      "note": "Predicted four proton singlets and eight carbon assignments for caffeine. Selecting the carbon tab showed a labeled structure and spectrum.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/lone-pair/f-nmr-prediction.webp",
+        "caption": "Predicted carbon-13 spectrum for caffeine with assignments on the drawing and in the table."
+      }
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "source": "https://lonepair.app/help/drawing/atoms-and-bonds",
+      "note": "Displayed atom numbers 1–14 on caffeine. The numbering extended to 24 when hydrogens were drawn as bonds.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/lone-pair/f-atom-numbering.webp",
+        "caption": "Caffeine numbered from 1 through 14 without reaction maps."
+      }
+    },
+    "hydrogens": {
+      "status": "yes",
+      "source": "https://lonepair.app/help/structures/isotopes-and-hydrogens",
+      "note": "Added ten bonded hydrogens to caffeine and removed them again. Its InChIKey stayed the same.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/lone-pair/f-hydrogens.webp",
+        "caption": "The ten additional hydrogen atoms are bonded and numbered."
+      }
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "source": "https://lonepair.app/help/structures/show-rs-ez",
+      "note": "Changed two stereocenters from a shared OR group to AND. The V3000 export retained both atom numbers in the same STERAC1 collection.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/lone-pair/f-enhanced-stereo.webp",
+        "caption": "Both stereocenters carry the same &1 label after changing the group from OR to AND."
+      }
+    },
+    "smarts": {
+      "status": "yes",
+      "source": "https://lonepair.app/help/getting-started/command-bar",
+      "note": "The SMARTS query [#6;R]=[#6;R] found the ring double bond in cholesterol. Requiring both carbons to be outside a ring found no match.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/lone-pair/f-smarts.webp",
+        "caption": "The ring-carbon SMARTS query returns one match in cholesterol."
+      }
+    },
+    "reaction-data": {
+      "status": "yes",
+      "source": "https://lonepair.app/help/analysis/formula-and-mass",
+      "note": "The esterification drawing retained two reactants and two products in both reaction SMILES and RXN.",
+      "evidence": "tested"
+    },
+    "reaction-balance": {
+      "status": "yes",
+      "source": "https://lonepair.app/help/analysis/formula-and-mass",
+      "note": "The analysis accepted esterification with water as a product. It flagged two missing hydrogens for ethanol to acetaldehyde.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/lone-pair/f-reaction-balance.webp",
+        "caption": "The balance check flags a hydrogen deficit for ethanol to acetaldehyde."
+      }
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "source": "https://lonepair.app/help/names-and-search/name-to-structure",
+      "note": "The Analysis panel generated CCO.CC(O)=O>>CCOC(C)=O.O for the esterification, with both reactants and both products.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/lone-pair/f-reaction-smiles.webp",
+        "caption": "The esterification scheme with both sides recorded as reaction SMILES."
+      }
+    },
+    "rxn": {
+      "status": "yes",
+      "source": "https://lonepair.app/free-chemdraw-alternative",
+      "note": "The RXN V3000 export contained two reactant and two product connection tables.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/lone-pair/f-rxn.webp",
+        "caption": "The four participants of the reaction exported to RXN V3000."
+      }
+    },
+    "geometry-optimization": {
+      "status": "partial",
+      "source": "https://lonepair.app/help/analysis/3d-view",
+      "note": "3D View runs MMFF94s minimization when building a conformer. The viewer offers another conformer, with no separate command to minimize the current coordinates.",
+      "evidence": "tested"
+    },
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/atoms-and-bonds",
+      "note": "The bond tools and keys 1, 2 and 3 set single, double and triple bonds."
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/wedge-and-hash-bonds",
+      "note": "Draw solid and hashed wedges, wavy bonds and crossed double bonds."
+    },
+    "special-bonds": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/structures/dative-bonds",
+      "note": "Includes dative arrows and haptic bonds for metal complexes."
+    },
+    "double-bond-side": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/atoms-and-bonds",
+      "note": "Clicking a double bond moves the second line. Centered placement is unconfirmed."
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/rings-and-templates",
+      "note": "Includes dedicated benzene and small carbocycle tools."
+    },
+    "conformers": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/structures/chair-newman-haworth-fischer",
+      "note": "The chair and flipped-chair templates include axial and equatorial positions."
+    },
+    "chains": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/atoms-and-bonds",
+      "note": "Drag the Chain tool to choose the length of a zigzag chain."
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/rings-and-templates",
+      "note": "Five template libraries include heterocycles, fused rings and steroids."
+    },
+    "custom-templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/rings-and-templates",
+      "note": "Save a selection or page to My templates for reuse."
+    },
+    "abbreviations": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/structures/abbreviations-and-generic-labels",
+      "note": "Expand labels such as Ph, Boc, OMe and Bpin into chemical structures."
+    },
+    "atom-labels": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/periodic-table",
+      "note": "Set element and custom labels, formal charges and isotope masses."
+    },
+    "radicals": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/structures/charges-radicals-lone-pairs",
+      "note": "Place radical dots and up to three lone pairs on an atom."
+    },
+    "keyboard-drawing": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/shortcuts/keyboard-shortcuts",
+      "note": "Hover keys set elements, charges, radicals and ring sizes."
+    },
+    "selection-tools": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/select-move-erase",
+      "note": "Box and lasso selections support rotation, flips and scaling."
+    },
+    "perspective": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/structures/haptic-bonds",
+      "note": "Ring controls switch between face-on and side-on views. General tilting of a drawing is unconfirmed."
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/reactions/reaction-arrows",
+      "note": "Includes forward, equilibrium, unequal equilibrium and retrosynthetic arrows."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/arranging/group-align-space",
+      "note": "Scheme row aligns the selected reactants, arrows and products and spaces them by a gap measured in bond lengths."
+    },
+    "mechanism-arrows": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/reactions/curved-arrow-mechanisms",
+      "note": "Curved arrows and fishhooks show electron pairs and single electrons."
+    },
+    "atom-mapping": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/atoms-and-bonds",
+      "note": "Set individual atom map numbers and toggle their display independently of ordinary numbering."
+    },
+    "orbitals": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/shapes",
+      "note": "Attach and orient s and p orbitals or individual orbital lobes."
+    },
+    "rich-text": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/text/add-text-and-captions",
+      "note": "Labels support font and size changes, emphasis, subscripts and superscripts."
+    },
+    "shapes": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/shapes",
+      "note": "Draw resizable rectangles, rounded rectangles, ellipses and lines with optional dashed outlines."
+    },
+    "align": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/arranging/group-align-space",
+      "note": "Align objects along edges or centers and distribute the space between them."
+    },
+    "groups": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/arranging/group-align-space",
+      "note": "Group structures, arrows and text to move them as a unit."
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/structures/clean-up-structure",
+      "note": "Clean up structure recalculates the selected drawing or the entire page."
+    },
+    "journal-styles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/styles/journal-styles",
+      "note": "ACS 1996, RSC, Nature Reviews and Slides presets adjust the drawing dimensions."
+    },
+    "custom-styles": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/styles/journal-styles",
+      "note": "Save custom bond and label settings with the project. Reusable named presets are unconfirmed."
+    },
+    "color": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/styles/colors-and-highlights",
+      "note": "Apply colors to selected atoms, bonds, arrows, text and shapes."
+    },
+    "color-highlight": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/styles/colors-and-highlights",
+      "note": "Highlight atoms or bonds with colored halos that carry over to SVG, PDF and PNG."
+    },
+    "pages": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/files-and-sharing/pages-and-versions",
+      "note": "Projects have page tabs, preset and custom page sizes, and multipage PDF export."
+    },
+    "tlc-tables": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/shapes",
+      "note": "Insert an editable TLC plate with up to 20 lanes."
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/troubleshooting/warnings-explained",
+      "note": "Excess valence appears in red with a warning linked to the affected atom."
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/structures/show-rs-ez",
+      "note": "Show stereochemistry calculates R/S and E/Z descriptors on the drawing and exports."
+    },
+    "name-to-structure": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/names-and-search/name-to-structure",
+      "note": "The command bar accepts compound names and CAS numbers."
+    },
+    "structure-to-name": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/names-and-search/structure-to-name",
+      "note": "Looks up systematic names in PubChem over the internet. Results depend on database coverage."
+    },
+    "markush": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/structures/abbreviations-and-generic-labels",
+      "note": "Generic R-group labels survive MOL export. Atom lists and alternative group tables are unsupported."
+    },
+    "polymers": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/structures/brackets-and-polymers",
+      "note": "Brackets crossing bonds define repeat units for polymer formula calculations."
+    },
+    "biomolecules": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/structures/peptides-and-dna",
+      "note": "Builds peptides of up to 40 residues and single-stranded DNA or RNA of up to 12 bases from sequence text."
+    },
+    "image-to-structure": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://lonepair.app/tools/structure-to-smiles",
+      "note": "The editor cannot recognize chemical structures from plain images or scans."
+    },
+    "database-lookup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/names-and-search/name-to-structure",
+      "note": "Fetches structures from PubChem by name or CAS number."
+    },
+    "crystals": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/troubleshooting/file-will-not-open",
+      "note": "The editor declines CIF files and does not display crystal structures."
+    },
+    "cli": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/tools/cdxml-to-mol",
+      "note": "The documented lonepair convert and lonepair draw commands convert files and render figures without a browser."
+    },
+    "mcp-agents": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/saadnaseem/lonepair.app/blob/7151adbbd9957146bbacba3ac4f7ea56f601adee/README.md",
+      "note": "A separate hosted MCP server offers drawing, conversion and analysis tools. The linked repository documents this connector."
+    },
+    "embed": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://lonepair.app/ketcher-alternative",
+      "note": "Embedding is limited to a read-only structure with a link to open the editor separately."
+    }
+  },
+  "hands": {
+    "testedVersion": null,
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium",
+    "route": "hosted",
+    "artifact": "https://lonepair.app/",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/lone-pair/simple.svg",
+        "note": null,
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/lone-pair/complex.svg",
+        "note": null,
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/lone-pair/threed.png",
+        "note": "The 3D viewer generated a cholesterol conformer. The key checks its 74-atom SDF export.",
+        "structure": "match"
+      }
+    ],
+    "canvas": "evidence/lone-pair/canvas.webp",
+    "canvasLight": "evidence/lone-pair/canvas-light.webp",
+    "canvasDark": "evidence/lone-pair/canvas-dark.webp",
+    "themes": {
+      "light": true,
+      "dark": true,
+      "how": "in-app setting",
+      "note": "View → Appearance switches the surrounding interface between light and dark. The drawing page stays white."
+    },
+    "memory": null,
+    "observations": [
+      "Pasted each SMILES on a blank page. Saved caffeine and paclitaxel as SVG and exported cholesterol from the 3D viewer as PNG and SDF.",
+      "All three structure files matched the full reference InChIKeys. The 3D view uses OpenChemLib and MMFF94s.",
+      "Reopened the exported caffeine PNG, CDX, CDXML and V3000 MOL as structures. Checked atom numbering, explicit hydrogens and stereo groups in separate drawings."
+    ]
+  },
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "lone-pair",
+  "name": "Lone Pair",
+  "tierReason": null,
+  "summary": "A browser editor for structures, mechanisms and reaction schemes. It predicts NMR shifts and isotope patterns and runs offline as a single HTML file.",
+  "website": "https://lonepair.app/",
+  "repo": null,
+  "docs": "https://lonepair.app/help/",
+  "vendor": "Saad Naseem",
+  "license": {
+    "kind": "open-source",
+    "spdx": "MIT",
+    "text": "MIT",
+    "source": "https://lonepair.app/license"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://lonepair.app/terms"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": false,
+    "linux": false,
+    "web": true,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "SVG",
+    "chemistry": "OpenChemLib and the IUPAC InChI library",
+    "ui": "Browser JavaScript",
+    "source": "https://lonepair.app/license"
+  },
+  "languages": [
+    "JavaScript"
+  ],
+  "caveats": [
+    "The linked GitHub repository documents the separate MCP connector. The editor runs in a browser.",
+    "Online name and database lookups require an internet connection."
+  ],
+  "references": [
+    "https://lonepair.app/cite",
+    "https://lonepair.app/license",
+    "https://lonepair.app/changelog",
+    "https://lonepair.app/help/analysis/3d-view",
+    "https://github.com/saadnaseem/lonepair.app"
+  ],
+  "builtOn": {
+    "relation": null,
+    "editor": null,
+    "libraries": [
+      "OpenChemLib",
+      "InChI"
+    ],
+    "source": "https://lonepair.app/license",
+    "note": "OpenChemLib supplies structure analysis and 3D conformers. InChI runs in the browser."
+  },
+  "appKind": {
+    "desktop": false,
+    "web": true
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": [],
+    "source": "https://lonepair.app/license",
+    "notice": "https://lonepair.app/license"
+  },
+  "tier": "alternative",
+  "version": {
+    "name": null,
+    "date": null,
+    "source": "https://lonepair.app/changelog",
+    "note": "The hosted editor has no displayed release number. Changelog dates describe completed changes, which ship on the next deployment.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": null
+}

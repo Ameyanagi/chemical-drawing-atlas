@@ -529,6 +529,24 @@
       "note": "Windows Draw OLE objects support structure re-editing.",
       "plan": "Academic / non-commercial",
       "planLevel": "account"
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.3ds.com/support/documentation/t67-2026-notification-regarding-biovia-draw-2027",
+      "note": "Assigns and edits ABS, AND (&), and OR enhanced stereochemistry labels on stereocenters (including sulfoxides and E/Z stereocenters), and converts SMILES carrying OR/AND enhanced stereo labels."
+    },
+    "enumeration": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://www.3ds.com/assets/invest/2024-02/biovia-draw-ds.pdf#page=4",
+      "note": "R-group, S-group, stereochemistry, and reaction enumerators are available through BIOVIA Draw custom add-ins on top of native Markush drawing."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.3ds.com/assets/invest/2024-02/biovia-draw-ds.pdf#page=2",
+      "note": "Includes a built-in SD File Viewer that opens multi-record SD files, displays each record's Molname, calculates properties, searches within the open file, and exports or reports results."
     }
   },
   "caveats": [

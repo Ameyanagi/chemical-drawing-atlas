@@ -2,7 +2,7 @@
   "id": "p117",
   "slug": "chemedit",
   "name": "ChemEdit",
-  "rank": 12,
+  "rank": 15,
   "tier": "alternative",
   "tierReason": "End users can draw and save 2D chemical figures with SVG export and ACS styling inside Obsidian.",
   "summary": "Obsidian plugin for drawing chemical structures, editing chemistry files, and maintaining electronic lab notebooks.",

@@ -658,6 +658,66 @@
       "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/issues/10",
       "note": "The developer reports that 0.2.9 does not support editable Office OLE objects.",
       "evidence": "docs"
+    },
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://www.bondcraft.net/assets/main-dTGFL_w5.js",
+      "note": "Menu commands convert aromatic rings between With Circles and Kekule Structure representations."
+    },
+    "hydrogens": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://www.bondcraft.net/assets/MolecularViewer3DModal--9jr966m.js",
+      "note": "BondCraft 3D provides an Add Missing Hydrogens command to add bonded hydrogens to a 3D structure or selection."
+    },
+    "reaction-balance": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.bondcraft.net/changelog/",
+      "note": "Structure Check verifies elemental balance across drawn reactions and notes when a reaction balances only with agents at the arrow."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.bondcraft.net/changelog/",
+      "note": "Double-clicking an R/S label assigns stereocenters to absolute, AND (&1) or OR (or1) groups, read and written in MOL, SDF, RXN, RDF, CDXML and CDX."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://www.bondcraft.net/assets/MolecularViewer3DModal--9jr966m.js",
+      "note": "BondCraft 3D provides an Optimize Structure command that energy-minimizes 3D coordinates for a whole molecule or selected atoms."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://www.bondcraft.net/assets/translations-C8BXZ5Ax.js",
+      "note": "Reads and writes MOL V3000 connection tables via file import and Export Structure (Molfile V3000)."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.bondcraft.net/changelog/",
+      "note": "Opens multi-record SD files onto the canvas (up to 50 records placed) and reads up to 10 records in Structure Check List."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Reads and writes reaction SMILES via paste, import and Copy As."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.bondcraft.net/changelog/",
+      "note": "Exports 2D PNGs (including publication PNG at 600 dpi or higher) and 3D viewer PNGs with a selectable transparent background."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Saves editable SVG files with embedded bondcraft-data metadata that reopen as editable projects via Load (JSON/SVG)."
     }
   },
   "caveats": [

@@ -2,7 +2,7 @@
   "id": "p47",
   "slug": "schrodinger-sketcher",
   "name": "Schrödinger Sketcher",
-  "rank": 43,
+  "rank": 45,
   "tier": "embeddable",
   "tierReason": "Its Qt widget and React wrapper provide chemical structure input for larger applications.",
   "summary": "An open-source editor for drawing molecules, reactions, and biomolecular sequences in desktop and web applications.",
@@ -524,6 +524,60 @@
       "evidence": "docs",
       "source": "https://github.com/schrodinger/sketcher/blob/8586db9dc70a23740f737168b9d533ef4dfed06b/include/schrodinger/sketcher/image_generation.h#L76-L85",
       "note": "Per-atom and per-bond colored halos through rendering APIs."
+    },
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/schrodinger/sketcher/blob/v2026-4/src/schrodinger/sketcher/menu/sketcher_top_bar_menus.cpp#L97-L98",
+      "note": "Both directions are exposed in the editor UI: the top-bar Modify submenu offers Aromatize and Kekulize commands backed by MolModel::aromatize and MolModel::kekulize."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/schrodinger/sketcher/blob/v2026-4/src/schrodinger/sketcher/menu/sketcher_top_bar_menus.cpp#L100-L103",
+      "note": "Both directions are exposed in the editor UI: the top-bar Modify submenu offers Add Explicit Hydrogens and Remove Explicit Hydrogens, and the atom context menu toggles explicit hydrogens on selected atoms."
+    },
+    "atom-numbering": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/schrodinger/sketcher/blob/v2026-4/include/schrodinger/sketcher/image_generation.h#L81",
+      "note": "The C++ and WebAssembly rendering APIs can label atoms by index. A numbering command in the interactive editor is unconfirmed."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/schrodinger/sketcher/blob/v2026-4/src/schrodinger/sketcher/model/mol_model.cpp#L1610-L1670",
+      "note": "Clicking the top-bar Clean Up button on a reaction runs regenerateReactionCoordinatesCommandFunc to lay out reactants, plus signs, reaction arrow and products with automatic spacing."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/schrodinger/sketcher/blob/v2026-4/src/schrodinger/sketcher/dialog/edit_atom_properties.cpp#L39-L43",
+      "note": "EditAtomPropertiesDialog lets users assign and edit ABS, AND and OR enhanced stereochemistry groups with group identifiers on stereocenters."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/schrodinger/sketcher/blob/v2026-4/src/schrodinger/sketcher/dialog/file_import_export.cpp#L22",
+      "note": "Reads and writes MDL V3000 connection tables (both input and output), with MDL SD V3000 used as the standard MDL export format over V2000."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/schrodinger/sketcher/blob/v2026-4/src/schrodinger/sketcher/dialog/file_import_export.cpp#L26-L27",
+      "note": "Reads and writes SMARTS and Extended SMARTS query patterns for both molecules and reactions (both input and output) via import/paste, export/copy and the C++/WASM Format API."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/schrodinger/sketcher/blob/v2026-4/src/schrodinger/rdkit_extensions/convert.cpp#L735-L755",
+      "note": "Reads and writes Reaction SMILES and Extended Reaction SMILES (both input and output) via file import/paste, export/copy and the C++/WASM APIs."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/schrodinger/sketcher/blob/v2026-4/src/schrodinger/sketcher/dialog/file_save_image_dialog.cpp#L46-L55",
+      "note": "The Save Image popup provides a Transparent background checkbox setting Qt::transparent on ARGB32 PNG exports, and RenderOptions::background_color defaults to Qt::transparent in the C++ and WASM image APIs."
     }
   },
   "caveats": [

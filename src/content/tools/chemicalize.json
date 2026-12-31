@@ -2,7 +2,7 @@
   "id": "p35",
   "slug": "chemicalize",
   "name": "Chemicalize",
-  "rank": 149,
+  "rank": 150,
   "tier": "related",
   "tierReason": "Its advertised publication-ready Marvin JS drawing, journal presets, and image export support producing publication-grade 2D chemical figures.",
   "summary": "Browser service for chemical property prediction, structure search, and publication-oriented molecule drawing with Marvin JS.",

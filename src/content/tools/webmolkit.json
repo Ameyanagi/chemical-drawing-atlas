@@ -2,7 +2,7 @@
   "id": "p33",
   "slug": "webmolkit",
   "name": "WebMolKit",
-  "rank": 70,
+  "rank": 72,
   "tier": "embeddable",
   "tierReason": "It primarily provides a reusable molecular sketcher and chemistry library for embedding in web or Electron applications.",
   "summary": "A TypeScript toolkit for embedding molecular sketching, chemical rendering, file conversion, and cheminformatics in web applications.",

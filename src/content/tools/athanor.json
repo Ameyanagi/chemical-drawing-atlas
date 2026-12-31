@@ -1,6 +1,6 @@
 {
   "id": "p140",
-  "rank": 36,
+  "rank": 37,
   "features": {
     "smiles": {
       "status": "yes",
@@ -161,6 +161,78 @@
         "image": "evidence/athanor/f-bonds-core.webp",
         "caption": "Single, double and triple bond tools."
       }
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://getathanor.app/docs/structures/lewis-and-bond-line",
+      "note": "Structure → Convert → Convert to Lewis structure draws every hydrogen as a bonded atom, and Convert to bond-line restores implicit hydrogens."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://getathanor.app/docs/structures/display-carbons-and-atom-numbers",
+      "note": "Displays automatic atom numbers across the page via View → Chemistry display → Show atom numbers or per structure under Properties → Display, independently of reaction maps."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://getathanor.app/docs/reactions/clean-up-reaction",
+      "note": "Structure → Clean up reaction (Ctrl+Shift+X) lines up reactants, arrow and products in a row with even spacing."
+    },
+    "reaction-balance": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://getathanor.app/docs/reactions/balance-an-equation",
+      "note": "Analyze → Balance equation checks drawn reactions for balancing coefficients, and Analyze → Balance a typed equation computes coefficients (as written, acidic or basic) with oxidation states."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://getathanor.app/docs/structures/stereo-groups",
+      "note": "Structure → Stereo assigns drawn stereocenters to absolute, numbered AND (&1, &2) or numbered OR (or1, or2) groups, or clears groups."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://getathanor.app/docs/research/enumerate-r-groups",
+      "note": "Analyze → Data and tables → Enumerate R-groups expands R1 and R2 definitions into individual structures on the canvas, and Enumerate a library expands reaction building blocks."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://getathanor.app/app/assets/index-CaKqYYbe.js",
+      "note": "3D view provides a UFF force-field Optimize command to minimize 3D molecular energy, plus conformer search with energy minimization."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://getathanor.app/docs/files/mol-and-sdf",
+      "note": "Reads and writes MOL V3000 (and V2000) connection tables via Open, Export (MOL or SDF) and Copy as molfile (copies V3000)."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://getathanor.app/docs/files/mol-and-sdf",
+      "note": "Opening a multi-record SDF places every record on the page, named from its Name field."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://getathanor.app/docs/reactions/draw-a-reaction",
+      "note": "Reads reaction SMILES (reactants>>products with optional reagents) via Quick insert (/) to place reactants, arrow and products together. Reaction SMILES export is unverified."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://getathanor.app/docs/troubleshooting/export-looks-wrong",
+      "note": "Export panel writes PNG files at 300, 600 or 1200 dpi with Transparent background selected by default, alongside White and Black options."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://getathanor.app/docs/troubleshooting/export-looks-wrong",
+      "note": "Exported PNG files embed Athanor structure data in PNG tEXt metadata so pasting or reopening them in Athanor restores editable chemistry."
     }
   },
   "hands": {

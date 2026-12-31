@@ -1,6 +1,6 @@
 {
   "id": "p152",
-  "rank": 46,
+  "rank": 41,
   "features": {
     "formula-mass": {
       "status": "yes",
@@ -207,6 +207,36 @@
       "source": "https://github.com/Nanamiwww/OpenDraw/blob/v1.0.43/README.en.md",
       "note": null,
       "evidence": "ui"
+    },
+    "transparent-png": {
+      "status": "yes",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/59ff8790053679c5f8f87083c45896df36a4075b/frontend/dist/js/ui.js#L4274-L4275",
+      "note": "The Windows export dialog saved both 2D structures as 600 dpi PNGs with transparent backgrounds.",
+      "evidence": "tested"
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/59ff8790053679c5f8f87083c45896df36a4075b/frontend/dist/js/ui.js#L1187",
+      "note": "View menu toggles showAtomNumbers to display atom numbers across structures independently of reaction maps."
+    },
+    "enhanced-stereo": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/59ff8790053679c5f8f87083c45896df36a4075b/frontend/dist/js/molfile.js#L571",
+      "note": "Preserves imported AND (STERAC) and OR (STEREL) enhanced stereo groups through V3000 MOL, SDF, and CDXML export. No UI command creates or edits stereo groups."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/59ff8790053679c5f8f87083c45896df36a4075b/frontend/dist/js/molfile.js#L1",
+      "note": "Reads and writes V2000 and V3000 MOL and SDF connection tables, switching to V3000 for enhanced stereo groups or structures beyond V2000 limits."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/59ff8790053679c5f8f87083c45896df36a4075b/README.en.md#L80",
+      "note": "Imports single- or multi-record SD files and exports multi-record SD files with one record per entry."
     }
   },
   "hands": {

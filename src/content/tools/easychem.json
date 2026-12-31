@@ -2,7 +2,7 @@
   "id": "p125",
   "slug": "easychem",
   "name": "EasyChem",
-  "rank": 135,
+  "rank": 136,
   "tier": "alternative",
   "tierReason": "A standalone 2D chemical drawing editor with text, layout tools and vector export for publication figures.",
   "summary": "A desktop editor for creating 2D chemical structure drawings and publication figures.",

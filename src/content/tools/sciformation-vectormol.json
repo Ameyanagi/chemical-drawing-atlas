@@ -2,7 +2,7 @@
   "id": "p102",
   "slug": "sciformation-vectormol",
   "name": "Sciformation VectorMol",
-  "rank": 27,
+  "rank": 30,
   "tier": "embeddable",
   "tierReason": "Its documented iframe and JavaScript interfaces primarily provide molecular and reaction input for other applications.",
   "summary": "A browser editor for drawing molecular structures and single-step reactions, with iframe embedding and SVG export.",

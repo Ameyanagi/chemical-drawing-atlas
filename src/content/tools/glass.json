@@ -2,7 +2,7 @@
   "id": "p61",
   "slug": "glass",
   "name": "Glass",
-  "rank": 92,
+  "rank": 94,
   "tier": "embeddable",
   "tierReason": "Glass is primarily a JavaScript sketcher and viewer library intended for embedding in web pages.",
   "summary": "A JavaScript library for embedding chemical structure and reaction drawing in web pages.",
@@ -457,6 +457,18 @@
       "evidence": "docs",
       "source": "https://github.com/joe-glass/glass/blob/e210ea7a1b88c87ff98ea1793ad29417e43061bc/canvasfn.js#L515-L564",
       "note": "Temporary selection outlines inherit bond color; no saved highlight styling."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/joe-glass/glass/blob/e210ea7a1b88c87ff98ea1793ad29417e43061bc/fileIO.js#L238-L275",
+      "note": "The SD reader separates the records and returns each molecule with its property data."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/joe-glass/glass/blob/e210ea7a1b88c87ff98ea1793ad29417e43061bc/fileIO.js#L293-L408",
+      "note": "SMILES export uses the first reaction arrow to separate the reactants and products."
     }
   },
   "caveats": [

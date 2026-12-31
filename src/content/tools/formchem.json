@@ -1,6 +1,6 @@
 {
   "id": "p147",
-  "rank": 96,
+  "rank": 11,
   "features": {
     "smiles": {
       "status": "yes",
@@ -33,6 +33,450 @@
       "source": "https://github.com/nodemode-dev/formchem/releases/tag/v0.19.1",
       "note": "Exported two 2D MOL files and one 3D SDF. All three keys matched.",
       "evidence": "tested"
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/io.py#L384",
+      "note": "Opening one SD file placed ethanol and caffeine side by side. Analysis returned the individual InChIs and the expected keys for both records.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/formchem/f-multi-sdf.webp",
+        "caption": "Ethanol and caffeine from the same SD file, with caffeine selected."
+      }
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/v3000.py#L124",
+      "note": "The desktop engine wrote a V3000 caffeine connection table. Reading it back gave the full reference InChIKey.",
+      "evidence": "tested"
+    },
+    "inchi": {
+      "status": "yes",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/ids.py#L44-L98",
+      "note": "The desktop engine returned standard InChIs and InChIKeys for both ethanol and caffeine.",
+      "evidence": "tested"
+    },
+    "formula-mass": {
+      "status": "yes",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/mass.py#L25-L90",
+      "note": "Selecting caffeine gave C₈H₁₀N₄O₂, a molecular weight of 194.19 g/mol and an exact mass of 194.0804 Da.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/formchem/f-formula-mass.webp",
+        "caption": "The selected molecule and its formula, molecular weight and exact mass."
+      }
+    },
+    "properties": {
+      "status": "yes",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/props.py#L10-L105",
+      "note": "The Analysis panel reported a cLogP of −1.03 and a topological polar surface area of 61.82 Å² for caffeine.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/formchem/f-properties.webp",
+        "caption": "Calculated descriptors and screening rules for caffeine in the Analysis panel."
+      }
+    },
+    "smarts": {
+      "status": "yes",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/io.py#L510",
+      "note": "The query [#6;R](=[#8]) matched both ring carbonyls in caffeine and none in ethanol.",
+      "evidence": "tested"
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/isotopes.py#L27-L145",
+      "note": "Caffeine gave peaks at 194.0804, 195.0829 and 196.0850 Da with relative intensities of 100%, 10.32% and 0.89%.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/formchem/f-isotope-pattern.webp",
+        "caption": "The isotope pattern and ion masses for caffeine."
+      }
+    },
+    "nmr-prediction": {
+      "status": "yes",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/nmr/predict.py#L123",
+      "note": "Predicted four proton singlets and eight carbon assignments for caffeine. The panel also marks solvent peaks.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/formchem/f-nmr-prediction.webp",
+        "caption": "The carbon-13 table shows the predicted shifts and the CDCl₃ reference."
+      }
+    },
+    "structure-to-name": {
+      "status": "yes",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/names/namer.py#L497",
+      "note": "The offline naming engine generated 2-methylpropanoic acid from CC(C)C(=O)O and verified the name by converting it back to a structure.",
+      "evidence": "tested"
+    },
+    "reaction-balance": {
+      "status": "yes",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/balance.py#L85-L180",
+      "note": "The engine balanced methane combustion as CH₄ + 2 O₂ → CO₂ + 2 H₂O and flagged a two-hydrogen deficit for ethanol to acetaldehyde.",
+      "evidence": "tested"
+    },
+    "rxn": {
+      "status": "yes",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/rxnio.py#L47-L85",
+      "note": "Converted ethanol to acetaldehyde from reaction SMILES to RXN and back with both participants intact.",
+      "evidence": "tested"
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/app/reaction-commands.ts#L354-L356",
+      "note": "The desktop engine converted CCO>>CC=O to RXN, then restored the same reaction SMILES.",
+      "evidence": "tested"
+    },
+    "reaction-data": {
+      "status": "yes",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/reactions.py#L239",
+      "note": "RXN and reaction SMILES preserved the separate roles of ethanol and acetaldehyde.",
+      "evidence": "tested"
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/three_d/minimise.py#L104",
+      "note": "Ran Minimise on an existing caffeine conformer in 3D View. UFF energy fell from 83.48 to 69.47 kcal/mol.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/formchem/f-geometry-optimization.webp",
+        "caption": "Caffeine in 3D View. The footer reports the UFF energy before and after minimization."
+      }
+    },
+    "mcp-agents": {
+      "status": "yes",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/routers/mcp.py#L2341",
+      "note": "The packaged MCP server listed 104 tools. Used read-only calls to inspect the open drawing, search with SMARTS, predict spectra and convert file formats.",
+      "evidence": "tested"
+    },
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/build.ts#L25-L40",
+      "note": "Draw or change single, double and triple bonds in the Bonds palette or with keys 1, 2 and 3."
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/build.ts#L25-L40",
+      "note": "The palette includes solid and hashed wedges, hollow wedges and wavy bonds."
+    },
+    "special-bonds": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/ui/bond-properties.ts#L10-L14",
+      "note": "The palette includes dative, quadruple, hydrogen, ionic and zero-order bonds."
+    },
+    "double-bond-side": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/bond.ts#L25",
+      "note": "Double bonds can be placed on the left, right or center, or positioned automatically."
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/build.ts#L189-L199",
+      "note": "Includes three- to eight-membered rings and a benzene tool with an aromatic circle option."
+    },
+    "conformers": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/build.ts#L187-L199",
+      "note": "The ring palette includes cyclohexane chair and flipped-chair tools."
+    },
+    "chains": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/chain.ts#L17",
+      "note": "Drag to draw a zigzag carbon chain with a live atom count."
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/template.ts#L149",
+      "note": "The built-in library has 260 templates in ten categories, including heterocycles and amino acids."
+    },
+    "custom-templates": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/app/live-structures.ts#L460",
+      "note": "Save a selection to the local Structure Library and insert it in another drawing."
+    },
+    "abbreviations": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/abbrev.py#L240-L360",
+      "note": "The abbreviation library expands groups including Ph, Boc and OMe."
+    },
+    "atom-labels": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/ui/atom-properties.ts#L41",
+      "note": "Set elements, formal charges, isotope masses and custom labels in atom properties."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/hydrogens.py#L48-L120",
+      "note": "Add and remove explicit hydrogens while retaining isotopic, charged, mapped and bridging hydrogen atoms."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/ui/atom-properties.ts#L264-L275",
+      "note": "Toggle Atom Numbers displays numbers independently of reaction maps. Atom Properties edits them."
+    },
+    "radicals": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/render/atom.ts#L121",
+      "note": "Add radical dots, singlet or triplet diradicals and up to four lone pairs."
+    },
+    "keyboard-drawing": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/hotkeys.ts#L87-L140",
+      "note": "Hover shortcuts set elements, charges, radicals and bond orders."
+    },
+    "selection-tools": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/select.ts#L36",
+      "note": "Marquee and lasso selections can be scaled, rotated and flipped."
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/render/arrow.ts#L86",
+      "note": "Includes forward, equilibrium, reversible, resonance and retrosynthetic arrows."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/scheme.py#L438",
+      "note": "The reaction layout command aligns reactants, products, plus signs and conditions with even spacing."
+    },
+    "mechanism-arrows": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/curved.ts#L148",
+      "note": "Edit the curvature and endpoints of full-headed and fishhook arrows."
+    },
+    "atom-mapping": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/mapping.py#L175",
+      "note": "Indigo can assign maps automatically. Individual map numbers are editable."
+    },
+    "orbitals": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/orbital.ts#L10",
+      "note": "Attach s, p, d and hybrid orbital symbols to atoms and rotate them in 15° increments."
+    },
+    "rich-text": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/text-editor.ts#L30",
+      "note": "Captions support changes of font, size, color and emphasis within a text block."
+    },
+    "shapes": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/shape.ts#L18",
+      "note": "Draw and edit rectangles, ellipses, polygons, polylines and curves."
+    },
+    "align": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/transform.ts#L267",
+      "note": "Align selected objects by edges or centers and distribute them horizontally or vertically."
+    },
+    "groups": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/app/object-commands.ts#L251",
+      "note": "Group objects and select individual members inside nested groups."
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/layout.py#L222",
+      "note": "Clean Up Structure works on a selection. Lay Out Structure recalculates a complete layout."
+    },
+    "journal-styles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/engine/model.ts#L509",
+      "note": "Nine built-in drawing styles include Journal standard (1996) and journal-specific variants."
+    },
+    "custom-styles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/app/style-commands.ts#L576-L600",
+      "note": "Edit document parameters, save presets in a document, or export and import styles."
+    },
+    "color": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/app/style-commands.ts#L561",
+      "note": "Set colors for individual atoms, bonds, text runs and objects."
+    },
+    "pages": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/app/page-commands.ts#L123-L175",
+      "note": "Reorder pages and set each page’s size and orientation separately."
+    },
+    "pictures": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/image.ts#L86",
+      "note": "Embed PNG, JPEG, GIF, WebP and SVG images in a drawing."
+    },
+    "tlc-tables": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/tlc.ts#L27",
+      "note": "Edit TLC lanes, labels and spots with updated retention factors."
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/check.py#L9-L155",
+      "note": "The editor flags valence errors as you draw. Additional checks cover stereochemistry and overlapping objects."
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/perceive.py#L206",
+      "note": "RDKit assigns R/S and E/Z descriptors. FormChem also labels axial stereochemistry."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/app/chem-commands.ts#L571-L578",
+      "note": "Assign and edit absolute, AND and OR groups on selected stereocenters."
+    },
+    "name-to-structure": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/names/parser.py#L518",
+      "note": "An offline dictionary and parser turn common names and supported systematic names into structures."
+    },
+    "markush": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/markush.py#L9-L165",
+      "note": "Supports R1–R32 with occurrence rules, conditional substitutions, atom lists and exclusions."
+    },
+    "polymers": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/derive.py#L88",
+      "note": "Repeat brackets can cross two bonds. Polymer formula calculations use the repeat unit."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/markush.py#L158",
+      "note": "Expands Markush sites into individual compounds while applying occurrence and conditional R-group rules."
+    },
+    "biomolecules": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/helm/parser.py#L316",
+      "note": "Builds structures from HELM peptide and RNA notation and imports FASTA sequences."
+    },
+    "image-to-structure": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/docs/PARITY.md#L648",
+      "note": "Ordinary pictures have no optical recognition. FormChem can reopen drawings embedded in its own exports."
+    },
+    "database-lookup": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/three_d/fetch.py#L7-L36",
+      "note": "Retrieves macromolecules by RCSB PDB ID with consent. Small-molecule database search is local."
+    },
+    "crystals": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/three_d/crystal.py#L62-L165",
+      "note": "Opens small-molecule CIF files with the unit cell and symmetry-related molecules."
+    },
+    "cdxml": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/cdxio.py#L421-L680",
+      "note": "Indigo reads and writes CDXML structures, reactions and text. Some styling can change."
+    },
+    "cdx": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/docs/FORMATS.md#L44-L45",
+      "note": "Desktop reads and writes binary CDX through Indigo. Query structures cannot be written and graphics or radicals can be lost."
+    },
+    "pdf-export": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/pictures/pdf.py#L181",
+      "note": "Exports single-page vector PDF with outlined glyphs and a searchable text layer."
+    },
+    "png-export": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/ui/export-dialog.ts#L30-L33",
+      "note": "PNG export offers 72 to 1,200 dpi and defaults to 300 dpi."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/ui/export-dialog.ts#L13-L33",
+      "note": "Export Picture defaults to a transparent background. The command-line renderer also accepts --transparent."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/embedded_source.py#L47-L125",
+      "note": "PNG, SVG and PDF exports can embed the drawing as JSON. Opening the image restores editable objects."
+    },
+    "clipboard-chemdraw": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/app/clipboard.ts#L434-L439",
+      "note": "Copy As offers CDXML and MOL text. The desktop clipboard does not publish native ChemDraw binary data."
+    },
+    "office-ole": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/docs/PARITY.md#L344",
+      "note": "The project excludes a Windows OLE server from its scope."
+    },
+    "cli": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/cli.py#L7",
+      "note": "The formchem command converts files and renders SVG and PNG without the desktop window."
+    },
+    "plugins": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/extensions/host.ts#L818",
+      "note": "The Form Extension Contract lets sandboxed extensions read or change a drawing with permission."
+    },
+    "embed": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/docs/PARITY.md#L905",
+      "note": "The project lists an embeddable editor and standalone HTML viewer as unimplemented."
+    },
+    "ai-assistant": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chat/engine.py#L14-L62",
+      "note": "The Chat tab can use a configured agent session or model provider to edit a drawing."
     }
   },
   "hands": {
@@ -83,7 +527,8 @@
     "memory": null,
     "observations": [
       "Inserted each SMILES in a new drawing. Saved both 2D pictures as SVG and checked the corresponding MOL files.",
-      "Both MOL files and the cholesterol SDF retained the expected InChIKeys. The 3D panel reported ETKDGv3 and MMFF94 with RDKit 2025.09.3."
+      "Both MOL files and the cholesterol SDF retained the expected InChIKeys. The 3D panel reported ETKDGv3 and MMFF94 with RDKit 2025.09.3.",
+      "Opened ethanol and caffeine from one SD file. The Analysis panel and the local MCP server both reported results for the structures in that drawing."
     ]
   },
   "perf": null,
@@ -92,10 +537,10 @@
   "name": "FormChem",
   "tierReason": null,
   "summary": "Draws structures and reaction schemes, calculates stoichiometry and stores drawings in notebooks.",
-  "website": "https://formai.tools/download/",
+  "website": "https://formchem.formai.tools/",
   "repo": "https://github.com/nodemode-dev/formchem",
   "docs": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/README.md",
-  "vendor": null,
+  "vendor": "NodeAgentc, Inc.",
   "license": {
     "kind": "open-source",
     "spdx": "Apache-2.0",
@@ -117,15 +562,17 @@
   },
   "engine": {
     "rendering": null,
-    "chemistry": "RDKit and Indigo",
-    "ui": null,
-    "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/README.md"
+    "chemistry": "RDKit and Indigo, with 3Dmol.js for model viewing",
+    "ui": "TypeScript and Vite with Tauri 2 on desktop",
+    "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/README.md#under-the-hood"
   },
   "languages": [
-    "TypeScript"
+    "TypeScript",
+    "Python",
+    "Rust"
   ],
   "caveats": [
-    "The browser interface runs locally."
+    "The browser interface runs with a local engine. Android 14 and later use RDKit.js and support fewer chemistry operations than the desktop app."
   ],
   "github": {
     "url": "https://github.com/nodemode-dev/formchem",
@@ -139,9 +586,21 @@
   },
   "references": [
     "https://github.com/nodemode-dev/formchem/blob/v0.19.1/README.md",
-    "https://github.com/nodemode-dev/formchem/commit/16ad47ab5eb0f8dcd6b29ef9db8afe3a22eb858e"
+    "https://github.com/nodemode-dev/formchem/releases/tag/v0.19.1",
+    "https://github.com/nodemode-dev/formchem/blob/v0.19.1/docs/FORMATS.md",
+    "https://github.com/nodemode-dev/formchem/blob/v0.19.1/docs/AGENTS.md"
   ],
-  "builtOn": null,
+  "builtOn": {
+    "relation": "original",
+    "editor": null,
+    "libraries": [
+      "RDKit",
+      "Indigo",
+      "3Dmol.js"
+    ],
+    "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/README.md#under-the-hood",
+    "note": "The desktop app bundles a local Python engine. Android uses RDKit.js for a smaller set of operations."
+  },
   "appKind": {
     "desktop": true,
     "web": true
@@ -152,7 +611,9 @@
   "renderer": null,
   "enginesChecked": false,
   "thirdParty": {
-    "libraries": []
+    "libraries": [],
+    "notice": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/THIRD-PARTY-NOTICES.txt",
+    "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/NOTICE.md"
   },
   "tier": "alternative",
   "version": {

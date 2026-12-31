@@ -2,7 +2,7 @@
   "id": "p59",
   "slug": "live-chemdraw-mcp",
   "name": "live-chemdraw-mcp",
-  "rank": 150,
+  "rank": 151,
   "tier": "related",
   "tierReason": "It automates an existing licensed ChemDraw installation rather than providing an independent chemical drawing application.",
   "summary": "An MCP server lets AI assistants draw and edit structures in a licensed ChemDraw window on Windows.",

@@ -2,7 +2,7 @@
   "id": "p135",
   "slug": "vibe-sketcher",
   "name": "vibe-sketcher",
-  "rank": 17,
+  "rank": 19,
   "tier": "alternative",
   "tierReason": "It creates editable 2D structure and reaction documents with journal styles and publication SVG, PDF and high-resolution PNG exports.",
   "summary": "A 2D chemical structure and reaction editor for publication figures and computational chemistry input preparation.",
@@ -581,6 +581,54 @@
       "evidence": "docs",
       "source": "https://vibyverse.com/vibe-sketcher/docs/figures.html#highlights",
       "note": "Colored tints beneath atoms and connecting bonds export consistently."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://vibyverse.com/vibe-sketcher/docs/scheme.html",
+      "note": "Tidy scheme arranges reactants, arrows and products."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://vibyverse.com/vibe-sketcher/docs/api/vibesketcher.document.enumeration.html",
+      "note": "Provides finite, exhaustive R-group enumeration (enumerate_rgroups) that expands constraint-valid combinations while preserving the generic drawing."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://vibyverse.com/vibe-sketcher/docs/api/vibesketcher.chem.relax.html",
+      "note": "Relaxes 3D conformers with FIRE minimization on caller-selected MMFF94 or UFF force fields separately from initial embed_3d conformer generation."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://vibyverse.com/vibe-sketcher/docs/formats.html",
+      "note": "Reads and writes MOL V3000 connection tables (both input and output), using V3000 beyond 999 atoms or bonds and for R-group core exports."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://vibyverse.com/vibe-sketcher/docs/formats.html",
+      "note": "The SD reader and writer handle individual species as separate records with property fields."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://vibyverse.com/vibe-sketcher/docs/atom_queries.html",
+      "note": "Accepts bounded RDKit SMARTS query patterns with formal charge, aromatic, ring and optional stereochemistry predicates across the browser, SDK and MCP."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://vibyverse.com/vibe-sketcher/docs/formats.html",
+      "note": "Reads and writes reaction SMILES with separate reactants, reagents and products."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://vibyverse.com/vibe-sketcher/docs/figures.html#open-the-figure-again-for-editing",
+      "note": "SVG, PNG and PDF include an editable .vsk document by default. Use Import → Drawing in a figure to recover it."
     }
   },
   "caveats": [

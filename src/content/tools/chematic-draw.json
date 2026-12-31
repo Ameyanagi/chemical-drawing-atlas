@@ -2,7 +2,7 @@
   "id": "p71",
   "slug": "chematic-draw",
   "name": "Chematic Draw",
-  "rank": 15,
+  "rank": 18,
   "tier": "alternative",
   "tierReason": "A substantive desktop editor draws molecules, annotations and reaction documents with vector exports, although publication layout and ChemDraw interchange have limits.",
   "summary": "Desktop chemical structure editor for drawing molecules and reaction schemes and exporting chemical files and figures.",
@@ -537,6 +537,72 @@
       "evidence": "docs",
       "source": "https://github.com/kent-tokyo/chematic-draw/blob/93457396bb158d8d2b402e0b11b518431ac15c09/electron/src/renderer/components/canvas/CanvasRenderer.ts#L367-L402",
       "note": "Orange atom selection backgrounds only; exports omit them."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/kent-tokyo/chematic-draw/blob/v3.7.0/web/src/renderer/components/modals/SettingsModal.tsx#L109-L112",
+      "note": "Settings checkbox Show atom numbers toggles atom number display on the canvas and exported figures."
+    },
+    "reaction-balance": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/kent-tokyo/chematic-draw/blob/v3.7.0/web/src/renderer/hooks/useReactionStepEditing.ts#L83-L93",
+      "note": "Reaction panel displays per-step atom and charge balance status and offers a Suggest coefficients button that calculates balancing stoichiometric coefficients within a bounded search space."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/kent-tokyo/chematic-draw/blob/v3.7.0/web/src/renderer/components/sidebar/MassReportSection.tsx#L50-L56",
+      "note": "Mass report calculates and displays multiple isotope peak masses and relative intensities (up to 12 peaks)."
+    },
+    "enumeration": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/kent-tokyo/chematic-draw/blob/v3.7.0/web/src/renderer/components/inspector/QueryEditorSection.tsx#L116-L150",
+      "note": "The query editor expands one substituent or polymer repeat count at a time. It does not generate a set in one operation."
+    },
+    "geometry-optimization": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/kent-tokyo/chematic-draw/blob/v3.7.0/web/src/renderer/components/sidebar/Viewer3DPanel.tsx#L259-L266",
+      "note": "Find conformers applies MMFF94 minimization during conformer search. A separate command for existing coordinates is unconfirmed."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/kent-tokyo/chematic-draw/blob/v3.7.0/web/src/components/BrowserDocumentToolbar.tsx#L274-L276",
+      "note": "Reads V3000 MOL input files and writes V3000 MOL output via the MOL V3000 export button."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/kent-tokyo/chematic-draw/blob/v3.7.0/web/src/components/BrowserDocumentToolbar.tsx#L148-L163",
+      "note": "Opening a multi-record SDF prompts for a record number, and the Compounds table loads multi-record SDF files for browsing, filtering, and batch conversion. Supports multi-record SDF input and batch export."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/kent-tokyo/chematic-draw/blob/v3.7.0/web/src/renderer/components/sidebar/InspectorPanel.tsx#L87-L116",
+      "note": "Reads SMARTS queries for canvas substructure search and Compound Table filtering, and writes a deterministic SMARTS subset from the Query Editor."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/kent-tokyo/chematic-draw/blob/v3.7.0/CHANGELOG.md#L12",
+      "note": "Reads and writes Reaction SMILES with separate reactants, agents, and products via reaction import and the Reaction SMILES export button."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/kent-tokyo/chematic-draw/blob/v3.7.0/web/src/renderer/components/modals/SettingsModal.tsx#L125-L133",
+      "note": "Settings checkbox Transparent PNG background exports PNG figures with a transparent background."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/kent-tokyo/chematic-draw/blob/v3.7.0/web/src/renderer/lib/figureData.ts#L70-L195",
+      "note": "Embeds editable drawing session data in exported PNG (iTXt), SVG (metadata), and PDF files when enabled in Settings, and reopens editable drawings from PNG, SVG, PDF, DOCX, PPTX, and XLSX files."
     }
   },
   "caveats": [
@@ -549,9 +615,9 @@
     "stars": 3,
     "checkedOn": "2026-12-31",
     "firstCommit": "2026-06-06",
-    "commits": 467,
+    "commits": 468,
     "contributors": 3,
-    "pushedAt": "2026-12-27T00:59:43Z",
+    "pushedAt": "2026-12-31T08:16:10Z",
     "archived": false
   },
   "hands": {

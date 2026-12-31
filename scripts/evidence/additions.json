@@ -193,7 +193,7 @@
     "website": "https://jameshyojaelee.github.io/BondSmith/app/",
     "repo": "https://github.com/jameshyojaelee/BondSmith",
     "docs": "https://jameshyojaelee.github.io/BondSmith/guide/",
-    "vendor": null,
+    "vendor": "James Hyojae Lee and contributors",
     "license": {
       "kind": "open-source",
       "spdx": "MIT",
@@ -214,13 +214,14 @@
       "offline": true
     },
     "engine": {
-      "rendering": null,
-      "chemistry": null,
-      "ui": null,
-      "source": null
+      "rendering": "chem-render",
+      "chemistry": "Rust with an RDKit bridge on desktop",
+      "ui": "React and TypeScript with Tauri on desktop",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/Cargo.toml"
     },
     "languages": [
-      "Rust"
+      "Rust",
+      "TypeScript"
     ],
     "caveats": [
       "The developer documents additional chemistry features for the desktop app. We used the browser edition."
@@ -228,17 +229,40 @@
     "references": [
       "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/README.md",
       "https://jameshyojaelee.github.io/BondSmith/guide/",
-      "https://github.com/jameshyojaelee/BondSmith/commit/657335c1449c71f249d138b2472a187e1ec94c0e"
+      "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/CITATION.cff",
+      "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/apps/desktop/package.json",
+      "https://github.com/jameshyojaelee/BondSmith/releases/tag/v1.3.2",
+      "https://github.com/jameshyojaelee/BondSmith/releases/tag/v1.3.3"
     ],
-    "builtOn": null,
+    "builtOn": {
+      "relation": "original",
+      "editor": null,
+      "libraries": [
+        "RDKit"
+      ],
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/Cargo.toml",
+      "note": "The desktop engine can use RDKit. The browser build runs the Rust engine in WebAssembly."
+    },
     "appKind": {
       "desktop": true,
       "web": true
     },
-    "embedding": null,
+    "embedding": {
+      "methods": [
+        "WebAssembly"
+      ],
+      "package": null,
+      "limit": "The viewer-only build is read-only.",
+      "how": "Use the full browser build for chemical drawing in an electronic lab notebook or course page."
+    },
     "video": null,
     "plans": [],
-    "renderer": null,
+    "renderer": {
+      "origin": "original",
+      "name": "chem-render",
+      "language": "Rust",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-render/src/lib.rs#L1-L4"
+    },
     "enginesChecked": false,
     "thirdParty": {
       "libraries": []
@@ -439,10 +463,10 @@
     "name": "FormChem",
     "tierReason": null,
     "summary": "Draws structures and reaction schemes, calculates stoichiometry and stores drawings in notebooks.",
-    "website": "https://formai.tools/download/",
+    "website": "https://formchem.formai.tools/",
     "repo": "https://github.com/nodemode-dev/formchem",
     "docs": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/README.md",
-    "vendor": null,
+    "vendor": "NodeAgentc, Inc.",
     "license": {
       "kind": "open-source",
       "spdx": "Apache-2.0",
@@ -464,21 +488,35 @@
     },
     "engine": {
       "rendering": null,
-      "chemistry": "RDKit and Indigo",
-      "ui": null,
-      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/README.md"
+      "chemistry": "RDKit and Indigo, with 3Dmol.js for model viewing",
+      "ui": "TypeScript and Vite with Tauri 2 on desktop",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/README.md#under-the-hood"
     },
     "languages": [
-      "TypeScript"
+      "TypeScript",
+      "Python",
+      "Rust"
     ],
     "caveats": [
-      "The browser interface runs locally."
+      "The browser interface runs with a local engine. Android 14 and later use RDKit.js and support fewer chemistry operations than the desktop app."
     ],
     "references": [
       "https://github.com/nodemode-dev/formchem/blob/v0.19.1/README.md",
-      "https://github.com/nodemode-dev/formchem/commit/16ad47ab5eb0f8dcd6b29ef9db8afe3a22eb858e"
+      "https://github.com/nodemode-dev/formchem/releases/tag/v0.19.1",
+      "https://github.com/nodemode-dev/formchem/blob/v0.19.1/docs/FORMATS.md",
+      "https://github.com/nodemode-dev/formchem/blob/v0.19.1/docs/AGENTS.md"
     ],
-    "builtOn": null,
+    "builtOn": {
+      "relation": "original",
+      "editor": null,
+      "libraries": [
+        "RDKit",
+        "Indigo",
+        "3Dmol.js"
+      ],
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/README.md#under-the-hood",
+      "note": "The desktop app bundles a local Python engine. Android uses RDKit.js for a smaller set of operations."
+    },
     "appKind": {
       "desktop": true,
       "web": true
@@ -489,7 +527,9 @@
     "renderer": null,
     "enginesChecked": false,
     "thirdParty": {
-      "libraries": []
+      "libraries": [],
+      "notice": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/THIRD-PARTY-NOTICES.txt",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/NOTICE.md"
     }
   },
   {
@@ -1013,5 +1053,79 @@
       "Through 0.9.7 this edition was called Elk_Draw ELG. The former Elk_Draw RDKit edition has a separate entry.",
       "The drawing tests used the portable Windows build and its Japanese interface."
     ]
+  },
+  {
+    "id": "p155",
+    "slug": "lone-pair",
+    "name": "Lone Pair",
+    "tierReason": null,
+    "summary": "A browser editor for structures, mechanisms and reaction schemes. It predicts NMR shifts and isotope patterns and runs offline as a single HTML file.",
+    "website": "https://lonepair.app/",
+    "repo": null,
+    "docs": "https://lonepair.app/help/",
+    "vendor": "Saad Naseem",
+    "license": {
+      "kind": "open-source",
+      "spdx": "MIT",
+      "text": "MIT",
+      "source": "https://lonepair.app/license"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://lonepair.app/terms"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": false,
+      "linux": false,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "SVG",
+      "chemistry": "OpenChemLib and the IUPAC InChI library",
+      "ui": "Browser JavaScript",
+      "source": "https://lonepair.app/license"
+    },
+    "languages": [
+      "JavaScript"
+    ],
+    "caveats": [
+      "The linked GitHub repository documents the separate MCP connector. The editor runs in a browser.",
+      "Online name and database lookups require an internet connection."
+    ],
+    "references": [
+      "https://lonepair.app/cite",
+      "https://lonepair.app/license",
+      "https://lonepair.app/changelog",
+      "https://lonepair.app/help/analysis/3d-view",
+      "https://github.com/saadnaseem/lonepair.app"
+    ],
+    "builtOn": {
+      "relation": null,
+      "editor": null,
+      "libraries": [
+        "OpenChemLib",
+        "InChI"
+      ],
+      "source": "https://lonepair.app/license",
+      "note": "OpenChemLib supplies structure analysis and 3D conformers. InChI runs in the browser."
+    },
+    "appKind": {
+      "desktop": false,
+      "web": true
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": [],
+      "source": "https://lonepair.app/license",
+      "notice": "https://lonepair.app/license"
+    }
   }
 ]

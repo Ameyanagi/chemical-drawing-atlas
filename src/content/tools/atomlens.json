@@ -522,6 +522,24 @@
       "evidence": "none",
       "source": null,
       "note": null
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://atomlens.app/atomlens/help/formats-and-tools.html",
+      "note": "Reads .mol and .sdf input in V2000 or V3000 syntax and writes single-structure MDL Molfile (V3000) via File → Export."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://atomlens.app/atomlens/help/formats-and-tools.html",
+      "note": "Opens multi-record SDF files with record selection, splits multi-structure SDF files into individual records or CSV attribute tables, and exports multi-structure SDF files."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://atomlens.app/atomlens/help/formats-and-tools.html",
+      "note": "Reads .rsmi reaction SMILES directly, splits multi-reaction SMILES files into .rsmi or .rxn, and exports whole reactions as .rsmi."
     }
   },
   "caveats": [

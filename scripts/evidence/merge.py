@@ -42,6 +42,7 @@ tiers = json.loads((repo / "scripts/evidence/tiers.json").read_text())
 versions = json.loads((repo / "evidence/versions.json").read_text())
 repositories = json.loads((repo / "evidence/repositories.json").read_text())
 additions = json.loads((repo / "scripts/evidence/additions.json").read_text())
+feature_checks = json.loads((repo / "scripts/evidence/feature-checks.json").read_text())
 tier_of = {tool: tier for tier, tools in tiers.items() for tool in tools}
 license_file = research / "library-licenses.json"
 library_licenses = {
@@ -64,12 +65,17 @@ def slugify(tool_id: str, name: str) -> str:
     return SLUGS.get(tool_id) or re.sub(r"[^a-z0-9]+", "-", plain).strip("-")
 
 
-def trim(source: Path, target: Path) -> None:
-    """Crop empty margins from an export so every drawing fills its tile the same way."""
+def on_white(source: Path) -> Image.Image:
+    """Keep dark bonds visible when a transparent export is published as an opaque image."""
     image = Image.open(source).convert("RGBA")
     canvas = Image.new("RGBA", image.size, "white")
     canvas.alpha_composite(image)
-    flat = canvas.convert("RGB")
+    return canvas.convert("RGB")
+
+
+def trim(source: Path, target: Path) -> None:
+    """Crop empty margins from an export so every drawing fills its tile the same way."""
+    flat = on_white(source)
     box = ImageChops.difference(flat, Image.new("RGB", flat.size, "white")).getbbox()
     if box:
         flat = flat.crop(box)
@@ -155,7 +161,7 @@ def publish_feature_shots(tool_id: str, slug: str, features: dict, folder: Path,
             continue
         target = public / slug / f"f-{key}.webp"
         target.parent.mkdir(parents=True, exist_ok=True)
-        image = Image.open(source).convert("RGB")
+        image = on_white(source)
         image.thumbnail((900, 900))
         image.save(target, quality=72, method=6)
         features[key]["shot"] = {"image": str(target.relative_to(repo / "public")), "caption": shot["caption"]}
@@ -459,6 +465,14 @@ for tool_id in sorted(selected):
 for tool in records:
     if version := versions["tools"].get(tool["id"]):
         tool["version"] = {**version, "checkedOn": versions["checkedOn"]}
+    # A later manual or source check can clarify a menu sighting. Preserve actual tests and pictures.
+    for key, check in feature_checks.get(tool["id"], {}).items():
+        prior = tool["features"].get(key, {})
+        if prior.get("evidence") == "tested" or prior.get("shot"):
+            continue
+        tool["features"][key] = check.copy()
+        if prior.get("engine") and check["status"] in ("yes", "partial"):
+            tool["features"][key]["engine"] = prior["engine"]
     apply_overrides(tool)
     expected = tool.get("repo") or ""
     if not expected.startswith("https://github.com/"):

@@ -2,7 +2,7 @@
   "id": "p74",
   "slug": "molgendraw",
   "name": "MolGenDraw",
-  "rank": 66,
+  "rank": 69,
   "tier": "alternative",
   "tierReason": "A standalone 2D molecular drawing application with structure templates and PNG/PDF exports for molecular figures.",
   "summary": "A Windows application for drawing molecular structures and editing multi-record SDF and SMILES databases.",

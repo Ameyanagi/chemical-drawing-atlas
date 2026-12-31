@@ -67,7 +67,7 @@
     "p64": {"name": null, "date": null, "source": "https://github.com/stefan-hoeck/idris2-cyby-draw/releases"},
     "p65": {"name": "0.6.1", "date": null, "source": "https://lennardwasserthal.de/lhendraw.html", "note": "The author distributes 0.6.1. The repository’s tag 6.1.2 also reports 0.6.1 in the source."},
     "p66": {"name": "0.2.9", "date": "2026-12-30", "source": "https://www.bondcraft.net/changelog/"},
-    "p67": {"name": "v0.1.388", "date": "2026-12-29", "source": "https://github.com/nathanohare/Chemweave/releases/tag/v0.1.388", "note": "Previously called Chem Illustrator."},
+    "p67": {"name": "v0.1.402", "date": "2026-12-31", "source": "https://github.com/nathanohare/Chemweave/releases/tag/v0.1.402", "note": "Beta release. Previously called Chem Illustrator."},
     "p68": {"name": null, "date": null, "source": "https://github.com/EunhakChoi/chemifree/releases"},
     "p69": {"name": "v0.36.0", "date": "2026-12-28", "source": "https://github.com/dhsohn/Chemvas/releases/tag/v0.36.0"},
     "p70": {"name": "v5.5.0", "date": "2026-12-30", "source": "https://github.com/HiroYokoyama/python_molecular_editor/releases/tag/v5.5.0"},
@@ -154,6 +154,7 @@
     "p151": {"name": "v1.2.1", "date": "2026-12-19", "source": "https://github.com/nosidak/chiralcraft/releases/tag/v1.2.1"},
     "p152": {"name": "v1.0.43", "date": "2026-12-12", "source": "https://github.com/Nanamiwww/OpenDraw/releases/tag/v1.0.43", "note": "The download page also offers version 2.0.0, build 2301, as a preview."},
     "p153": {"name": "v0.12.0", "date": "2026-12-21", "source": "https://github.com/xaerogonzo/OpenChem-Studio/releases/tag/v0.12.0"},
-    "p154": {"name": "v1.1.3", "date": "2026-12-30", "source": "https://github.com/AllexSpectra/Elk_Draw/releases/tag/v1.1.3"}
+    "p154": {"name": "v1.1.3", "date": "2026-12-30", "source": "https://github.com/AllexSpectra/Elk_Draw/releases/tag/v1.1.3"},
+    "p155": {"name": null, "date": null, "source": "https://lonepair.app/changelog", "note": "The hosted editor has no displayed release number. Changelog dates describe completed changes, which ship on the next deployment."}
   }
 }

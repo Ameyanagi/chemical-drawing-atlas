@@ -591,6 +591,84 @@
       "evidence": "docs",
       "source": "https://docs.chemaxon.com/latest/marvin_sketch-js-comparison.html#coloring-and-highlighting-options-for-atoms-bonds-and-shapes",
       "note": "Vendor comparison explicitly excludes atom and bond highlighting."
+    },
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin_marvinsketch_structure-menu.html",
+      "note": "Convert to Aromatic Form and Convert to Kekulé Form switch between aromatic and alternating bonds."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin_marvinsketch_structure-menu.html",
+      "note": "Structure → Add → Add Explicit Hydrogens turns implicit hydrogens into bonded H atoms, and Structure → Remove → Explicit Hydrogens removes them back into implicit hydrogens."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin_marvinsketch_view-menu.html",
+      "note": "View → Advanced → Atom Numbering displays either continuous internal atom numbers starting from 1 or IUPAC atom numbering synchronized with Structure to Name, separate from View → Advanced → Atom Mapping."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin_stereochemistry-in-marvinsketch.html",
+      "note": "Atom → Stereo → Enhanced and the atom context menu assign and edit numbered ABS, OR, and AND stereochemical groups on stereogenic centers, persisted in MRV and MDL V3000 formats."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/calculators_elemental-analysis-plugin.html",
+      "note": "Calculations → Elemental Analysis computes the m/z relative-abundance mass spectrum across isotope peaks, and Structure → Place Analysis Box can display isotope composition and m/z distribution on the canvas."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin_marvinsketch_structure-menu.html",
+      "note": "Markush Enumeration expands R-groups, atom lists or repetition ranges. Availability depends on the Chemaxon license."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin_marvinsketch_preferences.html#3d-options-tab",
+      "note": "Structure → Clean 3D optimizes 3D coordinates using the Dreiding force field via the Build or Optimize and Gradient Optimize modes in Preferences → 3D Options."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/formats_mdl-molfiles-rgfiles-sdfiles-rxnfiles-rdfiles-formats.html",
+      "note": "Reads and writes MDL V3000 extended connection tables (mol:V3) for MOL, SDF, and RXN files, selected automatically above 999 atoms or bonds, for R-group reactions, or with enhanced stereochemistry."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin_opening-a-molecule-file.html",
+      "note": "MarvinSketch File → Open previews multi-structure SDF files with navigation buttons and a Select index-range box for up to 100 structures at once, and MarvinView loads every record in an SD file into a table."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/formats_smarts.html",
+      "note": "Reads and writes SMARTS and CXSMARTS with ring, valence, connectivity and hydrogen predicates. Some recursive and logical expressions are limited."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin_creating-reactions.html",
+      "note": "Reads and writes single-step reaction SMILES and CXSMILES with separate reactant, agent, and product blocks. Multi-step schemes are treated as graphical models."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/formats_image-export-in-marvin.html",
+      "note": "Exports PNG images with a transparent background via the transbg option and 32-bit RGBA alpha-channel output (b32 with #aarrggbb)."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin_exporting-to-image.html",
+      "note": "File → Export to Image embeds the MRV molecule source in exported PNG, SVG, and JPEG files by default via Save source, and File → Import Image reopens editable structures from embedded MRV without using OSRA."
     }
   },
   "caveats": [

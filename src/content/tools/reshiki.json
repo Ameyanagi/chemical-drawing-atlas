@@ -730,6 +730,144 @@
         "image": "evidence/reshiki/f-color-highlight.webp",
         "caption": "A blue halo highlights part of Gly-Ala beneath the black bonds."
       }
+    },
+    "hydrogens": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/src/app/studio3d/structure/fragments.rs#L1913-L1974",
+      "note": "In the full desktop app’s 3D Studio, −H took benzene from 12 atoms to 6 and +H restored all 12. The 2D label setting only changes how implied hydrogens appear.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/reshiki/f-hydrogens.webp",
+        "caption": "3D Studio shows the six new bonded hydrogen atoms and the +H and −H controls."
+      }
+    },
+    "aromaticity": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/crates/model/src/chemistry/document/aromatic.rs#L55-L143",
+      "note": "Converted benzene between aromatic and alternating bonds in both directions. The InChIKey stayed the same.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/reshiki/f-aromaticity.webp",
+        "caption": "Benzene after switching the alternating bonds back to aromatic bonds."
+      }
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "source": "https://reshiki.com/developer/atom-labels/",
+      "note": "Numbered the 14 non-hydrogen atoms of caffeine from 1 to 14 without assigning reaction maps.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/reshiki/f-atom-numbering.webp",
+        "caption": "Atom numbers 1 through 14 on caffeine and the numbering controls."
+      }
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "source": "https://reshiki.com/guide/labels/#mark-racemic-and-relative-stereocentres",
+      "note": "Assigned two stereocenters to the same OR group, then changed the pair to AND. Both labels changed from or1 to and1.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/reshiki/f-enhanced-stereo.webp",
+        "caption": "Both stereocenters now belong to group and1."
+      }
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "source": "https://reshiki.com/developer/selection-cleanup/#clean-up-reaction",
+      "note": "Moved ethanol above the arrow, then ran Clean up reaction. It realigned the reactant and product and kept their roles.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/reshiki/f-reaction-cleanup.webp",
+        "caption": "Ethanol and acetaldehyde realigned around the arrow with their reaction roles intact."
+      }
+    },
+    "reaction-balance": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/crates/model/src/reactions/review.rs#L466",
+      "note": "The bundled MCP inspector accepted ethene hydrogenation and detected deficits of two H atoms and one O atom in two other supplied reactions. The Reaction roles panel does not check balance.",
+      "evidence": "tested"
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "source": "https://reshiki.com/developer/reactions/#import-and-export",
+      "note": "Pasting CCO>>CC=O placed ethanol and acetaldehyde on opposite sides of the arrow. The CLI also converted between reaction SMILES and RXN in both directions.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/reshiki/f-reaction-smiles.webp",
+        "caption": "The reaction from CCO>>CC=O and the Reaction SMILES export control."
+      }
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "source": "https://reshiki.com/guide/figures/#view-an-isotope-envelope",
+      "note": "The caffeine envelope showed five peaks, including 194.080376 Da at 100% and 195.082865 Da at 10.321%.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/reshiki/f-isotope-pattern.webp",
+        "caption": "The isotope envelope for caffeine with calculated masses and relative intensities."
+      }
+    },
+    "enumeration": {
+      "status": "yes",
+      "source": "https://reshiki.com/guide/generic-structures/#expand",
+      "note": "Expanding a repeat range produced chains with 6, 8 and 10 carbons. An atom list produced three benzyl halides with Cl, Br and I.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/reshiki/f-enumeration.webp",
+        "caption": "Three chain lengths generated from the repeat range."
+      }
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "source": "https://reshiki.com/guide/calculations/#run-a-calculation",
+      "note": "Optimized a stretched water molecule with GFN2-xTB from the command line. The geometry converged in six steps with a 0.106 Å RMS displacement.",
+      "evidence": "tested"
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/crates/io/src/chemistry/molfile.rs#L447-L476",
+      "note": "The desktop editor opened a V3000 caffeine file. The CLI returned the full reference InChIKey.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/reshiki/f-mol-v3000.webp",
+        "caption": "Caffeine opened from a V3000 MOL file, with its molecular identifiers."
+      }
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/src/app/import.rs#L413-L484",
+      "note": "Opened a two-record SD file. Ethanol and caffeine appeared together as separate structures with 17 atoms and 17 bonds in total.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/reshiki/f-multi-sdf.webp",
+        "caption": "Both records from Ethanol and caffeine.sdf on the same canvas."
+      }
+    },
+    "transparent-png": {
+      "status": "yes",
+      "source": "https://reshiki.com/guide/sharing/#choose-an-export",
+      "note": "Exported a 2,150 × 1,129 pixel PNG at 1,200 dpi. The alpha channel contained fully transparent and fully opaque pixels.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/reshiki/f-transparent-png.webp",
+        "caption": "The export panel shows a transparent background and 1,200 dpi resolution."
+      }
+    },
+    "editable-images": {
+      "status": "yes",
+      "source": "https://reshiki.com/developer/figure-export/#keep-the-drawing-editable-inside-a-picture",
+      "note": "Reopened the exported transparent PNG and recovered both structures, all 17 atoms and all 17 bonds. The exported MOL retained the reference molecular identities.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/reshiki/f-editable-images.webp",
+        "caption": "Reopening Atlas-Two-Transparent.png restored selectable atoms and bonds for both compounds."
+      }
+    },
+    "smarts": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/crates/io/src/chemistry/molfile/read/v2000.rs#L358-L360",
+      "note": "The 0.19.0 CLI rejects SMARTS input and the MOL reader rejects atom SMARTS queries. Internal query validation does not expose a SMARTS reader or writer."
     }
   },
   "caveats": [

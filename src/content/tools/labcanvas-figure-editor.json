@@ -2,7 +2,7 @@
   "id": "p73",
   "slug": "labcanvas-figure-editor",
   "name": "LabCanvas Figure Editor / MolDraw",
-  "rank": 110,
+  "rank": 112,
   "tier": "alternative",
   "tierReason": "Implemented molecular drawing and editable figure integration support publication-oriented 2D documents, with paid exports and documented vector output.",
   "summary": "Browser-based molecule and reaction drawing integrated with editable scientific figures.",
@@ -530,6 +530,36 @@
       "note": "Pro; built-in assistant edits figure objects; vendor claim.",
       "plan": "LabCanvas Pro",
       "planLevel": "paid"
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://www.labcanvas.com/moldraw/assets/index-Cm_g6Cro.js",
+      "note": "The 3D cleanup command minimizes the existing geometry when run again in 3D mode."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://www.labcanvas.com/moldraw/assets/index-Cm_g6Cro.js",
+      "note": "The Copy as menu writes MOL V3000 text to the clipboard."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://www.labcanvas.com/moldraw/assets/index-Cm_g6Cro.js",
+      "note": "The editor can import .sma and .smarts query files. The download menu also lists SMARTS."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://www.labcanvas.com/moldraw/assets/index-Cm_g6Cro.js",
+      "note": "Paste SMILES reads CCO>>CC=O as two participants and an arrow."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://www.labcanvas.com/moldraw/assets/RasterExportDialog-CC9nLqxI.js",
+      "note": "The figure export dialog and Copy as PNG support transparent backgrounds."
     }
   },
   "caveats": [

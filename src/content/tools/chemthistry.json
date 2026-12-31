@@ -2,7 +2,7 @@
   "id": "p49",
   "slug": "chemthistry",
   "name": "ChemThisTry",
-  "rank": 14,
+  "rank": 17,
   "tier": "alternative",
   "tierReason": "Its chemical structure editor and editable vector canvas can compose publication-grade chemical figures.",
   "summary": "A desktop and browser workspace for drawing chemical structures, viewing molecules, plotting data, and composing scientific figures.",
@@ -550,6 +550,42 @@
       "evidence": "docs",
       "source": "https://app.chemthistry.com/assets/Sketcher.js",
       "note": "Context-menu atom/bond highlights display; SVG and PNG exports omit them."
+    },
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/thisThisYoung/ChemThisTry/blob/v0.2.0/src/components/sketcher/Sketcher.tsx#L5720-L5721",
+      "note": "Sketcher top toolbar exposes separate Aromatize and Dearomatize buttons calling Ketcher structService to convert rings in both directions."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/thisThisYoung/ChemThisTry/blob/v0.2.0/src/components/sketcher/Sketcher.tsx#L4857-L4878",
+      "note": "Sketcher top toolbar exposes an explicit-hydrogens button that calls Ketcher toggleExplicitHydrogens to add explicit bonded hydrogens and remove them again."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/thisThisYoung/ChemThisTry/blob/v0.2.0/src/components/sketcher/Sketcher.tsx#L5122",
+      "note": "Sketcher left toolbox exposes the enhanced-stereo tool to assign and edit ABS, AND, and OR stereo groups on stereocenters."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/thisThisYoung/ChemThisTry/blob/v0.2.0/src/components/sketcher/Sketcher.tsx#L5015-L5029",
+      "note": "Sketcher writes V3000 MOL output via getMolfile('v3000'), and Sketcher and embed3d.ts read both V2000 and V3000 MOL input files."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/thisThisYoung/ChemThisTry/blob/v0.2.0/src/components/moleculer/Moleculer.tsx#L1844-L1847",
+      "note": "The 3D viewer loads successive SD records as frames. Generating coordinates for flat records can replace the set."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/thisThisYoung/ChemThisTry/blob/v0.2.0/src/components/moleculer/Moleculer.tsx#L4109-L4112",
+      "note": "Moleculer 3D viewer provides a transparent background toggle defaulting to on for PNG image export, and Canvas exports figures with a transparent background."
     }
   },
   "caveats": [
@@ -562,9 +598,9 @@
     "stars": 19,
     "checkedOn": "2026-12-31",
     "firstCommit": "2026-12-01",
-    "commits": 100,
+    "commits": 104,
     "contributors": 2,
-    "pushedAt": "2026-12-31T06:29:44Z",
+    "pushedAt": "2026-12-31T08:36:07Z",
     "archived": false
   },
   "hands": {

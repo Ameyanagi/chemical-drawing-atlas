@@ -1,13 +1,7 @@
 {
   "id": "p143",
-  "rank": 81,
+  "rank": 84,
   "features": {
-    "bonds-core": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "ui"
-    },
     "stereo-bonds": {
       "status": "yes",
       "source": null,
@@ -17,72 +11,6 @@
         "image": "evidence/bondsmith/f-stereo-bonds.webp",
         "caption": "Wedge, hash and wavy bond tools."
       }
-    },
-    "rings": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "ui"
-    },
-    "conformers": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "ui"
-    },
-    "chains": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "ui"
-    },
-    "templates": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "ui"
-    },
-    "keyboard-drawing": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "ui"
-    },
-    "reaction-arrows": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "ui"
-    },
-    "mechanism-arrows": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "ui"
-    },
-    "shapes": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "ui"
-    },
-    "journal-styles": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "ui"
-    },
-    "valence-check": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "ui"
-    },
-    "name-to-structure": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "ui"
     },
     "svg-export": {
       "status": "yes",
@@ -126,29 +54,371 @@
       "note": "Downloaded MOL V2000 for each structure. SDF import and export listed.",
       "evidence": "tested"
     },
-    "cdxml": {
-      "status": "partial",
-      "source": null,
-      "note": "CDXML export is listed. Import was not tested.",
-      "evidence": "ui"
-    },
-    "cdx": {
-      "status": "yes",
-      "source": null,
-      "note": "The browser lists CDX opening and binary CDX export.",
-      "evidence": "ui"
-    },
-    "png-export": {
-      "status": "partial",
-      "source": null,
-      "note": "Export offers 300, 600 and 1200 dpi settings.",
-      "evidence": "ui"
-    },
     "structure-to-name": {
       "status": "partial",
       "source": null,
       "note": "The inspector identified caffeine and paclitaxel by common name.",
       "evidence": "tested"
+    },
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L4082-L4098",
+      "note": "Draw and change single, double and triple bonds with the tool rail or hover keys."
+    },
+    "special-bonds": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/apps/desktop/src/App.tsx#L2637-L2665",
+      "note": "Quadruple and dashed bonds are available. The dative tool applies a dashed style, so a directional dative bond is unconfirmed."
+    },
+    "double-bond-side": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L4135-L4144",
+      "note": "With the pointer over a double bond, L, C and R choose left, center and right."
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/draw_ops.rs#L51-L60",
+      "note": "Stamp or fuse benzene, cyclopentadiene and saturated rings with three to eight atoms."
+    },
+    "conformers": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/draw_ops.rs#L342-L356",
+      "note": "Templates include chair and boat forms. Shift+F flips a chair."
+    },
+    "chains": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/draw_ops.rs#L178-L185",
+      "note": "Drag the chain tool to set the length of a zigzag chain with a live carbon count."
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-model/src/templates.rs#L16",
+      "note": "The built-in set includes heterocycles, ligands, protecting groups and amino acids."
+    },
+    "abbreviations": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/superatoms.rs#L486",
+      "note": "Groups including Ph, Boc and OMe carry structures for formula and mass calculations."
+    },
+    "atom-labels": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/draw_ops.rs#L1645-L1705",
+      "note": "Set elements, labels, charges and hydrogen isotopes directly. General isotope masses are retained on import."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L1805-L1855",
+      "note": "The Atom # toggle numbers the non-dummy atoms independently of reaction maps."
+    },
+    "radicals": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/apps/desktop/src/components/SchemeStylePanel.tsx#L758-L805",
+      "note": "Place radical dots and adjust the orientation and color of radical lobes."
+    },
+    "keyboard-drawing": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/apps/desktop/src/data/keymaps.ts#L150-L220",
+      "note": "Hover shortcuts apply elements, rings, bond orders and stereochemistry."
+    },
+    "selection-tools": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/draw_ops.rs#L297-L337",
+      "note": "Lasso selections can move, rotate and flip. Resize controls cover shapes and stamps."
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-model/src/scheme.rs#L526-L536",
+      "note": "Includes forward, equilibrium, resonance and retrosynthetic arrows."
+    },
+    "reaction-cleanup": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-ai/src/scheme_builder.rs#L845",
+      "note": "The assistant or MCP server lays out a new scheme. Rearranging a hand-drawn scheme in one command is unconfirmed."
+    },
+    "mechanism-arrows": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-model/src/scheme.rs#L533-L535",
+      "note": "Curved arrows and fishhooks have editable control points."
+    },
+    "reaction-data": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L2074-L2200",
+      "note": "Reaction SMILES import preserves reactant, agent and product graphs."
+    },
+    "atom-mapping": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/organic_ops.rs#L645-L720",
+      "note": "The engine matches atoms when comparing reaction steps. Manual map editing is unconfirmed."
+    },
+    "orbitals": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-model/src/scheme.rs#L567-L574",
+      "note": "Place oriented p-orbital lobes and adjust their color and angle."
+    },
+    "rich-text": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/apps/desktop/src/components/RichTextToolbar.tsx#L26-L97",
+      "note": "Captions support font changes, emphasis, subscripts and superscripts."
+    },
+    "shapes": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-model/src/scheme.rs#L617-L691",
+      "note": "Includes editable callouts, header bars and brackets for transition states and charged groups."
+    },
+    "align": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/scheme_ops.rs#L753-L775",
+      "note": "Align objects by edges or centers and distribute them horizontally or vertically."
+    },
+    "groups": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/draw_ops.rs#L382-L393",
+      "note": "Group canvas items to move them together or ungroup them to edit them separately."
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L3959",
+      "note": "Desktop Clean Up 2D uses RDKit CoordGen. The browser edition showed the command as unavailable."
+    },
+    "journal-styles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L1507-L1531",
+      "note": "Presets include ACS, RSC, Wiley, Nature Research and slides."
+    },
+    "custom-styles": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-model/src/style.rs#L39-L79",
+      "note": "Desktop loads TOML style files and stores overrides in documents. An in-app preset editor is unconfirmed."
+    },
+    "color": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/apps/desktop/src/components/SchemeStylePanel.tsx#L20-L35",
+      "note": "Set colors for individual atoms, bonds, arrows, stamps, outlines and text runs."
+    },
+    "color-highlight": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/apps/desktop/src/components/SchemeStylePanel.tsx#L36-L50",
+      "note": "Apply colored halos to atoms and translucent fills to rings."
+    },
+    "pages": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-render/src/si_pdf.rs#L1-L98",
+      "note": "The supporting information compiler produces multipage PDFs. Drawing uses one canvas per compound."
+    },
+    "tlc-tables": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/apps/desktop/src-tauri/src/v05_commands.rs#L320-L322",
+      "note": "The TLC editor has two to eight lanes, draggable spots and seven stain presets."
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-model/src/lint.rs#L621",
+      "note": "Checks include valence, formal charge, wedge stereochemistry and metal coordination."
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L1805-L1860",
+      "note": "Desktop uses RDKit to calculate R/S and E/Z descriptors."
+    },
+    "enhanced-stereo": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-model/src/import.rs#L752-L772",
+      "note": "V3000, CDX and CDXML preserve imported stereo groups. Assigning or editing groups in the editor is unconfirmed."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-rdkit-bridge/src/isotope.rs#L70-L401",
+      "note": "The isotope simulator calculates peak masses and relative intensities for a selected ion."
+    },
+    "properties": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-rdkit-bridge/src/descriptors.rs#L304",
+      "note": "The property panel calculates Crippen cLogP, Ertl polar surface area and drug-likeness estimates."
+    },
+    "name-to-structure": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-model/src/naming.rs#L105-L115",
+      "note": "An offline library resolves common names and CAS numbers. The parser also accepts systematic names."
+    },
+    "nmr-prediction": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/nmr-dsp/src/predict.rs",
+      "note": "Predicts proton and carbon-13 shifts from drawings and 3D conformers offline."
+    },
+    "markush": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/apps/desktop/src/data/keymaps.ts#L181-L183",
+      "note": "Supports generic substituents and R-group labels. The data model includes R-group tables, with no confirmed table editor."
+    },
+    "polymers": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/apps/desktop/src/canvas/DrawCanvas.tsx#L4552-L4575",
+      "note": "Imported repeat units retain metadata. The drawing tool places a visual bracket labeled n."
+    },
+    "biomolecules": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-model/src/helm.rs#L169",
+      "note": "Builds peptides and modified oligonucleotides from sequences or HELM notation."
+    },
+    "database-lookup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-lookup/src/federated.rs",
+      "note": "Open Lookup can query PubChem and ChEMBL when online search is enabled."
+    },
+    "geometry-optimization": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L10359-L10371",
+      "note": "Desktop refines newly generated conformers with MMFF94s or UFF. The browser uses a simpler model. Separate minimization of existing coordinates is unconfirmed."
+    },
+    "cdxml": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L6319",
+      "note": "Reads and writes CDXML files and supports CDXML text on the desktop clipboard."
+    },
+    "cdx": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L6314",
+      "note": "The Rust engine reads and writes binary CDX on desktop and in the browser."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-model/src/import.rs#L343",
+      "note": "Reads and writes V3000 connection tables through import and export."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L6205-L6270",
+      "note": "The first SD record opens on the active canvas. Additional molecules appear as separate entries in the study."
+    },
+    "inchi": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-ai/src/tools.rs#L4230-L4234",
+      "note": "The desktop MCP analyze_molecule tool returns full InChI strings and keys. The inspector exposes the key only."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L2074-L2200",
+      "note": "Reads both reactants>>products and reactants>agents>products and lays out the reaction."
+    },
+    "pdf-export": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-render/src/pdf.rs#L26-L36",
+      "note": "Exports vector PDF 1.4 with outlined text."
+    },
+    "png-export": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-render/src/png.rs#L37-L129",
+      "note": "The interface offers 300, 600 and 1,200 dpi PNG export. The MCP export uses 600 dpi."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-render/src/png.rs#L112-L118",
+      "note": "PNG export lets you choose white or transparent backgrounds."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L6276-L6306",
+      "note": "PNG, PDF and SVG exports can store an embedded scene that reopens as an editable drawing."
+    },
+    "clipboard-chemdraw": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-clipboard/src/types.rs#L1367-L1385",
+      "note": "Desktop copies CDX and CDXML. Paste skips binary CDX and looks for another compatible clipboard format."
+    },
+    "office": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-clipboard/src/emf_comment.rs#L20-L34",
+      "note": "Embedded scene data can travel in Office pictures for editing back in BondSmith. In-place DOCX updates are experimental."
+    },
+    "office-ole": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-clipboard/src/windows.rs#L6-L7",
+      "note": "The Windows implementation uses the clipboard without registering an OLE object server."
+    },
+    "ts-api": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-wasm/src/lib.rs#L78-L147",
+      "note": "The browser build exposes JavaScript bindings to the Rust engine. A separately documented SDK is unconfirmed."
+    },
+    "cli": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-cli/src/main.rs#L19-L91",
+      "note": "The command-line tool can compile supporting information as PDF, DOCX or LaTeX without opening the editor."
+    },
+    "mcp-agents": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-ai/src/tools.rs#L1870-L3318",
+      "note": "The desktop package includes a local MCP server for chemistry, reaction schemes, spectra and exports."
+    },
+    "embed": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/docs/site/developers/index.html#L422-L458",
+      "note": "The full WebAssembly build includes chemical drawing. A smaller build embeds read-only structures and spectra."
+    },
+    "ai-assistant": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/apps/desktop/src/components/AiAssistantDrawer.tsx#L195",
+      "note": "The desktop assistant can use configured cloud or local providers for drawing and analysis."
     }
   },
   "hands": {
@@ -209,7 +479,7 @@
   "website": "https://jameshyojaelee.github.io/BondSmith/app/",
   "repo": "https://github.com/jameshyojaelee/BondSmith",
   "docs": "https://jameshyojaelee.github.io/BondSmith/guide/",
-  "vendor": null,
+  "vendor": "James Hyojae Lee and contributors",
   "license": {
     "kind": "open-source",
     "spdx": "MIT",
@@ -230,41 +500,65 @@
     "offline": true
   },
   "engine": {
-    "rendering": null,
-    "chemistry": null,
-    "ui": null,
-    "source": null
+    "rendering": "chem-render",
+    "chemistry": "Rust with an RDKit bridge on desktop",
+    "ui": "React and TypeScript with Tauri on desktop",
+    "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/Cargo.toml"
   },
   "languages": [
-    "Rust"
+    "Rust",
+    "TypeScript"
   ],
   "caveats": [
     "The developer documents additional chemistry features for the desktop app. We used the browser edition."
   ],
   "github": {
     "url": "https://github.com/jameshyojaelee/BondSmith",
-    "stars": 17,
+    "stars": 18,
     "checkedOn": "2026-12-31",
     "firstCommit": "2026-12-20",
-    "commits": 112,
+    "commits": 113,
     "contributors": 2,
-    "pushedAt": "2026-12-30T17:25:45Z",
+    "pushedAt": "2026-12-31T06:55:58Z",
     "archived": false
   },
   "references": [
     "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/README.md",
     "https://jameshyojaelee.github.io/BondSmith/guide/",
-    "https://github.com/jameshyojaelee/BondSmith/commit/657335c1449c71f249d138b2472a187e1ec94c0e"
+    "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/CITATION.cff",
+    "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/apps/desktop/package.json",
+    "https://github.com/jameshyojaelee/BondSmith/releases/tag/v1.3.2",
+    "https://github.com/jameshyojaelee/BondSmith/releases/tag/v1.3.3"
   ],
-  "builtOn": null,
+  "builtOn": {
+    "relation": "original",
+    "editor": null,
+    "libraries": [
+      "RDKit"
+    ],
+    "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/Cargo.toml",
+    "note": "The desktop engine can use RDKit. The browser build runs the Rust engine in WebAssembly."
+  },
   "appKind": {
     "desktop": true,
     "web": true
   },
-  "embedding": null,
+  "embedding": {
+    "methods": [
+      "WebAssembly"
+    ],
+    "package": null,
+    "limit": "The viewer-only build is read-only.",
+    "how": "Use the full browser build for chemical drawing in an electronic lab notebook or course page."
+  },
   "video": null,
   "plans": [],
-  "renderer": null,
+  "renderer": {
+    "origin": "original",
+    "name": "chem-render",
+    "language": "Rust",
+    "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-render/src/lib.rs#L1-L4"
+  },
   "enginesChecked": false,
   "thirdParty": {
     "libraries": []

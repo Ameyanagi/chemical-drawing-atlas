@@ -2,7 +2,7 @@
   "id": "p69",
   "slug": "chemvas",
   "name": "Chemvas",
-  "rank": 33,
+  "rank": 35,
   "tier": "alternative",
   "tierReason": "Its implemented desktop canvas, scheme layout, annotations and vector exports support publication-grade 2D chemical drawing documents.",
   "summary": "Desktop editor for drawing molecular structures and reaction schemes and exporting publication figures.",
@@ -503,6 +503,30 @@
       "evidence": "docs",
       "source": "https://github.com/dhsohn/Chemvas/blob/v0.28.0/app/chemvas/ui/tools/hover_rendering.py#L35-L75",
       "note": "Colored hover halos are transient and excluded from figure exports."
+    },
+    "reaction-cleanup": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/dhsohn/Chemvas/blob/v0.36.0/app/chemvas/features/reaction_assembly/service.py#L17-L35",
+      "note": "The CDXML assembly API handles reaction layout. An interactive cleanup command for a drawn scheme is unconfirmed."
+    },
+    "mol-v3000": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/dhsohn/Chemvas/blob/v0.36.0/app/chemvas/core/molfile.py#L459-L461",
+      "note": "Explicitly refuses V3000 molfiles on import and limits MDL MOL support to a V2000 subset."
+    },
+    "multi-sdf": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/dhsohn/Chemvas/blob/v0.36.0/docs/REFERENCE.md#L298-L300",
+      "note": "Official reference documentation explicitly lists multi-molecule SDF import and export as unsupported in v0.36.0."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/dhsohn/Chemvas/blob/v0.36.0/app/chemvas/features/export/dialog.py#L31-L32",
+      "note": "Figure export dialog offers a Transparent background option (defaulting to transparent) for PNG exports."
     }
   },
   "caveats": [

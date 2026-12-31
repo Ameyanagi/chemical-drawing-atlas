@@ -2,7 +2,7 @@
   "id": "p07",
   "slug": "kingdraw",
   "name": "KingDraw",
-  "rank": 120,
+  "rank": 121,
   "tier": "alternative",
   "tierReason": "Standalone drawing tools, reaction schemes, ACS styling, vector SVG export and editable Office objects support publication figures.",
   "summary": "Desktop and mobile chemical drawing software for preparing molecular structures, reaction schemes, and scientific figures.",
@@ -509,6 +509,12 @@
       "note": "Word double-click opens KingDraw; edits synchronize to embedded Office object.",
       "plan": "Personal 3.0 / Free mobile",
       "planLevel": "free"
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.kingdraw.com/bookpc?name=2-16",
+      "note": "Exports MOL V3000 connection table text via Edit → Copy as → MOL V3000 in KingDraw PC alongside MOL V2000 and SMILES. V3000 file import is not explicitly detailed separately from MOL opening."
     }
   },
   "caveats": [

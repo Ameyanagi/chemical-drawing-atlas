@@ -2,7 +2,7 @@
   "id": "p57",
   "slug": "chemistry-draw",
   "name": "Chemistry Draw",
-  "rank": 99,
+  "rank": 100,
   "tier": "alternative",
   "tierReason": "The desktop editor combines chemical drawing, captions, shapes, ACS styling and vector SVG export for publication figures.",
   "summary": "An offline desktop editor for chemical structures, reactions and biomolecules, built around Ketcher.",

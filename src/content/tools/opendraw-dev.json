@@ -1,6 +1,6 @@
 {
   "id": "p144",
-  "rank": 49,
+  "rank": 50,
   "features": {
     "cli": {
       "status": "yes",
@@ -171,6 +171,42 @@
       "source": null,
       "note": "The toolbar includes solid, hashed and hollow wedges.",
       "evidence": "ui"
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/opendraw-dev/opendraw/blob/d0c3d655c39286b59bad4f4f90a255f94be8ff0d/index.html#L2860",
+      "note": "Structure → Show atom numbers displays sequential atom numbers across molecules, alongside per-atom custom numbers via apostrophe."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/opendraw-dev/opendraw/blob/d0c3d655c39286b59bad4f4f90a255f94be8ff0d/index.html#L2334",
+      "note": "Clean up reaction layout (Shift+X) and Clean up structures and reaction (Shift+Ctrl+K) arrange reactants and products around reaction arrows in one command."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/opendraw-dev/opendraw/blob/d0c3d655c39286b59bad4f4f90a255f94be8ff0d/index.html#L1022",
+      "note": "Calculates m/z values and relative abundances for multiple isotope peaks across ion adducts in the sidebar and compound info panel."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/opendraw-dev/opendraw/blob/d0c3d655c39286b59bad4f4f90a255f94be8ff0d/cli/lib/engine.js#L148",
+      "note": "The CLI and embed API accept V3000 input through RDKit. Desktop Open and MOL export use V2000."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/opendraw-dev/opendraw/blob/d0c3d655c39286b59bad4f4f90a255f94be8ff0d/index.html#L2988-L2991",
+      "note": "Save As dialog offers a Transparent background checkbox for PNG export, and the CLI accepts --transparent."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/opendraw-dev/opendraw/blob/d0c3d655c39286b59bad4f4f90a255f94be8ff0d/index.html#L2991",
+      "note": "Exported PNG files embed OpenDraw document JSON in a ZMDraw text chunk and reopen as editable atoms and bonds through File → Open."
     }
   },
   "hands": {

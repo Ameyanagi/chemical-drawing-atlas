@@ -2,7 +2,7 @@
   "id": "p04",
   "slug": "marvin-cloud",
   "name": "Marvin Cloud",
-  "rank": 123,
+  "rank": 119,
   "tier": "alternative",
   "tierReason": "Its standalone editor combines chemical structures, reaction schemes, rich text, shapes, journal styles and SVG export for publication figures.",
   "summary": "Browser-based chemical drawing software for publication figures, reaction schemes, and chemical property calculations.",
@@ -543,6 +543,54 @@
       "note": "Atom and bond highlighting, distinct from foreground coloring.",
       "plan": "Marvin Cloud",
       "planLevel": "paid"
+    },
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://marvincloud.marvin.cxn.io/assets/marvin-editor-Dp0b7g2K.js",
+      "note": "Alt+K or Option+K switches the selected ring between aromatic and Kekulé bonds."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin_shortcuts-and-tricks.html#canvas-context-shortcuts",
+      "note": "Ctrl/Cmd + Shift + h runs Add or remove explicit H in the Marvin Cloud web editor via the Marvin Backend hydrogenize service."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apidocs.chemaxon.com/marvinpro/interfaces/api_marvinVisualizationSettings.VisualizationSettings.html#atomNumbersVisible",
+      "note": "Supports displaying atom numbers on the canvas via atomNumbersVisible separately from reaction atomMapsVisible, with IUPAC atom numbering backed by iupacNumberingServiceURL."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin_shortcuts-and-tricks.html#general-shortcuts",
+      "note": "Dedicated Clean up reaction command (Ctrl/Cmd + Shift + x) arranges reaction schemes in the Marvin Cloud web editor."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://marvincloud.marvin.cxn.io/assets/marvin-editor-Dp0b7g2K.js",
+      "note": "The Enhanced Stereo menu assigns and edits numbered AND and OR groups."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://marvincloud.marvin.cxn.io/",
+      "note": "Marvin Cloud 1.3.14 includes Markush structures and enumerations, backed by the Marvin enumeration web service."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://marvincloud.marvin.cxn.io/assets/marvin-editor-Dp0b7g2K.js",
+      "note": "Export supports MDL Molfile V3000 through the conversion service."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://marvincloud.marvin.cxn.io/assets/marvin-editor-Dp0b7g2K.js",
+      "note": "Copy as SMARTS writes query patterns from the editor."
     }
   },
   "caveats": [

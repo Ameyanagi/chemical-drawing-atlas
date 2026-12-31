@@ -2,7 +2,7 @@
   "id": "p17",
   "slug": "chemstitch",
   "name": "ChemStitch",
-  "rank": 132,
+  "rank": 133,
   "tier": "alternative",
   "tierReason": "Its standalone editor produces publication figures with ACS presets, vector SVG, high-resolution PNG, and structured reaction documents.",
   "summary": "A browser-based chemical drawing editor for publication figures, property calculations, and AI-assisted structure and reaction analysis.",
@@ -477,6 +477,24 @@
       "note": "Generates structures; Standard or verified Student after trial.",
       "plan": "Student",
       "planLevel": "account"
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.chemstitch.ai/docs/file-formats",
+      "note": "Documents both import and export of MOL V3000 (.mol) files."
+    },
+    "multi-sdf": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://www.chemstitch.ai/docs/file-formats",
+      "note": "SDF import explicitly loads only the first molecule from a multi-molecule SD file and displays a 'Loaded molecule 1 of N' notification."
+    },
+    "transparent-png": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://www.chemstitch.ai/docs/publication-export",
+      "note": "All publication and custom PNG exports force a white background with black bonds regardless of dark mode."
     }
   },
   "caveats": [

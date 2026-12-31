@@ -2,7 +2,7 @@
   "id": "p113",
   "slug": "ai-chemical-drawing",
   "name": "AI Chemical Drawing (CubicZnS)",
-  "rank": 37,
+  "rank": 39,
   "tier": "alternative",
   "tierReason": "The end-user app combines a full manual Ketcher editor, reaction drawing, styled text and SVG export for publication figures.",
   "summary": "A local web app for drafting molecules and reactions with AI, editing them in Ketcher, and exporting structures.",
@@ -508,6 +508,24 @@
       "evidence": "docs",
       "source": "https://github.com/epam/ketcher/blob/f4f013e1855b71b0cbd37fc79d55b0cbe51c2371/documentation/help.md#highlighting-atoms-and-bonds",
       "note": "Embedded Ketcher highlights selected atoms and bonds in eight colors."
+    },
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/CubicZnS/ai-chemical-drawing/blob/d07af9cb02e79df13e93afc6d415217b091c7bf9/lib/use-ketcher.ts#L205-L213",
+      "note": "The host converts aromatic bonds to alternating bonds on load. The toolbar offers Aromatize to reverse the conversion."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/CubicZnS/ai-chemical-drawing/blob/d07af9cb02e79df13e93afc6d415217b091c7bf9/lib/use-ketcher.ts#L234-L242",
+      "note": "The export panel calls the embedded editor’s V3000 MOL writer."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/CubicZnS/ai-chemical-drawing/blob/d07af9cb02e79df13e93afc6d415217b091c7bf9/README.md#L61-L82",
+      "note": "Reads reaction SMILES (reactants → agents → products) from AI generation into Ketcher via setMolecule() and writes reaction SMILES output through Copy SMILES (ketcher.getSmiles())."
     }
   },
   "caveats": [

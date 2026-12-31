@@ -1,6 +1,6 @@
 {
   "id": "p153",
-  "rank": 86,
+  "rank": 88,
   "features": {
     "smiles": {
       "status": "partial",
@@ -99,6 +99,54 @@
       "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/README.md",
       "note": null,
       "evidence": "ui"
+    },
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/src/openchem/app/main_window.py#L3294-L3298",
+      "note": "Structure → Aromatize and Structure → Dearomatize invoke the embedded Ketcher commands to convert aromatic rings between aromatic and Kekule alternating bond forms in both directions."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/src/openchem/app/main_window.py#L3320-L3324",
+      "note": "Structure → Add/Remove Explicit Hydrogens and View → 2D Structure Display → Toggle Explicit Hydrogens invoke the embedded Ketcher command to add explicit bonded hydrogens and remove them again."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/src/openchem/app/main_window.py#L3931-L3970",
+      "note": "View → 2D Structure Display → Atom Numbers overlays either molfile-order drawing atom numbers or IUPAC locants beside atoms on the 2D canvas."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/src/openchem/app/main_window.py#L3822-L3873",
+      "note": "Embedded Ketcher drawing controls assign and edit ABS, AND, and OR stereo groups on stereocenters, paired with View → 2D Structure Display options for stereo flags and stereo group labels."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/src/openchem/chem/mass_spectrum.py#L80-L120",
+      "note": "Built-in Mass Spectrum calculator computes multi-peak isotope masses and relative intensities across the isotope envelope from natural isotopic abundances."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/src/openchem/chem/conformer_providers.py#L191-L210",
+      "note": "Structure → Generate Conformers optimizes 3D conformers with RDKit MMFF force-field energy minimization, and Tools → ORCA Geometry Optimization runs external ORCA optimization."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/src/openchem/chem/io_backends.py#L31-L40",
+      "note": "Reads V2000 and V3000 MOL and SDF input files through RDKit MolFromMolFile and SDMolSupplier. Output via MolToMolFile and SDWriter writes V2000 by default and switches to V3000 when RDKit requires V3000 features."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/src/openchem/chem/io_backends.py#L31-L40",
+      "note": "File → Import Molecule reads all records from a multi-record SDF input file via SDMolSupplier and adds each molecule to the project. Export writes one molecule per SDF file."
     }
   },
   "hands": {

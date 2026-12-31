@@ -2,7 +2,7 @@
   "id": "p37",
   "slug": "open-babel",
   "name": "Open Babel",
-  "rank": 106,
+  "rank": 107,
   "tier": "related",
   "tierReason": "Open Babel converts chemical data and generates depictions, but its conversion GUI does not provide ChemDraw-style drawing document authoring.",
   "summary": "A chemical data conversion toolkit for translating file formats, analyzing molecules, and generating molecular depictions.",
@@ -52,7 +52,7 @@
   ],
   "github": {
     "url": "https://github.com/openbabel/openbabel",
-    "stars": 1425,
+    "stars": 1426,
     "checkedOn": "2026-12-31",
     "firstCommit": "2001-11-27",
     "commits": 6625,

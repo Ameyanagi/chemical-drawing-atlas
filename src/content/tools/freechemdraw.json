@@ -2,7 +2,7 @@
   "id": "p16",
   "slug": "freechemdraw",
   "name": "FreeChemDraw",
-  "rank": 16,
+  "rank": 20,
   "tier": "alternative",
   "tierReason": "Users can compose 2D structures and reaction schemes with text and export vector SVG figures.",
   "summary": "A free browser workspace for drawing chemical structures and reactions, converting names, calculating properties, and exporting figures.",

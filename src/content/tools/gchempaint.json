@@ -2,7 +2,7 @@
   "id": "p95",
   "slug": "gchempaint",
   "name": "GChemPaint",
-  "rank": 119,
+  "rank": 123,
   "tier": "alternative",
   "tierReason": "A standalone document editor with structures, reaction schemes, text, printing and vector export can produce publication figures.",
   "summary": "Desktop editor for drawing two-dimensional chemical structures, reaction schemes and mechanisms.",

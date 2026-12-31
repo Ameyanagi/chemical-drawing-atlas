@@ -2,7 +2,7 @@
   "id": "p27",
   "slug": "openchemlib-js-editor",
   "name": "OpenChemLib JS editor",
-  "rank": 48,
+  "rank": 47,
   "tier": "embeddable",
   "tierReason": "It is primarily an embeddable browser structure and reaction editor with a documented JavaScript API.",
   "summary": "Embeddable browser editor for drawing molecular structures and reactions using the OpenChemLib chemistry library.",
@@ -519,6 +519,60 @@
       "evidence": "docs",
       "source": "https://cheminfo.github.io/openchemlib-js/classes/Molecule.html#setbondbackgroundhiliting",
       "note": "API supports colored bond backgrounds in structure depictions."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/cheminfo/openchemlib-js/blob/v9.26.0/lib/index.d.ts#L726",
+      "note": "The JavaScript API adds and removes bonded hydrogens on the editor’s molecule. Call moleculeChanged to refresh the canvas."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/cheminfo/openchemlib-js/blob/v9.26.0/lib/index.d.ts#L3136-L3139",
+      "note": "The documented Molecule.toSVG DepictorOptions API supports showAtomNumber independently of showMapping. Inside CanvasEditor, the popup item Show Atom & Bond Numbers is disabled behind if (false)."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/cheminfo/openchemlib-js/blob/v9.26.0/src/com/actelion/research/gwt/chemlib/com/actelion/research/gui/editor/GenericEditorArea.java#L3234-L3282",
+      "note": "Clicking Cleanup in reaction mode runs cleanupMultiFragmentCoordinates to regenerate 2D coordinates for each reactant and product and space them horizontally around the reaction arrow."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/cheminfo/openchemlib-js/blob/v9.26.0/src/com/actelion/research/gwt/chemlib/com/actelion/research/gui/editor/GenericEditorToolbar.java#L67-L87",
+      "note": "Built-in ESR toolbar tools assign and edit ABS, AND (&) and OR (or) stereo groups with group numbers on stereocenters, paired with Molecule.setAtomESR and setBondESR in the JS API."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/cheminfo/openchemlib-js/blob/v9.26.0/lib/index.d.ts#L3960-L3994",
+      "note": "The JavaScript API can minimize coordinates with MMFF94, MMFF94s or MMFF94s+ and report the total energy."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/cheminfo/openchemlib-js/blob/v9.26.0/lib/index.d.ts#L673-L676",
+      "note": "Reads and writes MDL V3000 connection tables via the documented JS API (both input and output): Molecule.fromMolfile parses V2000 or V3000 and Molecule.toMolfileV3() writes V3000."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/cheminfo/openchemlib-js/blob/v9.26.0/lib/index.d.ts#L3475-L3508",
+      "note": "In JavaScript, SDFileParser reads successive records and CanvasEditor.setMolecule displays each one."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/cheminfo/openchemlib-js/blob/v9.26.0/lib/index.d.ts#L2876-L2882",
+      "note": "Reads and writes SMARTS query patterns via the documented JS API (both input and output): SmilesParser and Molecule.fromSmiles accept smartsMode 'smarts' or 'guess', and Molecule.toSmarts() writes SMARTS."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/cheminfo/openchemlib-js/blob/v9.26.0/lib/index.d.ts#L3188-L3205",
+      "note": "Reads and writes reaction SMILES via the documented JS API (Reaction.fromSmiles, SmilesParser.parseReaction and Reaction.toSmiles, both input and output) for CanvasEditor.setReaction and getReaction."
     }
   },
   "caveats": [

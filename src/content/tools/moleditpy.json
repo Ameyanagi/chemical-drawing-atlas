@@ -2,7 +2,7 @@
   "id": "p70",
   "slug": "moleditpy",
   "name": "MoleditPy",
-  "rank": 32,
+  "rank": 33,
   "tier": "alternative",
   "tierReason": "It provides implemented 2D structure drawing and vector SVG export, with publication-figure layout tools available through Reaction Sketcher.",
   "summary": "A desktop editor for drawing chemical structures, editing 3D molecules, and preparing computational chemistry inputs.",
@@ -557,6 +557,42 @@
       "evidence": "docs",
       "source": "https://github.com/HiroYokoyama/moleditpy_reaction_sketcher_plugin/blob/0f39338474011e01b294bf94d23365416963016a/reaction_sketcher/patcher.py#L1214-L1226",
       "note": "Reaction Sketcher plugin adds selection halos; PNG/SVG exports remove them."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/HiroYokoyama/python_molecular_editor/blob/v5.5.0/moleditpy/src/moleditpy/ui/edit_actions_logic.py#L648-L845",
+      "note": "Edit menu commands add explicit bonded hydrogen atoms from implicit valences and remove explicit hydrogens again while preserving stereocenter configurations."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/HiroYokoyama/python_molecular_editor/blob/v5.5.0/manual/manual.md#L381-L385",
+      "note": "View → 3D Atom Info Display shows 0-based or 1-based atom indices (RDKit Index, Original ID, or XYZ Index) above atoms in the 3D view. Display is in the 3D viewport."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/HiroYokoyama/python_molecular_editor/blob/v5.5.0/manual/manual.md#L261-L264",
+      "note": "Edit → Optimize 3D (Ctrl+L) and the Optimize 3D button minimize 3D coordinates using MMFF94s, MMFF94, or UFF force fields after initial 2D-to-3D conversion."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/HiroYokoyama/python_molecular_editor/blob/v5.5.0/moleditpy/src/moleditpy/core/molecular_data.py#L104-L108",
+      "note": "Reads V3000 MOL and SDF input files and writes V3000 MOL output automatically when a structure exceeds 999 atoms or bonds or contains dative bonds to metals."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/HiroYokoyama/python_molecular_editor/blob/v5.5.0/moleditpy/src/moleditpy/ui/sdf_record_dialog.py#L32-L55",
+      "note": "Importing a multi-record SDF opens a Select Molecule dialog listing entries by record number, name, and formula so the user can load a chosen record. Read support via record selector."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/HiroYokoyama/python_molecular_editor/blob/v5.5.0/moleditpy/src/moleditpy/ui/export_logic.py#L741-L803",
+      "note": "Both 2D and 3D PNG exports prompt the user to save with a transparent background."
     }
   },
   "caveats": [

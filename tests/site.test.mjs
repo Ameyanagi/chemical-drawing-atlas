@@ -193,7 +193,7 @@ test('ReShiki drawings and feature pictures all come from the current release', 
     ['simple', 'ok', 'match'], ['complex', 'ok', 'match'], ['threed', 'ok', 'match'],
   ]);
   const shots = Object.values(reshiki.features).filter((value) => value.shot);
-  assert(shots.length >= 59);
+  assert(shots.length >= 71);
   assert(shots.every(({ shot, testedVersion }) => !shot.fromRun && !testedVersion));
   assert(!reshiki.hands.canvasFromRun && reshiki.hands.canvasLight && reshiki.hands.canvasDark);
   const page = await fs.readFile(path.join(root, 'tools/reshiki/index.html'), 'utf8');
@@ -218,23 +218,96 @@ test('Benchmark notes identify the five December measurements separately from th
 
 test('The ReShiki comparison reflects the 0.19.0 checks and separates documented support from tests', async () => {
   const { features: results } = tools.find((tool) => tool.slug === 'reshiki');
-  const documented = new Set(['image-to-structure', 'ai-assistant', 'office-ole', 'plugins']);
-  for (const { id } of features) {
-    const result = results[id];
-    assert.equal(result.status, id === 'plugins' ? 'no' : 'yes', id);
-    assert.equal(result.evidence, documented.has(id) ? 'docs' : 'tested', id);
+  for (const id of ['image-to-structure', 'ai-assistant', 'office-ole']) {
+    assert.equal(results[id].status, 'yes', id);
+    assert.equal(results[id].evidence, 'docs', id);
+  }
+  assert.equal(results.plugins.status, 'no');
+  assert.equal(results.plugins.evidence, 'docs');
+  assert.equal(results.smarts.status, 'no');
+  assert.equal(results.smarts.evidence, 'source');
+  assert(Object.values(results).filter((r) => r.status === 'yes' && r.evidence === 'tested').length >= 75);
+  for (const [id, result] of Object.entries(results)) {
     assert.equal(result.testedVersion, undefined, id);
-    assert.doesNotMatch(result.note, /nightly/, id);
+    assert.doesNotMatch(result.note ?? '', /nightly/, id);
   }
   assert.match(results.office.note, /Word for Mac/);
   assert.match(results.plugins.source, /v0\.19\.0\/docs\/feature-status\.md/);
+  assert.match(results.smarts.source, /v0\.19\.0\/crates\/io\//);
+  assert.match(results['reaction-balance'].note, /MCP/);
+  assert.match(results.hydrogens.note, /3D Studio/);
   const compare = await fs.readFile(path.join(root, 'compare/index.html'), 'utf8');
   const rows = compare.split('<tr data-row>').slice(1);
   assert.equal(rows.length, features.length);
   for (const row of rows) {
     const id = row.match(/href="[^"]*\/features\/([^/]+)\//)?.[1];
-    assert.equal(row.match(/data-tool="reshiki" data-value="(\w+)"/)?.[1], results[id].status, id);
+    assert.equal(row.match(/data-tool="reshiki" data-value="(\w+)"/)?.[1], results[id]?.status ?? 'unknown', id);
   }
+});
+
+test('The extra checks have evidence pages and agree with every comparison column', async () => {
+  const ids = [
+    'aromaticity', 'hydrogens', 'atom-numbering', 'enhanced-stereo', 'reaction-cleanup', 'reaction-balance',
+    'reaction-smiles', 'isotope-pattern', 'enumeration', 'geometry-optimization', 'smarts', 'mol-v3000',
+    'multi-sdf', 'editable-images', 'transparent-png',
+  ];
+  const compare = await fs.readFile(path.join(root, 'compare/index.html'), 'utf8');
+  const rows = compare.split('<tr data-row>').slice(1).map((row) => row.split('</tr>')[0]);
+  const compared = tools.filter((tool) => tool.tier !== 'related');
+  for (const id of ids) {
+    const feature = features.find((item) => item.id === id);
+    const page = await fs.readFile(path.join(root, 'features', id, 'index.html'), 'utf8');
+    assert(page.includes(feature.name), id);
+    assert(compared.filter((tool) => tool.features[id]?.status === 'yes').length >= 2, id);
+    const row = rows.find((item) => item.includes(`/features/${id}/`));
+    const marks = new Map(Array.from(row.matchAll(/data-tool="([^"]+)" data-value="(\w+)"/g), ([, slug, status]) => [slug, status]));
+    for (const tool of compared) {
+      assert.equal(marks.get(tool.slug), tool.features[id]?.status ?? 'unknown', `${id} for ${tool.name}`);
+    }
+  }
+});
+
+test('The four suggested editors keep their own versions, evidence and structure checks', () => {
+  const bySlug = (slug) => tools.find((tool) => tool.slug === slug);
+  for (const [slug, version] of [['bondsmith', 'v1.3.3'], ['formchem', 'v0.19.1'], ['chem-illustrator', 'v0.1.402'], ['lone-pair', null]]) {
+    const tool = bySlug(slug);
+    assert.equal(tool.version.name, version, slug);
+    assert.equal(tool.hands.testedVersion?.replace(/^v/, '') ?? null, version?.replace(/^v/, '') ?? null, slug);
+    assert.deepEqual(tool.hands.captures.map(({ structure }) => structure), ['match', 'match', 'match'], slug);
+    assert(tool.hands.captures.every(({ image, result }) => image && result === 'ok'), slug);
+  }
+  const lonePair = bySlug('lone-pair');
+  assert.equal(lonePair.github, null, 'The MCP connector is separate from the editor');
+  assert.match(lonePair.features['mcp-agents'].source, /github\.com\/saadnaseem\/lonepair\.app\//);
+  assert.equal(lonePair.features['editable-images'].evidence, 'tested');
+  assert.equal(lonePair.features['geometry-optimization'].status, 'partial');
+  assert.equal(bySlug('formchem').features['geometry-optimization'].evidence, 'tested');
+  const chemweave = bySlug('chem-illustrator');
+  assert.equal(chemweave.features['reaction-balance'].evidence, 'tested');
+  assert.equal(chemweave.features['atom-numbering'].status, 'partial');
+  assert.match(chemweave.hands.measuredVersion, /^5 Nov 2026,/);
+  assert.match(chemweave.features['stereo-perception'].testedVersion, /^0\.1\.388 on 31 Dec 2026,/);
+  assert.equal(bySlug('bondsmith').features['clipboard-chemdraw'].status, 'partial');
+});
+
+test('Reaction and file checks distinguish direct results, loss of query meaning and earlier screenshots', () => {
+  const bySlug = (slug) => tools.find((tool) => tool.slug === slug).features;
+  const chemDraw = bySlug('chemdraw');
+  const ketcher = bySlug('ketcher');
+  for (const results of [chemDraw, ketcher]) {
+    for (const id of ['aromaticity', 'reaction-smiles']) {
+      assert.equal(results[id].status, 'yes', id);
+      assert.equal(results[id].evidence, 'tested', id);
+      assert.equal(results[id].testedVersion, undefined, id);
+    }
+  }
+  assert.equal(chemDraw['reaction-cleanup'].evidence, 'tested');
+  assert.equal(ketcher.smarts.status, 'partial');
+  assert.equal(ketcher.smarts.evidence, 'tested');
+  assert.match(ketcher.smarts.note, /\[#6;x4\]/);
+  const molTouch = bySlug('moltouch');
+  assert.equal(molTouch['transparent-png'].evidence, 'tested');
+  assert.match(molTouch['mol-sdf'].shot.fromRun, /5 Nov 2026/);
 });
 
 test('The issue submissions and the two OpenDraw projects keep distinct, checked runs', () => {

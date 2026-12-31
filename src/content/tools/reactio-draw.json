@@ -2,7 +2,7 @@
   "id": "p11",
   "slug": "reactio-draw",
   "name": "Reactio Draw",
-  "rank": 4,
+  "rank": 6,
   "tier": "alternative",
   "tierReason": "It creates standalone chemical drawing documents with reaction schemes, styled captions, vector figures and editable Office output.",
   "summary": "An editor for drawing chemical structures, reaction schemes and publication figures.",
@@ -620,6 +620,78 @@
       "evidence": "docs",
       "source": "https://github.com/Paivel/reactio-draw/blob/92d4c7cf7abf1f8bf0b738bd3dc5a41f53b07734/Local%20API.txt#L281",
       "note": "Atom halos and bond bands support adjustable colors and width."
+    },
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L19821-L19855",
+      "note": "Converts alternating bonds to aromatic bonds. Reverse conversion to alternating bonds is implemented for six-membered rings."
+    },
+    "hydrogens": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L92183",
+      "note": "Local API setAtom with explicitH adds a single explicit bonded hydrogen on a chosen atom. No molecule-wide add or remove explicit hydrogens command is present."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L49797-L49825",
+      "note": "Assigns automatic IUPAC locants through Analysis → Name → Numbering and manual sequential numbers through By hand, independent of reaction maps."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L3520",
+      "note": "Clean Up Reaction (Ctrl+Shift+X) arranges reactants, arrows, reagent captions, and products in one step."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L3526",
+      "note": "Toolbar Stereo group control assigns abs, AND (&N), and OR (orN) groups across selected stereocenters and exchanges them via MDL V3000, CXSMILES, and CDXML."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L25764-L25780",
+      "note": "Computes peak m/z values and relative abundances from IUPAC and NIST natural isotope data and renders the pattern in the Analysis panel and Local API."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L24713-L24722",
+      "note": "Expands Markush R-group lists written as text on the sheet into distinct structures via the Analysis panel and Local API enumerate command."
+    },
+    "geometry-optimization": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L64465-L64512",
+      "note": "The 3D shape and coordinate export commands minimize new conformers with MMFF94s+. Independent minimization is unconfirmed."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L61533-L61567",
+      "note": "Reads and writes V3000 MOL and SDF connection tables, using V3000 output for enhanced stereo groups, haptic attachments, and molecules over 999 atoms or bonds."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L65150-L65171",
+      "note": "Opens multi-record SD files by splitting on $$$$ delimiters and loading all V2000 or V3000 records onto the sheet. SDF export writes one record per compound."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L26822-L26838",
+      "note": "Reads reaction SMILES with → separators on paste or file open and writes reaction SMILES with >> separators and optional CXSMILES extensions."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L53325-L53363",
+      "note": "Copy as a picture and the local API can produce transparent PNGs. File export uses a white background."
     }
   },
   "caveats": [

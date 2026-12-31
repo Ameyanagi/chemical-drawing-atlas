@@ -2,7 +2,7 @@
   "id": "p46",
   "slug": "penzene",
   "name": "Penzene",
-  "rank": 6,
+  "rank": 12,
   "tier": "alternative",
   "tierReason": "Its desktop editor produces publication figures with reaction schemes, journal styles, page layout and vector exports.",
   "summary": "A native desktop editor for chemical structures, reaction schemes and publication figures.",
@@ -542,6 +542,78 @@
       "evidence": "docs",
       "source": "https://github.com/JamesOBrien2/penzene/blob/083d83a603e12cefb1d328d01dd9f05f10754bf9/src/Canvas.cpp#L726",
       "note": "Selection halos highlight atoms and bonds only in the editor."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/docs/chemistry.md#L65",
+      "note": "Structure → Add Explicit Hydrogens and Remove Explicit Hydrogens add or remove bonded hydrogen atoms across the drawing."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/docs/chemistry.md#L75-L76",
+      "note": "Format → Atom Numbers displays atom indices across molecules, independent of reaction atom-map numbers entered with apostrophe."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/docs/figures.md#L101-L102",
+      "note": "Arrange → Arrange Scheme lines up reactants, reaction arrows, agents, and products in one command."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/docs/drawing.md#L62-L64",
+      "note": "Context menu Stereo Group assigns Absolute, And n, and Or n groups on stereocenters with CXSMILES and V3000 MOL export."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/docs/chemistry.md#L27-L31",
+      "note": "View → Mass Spec Panel calculates isotope peak m/z values and relative abundances for [M], [M+H]+, [M+Na]+, and [M-H]- with CSV export."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/docs/python-api.md#L23-L35",
+      "note": "The Python API expands scaffold R-groups and writes the library to a multirecord SD file."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/docs/files.md#L6",
+      "note": "Reads and writes V2000 and V3000 MOL and SDF files, writing V3000 for enhanced stereo groups, coordinate bonds, and variable attachments."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/docs/files.md#L6",
+      "note": "Opens every record of a multi-record SDF laid out in a grid and saves one SDF record per molecule."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/docs/drawing.md#L96",
+      "note": "Reads SMARTS queries in Edit → Find Substructure (Ctrl+F) and writes SMARTS via Edit → Copy As → SMARTS."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/docs/files.md#L8",
+      "note": "Reads single-step and multi-step reaction SMILES on paste or open and writes reaction SMILES via Edit → Copy As → Reaction SMILES."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/docs/figures.md#L44",
+      "note": "Edit → Preferences selects a clear transparent or white background for exported PNG images."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/src/Render.cpp#L1308-L1350",
+      "note": "Exported PNG, SVG, and PDF files embed Penzene document JSON and reopen as editable atoms and bonds through File → Open."
     }
   },
   "caveats": [

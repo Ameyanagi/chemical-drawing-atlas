@@ -2,7 +2,7 @@
   "id": "p130",
   "slug": "moleculesketch",
   "name": "MoleculeSketch",
-  "rank": 129,
+  "rank": 130,
   "tier": "alternative",
   "tierReason": "Standalone chemical drawing documents support structures, reactions, annotations and vector PDF/SVG export for publication figures.",
   "summary": "A macOS and iPad app for drawing chemical structures, reaction schemes, and figures.",

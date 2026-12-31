@@ -2,7 +2,7 @@
   "id": "p109",
   "slug": "mychemise",
   "name": "MyChemise",
-  "rank": 101,
+  "rank": 102,
   "tier": "alternative",
   "tierReason": "The standalone application draws chemical structures, text and shapes. Its MOL reader lost bonds in both tests.",
   "summary": "A legacy Java editor for 2D structures and animated reaction presentations, distributed as an applet and a standalone program.",

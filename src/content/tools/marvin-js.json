@@ -560,6 +560,54 @@
       "note": "Colored atom/bond patches through API.",
       "plan": "Marvin JS",
       "planLevel": "paid"
+    },
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin-js_general-toolbar-top-toolbar.html#aromatize-and-dearomatize",
+      "note": "Aromatize and Dearomatize toggles selected rings or the whole structure between aromatic and Kekulé forms. Requires JChem Web Services."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin-js_general-toolbar-top-toolbar.html#add-remove-explicit-hydrogen",
+      "note": "Add-Remove Explicit Hydrogen adds or removes bonded hydrogen atoms on selected structures or the whole canvas. Requires the hydrogenize web service."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin-js_view-settings-dialog.html",
+      "note": "Index atoms in View Settings displays atom index numbers in drawing order on the canvas, separately from Show atom maps."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin-js_stereochemistry.html#enhanced-stereo-specifications",
+      "note": "Atom Properties assigns Abs, And and Or enhanced stereochemistry groups to chiral centers. V3000 import and export require web services."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin-js_export-dialog.html#supported-export-formats-in-marvin-js",
+      "note": "Reads and writes MDL Molfile V3000 through the Import and Export dialogs. Requires the MolConvert web service."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin-js_import-dialog.html#supported-import-formats-in-marvin-js",
+      "note": "Reads and writes SMARTS and Chemaxon Extended SMARTS through conversion web services, with editable custom SMARTS atom query properties."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin-js_reaction.html#reaction-export-technical-details",
+      "note": "Single-step reactions export to SMILES and CXSMILES with separate reactant, product and agent blocks via web services. Multistep reactions export as graphics."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin-js_export-dialog.html#image-export",
+      "note": "The Export dialog Image tab saves PNG files with a selectable transparent or white background and custom pixel dimensions."
     }
   },
   "caveats": [

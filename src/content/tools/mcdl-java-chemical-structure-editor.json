@@ -2,7 +2,7 @@
   "id": "p110",
   "slug": "mcdl-java-chemical-structure-editor",
   "name": "MCDL Java Chemical Structure Editor",
-  "rank": 88,
+  "rank": 90,
   "tier": "embeddable",
   "tierReason": "It is a molecular structure input applet with JavaScript embedding examples, rather than a publication document editor.",
   "summary": "A Java applet for drawing and editing molecular structures encoded in Modular Chemical Descriptor Language.",

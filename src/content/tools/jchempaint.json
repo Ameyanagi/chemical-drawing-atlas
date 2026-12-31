@@ -2,7 +2,7 @@
   "id": "p21",
   "slug": "jchempaint",
   "name": "JChemPaint",
-  "rank": 45,
+  "rank": 48,
   "tier": "alternative",
   "tierReason": "The standalone editor creates 2D structures and reactions with vector SVG and PDF export for publication figures.",
   "summary": "A Java desktop editor for drawing and exporting two-dimensional chemical structures and reactions.",
@@ -489,6 +489,48 @@
       "evidence": "docs",
       "source": "https://github.com/JChemPaint/jchempaint/blob/1494ae4f90316e4fa215e7a125f9ffa7406c74e1/render/src/main/java/org/openscience/jchempaint/renderer/generators/HighlightAtomGenerator.java",
       "note": "Hover halos are temporary and omitted from SVG/PDF exports."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/JChemPaint/jchempaint/blob/093bb599def9b60caede74d1a3e721f07028d94f/core/src/main/java/org/openscience/jchempaint/action/AddHydrogenAction.java#L79-L180",
+      "note": "Tools → Set Hydrogen Display normalizes molecules between explicit bonded hydrogens (All) and implicit forms (Minimal, Stereocenters, Preferred) with undo support."
+    },
+    "atom-numbering": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/JChemPaint/jchempaint/blob/093bb599def9b60caede74d1a3e721f07028d94f/core/src/main/java/org/openscience/jchempaint/dialog/editor/PropertiesModelEditor.java#L211-L214",
+      "note": "The preferences editor disables the Draw atom numbers checkbox in the reviewed build."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/JChemPaint/jchempaint/blob/093bb599def9b60caede74d1a3e721f07028d94f/core/src/main/java/org/openscience/jchempaint/action/RGroupAction.java#L119-L160",
+      "note": "R-group menu commands Generate possible configurations (sdf) and (SMILES) enumerate R-group queries via getAllConfigurations() into multi-structure SDF or SMILES files."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/JChemPaint/jchempaint/blob/093bb599def9b60caede74d1a3e721f07028d94f/core/src/main/java/org/openscience/jchempaint/action/CopyPasteAction.java#L394-L395",
+      "note": "Pasting a V3000 MOL block uses the MDLV3000Reader input path."
+    },
+    "multi-sdf": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/JChemPaint/jchempaint/blob/093bb599def9b60caede74d1a3e721f07028d94f/core/src/main/java/org/openscience/jchempaint/application/JChemPaint.java#L430-L447",
+      "note": "File Open reads the first model only. The alternative SD reader also takes one record."
+    },
+    "reaction-smiles": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/JChemPaint/jchempaint/blob/093bb599def9b60caede74d1a3e721f07028d94f/core/src/main/java/org/openscience/jchempaint/action/SaveAsAction.java#L400-L408",
+      "note": "Saving SMILES flattens the components and warns that reactions cannot be represented. The input panel accepts molecule SMILES."
+    },
+    "transparent-png": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/JChemPaint/jchempaint/blob/093bb599def9b60caede74d1a3e721f07028d94f/core/src/main/java/org/openscience/jchempaint/RenderPanel.java#L392-L426",
+      "note": "PNG export uses an opaque snapshot filled with the renderer’s background color."
     }
   },
   "caveats": [

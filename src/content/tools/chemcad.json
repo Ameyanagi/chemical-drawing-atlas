@@ -2,7 +2,7 @@
   "id": "p80",
   "slug": "chemcad",
   "name": "ChemCAD",
-  "rank": 91,
+  "rank": 93,
   "tier": "alternative",
   "tierReason": "Its standalone 2D editor saves editable molecular projects and exports vector SVG drawings, although figure composition is limited.",
   "summary": "A desktop application for sketching chemical structures, translating names, planning reactions and exploring solvent workflows.",

@@ -551,29 +551,29 @@
     "name": "Chemweave",
     "website": "https://nathanohare.github.io/Chemweave/",
     "repo": "https://github.com/nathanohare/Chemweave",
-    "docs": "https://github.com/nathanohare/Chemweave/tree/v0.1.388/docs",
+    "docs": "https://github.com/nathanohare/Chemweave/tree/v0.1.402/docs",
     "references": [
       "https://nathanohare.github.io/Chemweave/",
       "https://github.com/nathanohare/Chemweave",
-      "https://github.com/nathanohare/Chemweave/releases/tag/v0.1.388"
+      "https://github.com/nathanohare/Chemweave/releases/tag/v0.1.402"
     ],
     "summary": "Previously Chem Illustrator, this editor draws structures, reactions and figures in the browser and on the desktop.",
     "license": {
       "kind": "open-source",
       "spdx": "GPL-3.0-or-later",
       "text": "GPL version 3 or later, with an Apple App Store distribution exception.",
-      "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.388/README.md#licence"
+      "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.402/README.md#license"
     },
     "price": {
       "text": "Free",
-      "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.388/README.md"
+      "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.402/README.md"
     },
-    "downloadBytes": 180258377,
+    "downloadBytes": 180997355,
     "renderer": {
       "origin": "original",
       "name": "Chemweave Canvas 2D renderer",
       "language": "TypeScript",
-      "source": "https://github.com/nathanohare/Chemweave/blob/fb2cc2afba4e815be4cbf0bd6324488113fccc76/src/render/renderer.ts#L912"
+      "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.402/src/render/renderer.ts#L247"
     },
     "builtOn": {
       "id": "p67",
@@ -583,29 +583,28 @@
         "RDKit",
         "OPSIN",
         "OpenClatura",
-        "OpenChemLib",
-        "cdxmorph"
+        "OpenChemLib"
       ],
-      "source": "https://github.com/nathanohare/Chemweave/blob/4ebd676997123e6829f5f4a0c1e75e644f821089/src/main.ts#L344",
-      "note": "Custom Canvas editor; cdxmorph port provides reaction animation."
+      "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.402/docs/developers.md",
+      "note": "Chemweave draws on a 2D canvas and ports its reaction animation code from cdxmorph.",
+      "ported": [
+        "cdxmorph"
+      ]
     },
     "engine": {
       "rendering": "HTML Canvas 2D with custom SVG, EMF and PDF vector exporters",
       "chemistry": "RDKit (WebAssembly), OPSIN, OpenClatura and OpenChemLib",
-      "ui": "Custom TypeScript DOM/CSS interface; Tauri desktop WebView",
-      "source": "https://github.com/nathanohare/Chemweave/blob/fb2cc2afba4e815be4cbf0bd6324488113fccc76/docs/developers.md"
+      "ui": "TypeScript with a custom DOM interface and Tauri on desktop",
+      "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.402/docs/developers.md"
     },
     "thirdParty": {
-      "source": "https://github.com/nathanohare/Chemweave/blob/fb2cc2afba4e815be4cbf0bd6324488113fccc76/public/nmr/NOTICE.md",
-      "notice": "https://github.com/nathanohare/Chemweave/blob/v0.1.388/THIRD-PARTY-NOTICES.md"
+      "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.402/public/nmr/NOTICE.md",
+      "notice": "https://github.com/nathanohare/Chemweave/blob/v0.1.402/THIRD-PARTY-NOTICES.md"
     },
     "features": {
-      "inchi": {
-        "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.388/docs/guide/sheets.md#the-compound-data-type"
-      },
       "office-ole": {
         "note": "On Windows, Office objects reopen in Chemweave. Saving updates the Office document.",
-        "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.388/docs/guide/files-and-sharing.md#editing-drawings-inside-word-powerpoint-and-excel-windows"
+        "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.402/docs/guide/files-and-sharing.md#editing-drawings-inside-word-powerpoint-and-excel-windows"
       }
     }
   },

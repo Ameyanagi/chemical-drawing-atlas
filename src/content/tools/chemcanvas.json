@@ -2,7 +2,7 @@
   "id": "p48",
   "slug": "chemcanvas",
   "name": "ChemCanvas",
-  "rank": 34,
+  "rank": 36,
   "tier": "alternative",
   "tierReason": "Standalone drawing tools, multipage documents, rich text and vector export support publication-grade 2D chemical figures.",
   "summary": "A desktop editor for drawing 2D chemical structures, reaction schemes and mechanisms.",
@@ -510,6 +510,36 @@
       "evidence": "docs",
       "source": "https://github.com/ksharindam/chemcanvas/blob/2c62054be57e3d0f77ed0c980397995b1def6563/chemcanvas/atom.py#L356-L366",
       "note": "Atom and bond selection backgrounds are excluded from image exports."
+    },
+    "aromaticity": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/ksharindam/chemcanvas/blob/v0.15.2/chemcanvas/tools.py#L350-L395",
+      "note": "Select tool action Convert to Aromatic Form converts detected aromatic rings into delocalized aromatic bonds with a ring circle. Only one direction is exposed in the UI."
+    },
+    "mol-v3000": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/ksharindam/chemcanvas/blob/v0.15.2/chemcanvas/fileformat_molfile.py#L12",
+      "note": "Molfile parser and writer explicitly support only V2000 connection tables and state that V3000 is not supported."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/ksharindam/chemcanvas/blob/v0.15.2/chemcanvas/fileformat_molfile.py#L50-L64",
+      "note": "Reads multi-record SDF files separated by $$$$ and loads each record onto its own navigable document page. Input only because writable formats list only MOL."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/ksharindam/chemcanvas/blob/v0.15.2/chemcanvas/canvas.py#L746-L765",
+      "note": "PNG export defaults to a transparent background using Format_ARGB32 filled with Qt.GlobalColor.transparent, configurable in Export Settings."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/ksharindam/chemcanvas/blob/v0.15.2/chemcanvas/fileformat_svg.py#L13-L70",
+      "note": "Export → SVG (editable) embeds ccdx chemical structure XML inside the SVG file, and opening that SVG restores editable atoms and bonds."
     }
   },
   "caveats": [

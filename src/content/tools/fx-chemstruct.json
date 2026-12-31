@@ -2,7 +2,7 @@
   "id": "p126",
   "slug": "fx-chemstruct",
   "name": "FX ChemStruct / FX Draw Chemical Structures",
-  "rank": 130,
+  "rank": 131,
   "tier": "alternative",
   "tierReason": "FX Draw combines editable chemical structures, text and layout tools with vector SVG output for publication-quality 2D figures.",
   "summary": "Desktop software for creating 2D chemical structure diagrams from typed formulas, now integrated into FX Draw.",

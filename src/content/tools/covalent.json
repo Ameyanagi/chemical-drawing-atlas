@@ -2,7 +2,7 @@
   "id": "p124",
   "slug": "covalent",
   "name": "Covalent",
-  "rank": 10,
+  "rank": 14,
   "tier": "alternative",
   "tierReason": "Multipage layouts, ACS styling, formatted text and vector exports support finished 2D chemical drawing documents.",
   "summary": "A free browser editor for chemical structures, reaction schemes, and multipage drawing documents.",
@@ -546,6 +546,36 @@
       "evidence": "docs",
       "source": "https://chempirical.com/_/3iwgr3zje0/covalent/app.js",
       "note": "Atom and bond selection halos are excluded from exports."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://chempirical.com/_/310bhqcbuj/covalent/app.js",
+      "note": "Clean Up (cleanUp) runs cleanFragments and lineUpScheme when a reaction scheme is present to arrange reactants, arrows and products."
+    },
+    "reaction-balance": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://chempirical.com/_/310bhqcbuj/chem/reaction.js",
+      "note": "Checks elemental atom and charge balance across reactants and products via balanceOf and displays Atom-balanced or per-element deltas in the inspector."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://chempirical.com/_/310bhqcbuj/chem/molfile.js",
+      "note": "Reads V3000 MOL blocks via readV3000 and writes V3000 MOL files via the MOL file (V3000) export option or automatically for coordination and quadruple bonds (both input and output)."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://chempirical.com/_/310bhqcbuj/chem/reaction.js",
+      "note": "Reads reaction SMILES on paste or import and writes reaction SMILES via Copy SMILES when a reaction arrow is present (both input and output)."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://chempirical.com/_/310bhqcbuj/ui/picture.js",
+      "note": "Exported PNGs and SVGs embed structure payloads in PNG tEXt/iTXt chunks and SVG metadata blocks that fileText and transferText decode back into editable drawings on reopen or paste."
     }
   },
   "caveats": [

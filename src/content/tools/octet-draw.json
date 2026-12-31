@@ -553,6 +553,18 @@
       "evidence": "docs",
       "source": "https://github.com/SamChemMan/Octet-Draw/blob/f11487e97ee3970c1dc5678a5adbcd610144c04e/src/Actions.tsx#L1038-L1047",
       "note": "Persistent colored atom/bond halos and ring fills, with custom colors."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/SamChemMan/Octet-Draw/blob/d5ebf898de3a82bf7549680a171fc4909daae69f/src/chem.ts",
+      "note": "The source reviewed for 1.1.0 exports reactants and products as reaction SMILES. The repository was unavailable at the December recheck."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "note": "The November 2026 export dialog shows a transparent background selected at 600 dpi. The editor could not be retested in December.",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/d06b8d7ab103afd06bc112d6a3e49747e24a2f75/public/evidence/octet-draw/f-png-export.webp"
     }
   },
   "caveats": [

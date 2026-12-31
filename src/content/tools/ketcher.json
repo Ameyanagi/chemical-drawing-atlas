@@ -2,7 +2,7 @@
   "id": "p13",
   "slug": "ketcher",
   "name": "Ketcher",
-  "rank": 30,
+  "rank": 9,
   "tier": "embeddable",
   "tierReason": "Ketcher is primarily an embeddable structure editor distributed as React components and an iframe-ready browser application.",
   "summary": "A web editor for drawing molecules, reactions, and biomolecules and embedding chemical structure input in applications.",
@@ -551,6 +551,66 @@
       "evidence": "docs",
       "source": "https://github.com/epam/ketcher/blob/48af1b20d58607f9d77b148f09fa468202239f3f/documentation/help.md#highlighting-atoms-and-bonds",
       "note": "Eight highlight colors add backgrounds behind atoms and bonds."
+    },
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://github.com/epam/ketcher/blob/v3.21.0/documentation/help.md#L68",
+      "note": "Aromatize changed benzene’s alternating single and double bonds to six aromatic bonds in the MOL data. Dearomatize restored the alternating bond orders."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://github.com/epam/ketcher/blob/v3.21.0/documentation/help.md#L80",
+      "note": "Add/Remove explicit hydrogens changed benzene from 6 to 12 atoms and back to 6. The intermediate MOL contained six bonded H atoms."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/epam/ketcher/blob/v3.21.0/packages/ketcher-core/src/application/render/restruct/reatom.ts#L614-L630",
+      "note": "Show atom IDs in debugging settings displays atom indices on the canvas, independently of reaction maps."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/epam/ketcher/blob/v3.21.0/packages/ketcher-standalone/src/infrastructure/services/struct/standaloneStructService.ts#L455-L512",
+      "note": "The Layout command (Mod+L) runs Indigo layout on single and multi-tailed reactions, arranging reactants, products and arrows using the reaction component margin setting."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/epam/ketcher/blob/v3.21.0/documentation/help.md#L471-L483",
+      "note": "The Enhanced Stereochemistry dialog assigns and edits ABS, AND and OR stereochemistry groups on tetrahedral stereocenters."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://github.com/epam/ketcher/blob/v3.21.0/README.md#L203-L219",
+      "note": "Saved ethanol and ethylamine together in V3000 and read the text back. Both fragments, six atoms and four bonds survived."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://github.com/epam/ketcher/blob/v3.21.0/packages/ketcher-core/src/application/formatters/identifyStructFormat.ts#L44-L58",
+      "note": "Both ethanol and ethylamine loaded from the same SD file. Identical input coordinates left the two structures superimposed."
+    },
+    "smarts": {
+      "status": "partial",
+      "evidence": "tested",
+      "source": "https://github.com/epam/ketcher/blob/v3.21.0/packages/ketcher-core/src/application/formatters/formatProperties.ts#L71-L74",
+      "note": "Ring queries opened, but Daylight SMARTS export changed [#6;R] to [#6;x4] in both tests. The exported carbonyl query no longer matched cyclohexanone in RDKit."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "tested",
+      "source": "https://github.com/epam/ketcher/blob/v3.21.0/packages/ketcher-react/src/script/ui/views/modal/components/document/Save/Save.tsx#L244-L267",
+      "note": "Opened CCO>>CC=O as a reaction. Daylight SMILES export returned the same string."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/epam/ketcher/blob/v3.21.0/README.md#L592-L611",
+      "note": "PNG export via Save As and generateImage renders with a transparent background by default when backgroundColor is omitted."
     }
   },
   "caveats": [
@@ -563,9 +623,9 @@
     "stars": 970,
     "checkedOn": "2026-12-31",
     "firstCommit": "2010-11-04",
-    "commits": 8327,
+    "commits": 8329,
     "contributors": 271,
-    "pushedAt": "2026-12-31T04:01:37Z",
+    "pushedAt": "2026-12-31T08:36:51Z",
     "archived": false
   },
   "hands": {
@@ -624,7 +684,8 @@
       "The versioned standalone ZIP contains the runnable editor.",
       "Each SMILES was imported into an empty canvas using setMolecule.",
       "The editor zoom was changed only for the window captures.",
-      "Miew displayed a flat SMILES layout and used the supplied 3D SDF coordinates."
+      "Miew displayed a flat SMILES layout and used the supplied 3D SDF coordinates.",
+      "Additional format tests used the 3.21.0 standalone editor in Chrome. SMARTS queries changed on export, even though reaction SMILES survived."
     ]
   },
   "perf": {

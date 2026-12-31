@@ -2,7 +2,7 @@
   "id": "p25",
   "slug": "chem4word",
   "name": "Chem4Word",
-  "rank": 124,
+  "rank": 126,
   "tier": "alternative",
   "tierReason": "Creates editable vector chemical structures and reaction schemes within printable Word documents.",
   "summary": "A Microsoft Word add-in for drawing and editing chemical structures and reactions in documents.",
@@ -466,6 +466,24 @@
       "evidence": "docs",
       "source": "https://github.com/Chem4Word/Version3-3/blob/25211e33f6d5f3c5b9c550379211ccb778cda924/src/Chemistry/Chem4Word.ACME/Adorners/Selectors/MultiAtomBondAdorner.cs#L95-L149",
       "note": "Orange selection halos only; absent from Word output."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Chem4Word/Version3-3/blob/V3.3.17/src/Chemistry/Chem4Word.ACME/EditController/EditController.AtomEditing.cs#L398-L667",
+      "note": "ACME provides AddHydrogensCommand to convert implicit hydrogens into bonded H atoms and RemoveHydrogensCommand to strip explicit H atoms back with undo support."
+    },
+    "mol-v3000": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/Chem4Word/Version3-3/blob/V3.3.17/src/Chemistry/Chem4Word.Model2/Converters/MDL/SdFileConverter.cs#L39-L50",
+      "note": "SdFileConverter.Import requires V2000 and M  END lines and returns null for V3000 input, and CtabProcessor.WriteHeader writes V2000 headers exclusively."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Chem4Word/Version3-3/blob/V3.3.17/src/Chemistry/Chem4Word.Model2/Converters/MDL/SdFileConverter.cs#L23-L108",
+      "note": "SdFileConverter.Import loops across records in an SD file and imports up to 32 structures together into one model during .sdf file import."
     }
   },
   "caveats": [

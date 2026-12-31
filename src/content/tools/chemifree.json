@@ -2,7 +2,7 @@
   "id": "p68",
   "slug": "chemifree",
   "name": "Chemifree",
-  "rank": 19,
+  "rank": 21,
   "tier": "alternative",
   "tierReason": "Chemifree supports annotated figures and page layout. Complex stereochemical structures can still import on a grid and lose stereo information in picture exports.",
   "summary": "A local browser editor with a Rust CLI for drawing structures, annotating figures and exporting multipage PDFs.",
@@ -500,6 +500,78 @@
       "evidence": "source",
       "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/apps/web/src/editor/structure-canvas.tsx#L1084-L1103",
       "note": "Selection and hover highlights are temporary canvas overlays."
+    },
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L117",
+      "note": "chem.aromaticity_convert converts supported ring systems between aromatic and Kekulé bonds in one undoable transaction under chemifree-aromaticity-2."
+    },
+    "reaction-cleanup": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L126",
+      "note": "layout.reaction is explicitly unimplemented and returns outcome unsupported with diagnostic operation_not_implemented."
+    },
+    "reaction-balance": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/roadmap/implementation-roadmap.json#L2033-L2049",
+      "note": "Reaction data model and stoichiometry calculations are unimplemented and remain planned roadmap tasks."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L3020-L3031",
+      "note": "Supports creating and editing absolute, and, and or enhanced stereo groups across tetrahedral centers with MOL V3000 and CXSMILES round-trip."
+    },
+    "isotope-pattern": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L2258-L2264",
+      "note": "chem.properties computes isotope distributions with peak masses and relative abundances when a compatible external mass and isotope abundance dataset is registered."
+    },
+    "enumeration": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/roadmap/implementation-roadmap.json#L2850-L2868",
+      "note": "R-group definitions and combinatorial enumeration are unimplemented and remain planned."
+    },
+    "geometry-optimization": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1435",
+      "note": "Stores optional 3D coordinates per atom with no 3D structure generation engine, conformer search, minimization, or 3D viewer."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1835-L1845",
+      "note": "Reads and writes a bounded MOL and SDF V3000 profile including bond stereo and enhanced stereo collections, refusing unsupported CTAB fields explicitly."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1837-L1839",
+      "note": "document.import previews all records in a multi-record SD file and imports a chosen one-based record. document.export writes 1 to 128 records per SDF."
+    },
+    "reaction-smiles": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/roadmap/implementation-roadmap.json#L2063-L2077",
+      "note": "SMILES read and write cover single-molecule OpenSMILES only. Reaction SMILES, RXN, and SMIRKS remain planned."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L2222",
+      "note": "document.export for PNG and the web PNG picture panel default to a transparent background and also offer white."
+    },
+    "editable-images": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L2220",
+      "note": "SVG, PDF, and PNG are export only, and document.import refuses PNG and PDF as unsupported_format."
     }
   },
   "caveats": [

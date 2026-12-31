@@ -2,7 +2,7 @@
   "id": "p41",
   "slug": "molcanvas",
   "name": "MolCanvas",
-  "rank": 21,
+  "rank": 24,
   "tier": "alternative",
   "tierReason": "Its standalone editor combines molecular drawings, reaction arrows, text and polymer units with SVG export for publication figures.",
   "summary": "A chemical structure editor for drawing organic molecules, reaction schemes, and polymer repeat units.",

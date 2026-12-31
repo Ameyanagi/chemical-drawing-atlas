@@ -2,7 +2,7 @@
   "id": "p120",
   "slug": "chemliora",
   "name": "Chemliora",
-  "rank": 24,
+  "rank": 27,
   "tier": "alternative",
   "tierReason": "It creates styled 2D structures and reaction figures with vector SVG export for publication.",
   "summary": "A browser editor for drawing chemical structures, reaction schemes and polymers, with image export and approximate spectral predictions.",

@@ -539,6 +539,66 @@
       "evidence": "docs",
       "source": "https://github.com/jgassens/ChemDraft/blob/c8de616521401c60404af2eed6e7659266c53425/apps/desktop/src/ToolPalette.tsx#L1706",
       "note": "Selected atom labels support custom colored background halos in exports."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "source": "https://github.com/jgassens/ChemDraft/blob/34fd2eecaccc03ded6d40f63e25ab2024da95799/apps/desktop/src/MainWindow.tsx#L9112-L9115",
+      "note": "The caffeine, paclitaxel and cholesterol MOL exports all used V3000 connection tables and retained the reference InChIKeys.",
+      "evidence": "tested"
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jgassens/ChemDraft/blob/34fd2eecaccc03ded6d40f63e25ab2024da95799/apps/desktop/src/ToolPalette.tsx#L1907-L1914",
+      "note": "The inspector numbers the selected molecule from 1 independently of reaction maps."
+    },
+    "reaction-cleanup": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/jgassens/ChemDraft/blob/34fd2eecaccc03ded6d40f63e25ab2024da95799/packages/chemdraft-cli/README.md#L244-L282",
+      "note": "The CLI, MCP server and assistant lay out new reactions. Rearranging a hand-drawn scheme in one command is unconfirmed."
+    },
+    "reaction-balance": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jgassens/ChemDraft/blob/34fd2eecaccc03ded6d40f63e25ab2024da95799/apps/desktop/src/assistant/reactionBalance.ts#L125-L185",
+      "note": "The optional assistant plugin warns about elemental and charge imbalances in reactions it generates. It does not check arbitrary canvas reactions."
+    },
+    "enhanced-stereo": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jgassens/ChemDraft/blob/34fd2eecaccc03ded6d40f63e25ab2024da95799/packages/layout-engine/src/index.ts#L4514-L4540",
+      "note": "The inspector displays imported AND and OR groups. Assigning or editing them is unconfirmed."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jgassens/ChemDraft/blob/34fd2eecaccc03ded6d40f63e25ab2024da95799/packages/rdkit-adapter/src/envelope.ts#L83-L143",
+      "note": "The inspector and command-line analyzer calculate masses and intensities relative to the largest isotope peak."
+    },
+    "geometry-optimization": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jgassens/ChemDraft/blob/34fd2eecaccc03ded6d40f63e25ab2024da95799/apps/desktop/src/PreferencesWindow.tsx#L33-L54",
+      "note": "Spin 3D can relax newly built conformers with MMFF or UFF. Separate minimization of existing coordinates is unconfirmed."
+    },
+    "multi-sdf": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/jgassens/ChemDraft/blob/34fd2eecaccc03ded6d40f63e25ab2024da95799/apps/desktop/src/imageDrop/dropFiles.ts#L32-L33",
+      "note": "File opening rejects SD files and recommends pasting one structure at a time. Clipboard import accepts one record."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/jgassens/ChemDraft/blob/34fd2eecaccc03ded6d40f63e25ab2024da95799/packages/chemdraft-cli/README.md#L258-L270",
+      "note": "The source checkout’s reaction command and MCP render_reaction tool read reaction SMILES, including the agents field."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jgassens/ChemDraft/blob/34fd2eecaccc03ded6d40f63e25ab2024da95799/apps/desktop/src/dialogs/ExportForm.tsx#L415-L432",
+      "note": "The desktop export dialog and command-line renderer both offer transparent PNG backgrounds."
     }
   },
   "caveats": [

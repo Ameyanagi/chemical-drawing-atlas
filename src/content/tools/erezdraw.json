@@ -2,7 +2,7 @@
   "id": "p72",
   "slug": "erezdraw",
   "name": "ErezDraw",
-  "rank": 18,
+  "rank": 22,
   "tier": "alternative",
   "tierReason": "Implemented structure, reaction, text and layout tools export vector drawings, although the application remains an incomplete prototype.",
   "summary": "A prototype desktop and self-hosted web editor for drawing chemical structures, reactions, and figures.",

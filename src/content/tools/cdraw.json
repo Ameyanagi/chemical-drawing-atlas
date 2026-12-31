@@ -2,7 +2,7 @@
   "id": "p24",
   "slug": "cdraw",
   "name": "cDraw",
-  "rank": 54,
+  "rank": 57,
   "tier": "alternative",
   "tierReason": "It creates styled 2D structures and reaction figures with text, layout tools and vector export.",
   "summary": "A Java desktop editor for creating publication-quality 2D chemical structures and reaction schemes.",
@@ -490,6 +490,24 @@
       "evidence": "docs",
       "source": "https://zenodo.org/records/6814919/files/cdraw_v1.4_manual.pdf#page=5",
       "note": "Only temporary blue hover halos around individual atoms."
+    },
+    "hydrogens": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://zenodo.org/records/6814919/files/cdraw_v1.4.1_source.jar",
+      "note": "The Add Explicit H command adds polar, nonpolar or all hydrogen atoms. The reverse operation is unconfirmed."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://zenodo.org/records/6814919/files/cdraw_v1.4.1_source.jar",
+      "note": "SDFparser reads all $$$$-delimited records in an SD file and File → Open inserts every parsed molecule onto the canvas."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://zenodo.org/records/6814919/files/cdraw_v1.4.1_source.jar",
+      "note": "Insert → SMILES separates reactants and products around an arrow. The result is a drawing without persistent reaction roles."
     }
   },
   "caveats": [

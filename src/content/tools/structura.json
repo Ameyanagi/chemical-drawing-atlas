@@ -2,7 +2,7 @@
   "id": "p89",
   "slug": "structura",
   "name": "Structura (chem-structura)",
-  "rank": 53,
+  "rank": 56,
   "tier": "embeddable",
   "tierReason": "Primarily a React and standalone structure-input component, with a separate app workspace for Markush workflows.",
   "summary": "An embeddable 2D chemical structure editor for drawing molecules and patent Markush formulas.",
@@ -521,6 +521,24 @@
       "evidence": "docs",
       "source": "https://github.com/wxyhgk/structura/blob/17285b9401c79f31073bb18f0607c9c15f4721fa/packages/react/src/editor/canvas/SelectionMarks.tsx#L39",
       "note": "Blue selection halos only; omitted from SVG/PNG exports."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/wxyhgk/structura/blob/3d2366d69c01582871105bd373004217a492e4d2/packages/react/src/editor/hooks/useEditorHandle.ts#L75-L76",
+      "note": "EditorHandle.enumerate() and @structura/markush expand Markush R-groups, variable lists and repeat brackets into distinct concrete molecules and multi-record SDF output."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/wxyhgk/structura/blob/3d2366d69c01582871105bd373004217a492e4d2/packages/core/src/molfile.ts#L29-L49",
+      "note": "Reads V3000 molfiles via molfile/v3000.ts and writes V3000 via toV3000 whenever atom or bond counts exceed V2000's 999 limit (both input and output)."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/wxyhgk/structura/blob/3d2366d69c01582871105bd373004217a492e4d2/packages/core/src/sdf.ts#L21-L60",
+      "note": "Reads multi-record SD files into multiple editor molecules via readSdf and readMolText and exports multi-record SDF via toSdf (both input and output)."
     }
   },
   "caveats": [

@@ -1,6 +1,6 @@
 {
   "id": "p151",
-  "rank": 68,
+  "rank": 66,
   "features": {
     "cli": {
       "status": "yes",
@@ -67,6 +67,66 @@
         "image": "evidence/chiralcraft/f-formula-mass.webp",
         "caption": "The Properties panel for caffeine."
       }
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "source": "https://github.com/nosidak/chiralcraft/blob/v1.2.1/docs/FORMATS.md#L14-L16",
+      "note": "Both the caffeine and paclitaxel MOL exports contained V3000 connection tables.",
+      "evidence": "tested"
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nosidak/chiralcraft/blob/v1.2.1/crates/chiralcraft-app/src/main.rs#L7996-L7998",
+      "note": "View menu checkbox Show Atom Numbers and the ToggleAtomNumbers hotkey toggle atom number display across molecules on the canvas."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nosidak/chiralcraft/blob/v1.2.1/crates/chiralcraft-app/src/command_palette.rs#L76-L78",
+      "note": "Clean Up Reaction command (Shift+Ctrl+X) in the Command Palette and Structure panel arranges and aligns reactants, reaction arrows, and products in one step."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nosidak/chiralcraft/blob/v1.2.1/crates/chiralcraft-app/src/pro_panels.rs#L318-L320",
+      "note": "Stereochemistry controls assign and clear Absolute, Or, and And stereo groups on stereocenters with CDXML and MDL V3000 persistence."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/nosidak/chiralcraft/blob/v1.2.1/docs/FEATURES.md#L65",
+      "note": "HRMS Isotope Envelope & Adduct Simulator calculates multi-peak exact mass isotope patterns with profile and centroid intensities, configurable resolution, and ESI+ and ESI- adducts."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/nosidak/chiralcraft/blob/v1.2.1/docs/FEATURES.md#L112",
+      "note": "Markush R-Group Library & SAR Table expands R1 and R2 substituent combinations onto a scaffold into a set of distinct molecules for canvas grids or SDF and CSV export."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/nosidak/chiralcraft/blob/v1.2.1/docs/FEATURES.md#L137",
+      "note": "Optimize 3D Geometry (UFF Force-Field) runs pure-Rust UFF-Lite force-field energy minimization on 3D coordinates."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/nosidak/chiralcraft/blob/v1.2.1/docs/FEATURES.md#L66",
+      "note": "Multi-Compound SDF / SMILES Screening Browser loads multi-record SDF files for browsing, filtering, sorting, and stamping records onto the canvas. Also writes multi-record SDF output."
+    },
+    "smarts": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/nosidak/chiralcraft/blob/v1.2.1/docs/FEATURES.md#L51",
+      "note": "Offline SMILES & SMARTS-Lite Substructure Search (Ctrl+Shift+S) reads a SMARTS-Lite query subset for canvas highlighting and library filtering. Input only with subset syntax."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nosidak/chiralcraft/blob/v1.2.1/crates/chiralcraft-doc/src/lib.rs#L1995-L2035",
+      "note": "Exports and reopens editable PNG (tEXt chunk ChiralCraftDocument), editable SVG (metadata), and editable Vector PDF 1.4 carrying lossless embedded CDXML structure data."
     }
   },
   "hands": {

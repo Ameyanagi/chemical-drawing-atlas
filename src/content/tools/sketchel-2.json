@@ -2,7 +2,7 @@
   "id": "p103",
   "slug": "sketchel-2",
   "name": "SketchEl 2",
-  "rank": 63,
+  "rank": 65,
   "tier": "alternative",
   "tierReason": "It is a standalone 2D molecule editor with vector SVG export, although its desktop workflow remains minimal and source-only.",
   "summary": "A standalone desktop application for drawing molecular structures and exporting vector diagrams.",

@@ -2,7 +2,7 @@
   "id": "p34",
   "slug": "acd",
   "name": "ACD/ChemSketch",
-  "rank": 122,
+  "rank": 124,
   "tier": "alternative",
   "tierReason": "ChemSketch creates publication-grade 2D chemical structures, reaction schemes, and reports, although it is discontinued and unavailable to new customers.",
   "summary": "A discontinued Windows application for drawing chemical structures, reaction schemes, and publication figures.",
@@ -452,6 +452,12 @@
       "evidence": "none",
       "source": null,
       "note": null
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.acdlabs.com/blog/how-to-draw-better-chemical-structures-and-reactions-with-chemsketch/",
+      "note": "ChemSketch provides paired Add Explicit Hydrogens (Ctrl+Shift+Y) and Remove Explicit Hydrogens (Ctrl+Shift+R) commands for the selected fragment or structure."
     }
   },
   "caveats": [

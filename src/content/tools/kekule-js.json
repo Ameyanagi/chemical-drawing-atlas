@@ -2,7 +2,7 @@
   "id": "p28",
   "slug": "kekule-js",
   "name": "Kekule.js",
-  "rank": 59,
+  "rank": 54,
   "tier": "embeddable",
   "tierReason": "Its primary product is a JavaScript toolkit whose Composer editor is embedded into web applications.",
   "summary": "JavaScript toolkit for embedding chemical structure editors, molecule viewers, and cheminformatics functions in web applications.",
@@ -517,6 +517,42 @@
       "evidence": "docs",
       "source": "https://github.com/partridgejiang/Kekule.js/blob/7ad08b842d296ce78ba8edb187b0088b0191c43a/src/widgets/chem/editor/kekule.chemEditor.baseEditors.js#L3187-L3285",
       "note": "Colored selection overlays; excluded from image export."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "source": "https://github.com/partridgejiang/Kekule.js/blob/v1.0.4/src/widgets/chem/kekule.chemWidget.chemObjDisplayers.js#L169",
+      "note": "The exported caffeine and paclitaxel PNGs contained fully transparent background pixels.",
+      "evidence": "tested"
+    },
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/partridgejiang/Kekule.js/blob/v1.0.4/src/widgets/chem/editor/modifiers/kekule.chemEditor.structureModifiers.js#L660-L680",
+      "note": "Composer's bond modifier panel exposes both Kekulize and Hucklize commands enabled by default to convert rings between explicit aromatic bonds and alternating single and double bonds."
+    },
+    "reaction-cleanup": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/partridgejiang/Kekule.js/blob/v1.0.4/src/reaction/kekule.reactionUtils.js#L2091-L2206",
+      "note": "The public JS API Kekule.ReactionLayoutUtils.layoutReactionInChemDoc arranges reactants, arrows and products inside a ChemDocument. No one-click reaction-cleanup button is exposed in the Composer toolbar."
+    },
+    "geometry-optimization": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/partridgejiang/Kekule.js/blob/v1.0.4/src/_extras/OpenBabel/kekule.openbabel.structures.js#L94-L132",
+      "note": "The optional Open Babel adapter can minimize newly generated conformers. A separate command for existing coordinates is unconfirmed."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/partridgejiang/Kekule.js/blob/v1.0.4/src/io/mdl/kekule.io.mdlIO.js#L1484-L1502",
+      "note": "Built-in MDL I/O reads and writes V3000 MOL and RXN connection tables (both input and output) in Composer and Kekule.IO."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/partridgejiang/Kekule.js/blob/v1.0.4/src/io/mdl/kekule.io.mdlIO.js#L455-L510",
+      "note": "Built-in MdlSdReader reads all records of a multi-record SD file into a Kekule.ChemObjList (input), and MdlSdWriter writes multi-record SDF from ChemObjList or ChemSpace (output)."
     }
   },
   "caveats": [

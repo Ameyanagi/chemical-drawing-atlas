@@ -2,23 +2,23 @@
   "id": "p67",
   "slug": "chem-illustrator",
   "name": "Chemweave",
-  "rank": 11,
+  "rank": 5,
   "tier": "alternative",
   "tierReason": "It creates multipage chemical drawings with journal styles, captions and vector export, including editable chemistry in documents and presentations.",
   "summary": "Previously Chem Illustrator, this editor draws structures, reactions and figures in the browser and on the desktop.",
   "website": "https://nathanohare.github.io/Chemweave/",
   "repo": "https://github.com/nathanohare/Chemweave",
-  "docs": "https://github.com/nathanohare/Chemweave/tree/v0.1.388/docs",
+  "docs": "https://github.com/nathanohare/Chemweave/tree/v0.1.402/docs",
   "vendor": "Nathan O'Hare",
   "license": {
     "kind": "open-source",
     "spdx": "GPL-3.0-or-later",
     "text": "GPL version 3 or later, with an Apple App Store distribution exception.",
-    "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.388/README.md#licence"
+    "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.402/README.md#license"
   },
   "price": {
     "text": "Free",
-    "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.388/README.md"
+    "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.402/README.md"
   },
   "platforms": {
     "macos": true,
@@ -30,17 +30,17 @@
     "offline": true
   },
   "version": {
-    "name": "v0.1.388",
-    "date": "2026-12-29",
-    "source": "https://github.com/nathanohare/Chemweave/releases/tag/v0.1.388",
-    "note": "Previously called Chem Illustrator.",
+    "name": "v0.1.402",
+    "date": "2026-12-31",
+    "source": "https://github.com/nathanohare/Chemweave/releases/tag/v0.1.402",
+    "note": "Beta release. Previously called Chem Illustrator.",
     "checkedOn": "2026-12-31"
   },
   "engine": {
     "rendering": "HTML Canvas 2D with custom SVG, EMF and PDF vector exporters",
     "chemistry": "RDKit (WebAssembly), OPSIN, OpenClatura and OpenChemLib",
-    "ui": "Custom TypeScript DOM/CSS interface; Tauri desktop WebView",
-    "source": "https://github.com/nathanohare/Chemweave/blob/fb2cc2afba4e815be4cbf0bd6324488113fccc76/docs/developers.md"
+    "ui": "TypeScript with a custom DOM interface and Tauri on desktop",
+    "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.402/docs/developers.md"
   },
   "languages": [
     "TypeScript",
@@ -197,9 +197,9 @@
     },
     "reaction-data": {
       "status": "yes",
-      "evidence": "docs",
-      "source": "https://github.com/nathanohare/Chemweave/blob/fb2cc2afba4e815be4cbf0bd6324488113fccc76/docs/guide/files-and-sharing.md#other-formats",
-      "note": null
+      "evidence": "tested",
+      "source": "https://github.com/nathanohare/Chemweave/releases/tag/v0.1.402",
+      "note": "The editor identified the pasted ethanol as starting material and acetaldehyde as product."
     },
     "atom-mapping": {
       "status": "yes",
@@ -301,17 +301,17 @@
       "engine": {
         "library": "RDKit MinimalLib 2026.9.1 (WebAssembly CIP R/S and E/Z perception); In-house (TypeScript drawing interpretation and generic-group handling)",
         "source": "https://github.com/nathanohare/Chemweave/blob/fb2cc2afba4e815be4cbf0bd6324488113fccc76/src/chem/stereo.ts#L91"
-      }
+      },
+      "testedVersion": "0.1.388 on 31 Dec 2026, macOS 27.0.1 arm64"
     },
     "formula-mass": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/nathanohare/Chemweave/blob/fb2cc2afba4e815be4cbf0bd6324488113fccc76/docs/guide/drawing.md#the-analysis-panel",
-      "note": null,
+      "source": "https://github.com/nathanohare/Chemweave/releases/tag/v0.1.402",
+      "note": "Selecting paclitaxel showed C₄₇H₅₁NO₁₄ and a molecular weight of 853.92.",
       "shot": {
         "image": "evidence/chem-illustrator/f-formula-mass.webp",
-        "caption": "Molecular formula and molecular weight displayed in the toolbar.",
-        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
+        "caption": "Paclitaxel selected, with formula and molecular weight at the top right."
       },
       "engine": {
         "library": "RDKit MinimalLib 2026.9.1 (WebAssembly atomic masses and molecular descriptors); In-house (TypeScript Hill formula from RDKit JSON)",
@@ -402,12 +402,11 @@
     "model-3d": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/nathanohare/Chemweave/blob/fb2cc2afba4e815be4cbf0bd6324488113fccc76/docs/guide/drawing.md#3-d-model",
-      "note": null,
+      "source": "https://github.com/nathanohare/Chemweave/releases/tag/v0.1.402",
+      "note": "Quick mode produced 11 cholesterol conformers. Copy Picture exported the model and Copy MOL preserved its 3D coordinates.",
       "shot": {
         "image": "evidence/chem-illustrator/f-model-3d.webp",
-        "caption": "3-D model window showing a ball-and-stick structure and conformers.",
-        "fromRun": "5 Nov 2026, macOS 27.0.1 arm64"
+        "caption": "The cholesterol model and Quick search results for 11 conformers."
       },
       "engine": {
         "library": "OpenChemLib 9.25.1 (JavaScript/GWT build, local conformer generation and MMFF94s+); In-house (TypeScript Canvas 3D viewer)",
@@ -444,8 +443,8 @@
     "mol-sdf": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/nathanohare/Chemweave/blob/fb2cc2afba4e815be4cbf0bd6324488113fccc76/docs/guide/files-and-sharing.md#chemdraw-files",
-      "note": null,
+      "source": "https://github.com/nathanohare/Chemweave/releases/tag/v0.1.402",
+      "note": "Exported both 2D drawings to MOL and copied the 74-atom cholesterol MOL from the 3D viewer. All three keys matched.",
       "engine": {
         "library": "In-house (TypeScript MOL V2000/V3000 and SDF readers/writers)",
         "source": "https://github.com/nathanohare/Chemweave/blob/fb2cc2afba4e815be4cbf0bd6324488113fccc76/src/io/chem-formats.ts#L924"
@@ -454,18 +453,22 @@
     "smiles": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/nathanohare/Chemweave/blob/fb2cc2afba4e815be4cbf0bd6324488113fccc76/docs/guide/files-and-sharing.md#other-formats",
-      "note": null,
+      "source": "https://github.com/nathanohare/Chemweave/releases/tag/v0.1.402",
+      "note": "Pasted a SMILES string for each fixture. All three structures retained the reference InChIKeys.",
       "engine": {
         "library": "RDKit MinimalLib 2026.9.1 (WebAssembly SMILES parser and writer, local worker)",
         "source": "https://github.com/nathanohare/Chemweave/blob/fb2cc2afba4e815be4cbf0bd6324488113fccc76/src/worker/chem-worker.ts#L165"
+      },
+      "shot": {
+        "image": "evidence/chem-illustrator/f-smiles.webp",
+        "caption": "Paclitaxel as laid out by the hosted editor after SMILES paste."
       }
     },
     "inchi": {
-      "status": "partial",
-      "evidence": "docs",
-      "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.388/docs/guide/sheets.md#the-compound-data-type",
-      "note": "InChI available through online PubChem compound lookup."
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/cli/engine.ts#L92-L101",
+      "note": "The CLI and MCP server generate full InChIs and keys offline with RDKit. InChI input is unsupported."
     },
     "rxn": {
       "status": "yes",
@@ -476,8 +479,8 @@
     "svg-export": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/nathanohare/Chemweave/blob/fb2cc2afba4e815be4cbf0bd6324488113fccc76/docs/guide/files-and-sharing.md#other-formats",
-      "note": null
+      "source": "https://github.com/nathanohare/Chemweave/releases/tag/v0.1.402",
+      "note": "The editor saved vector SVGs of the default caffeine and paclitaxel drawings."
     },
     "pdf-export": {
       "status": "yes",
@@ -489,9 +492,8 @@
     "png-export": {
       "status": "yes",
       "evidence": "tested",
-      "source": "https://github.com/nathanohare/Chemweave/blob/fb2cc2afba4e815be4cbf0bd6324488113fccc76/docs/guide/files-and-sharing.md#other-formats",
-      "note": "Default export is transparent PNG at 300 dpi.",
-      "testedVersion": "5 Nov 2026, macOS 27.0.1 arm64"
+      "source": "https://github.com/nathanohare/Chemweave/releases/tag/v0.1.402",
+      "note": "The native PNG export for caffeine carried 300 dpi resolution metadata and embedded CDXML."
     },
     "clipboard-chemdraw": {
       "status": "yes",
@@ -518,16 +520,16 @@
       "note": null
     },
     "cli": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/cli/main.ts#L1-L80",
+      "note": "The Node command-line package converts, draws and inspects structures without opening the editor."
     },
     "mcp-agents": {
-      "status": "unknown",
-      "evidence": "none",
-      "source": null,
-      "note": null
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/cli/mcp.ts#L70-L405",
+      "note": "The chemweave mcp command runs a local server for drawing, conversion, stereochemistry and desktop editing."
     },
     "plugins": {
       "status": "unknown",
@@ -550,7 +552,7 @@
     "office-ole": {
       "status": "yes",
       "evidence": "docs",
-      "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.388/docs/guide/files-and-sharing.md#editing-drawings-inside-word-powerpoint-and-excel-windows",
+      "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.402/docs/guide/files-and-sharing.md#editing-drawings-inside-word-powerpoint-and-excel-windows",
       "note": "On Windows, Office objects reopen in Chemweave. Saving updates the Office document."
     },
     "color-highlight": {
@@ -558,6 +560,98 @@
       "evidence": "docs",
       "source": "https://github.com/nathanohare/Chemweave/blob/fb2cc2afba4e815be4cbf0bd6324488113fccc76/docs/guide/drawing.md#frames-highlights-and-fills",
       "note": "Editable colored bands and halos highlight selected atoms and bonds."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/main.ts#L12617-L12638",
+      "note": "The saved 300 dpi caffeine PNG had both fully transparent and fully opaque pixels.",
+      "evidence": "tested"
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/chem/reaction-io.ts#L258-L390",
+      "note": "Pasting CCO>>CC=O placed ethanol and acetaldehyde on opposite sides of the reaction arrow.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chem-illustrator/f-reaction-smiles.webp",
+        "caption": "Starting material and product recognized from CCO>>CC=O."
+      }
+    },
+    "reaction-balance": {
+      "status": "yes",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/chem/balance.ts#L65-L87",
+      "note": "Check Balance counted six hydrogens on the left and four on the right for ethanol to acetaldehyde. Carbon and oxygen balanced.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chem-illustrator/f-reaction-balance.webp",
+        "caption": "Check Balance reports two missing hydrogen atoms on the product side."
+      }
+    },
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/chem/aromatic.ts#L240-L331",
+      "note": "Alt+K switches single and fused rings between aromatic bonds and alternating single and double bonds."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/chem/hydrogens.ts#L380-L437",
+      "note": "Show and Hide Explicit Hydrogens add and remove bonded atoms. The command keeps stereochemically important or charged hydrogens."
+    },
+    "atom-numbering": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/editor/editor.ts#L10452-L10455",
+      "note": "Style assigns numbers one atom at a time. The NMR panel can overlay numbers for assigned atoms."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/chem/scheme-layout.ts#L434-L485",
+      "note": "Clean Up Reaction aligns and spaces the reactants and products around a reaction arrow."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/main.ts#L22146-L22177",
+      "note": "Assign absolute, AND and OR groups to selected centers. V3000 and CXSMILES preserve them."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/chem/analysis.ts#L513-L559",
+      "note": "The Analysis panel plots multiple peaks with calculated m/z values and relative intensities."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/main.ts#L22353-L22485",
+      "note": "Expand Generic Structure generates up to 200 distinct molecules from R-groups, atom lists and variable ring attachments."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/chem/model3d-build.ts#L365-L545",
+      "note": "The viewer minimizes conformers with MMFF94s+. Desktop can refine them further with a local GFN2-xTB installation."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/chem/molfile.ts#L346-L411",
+      "note": "Reads and writes V3000 connection tables. The command-line save operation also offers --v3000."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/io/sheet-files.ts#L316-L360",
+      "note": "File → Open loads SD records into a spreadsheet. The editor can also write multirecord SD files."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/io/picture-drawing.ts#L44-L520",
+      "note": "PNG, SVG and PDF exports embed CDXML that File → Open can restore as editable chemistry."
     }
   },
   "caveats": [
@@ -570,15 +664,15 @@
     "stars": 12,
     "checkedOn": "2026-12-31",
     "firstCommit": "2026-10-12",
-    "commits": 3048,
+    "commits": 3067,
     "contributors": 6,
-    "pushedAt": "2026-12-31T06:45:00Z",
+    "pushedAt": "2026-12-31T08:49:23Z",
     "archived": false
   },
   "hands": {
-    "testedVersion": "0.1.388",
+    "testedVersion": "0.1.402",
     "testedOn": "2026-12-31",
-    "platform": "macOS 27.0.1 arm64",
+    "platform": "macOS 27.0.1 arm64, Chromium",
     "route": "hosted",
     "artifact": "https://nathanohare.github.io/Chemweave/",
     "ran": true,
@@ -599,7 +693,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chem-illustrator/complex.svg",
-        "note": "Labels crowd the central ring junction.",
+        "note": null,
         "structure": "match"
       },
       {
@@ -607,14 +701,19 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chem-illustrator/threed.png",
-        "note": "Default conformer shown. Copy MOL supplied the 3D coordinates.",
+        "note": "Default ball-and-stick model in Quick mode. The key checks the 3D MOL from the viewer.",
         "structure": "match"
       }
     ],
     "canvas": "evidence/chem-illustrator/canvas.webp",
-    "canvasLight": null,
+    "canvasLight": "evidence/chem-illustrator/canvas-light.webp",
     "canvasDark": "evidence/chem-illustrator/canvas-dark.webp",
-    "themes": null,
+    "themes": {
+      "light": true,
+      "dark": true,
+      "how": "in-app setting",
+      "note": "View → Theme changes the editor interface. The drawing page stays white in both themes."
+    },
     "memory": {
       "idleMb": 522,
       "paclitaxelMb": 495,
@@ -627,13 +726,10 @@
       "note": null
     },
     "observations": [
-      "Both 2D structures used unmodified SMILES paste layouts.",
-      "The File menu exported SVG and MOL to a tab-local save handle.",
-      "The 3D viewer generated eleven conformers. Spin rotated the default ball-and-stick model."
+      "The hosted editor identified build 91b411d85cb4, matching the 0.1.402 release. Pasted each SMILES without adjusting the layout.",
+      "Exported both 2D drawings as SVG. The 3D viewer returned 11 cholesterol conformers in Quick mode. Its Copy Picture and Copy MOL commands supplied the model image and coordinates.",
+      "Both 2D MOL exports and the 74-atom 3D MOL matched the full reference InChIKeys."
     ],
-    "canvasFromRun": {
-      "dark": "5 Nov 2026, macOS 27.0.1 arm64"
-    },
     "measuredVersion": "5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": {
@@ -643,11 +739,11 @@
     "loadMs": 238,
     "transferBytes": 1610971
   },
-  "downloadBytes": 180258377,
+  "downloadBytes": 180997355,
   "references": [
     "https://nathanohare.github.io/Chemweave/",
     "https://github.com/nathanohare/Chemweave",
-    "https://github.com/nathanohare/Chemweave/releases/tag/v0.1.388"
+    "https://github.com/nathanohare/Chemweave/releases/tag/v0.1.402"
   ],
   "builtOn": {
     "id": "p67",
@@ -657,11 +753,13 @@
       "RDKit",
       "OPSIN",
       "OpenClatura",
-      "OpenChemLib",
-      "cdxmorph"
+      "OpenChemLib"
     ],
-    "source": "https://github.com/nathanohare/Chemweave/blob/4ebd676997123e6829f5f4a0c1e75e644f821089/src/main.ts#L344",
-    "note": "Custom Canvas editor; cdxmorph port provides reaction animation."
+    "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.402/docs/developers.md",
+    "note": "Chemweave draws on a 2D canvas and ports its reaction animation code from cdxmorph.",
+    "ported": [
+      "cdxmorph"
+    ]
   },
   "appKind": {
     "desktop": true,
@@ -679,7 +777,7 @@
     "origin": "original",
     "name": "Chemweave Canvas 2D renderer",
     "language": "TypeScript",
-    "source": "https://github.com/nathanohare/Chemweave/blob/fb2cc2afba4e815be4cbf0bd6324488113fccc76/src/render/renderer.ts#L912"
+    "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.402/src/render/renderer.ts#L247"
   },
   "otherLanguages": [
     {
@@ -707,8 +805,8 @@
   "languageNote": "Python/Java provide bindings; JavaScript supports tooling; HTML/CSS provide presentation.",
   "thirdParty": {
     "summary": "MIT/BSD/Apache software; MPL-2.0 components; OFL-1.1 fonts; CC BY data; NMRShiftDB2 ODbL-based data requires share-alike and OSI-licensed dependent functionality.",
-    "source": "https://github.com/nathanohare/Chemweave/blob/fb2cc2afba4e815be4cbf0bd6324488113fccc76/public/nmr/NOTICE.md",
-    "notice": "https://github.com/nathanohare/Chemweave/blob/v0.1.388/THIRD-PARTY-NOTICES.md",
+    "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.402/public/nmr/NOTICE.md",
+    "notice": "https://github.com/nathanohare/Chemweave/blob/v0.1.402/THIRD-PARTY-NOTICES.md",
     "libraries": [
       {
         "name": "RDKit",

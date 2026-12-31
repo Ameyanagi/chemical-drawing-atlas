@@ -2,7 +2,7 @@
   "id": "p26",
   "slug": "jsme-molecule-editor",
   "name": "JSME Molecule Editor",
-  "rank": 65,
+  "rank": 67,
   "tier": "embeddable",
   "tierReason": "JSME is primarily a browser component for entering molecules, reactions and search queries in other web applications.",
   "summary": "A browser-based editor for drawing molecules and reactions and entering chemical search queries in web applications.",
@@ -509,6 +509,42 @@
       "evidence": "docs",
       "source": "https://jsme-editor.github.io/dist/JSME_atom_highlight_demo.html",
       "note": "API sets colored backgrounds on individual atoms and bonds."
+    },
+    "hydrogens": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/jsme-editor/jsme-editor.github.io/blob/74de5c7b3a594bd9cef753c6391819a656a3335a/dist/release_notes.txt#L342",
+      "note": "Delete hydrogens removes bonded hydrogens. The display setting only changes implicit labels."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/jsme-editor/jsme-editor.github.io/blob/74de5c7b3a594bd9cef753c6391819a656a3335a/dist/api_javadoc/export/client/JSME.html#L1158-L1165",
+      "note": "Reads V3000 MOL via readGenericMolecularInput and writes V3000 MOL or RXN via molFile(true) (both input and output, ignoring V3000 enhanced stereo collections)."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/jsme-editor/jsme-editor.github.io/blob/74de5c7b3a594bd9cef753c6391819a656a3335a/dist/api_javadoc/export/client/JSME.html#L1718-L1720",
+      "note": "Reading or pasting a multi-record SD file stores every entry in JSME's internal SDF buffer (input), navigable with Page Up, Page Down, Home and End keys and accessible via getMultiSDFstack()."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/jsme-editor/jsme-editor.github.io/blob/74de5c7b3a594bd9cef753c6391819a656a3335a/dist/doc.html#L365-L366",
+      "note": "With the query option enabled, the query panel builds atom and bond SMARTS predicates and smiles() outputs SMARTS query patterns (output documented, format detector also tags SMARTS)."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jsme-editor/jsme-editor.github.io/blob/74de5c7b3a594bd9cef753c6391819a656a3335a/dist/test_depict_patent_reactions_smirks.html#L17-L18",
+      "note": "The patent drawing example loads concrete mapped reactants and products separated by >> through the editor’s chem parameter."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/jsme-editor/jsme-editor.github.io/blob/74de5c7b3a594bd9cef753c6391819a656a3335a/dist/release_notes.txt#L298",
+      "note": "Exported SVG (with exportSVG and useopenchemlib enabled) embeds a MOL V3000 payload (<chemical:x-mdl-molfile>) that reopens as an editable structure when pasted or imported back into JSME."
     }
   },
   "caveats": [

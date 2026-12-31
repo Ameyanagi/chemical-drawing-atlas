@@ -2,7 +2,7 @@
   "id": "p98",
   "slug": "openreactions",
   "name": "OpenReactions",
-  "rank": 38,
+  "rank": 40,
   "tier": "alternative",
   "tierReason": "Standalone drawing and figure workspaces implement editable chemistry, page composition, and vector SVG/PDF export.",
   "summary": "Browser editor for chemical structures, reaction mechanisms, animations, and composed scientific figures.",

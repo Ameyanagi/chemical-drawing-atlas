@@ -2,7 +2,7 @@
   "id": "p03",
   "slug": "chemdoodle-2d",
   "name": "ChemDoodle 2D",
-  "rank": 109,
+  "rank": 110,
   "tier": "alternative",
   "tierReason": "It creates multipage chemical drawing documents with reactions, styled text, and publication-ready vector exports.",
   "summary": "Desktop software for drawing chemical structures, reactions, and publication figures.",
@@ -596,6 +596,90 @@
       "note": "Filled highlights around selected atoms and bonds.",
       "plan": "iChemLabs Suite",
       "planLevel": "paid"
+    },
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=373",
+      "note": "Kekulize and Delocalize switch rings between alternating bonds and a delocalized representation."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=362",
+      "note": "Add/Remove Hydrogens works on a selection and keeps isotopic and charged hydrogens."
+    },
+    "atom-numbering": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=145",
+      "note": "Incrementals assigns successive numbers or letters as you click atoms. Whole-molecule numbering is unconfirmed."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=198",
+      "note": "Reaction → Clean distributes participants, aligns the arrow and resizes it to the conditions."
+    },
+    "reaction-balance": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=201",
+      "note": "Balance Reaction calculates coefficients for drawings and typed equations, including redox reactions."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=423",
+      "note": "Assign numbered AND or OR groups and absolute stereo through a chiral center’s context menu."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=86",
+      "note": "The Elemental Analysis widget simulates a spectrum with peak masses and relative abundances."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=349",
+      "note": "Universal Force Field Minimization optimizes existing 3D coordinates locally."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=450",
+      "note": "Read and write MOL and SDF connection tables in V3000. The default output is V2000."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=449",
+      "note": "Open an SD file and view record data alongside the individual structures."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=288",
+      "note": "The SMARTS selection command accepts Daylight patterns and additional ChemDoodle predicates."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=220",
+      "note": "Reads and writes reaction SMILES, including atom maps."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=469",
+      "note": "Save As Image allows transparent PNG output and a choice of resolution."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=465",
+      "note": "Reopening a PDF, SVG, EPS or ODG exported with embedded chemistry restores the drawing."
     }
   },
   "caveats": [

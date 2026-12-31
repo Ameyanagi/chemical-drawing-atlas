@@ -2,7 +2,7 @@
   "id": "p132",
   "slug": "moltouch",
   "name": "MolTouch",
-  "rank": 83,
+  "rank": 75,
   "tier": "alternative",
   "tierReason": "Its documented workflow is browser-based molecular structure input and ChemSpider search, with MOL and canvas PNG output.",
   "summary": "A touch-friendly browser editor for drawing chemical structures and saving MOL files or PNG images.",
@@ -52,8 +52,10 @@
       "note": "Bond orders editable; blank-canvas mouse drag produced nothing.",
       "shot": {
         "image": "evidence/moltouch/f-bonds-core.webp",
-        "caption": "Single and double bonds in a molecular drawing."
-      }
+        "caption": "Single and double bonds in a molecular drawing.",
+        "fromRun": "v1.0.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "v1.0.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-bonds": {
       "status": "partial",
@@ -62,8 +64,10 @@
       "note": "Solid and hashed wedges work; no wavy option observed.",
       "shot": {
         "image": "evidence/moltouch/f-stereo-bonds.webp",
-        "caption": "Solid and hashed wedges in a molecular drawing."
-      }
+        "caption": "Solid and hashed wedges in a molecular drawing.",
+        "fromRun": "v1.0.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "v1.0.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "special-bonds": {
       "status": "no",
@@ -84,8 +88,10 @@
       "note": "Imported rings display; no dedicated ring palette found.",
       "shot": {
         "image": "evidence/moltouch/f-rings.webp",
-        "caption": "Fused rings in a molecular drawing on the canvas."
-      }
+        "caption": "Fused rings in a molecular drawing on the canvas.",
+        "fromRun": "v1.0.0 on 5 Nov 2026, macOS 27.0.1 arm64"
+      },
+      "testedVersion": "v1.0.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "conformers": {
       "status": "unknown",
@@ -251,7 +257,8 @@
       "engine": {
         "library": "In-house",
         "source": "https://apricot.cis.ibaraki.ac.jp/moltouch/editor/js/Canvas_draw.js"
-      }
+      },
+      "testedVersion": "v1.0.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "stereo-perception": {
       "status": "unknown",
@@ -326,8 +333,8 @@
     "model-3d": {
       "status": "no",
       "evidence": "tested",
-      "source": null,
-      "note": "SDF rendered flat; no rotatable 3D view found."
+      "source": "https://apricot.cis.ibaraki.ac.jp/moltouch/editor/index.html",
+      "note": "The 74-atom 3D cholesterol SDF displayed flat. Its exported MOL contained only planar coordinates."
     },
     "crystals": {
       "status": "unknown",
@@ -348,13 +355,14 @@
       "note": null
     },
     "mol-sdf": {
-      "status": "partial",
+      "status": "yes",
       "evidence": "tested",
       "source": "https://apricot.cis.ibaraki.ac.jp/moltouch/editor/manual/index.html#content2",
-      "note": "MOL and SDF import; MOL save returned blank response.",
+      "note": "Imported MOL and SDF. The save panel produced V2000 MOL text for all three fixtures. We did not submit the server download form or verify SDF export.",
       "shot": {
         "image": "evidence/moltouch/f-mol-sdf.webp",
-        "caption": "SDF file contents and its structure in the editor."
+        "caption": "SDF file contents and its structure in the editor.",
+        "fromRun": "v1.0.0 on 5 Nov 2026, macOS 27.0.1 arm64"
       },
       "engine": {
         "library": "In-house (MOL V2000 parser/writer; SDF unconfirmed)",
@@ -365,7 +373,8 @@
       "status": "no",
       "evidence": "tested",
       "source": null,
-      "note": "SMILES file displayed as text without a structure."
+      "note": "SMILES file displayed as text without a structure.",
+      "testedVersion": "v1.0.0 on 5 Nov 2026, macOS 27.0.1 arm64"
     },
     "inchi": {
       "status": "unknown",
@@ -395,10 +404,10 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://apricot.cis.ibaraki.ac.jp/moltouch/editor/js/CreateMolFile.js",
-      "note": "Exports transparent 1176 × 833 PNG at 72 dpi.",
+      "note": "The image export form generated 1,254 × 784 pixel PNGs using the canvas size. We found no print-resolution setting.",
       "shot": {
         "image": "evidence/moltouch/f-png-export.webp",
-        "caption": "Exported PNG of a molecular structure."
+        "caption": "The editor’s transparent caffeine PNG displayed against white for legibility."
       }
     },
     "clipboard-chemdraw": {
@@ -460,6 +469,22 @@
       "evidence": "docs",
       "source": "https://apricot.cis.ibaraki.ac.jp/moltouch/editor/js/Canvas_draw.js",
       "note": "Renderer lacks user-controlled atom or bond background highlighting."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "source": "https://apricot.cis.ibaraki.ac.jp/moltouch/editor/index.html",
+      "note": "The 番号表示 menu command numbered the 14 atoms in caffeine independently of reaction maps.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/moltouch/f-atom-numbering.webp",
+        "caption": "The 番号表示 command displays the caffeine atom numbers in blue."
+      }
+    },
+    "transparent-png": {
+      "status": "yes",
+      "source": "https://apricot.cis.ibaraki.ac.jp/moltouch/editor/js/CreateMolFile.js",
+      "note": "The PNGs generated by the image save command contained both fully transparent and fully opaque pixels.",
+      "evidence": "tested"
     }
   },
   "caveats": [
@@ -470,8 +495,8 @@
   "github": null,
   "hands": {
     "testedVersion": "v1.0.0",
-    "testedOn": "2026-11-05",
-    "platform": "macOS 27.0.1 arm64",
+    "testedOn": "2026-12-31",
+    "platform": "macOS 27.0.1 arm64, Chromium",
     "route": "hosted",
     "artifact": "https://apricot.cis.ibaraki.ac.jp/moltouch/editor/index.html",
     "ran": true,
@@ -484,24 +509,24 @@
         "result": "ok",
         "input": "mol",
         "image": "evidence/moltouch/simple.png",
-        "note": "MOL imported; default PNG has a transparent background.",
-        "structure": null
+        "note": "Imported the supplied MOL. The editor’s PNG export has a transparent background.",
+        "structure": "match"
       },
       {
         "fixture": "complex",
         "result": "ok",
         "input": "mol",
         "image": "evidence/moltouch/complex.png",
-        "note": "MOL imported with solid and hashed wedges visible.",
-        "structure": null
+        "note": "Imported the supplied MOL with solid and hashed wedges.",
+        "structure": "match"
       },
       {
         "fixture": "threed",
         "result": "unsupported",
         "input": "sdf",
         "image": null,
-        "note": "Opens the 3D file as a flat drawing",
-        "structure": null
+        "note": "The cholesterol SDF opened as a flat projection. The key checks the MOL text in the save panel.",
+        "structure": "match"
       }
     ],
     "canvas": "evidence/moltouch/canvas.webp",
@@ -525,12 +550,11 @@
       "note": null
     },
     "observations": [
-      "The editor labels nitrogen blue and oxygen red by default.",
-      "The exported PNGs retain the full transparent canvas.",
-      "The MOL save endpoint returned HTTP 500 during the test.",
-      "The cholesterol import panel obscured part of the flat projection.",
-      "Several requested features had no discoverable controls and were not tested."
-    ]
+      "Imported the two 2D MOL files and the 3D cholesterol SD file into separate blank editors.",
+      "Collected each PNG directly from the image export form and MOL text from the save panel, before any server submission. The server download step was not tested.",
+      "All three MOL records matched their reference InChIKeys. The cholesterol output contained only planar coordinates."
+    ],
+    "measuredVersion": "v1.0.0 on 5 Nov 2026, macOS 27.0.1 arm64"
   },
   "perf": {
     "kind": "web",

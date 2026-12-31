@@ -2,7 +2,7 @@
   "id": "p20",
   "slug": "molsketch-desktop",
   "name": "Molsketch",
-  "rank": 44,
+  "rank": 49,
   "tier": "alternative",
   "tierReason": "A standalone 2D editor with reaction diagrams, captions, alignment, and vector output can produce publication figures.",
   "summary": "Desktop editor for drawing two-dimensional molecular structures, reaction schemes, and mechanism diagrams.",
@@ -472,6 +472,24 @@
       "evidence": "docs",
       "source": "https://github.com/hvennekate/Molsketch/blob/main/libmolsketch/bond.cpp#L574-L580",
       "note": "Blue selection outlines highlight atoms and bonds; exports clear selection."
+    },
+    "hydrogens": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/hvennekate/Molsketch/blob/b8725eee1037b811be235ede66712c48fcc5c569/obabeliface/obabeliface.cpp#L138-L153",
+      "note": "When automatic hydrogens are enabled, the Open Babel export path can add bonded hydrogens. The drawing controls change implicit counts."
+    },
+    "multi-sdf": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/hvennekate/Molsketch/blob/b8725eee1037b811be235ede66712c48fcc5c569/obabeliface/obabeliface.cpp#L241-L258",
+      "note": "Open Babel file loader reads only the first molecule record with a single OBConversion::Read call."
+    },
+    "transparent-png": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/hvennekate/Molsketch/blob/b8725eee1037b811be235ede66712c48fcc5c569/libmolsketch/molscene.cpp#L374-L385",
+      "note": "Raster export allocates an opaque RGB32 QImage and fills it with white before rendering."
     }
   },
   "caveats": [

@@ -1,0 +1,3026 @@
+{
+  "p01": {
+    "enhanced-stereo": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://assets.revvitysignals.com/asset/0b9656e8-339d-47ab-9834-6c08beb6abee/Full-Dot-Chart-ChemDraw-Suite-of-Products.pdf#page=6",
+      "note": "Assign and edit absolute, AND and OR groups in ChemDraw Professional or Signals ChemDraw. Prime lacks this command.",
+      "plan": "ChemDraw Professional",
+      "planLevel": "paid"
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "help:6a-Chem.htm",
+      "note": "The Analysis window shows m/z values and relative abundance for the most common isotope combinations.",
+      "plan": "ChemDraw Prime",
+      "planLevel": "paid"
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://assets.revvitysignals.com/asset/0b9656e8-339d-47ab-9834-6c08beb6abee/Full-Dot-Chart-ChemDraw-Suite-of-Products.pdf#page=3",
+      "note": "Expand Generic Structure creates up to 500 structures in a document. Larger sets can be exported to SDF.",
+      "plan": "ChemDraw Prime",
+      "planLevel": "paid"
+    },
+    "geometry-optimization": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "help:Introducing_the_ChemScri.htm",
+      "note": "The Windows ChemScript component supports MM2 minimization in higher editions. We tested Prime on Mac.",
+      "plan": "ChemDraw Professional",
+      "planLevel": "paid"
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://assets.revvitysignals.com/asset/0b9656e8-339d-47ab-9834-6c08beb6abee/Full-Dot-Chart-ChemDraw-Suite-of-Products.pdf#page=10",
+      "note": "The desktop editions read and write V3000 MOL files and clipboard text.",
+      "plan": "ChemDraw Prime",
+      "planLevel": "paid"
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "help:Expand Generic Structure To SDF.htm",
+      "note": "ChemDraw can load multiple structures from one SD file. Browsing SD properties requires Signals ChemDraw.",
+      "plan": "ChemDraw Prime",
+      "planLevel": "paid"
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "help:9-Sharing_Info.htm",
+      "note": "PNG Options lets you set transparency and resolution. Copy As PNG uses the same settings.",
+      "plan": "ChemDraw Prime",
+      "planLevel": "paid"
+    }
+  },
+  "p02": {
+    "smarts": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/Ameyanagi/ReShiki/blob/v0.19.0/crates/io/src/chemistry/molfile/read/v2000.rs#L358-L360",
+      "note": "The 0.19.0 CLI rejects SMARTS input and the MOL reader rejects atom SMARTS queries. Internal query validation does not expose a SMARTS reader or writer."
+    }
+  },
+  "p03": {
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=373",
+      "note": "Kekulize and Delocalize switch rings between alternating bonds and a delocalized representation."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=362",
+      "note": "Add/Remove Hydrogens works on a selection and keeps isotopic and charged hydrogens."
+    },
+    "atom-numbering": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=145",
+      "note": "Incrementals assigns successive numbers or letters as you click atoms. Whole-molecule numbering is unconfirmed."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=198",
+      "note": "Reaction → Clean distributes participants, aligns the arrow and resizes it to the conditions."
+    },
+    "reaction-balance": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=201",
+      "note": "Balance Reaction calculates coefficients for drawings and typed equations, including redox reactions."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=423",
+      "note": "Assign numbered AND or OR groups and absolute stereo through a chiral center’s context menu."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=86",
+      "note": "The Elemental Analysis widget simulates a spectrum with peak masses and relative abundances."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=349",
+      "note": "Universal Force Field Minimization optimizes existing 3D coordinates locally."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=450",
+      "note": "Read and write MOL and SDF connection tables in V3000. The default output is V2000."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=449",
+      "note": "Open an SD file and view record data alongside the individual structures."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=288",
+      "note": "The SMARTS selection command accepts Daylight patterns and additional ChemDoodle predicates."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=220",
+      "note": "Reads and writes reaction SMILES, including atom maps."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=469",
+      "note": "Save As Image allows transparent PNG output and a choice of resolution."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.ichemlabs.com/downloads/ChemDoodleUserGuide.pdf#page=465",
+      "note": "Reopening a PDF, SVG, EPS or ODG exported with embedded chemistry restores the drawing."
+    }
+  },
+  "p04": {
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://marvincloud.marvin.cxn.io/assets/marvin-editor-Dp0b7g2K.js",
+      "note": "Alt+K or Option+K switches the selected ring between aromatic and Kekulé bonds."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin_shortcuts-and-tricks.html#canvas-context-shortcuts",
+      "note": "Ctrl/Cmd + Shift + h runs Add or remove explicit H in the Marvin Cloud web editor via the Marvin Backend hydrogenize service."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apidocs.chemaxon.com/marvinpro/interfaces/api_marvinVisualizationSettings.VisualizationSettings.html#atomNumbersVisible",
+      "note": "Supports displaying atom numbers on the canvas via atomNumbersVisible separately from reaction atomMapsVisible, with IUPAC atom numbering backed by iupacNumberingServiceURL."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin_shortcuts-and-tricks.html#general-shortcuts",
+      "note": "Dedicated Clean up reaction command (Ctrl/Cmd + Shift + x) arranges reaction schemes in the Marvin Cloud web editor."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://marvincloud.marvin.cxn.io/assets/marvin-editor-Dp0b7g2K.js",
+      "note": "The Enhanced Stereo menu assigns and edits numbered AND and OR groups."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://marvincloud.marvin.cxn.io/",
+      "note": "Marvin Cloud 1.3.14 includes Markush structures and enumerations, backed by the Marvin enumeration web service."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://marvincloud.marvin.cxn.io/assets/marvin-editor-Dp0b7g2K.js",
+      "note": "Export supports MDL Molfile V3000 through the conversion service."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://marvincloud.marvin.cxn.io/assets/marvin-editor-Dp0b7g2K.js",
+      "note": "Copy as SMARTS writes query patterns from the editor."
+    }
+  },
+  "p05": {
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin_marvinsketch_structure-menu.html",
+      "note": "Convert to Aromatic Form and Convert to Kekulé Form switch between aromatic and alternating bonds."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin_marvinsketch_structure-menu.html",
+      "note": "Structure → Add → Add Explicit Hydrogens turns implicit hydrogens into bonded H atoms, and Structure → Remove → Explicit Hydrogens removes them back into implicit hydrogens."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin_marvinsketch_view-menu.html",
+      "note": "View → Advanced → Atom Numbering displays either continuous internal atom numbers starting from 1 or IUPAC atom numbering synchronized with Structure to Name, separate from View → Advanced → Atom Mapping."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin_stereochemistry-in-marvinsketch.html",
+      "note": "Atom → Stereo → Enhanced and the atom context menu assign and edit numbered ABS, OR, and AND stereochemical groups on stereogenic centers, persisted in MRV and MDL V3000 formats."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/calculators_elemental-analysis-plugin.html",
+      "note": "Calculations → Elemental Analysis computes the m/z relative-abundance mass spectrum across isotope peaks, and Structure → Place Analysis Box can display isotope composition and m/z distribution on the canvas."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin_marvinsketch_structure-menu.html",
+      "note": "Markush Enumeration expands R-groups, atom lists or repetition ranges. Availability depends on the Chemaxon license."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin_marvinsketch_preferences.html#3d-options-tab",
+      "note": "Structure → Clean 3D optimizes 3D coordinates using the Dreiding force field via the Build or Optimize and Gradient Optimize modes in Preferences → 3D Options."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/formats_mdl-molfiles-rgfiles-sdfiles-rxnfiles-rdfiles-formats.html",
+      "note": "Reads and writes MDL V3000 extended connection tables (mol:V3) for MOL, SDF, and RXN files, selected automatically above 999 atoms or bonds, for R-group reactions, or with enhanced stereochemistry."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin_opening-a-molecule-file.html",
+      "note": "MarvinSketch File → Open previews multi-structure SDF files with navigation buttons and a Select index-range box for up to 100 structures at once, and MarvinView loads every record in an SD file into a table."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/formats_smarts.html",
+      "note": "Reads and writes SMARTS and CXSMARTS with ring, valence, connectivity and hydrogen predicates. Some recursive and logical expressions are limited."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin_creating-reactions.html",
+      "note": "Reads and writes single-step reaction SMILES and CXSMILES with separate reactant, agent, and product blocks. Multi-step schemes are treated as graphical models."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/formats_image-export-in-marvin.html",
+      "note": "Exports PNG images with a transparent background via the transbg option and 32-bit RGBA alpha-channel output (b32 with #aarrggbb)."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin_exporting-to-image.html",
+      "note": "File → Export to Image embeds the MRV molecule source in exported PNG, SVG, and JPEG files by default via Save source, and File → Import Image reopens editable structures from embedded MRV without using OSRA."
+    }
+  },
+  "p06": {
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.3ds.com/support/documentation/t67-2026-notification-regarding-biovia-draw-2027",
+      "note": "Assigns and edits ABS, AND (&), and OR enhanced stereochemistry labels on stereocenters (including sulfoxides and E/Z stereocenters), and converts SMILES carrying OR/AND enhanced stereo labels."
+    },
+    "enumeration": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://www.3ds.com/assets/invest/2024-02/biovia-draw-ds.pdf#page=4",
+      "note": "R-group, S-group, stereochemistry, and reaction enumerators are available through BIOVIA Draw custom add-ins on top of native Markush drawing."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.3ds.com/assets/invest/2024-02/biovia-draw-ds.pdf#page=2",
+      "note": "Includes a built-in SD File Viewer that opens multi-record SD files, displays each record's Molname, calculates properties, searches within the open file, and exports or reports results."
+    }
+  },
+  "p07": {
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.kingdraw.com/bookpc?name=2-16",
+      "note": "Exports MOL V3000 connection table text via Edit → Copy as → MOL V3000 in KingDraw PC alongside MOL V2000 and SMILES. V3000 file import is not explicitly detailed separately from MOL opening."
+    }
+  },
+  "p11": {
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L19821-L19855",
+      "note": "Converts alternating bonds to aromatic bonds. Reverse conversion to alternating bonds is implemented for six-membered rings."
+    },
+    "hydrogens": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L92183",
+      "note": "Local API setAtom with explicitH adds a single explicit bonded hydrogen on a chosen atom. No molecule-wide add or remove explicit hydrogens command is present."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L49797-L49825",
+      "note": "Assigns automatic IUPAC locants through Analysis → Name → Numbering and manual sequential numbers through By hand, independent of reaction maps."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L3520",
+      "note": "Clean Up Reaction (Ctrl+Shift+X) arranges reactants, arrows, reagent captions, and products in one step."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L3526",
+      "note": "Toolbar Stereo group control assigns abs, AND (&N), and OR (orN) groups across selected stereocenters and exchanges them via MDL V3000, CXSMILES, and CDXML."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L25764-L25780",
+      "note": "Computes peak m/z values and relative abundances from IUPAC and NIST natural isotope data and renders the pattern in the Analysis panel and Local API."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L24713-L24722",
+      "note": "Expands Markush R-group lists written as text on the sheet into distinct structures via the Analysis panel and Local API enumerate command."
+    },
+    "geometry-optimization": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L64465-L64512",
+      "note": "The 3D shape and coordinate export commands minimize new conformers with MMFF94s+. Independent minimization is unconfirmed."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L61533-L61567",
+      "note": "Reads and writes V3000 MOL and SDF connection tables, using V3000 output for enhanced stereo groups, haptic attachments, and molecules over 999 atoms or bonds."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L65150-L65171",
+      "note": "Opens multi-record SD files by splitting on $$$$ delimiters and loading all V2000 or V3000 records onto the sheet. SDF export writes one record per compound."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L26822-L26838",
+      "note": "Reads reaction SMILES with → separators on paste or file open and writes reaction SMILES with >> separators and optional CXSMILES extensions."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L53325-L53363",
+      "note": "Copy as a picture and the local API can produce transparent PNGs. File export uses a white background."
+    }
+  },
+  "p13": {
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/epam/ketcher/blob/v3.21.0/packages/ketcher-core/src/application/render/restruct/reatom.ts#L614-L630",
+      "note": "Show atom IDs in debugging settings displays atom indices on the canvas, independently of reaction maps."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/epam/ketcher/blob/v3.21.0/packages/ketcher-standalone/src/infrastructure/services/struct/standaloneStructService.ts#L455-L512",
+      "note": "The Layout command (Mod+L) runs Indigo layout on single and multi-tailed reactions, arranging reactants, products and arrows using the reaction component margin setting."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/epam/ketcher/blob/v3.21.0/documentation/help.md#L471-L483",
+      "note": "The Enhanced Stereochemistry dialog assigns and edits ABS, AND and OR stereochemistry groups on tetrahedral stereocenters."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/epam/ketcher/blob/v3.21.0/README.md#L592-L611",
+      "note": "PNG export via Save As and generateImage renders with a transparent background by default when backgroundColor is omitted."
+    }
+  },
+  "p14": {
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.moldraw.com/docs/get-started/moldraw-glossary-of-chemical-drawing-terms/",
+      "note": "Home tab and command palette offer Aromatize and Dearomatize (Kekulize) commands to switch aromatic rings between inner circles and alternating double bonds."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://www.moldraw.com/assets/i18n-CXOZoyw8.js",
+      "note": "Top bar provides Add explicit H (H+) and Remove explicit H (H-) commands for selected atoms, preserving isotopic, charged, H2 and stereo hydrogens."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://www.moldraw.com/assets/i18n-CXOZoyw8.js",
+      "note": "Context menu offers Number atoms, Number from this atom, Number in click order and Clear atom numbers independently of reaction maps."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.moldraw.com/updates",
+      "note": "Right-click Stereo group assigns Absolute (abs), And (and1) and Or (or1) groups across stereocenters and saves them to MOL V3000, CDXML and CDX."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.moldraw.com/updates/october-2026-mass-spec-plugin-exact-mass-adducts-and-isotope-patterns/",
+      "note": "The Mass Spec plugin displays an isotope pattern with peak masses and relative intensities for the selected structure."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.moldraw.com/updates",
+      "note": "Supports R-group tables (R1 to R32) with R-logic and Enumerate R-groups onto the canvas or into Sheets, plus library enumeration with duplicate removal."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.moldraw.com/docs/drawing/how-to-clean-up-2d-and-3d-structure-drawings/",
+      "note": "3D Clean Up (Shift+Ctrl+D) embeds and minimizes 3D coordinates with UFF and MMFF94, and re-running it in 3D mode re-minimizes the structure."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.moldraw.com/docs/import-export/how-to-copy-and-paste-smiles-inchi-and-mol/",
+      "note": "Reads and writes MOL V3000 connection tables, including Copy as MOL V3000, enhanced stereo groups and Markush rgfile data."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.moldraw.com/updates",
+      "note": "Opening a multi-record SDF prompts to place up to 200 records on the canvas, open all records in Sheets, or open only the first record."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.moldraw.com/docs/import-export/how-to-export-png-svg-pdf-mol-and-cdxml-files/",
+      "note": "Reads and writes SMARTS query patterns, including recursive SMARTS for R-groups and .sma download."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.moldraw.com/docs/reactions/how-to-make-a-chemical-reaction-scheme/",
+      "note": "Reads reaction SMILES (A>>B) via Paste SMILES and writes reaction SMILES for a scheme through SMILES (.smi) export."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.moldraw.com/docs/import-export/how-to-make-publication-ready-figures-dpi-size-and-journal-styles/",
+      "note": "A free account can download a transparent PNG at 1× resolution. The 3D viewer also exports a transparent PNG.",
+      "plan": "Free account",
+      "planLevel": "account"
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.moldraw.com/docs/devices/moldraw-desktop-app-for-windows-and-offline-use/",
+      "note": "Exported PNG, SVG, JPEG and PDF files embed the full MolDraw design and reopen as editable structures via File → Open, paste or drag onto the canvas."
+    }
+  },
+  "p17": {
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.chemstitch.ai/docs/file-formats",
+      "note": "Documents both import and export of MOL V3000 (.mol) files."
+    },
+    "multi-sdf": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://www.chemstitch.ai/docs/file-formats",
+      "note": "SDF import explicitly loads only the first molecule from a multi-molecule SD file and displays a 'Loaded molecule 1 of N' notification."
+    },
+    "transparent-png": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://www.chemstitch.ai/docs/publication-export",
+      "note": "All publication and custom PNG exports force a white background with black bonds regardless of dark mode."
+    }
+  },
+  "p20": {
+    "hydrogens": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/hvennekate/Molsketch/blob/b8725eee1037b811be235ede66712c48fcc5c569/obabeliface/obabeliface.cpp#L138-L153",
+      "note": "When automatic hydrogens are enabled, the Open Babel export path can add bonded hydrogens. The drawing controls change implicit counts."
+    },
+    "multi-sdf": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/hvennekate/Molsketch/blob/b8725eee1037b811be235ede66712c48fcc5c569/obabeliface/obabeliface.cpp#L241-L258",
+      "note": "Open Babel file loader reads only the first molecule record with a single OBConversion::Read call."
+    },
+    "transparent-png": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/hvennekate/Molsketch/blob/b8725eee1037b811be235ede66712c48fcc5c569/libmolsketch/molscene.cpp#L374-L385",
+      "note": "Raster export allocates an opaque RGB32 QImage and fills it with white before rendering."
+    }
+  },
+  "p21": {
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/JChemPaint/jchempaint/blob/093bb599def9b60caede74d1a3e721f07028d94f/core/src/main/java/org/openscience/jchempaint/action/AddHydrogenAction.java#L79-L180",
+      "note": "Tools → Set Hydrogen Display normalizes molecules between explicit bonded hydrogens (All) and implicit forms (Minimal, Stereocenters, Preferred) with undo support."
+    },
+    "atom-numbering": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/JChemPaint/jchempaint/blob/093bb599def9b60caede74d1a3e721f07028d94f/core/src/main/java/org/openscience/jchempaint/dialog/editor/PropertiesModelEditor.java#L211-L214",
+      "note": "The preferences editor disables the Draw atom numbers checkbox in the reviewed build."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/JChemPaint/jchempaint/blob/093bb599def9b60caede74d1a3e721f07028d94f/core/src/main/java/org/openscience/jchempaint/action/RGroupAction.java#L119-L160",
+      "note": "R-group menu commands Generate possible configurations (sdf) and (SMILES) enumerate R-group queries via getAllConfigurations() into multi-structure SDF or SMILES files."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/JChemPaint/jchempaint/blob/093bb599def9b60caede74d1a3e721f07028d94f/core/src/main/java/org/openscience/jchempaint/action/CopyPasteAction.java#L394-L395",
+      "note": "Pasting a V3000 MOL block uses the MDLV3000Reader input path."
+    },
+    "multi-sdf": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/JChemPaint/jchempaint/blob/093bb599def9b60caede74d1a3e721f07028d94f/core/src/main/java/org/openscience/jchempaint/application/JChemPaint.java#L430-L447",
+      "note": "File Open reads the first model only. The alternative SD reader also takes one record."
+    },
+    "reaction-smiles": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/JChemPaint/jchempaint/blob/093bb599def9b60caede74d1a3e721f07028d94f/core/src/main/java/org/openscience/jchempaint/action/SaveAsAction.java#L400-L408",
+      "note": "Saving SMILES flattens the components and warns that reactions cannot be represented. The input panel accepts molecule SMILES."
+    },
+    "transparent-png": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/JChemPaint/jchempaint/blob/093bb599def9b60caede74d1a3e721f07028d94f/core/src/main/java/org/openscience/jchempaint/RenderPanel.java#L392-L426",
+      "note": "PNG export uses an opaque snapshot filled with the renderer’s background color."
+    }
+  },
+  "p24": {
+    "hydrogens": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://zenodo.org/records/6814919/files/cdraw_v1.4.1_source.jar",
+      "note": "The Add Explicit H command adds polar, nonpolar or all hydrogen atoms. The reverse operation is unconfirmed."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://zenodo.org/records/6814919/files/cdraw_v1.4.1_source.jar",
+      "note": "SDFparser reads all $$$$-delimited records in an SD file and File → Open inserts every parsed molecule onto the canvas."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://zenodo.org/records/6814919/files/cdraw_v1.4.1_source.jar",
+      "note": "Insert → SMILES separates reactants and products around an arrow. The result is a drawing without persistent reaction roles."
+    }
+  },
+  "p25": {
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Chem4Word/Version3-3/blob/V3.3.17/src/Chemistry/Chem4Word.ACME/EditController/EditController.AtomEditing.cs#L398-L667",
+      "note": "ACME provides AddHydrogensCommand to convert implicit hydrogens into bonded H atoms and RemoveHydrogensCommand to strip explicit H atoms back with undo support."
+    },
+    "mol-v3000": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/Chem4Word/Version3-3/blob/V3.3.17/src/Chemistry/Chem4Word.Model2/Converters/MDL/SdFileConverter.cs#L39-L50",
+      "note": "SdFileConverter.Import requires V2000 and M  END lines and returns null for V3000 input, and CtabProcessor.WriteHeader writes V2000 headers exclusively."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Chem4Word/Version3-3/blob/V3.3.17/src/Chemistry/Chem4Word.Model2/Converters/MDL/SdFileConverter.cs#L23-L108",
+      "note": "SdFileConverter.Import loops across records in an SD file and imports up to 32 structures together into one model during .sdf file import."
+    }
+  },
+  "p26": {
+    "hydrogens": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/jsme-editor/jsme-editor.github.io/blob/74de5c7b3a594bd9cef753c6391819a656a3335a/dist/release_notes.txt#L342",
+      "note": "Delete hydrogens removes bonded hydrogens. The display setting only changes implicit labels."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/jsme-editor/jsme-editor.github.io/blob/74de5c7b3a594bd9cef753c6391819a656a3335a/dist/api_javadoc/export/client/JSME.html#L1158-L1165",
+      "note": "Reads V3000 MOL via readGenericMolecularInput and writes V3000 MOL or RXN via molFile(true) (both input and output, ignoring V3000 enhanced stereo collections)."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/jsme-editor/jsme-editor.github.io/blob/74de5c7b3a594bd9cef753c6391819a656a3335a/dist/api_javadoc/export/client/JSME.html#L1718-L1720",
+      "note": "Reading or pasting a multi-record SD file stores every entry in JSME's internal SDF buffer (input), navigable with Page Up, Page Down, Home and End keys and accessible via getMultiSDFstack()."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/jsme-editor/jsme-editor.github.io/blob/74de5c7b3a594bd9cef753c6391819a656a3335a/dist/doc.html#L365-L366",
+      "note": "With the query option enabled, the query panel builds atom and bond SMARTS predicates and smiles() outputs SMARTS query patterns (output documented, format detector also tags SMARTS)."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jsme-editor/jsme-editor.github.io/blob/74de5c7b3a594bd9cef753c6391819a656a3335a/dist/test_depict_patent_reactions_smirks.html#L17-L18",
+      "note": "The patent drawing example loads concrete mapped reactants and products separated by >> through the editor’s chem parameter."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/jsme-editor/jsme-editor.github.io/blob/74de5c7b3a594bd9cef753c6391819a656a3335a/dist/release_notes.txt#L298",
+      "note": "Exported SVG (with exportSVG and useopenchemlib enabled) embeds a MOL V3000 payload (<chemical:x-mdl-molfile>) that reopens as an editable structure when pasted or imported back into JSME."
+    }
+  },
+  "p27": {
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/cheminfo/openchemlib-js/blob/v9.26.0/lib/index.d.ts#L726",
+      "note": "The JavaScript API adds and removes bonded hydrogens on the editor’s molecule. Call moleculeChanged to refresh the canvas."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/cheminfo/openchemlib-js/blob/v9.26.0/lib/index.d.ts#L3136-L3139",
+      "note": "The documented Molecule.toSVG DepictorOptions API supports showAtomNumber independently of showMapping. Inside CanvasEditor, the popup item Show Atom & Bond Numbers is disabled behind if (false)."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/cheminfo/openchemlib-js/blob/v9.26.0/src/com/actelion/research/gwt/chemlib/com/actelion/research/gui/editor/GenericEditorArea.java#L3234-L3282",
+      "note": "Clicking Cleanup in reaction mode runs cleanupMultiFragmentCoordinates to regenerate 2D coordinates for each reactant and product and space them horizontally around the reaction arrow."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/cheminfo/openchemlib-js/blob/v9.26.0/src/com/actelion/research/gwt/chemlib/com/actelion/research/gui/editor/GenericEditorToolbar.java#L67-L87",
+      "note": "Built-in ESR toolbar tools assign and edit ABS, AND (&) and OR (or) stereo groups with group numbers on stereocenters, paired with Molecule.setAtomESR and setBondESR in the JS API."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/cheminfo/openchemlib-js/blob/v9.26.0/lib/index.d.ts#L3960-L3994",
+      "note": "The JavaScript API can minimize coordinates with MMFF94, MMFF94s or MMFF94s+ and report the total energy."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/cheminfo/openchemlib-js/blob/v9.26.0/lib/index.d.ts#L673-L676",
+      "note": "Reads and writes MDL V3000 connection tables via the documented JS API (both input and output): Molecule.fromMolfile parses V2000 or V3000 and Molecule.toMolfileV3() writes V3000."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/cheminfo/openchemlib-js/blob/v9.26.0/lib/index.d.ts#L3475-L3508",
+      "note": "In JavaScript, SDFileParser reads successive records and CanvasEditor.setMolecule displays each one."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/cheminfo/openchemlib-js/blob/v9.26.0/lib/index.d.ts#L2876-L2882",
+      "note": "Reads and writes SMARTS query patterns via the documented JS API (both input and output): SmilesParser and Molecule.fromSmiles accept smartsMode 'smarts' or 'guess', and Molecule.toSmarts() writes SMARTS."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/cheminfo/openchemlib-js/blob/v9.26.0/lib/index.d.ts#L3188-L3205",
+      "note": "Reads and writes reaction SMILES via the documented JS API (Reaction.fromSmiles, SmilesParser.parseReaction and Reaction.toSmiles, both input and output) for CanvasEditor.setReaction and getReaction."
+    }
+  },
+  "p28": {
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/partridgejiang/Kekule.js/blob/v1.0.4/src/widgets/chem/editor/modifiers/kekule.chemEditor.structureModifiers.js#L660-L680",
+      "note": "Composer's bond modifier panel exposes both Kekulize and Hucklize commands enabled by default to convert rings between explicit aromatic bonds and alternating single and double bonds."
+    },
+    "reaction-cleanup": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/partridgejiang/Kekule.js/blob/v1.0.4/src/reaction/kekule.reactionUtils.js#L2091-L2206",
+      "note": "The public JS API Kekule.ReactionLayoutUtils.layoutReactionInChemDoc arranges reactants, arrows and products inside a ChemDocument. No one-click reaction-cleanup button is exposed in the Composer toolbar."
+    },
+    "geometry-optimization": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/partridgejiang/Kekule.js/blob/v1.0.4/src/_extras/OpenBabel/kekule.openbabel.structures.js#L94-L132",
+      "note": "The optional Open Babel adapter can minimize newly generated conformers. A separate command for existing coordinates is unconfirmed."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/partridgejiang/Kekule.js/blob/v1.0.4/src/io/mdl/kekule.io.mdlIO.js#L1484-L1502",
+      "note": "Built-in MDL I/O reads and writes V3000 MOL and RXN connection tables (both input and output) in Composer and Kekule.IO."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/partridgejiang/Kekule.js/blob/v1.0.4/src/io/mdl/kekule.io.mdlIO.js#L455-L510",
+      "note": "Built-in MdlSdReader reads all records of a multi-record SD file into a Kekule.ChemObjList (input), and MdlSdWriter writes multi-record SDF from ChemObjList or ChemSpace (output)."
+    }
+  },
+  "p29": {
+    "aromaticity": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://web.chemdoodle.com/docs/ichemlabs-cloud-services",
+      "note": "Cloud Services converts resonance bonds to a Kekulé representation. The reverse operation is unconfirmed."
+    },
+    "hydrogens": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://web.chemdoodle.com/downloads/ChemDoodleWeb-11.0.0.zip",
+      "note": "The JavaScript HydrogenDeducer removes explicit bonded hydrogens. Adding them is unconfirmed."
+    },
+    "reaction-balance": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://web.chemdoodle.com/downloads/ChemDoodleWeb-11.0.0.zip",
+      "note": "The 11.0.0 SDK calls iChemLabs Cloud Services to balance a drawing or typed equation with balanceReaction."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://web.chemdoodle.com/downloads/ChemDoodleWeb-11.0.0.zip",
+      "note": "The sketcher can assign and edit absolute, AND and OR stereo groups, with group numbers from 1 to 99."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://web.chemdoodle.com/docs/ichemlabs-cloud-services",
+      "note": "The simulateMassParentPeak call to iChemLabs Cloud Services returns the isotope distribution as a JCAMP spectrum."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://web.chemdoodle.com/downloads/ChemDoodleWeb-11.0.0.zip",
+      "note": "The browser’s MOLInterpreter reads and writes V3000 connection tables locally."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://web.chemdoodle.com/docs/ichemlabs-cloud-services",
+      "note": "The iChemLabs Cloud Services API reads and writes SMILES for single-arrow reactions."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://web.chemdoodle.com/tutorial/advanced/transparent-backgrounds",
+      "note": "Set the canvas background to transparent and call ChemDoodle.io.png."
+    }
+  },
+  "p30": {
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin-js_general-toolbar-top-toolbar.html#aromatize-and-dearomatize",
+      "note": "Aromatize and Dearomatize toggles selected rings or the whole structure between aromatic and Kekulé forms. Requires JChem Web Services."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin-js_general-toolbar-top-toolbar.html#add-remove-explicit-hydrogen",
+      "note": "Add-Remove Explicit Hydrogen adds or removes bonded hydrogen atoms on selected structures or the whole canvas. Requires the hydrogenize web service."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin-js_view-settings-dialog.html",
+      "note": "Index atoms in View Settings displays atom index numbers in drawing order on the canvas, separately from Show atom maps."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin-js_stereochemistry.html#enhanced-stereo-specifications",
+      "note": "Atom Properties assigns Abs, And and Or enhanced stereochemistry groups to chiral centers. V3000 import and export require web services."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin-js_export-dialog.html#supported-export-formats-in-marvin-js",
+      "note": "Reads and writes MDL Molfile V3000 through the Import and Export dialogs. Requires the MolConvert web service."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin-js_import-dialog.html#supported-import-formats-in-marvin-js",
+      "note": "Reads and writes SMARTS and Chemaxon Extended SMARTS through conversion web services, with editable custom SMARTS atom query properties."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin-js_reaction.html#reaction-export-technical-details",
+      "note": "Single-step reactions export to SMILES and CXSMILES with separate reactant, product and agent blocks via web services. Multistep reactions export as graphics."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://docs.chemaxon.com/latest/marvin-js_export-dialog.html#image-export",
+      "note": "The Export dialog Image tab saves PNG files with a selectable transparent or white background and custom pixel dimensions."
+    }
+  },
+  "p31": {
+    "hydrogens": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://www.scilligence.com/sdk/jsdraw/logical/scilligence/JSDraw2/Mol.html#___removeHydrogens",
+      "note": "The 7.0.0 SDK removes explicit hydrogen atoms through removeHydrogens. Adding them is unconfirmed."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.scilligence.com/sdk/jsdraw/logical/scilligence/JSDraw2/Editor.html#___cleanupRxn",
+      "note": "The 7.0.0 SDK provides cleanupRxn on the editor and molecule to arrange a reaction."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.scilligence.com/sdk/jsdraw/logical/scilligence/JSDraw2/Editor.html#___getMolfile",
+      "note": "The 7.0.0 SDK can write V3000 with getMolfile(true)."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.scilligence.com/sdk/jsdraw/logical/scilligence/JSDraw2/Table.html#___setSdf",
+      "note": "The 7.0.0 SDK includes JSDraw.Table for viewing several SD records in a table."
+    }
+  },
+  "p34": {
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.acdlabs.com/blog/how-to-draw-better-chemical-structures-and-reactions-with-chemsketch/",
+      "note": "ChemSketch provides paired Add Explicit Hydrogens (Ctrl+Shift+Y) and Remove Explicit Hydrogens (Ctrl+Shift+R) commands for the selected fragment or structure."
+    }
+  },
+  "p42": {
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jgassens/ChemDraft/blob/34fd2eecaccc03ded6d40f63e25ab2024da95799/apps/desktop/src/ToolPalette.tsx#L1907-L1914",
+      "note": "The inspector numbers the selected molecule from 1 independently of reaction maps."
+    },
+    "reaction-cleanup": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/jgassens/ChemDraft/blob/34fd2eecaccc03ded6d40f63e25ab2024da95799/packages/chemdraft-cli/README.md#L244-L282",
+      "note": "The CLI, MCP server and assistant lay out new reactions. Rearranging a hand-drawn scheme in one command is unconfirmed."
+    },
+    "reaction-balance": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jgassens/ChemDraft/blob/34fd2eecaccc03ded6d40f63e25ab2024da95799/apps/desktop/src/assistant/reactionBalance.ts#L125-L185",
+      "note": "The optional assistant plugin warns about elemental and charge imbalances in reactions it generates. It does not check arbitrary canvas reactions."
+    },
+    "enhanced-stereo": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jgassens/ChemDraft/blob/34fd2eecaccc03ded6d40f63e25ab2024da95799/packages/layout-engine/src/index.ts#L4514-L4540",
+      "note": "The inspector displays imported AND and OR groups. Assigning or editing them is unconfirmed."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jgassens/ChemDraft/blob/34fd2eecaccc03ded6d40f63e25ab2024da95799/packages/rdkit-adapter/src/envelope.ts#L83-L143",
+      "note": "The inspector and command-line analyzer calculate masses and intensities relative to the largest isotope peak."
+    },
+    "geometry-optimization": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jgassens/ChemDraft/blob/34fd2eecaccc03ded6d40f63e25ab2024da95799/apps/desktop/src/PreferencesWindow.tsx#L33-L54",
+      "note": "Spin 3D can relax newly built conformers with MMFF or UFF. Separate minimization of existing coordinates is unconfirmed."
+    },
+    "multi-sdf": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/jgassens/ChemDraft/blob/34fd2eecaccc03ded6d40f63e25ab2024da95799/apps/desktop/src/imageDrop/dropFiles.ts#L32-L33",
+      "note": "File opening rejects SD files and recommends pasting one structure at a time. Clipboard import accepts one record."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/jgassens/ChemDraft/blob/34fd2eecaccc03ded6d40f63e25ab2024da95799/packages/chemdraft-cli/README.md#L258-L270",
+      "note": "The source checkout’s reaction command and MCP render_reaction tool read reaction SMILES, including the agents field."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jgassens/ChemDraft/blob/34fd2eecaccc03ded6d40f63e25ab2024da95799/apps/desktop/src/dialogs/ExportForm.tsx#L415-L432",
+      "note": "The desktop export dialog and command-line renderer both offer transparent PNG backgrounds."
+    }
+  },
+  "p43": {
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/SamChemMan/Octet-Draw/blob/d5ebf898de3a82bf7549680a171fc4909daae69f/src/chem.ts",
+      "note": "The source reviewed for 1.1.0 exports reactants and products as reaction SMILES. The repository was unavailable at the December recheck."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "note": "The November 2026 export dialog shows a transparent background selected at 600 dpi. The editor could not be retested in December.",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/d06b8d7ab103afd06bc112d6a3e49747e24a2f75/public/evidence/octet-draw/f-png-export.webp"
+    }
+  },
+  "p46": {
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/docs/chemistry.md#L65",
+      "note": "Structure → Add Explicit Hydrogens and Remove Explicit Hydrogens add or remove bonded hydrogen atoms across the drawing."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/docs/chemistry.md#L75-L76",
+      "note": "Format → Atom Numbers displays atom indices across molecules, independent of reaction atom-map numbers entered with apostrophe."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/docs/figures.md#L101-L102",
+      "note": "Arrange → Arrange Scheme lines up reactants, reaction arrows, agents, and products in one command."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/docs/drawing.md#L62-L64",
+      "note": "Context menu Stereo Group assigns Absolute, And n, and Or n groups on stereocenters with CXSMILES and V3000 MOL export."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/docs/chemistry.md#L27-L31",
+      "note": "View → Mass Spec Panel calculates isotope peak m/z values and relative abundances for [M], [M+H]+, [M+Na]+, and [M-H]- with CSV export."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/docs/python-api.md#L23-L35",
+      "note": "The Python API expands scaffold R-groups and writes the library to a multirecord SD file."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/docs/files.md#L6",
+      "note": "Reads and writes V2000 and V3000 MOL and SDF files, writing V3000 for enhanced stereo groups, coordinate bonds, and variable attachments."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/docs/files.md#L6",
+      "note": "Opens every record of a multi-record SDF laid out in a grid and saves one SDF record per molecule."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/docs/drawing.md#L96",
+      "note": "Reads SMARTS queries in Edit → Find Substructure (Ctrl+F) and writes SMARTS via Edit → Copy As → SMARTS."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/docs/files.md#L8",
+      "note": "Reads single-step and multi-step reaction SMILES on paste or open and writes reaction SMILES via Edit → Copy As → Reaction SMILES."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/docs/figures.md#L44",
+      "note": "Edit → Preferences selects a clear transparent or white background for exported PNG images."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/JamesOBrien2/penzene/blob/7feb64c542cdfe3581328248910b0596e3d77354/src/Render.cpp#L1308-L1350",
+      "note": "Exported PNG, SVG, and PDF files embed Penzene document JSON and reopen as editable atoms and bonds through File → Open."
+    }
+  },
+  "p47": {
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/schrodinger/sketcher/blob/v2026-4/src/schrodinger/sketcher/menu/sketcher_top_bar_menus.cpp#L97-L98",
+      "note": "Both directions are exposed in the editor UI: the top-bar Modify submenu offers Aromatize and Kekulize commands backed by MolModel::aromatize and MolModel::kekulize."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/schrodinger/sketcher/blob/v2026-4/src/schrodinger/sketcher/menu/sketcher_top_bar_menus.cpp#L100-L103",
+      "note": "Both directions are exposed in the editor UI: the top-bar Modify submenu offers Add Explicit Hydrogens and Remove Explicit Hydrogens, and the atom context menu toggles explicit hydrogens on selected atoms."
+    },
+    "atom-numbering": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/schrodinger/sketcher/blob/v2026-4/include/schrodinger/sketcher/image_generation.h#L81",
+      "note": "The C++ and WebAssembly rendering APIs can label atoms by index. A numbering command in the interactive editor is unconfirmed."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/schrodinger/sketcher/blob/v2026-4/src/schrodinger/sketcher/model/mol_model.cpp#L1610-L1670",
+      "note": "Clicking the top-bar Clean Up button on a reaction runs regenerateReactionCoordinatesCommandFunc to lay out reactants, plus signs, reaction arrow and products with automatic spacing."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/schrodinger/sketcher/blob/v2026-4/src/schrodinger/sketcher/dialog/edit_atom_properties.cpp#L39-L43",
+      "note": "EditAtomPropertiesDialog lets users assign and edit ABS, AND and OR enhanced stereochemistry groups with group identifiers on stereocenters."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/schrodinger/sketcher/blob/v2026-4/src/schrodinger/sketcher/dialog/file_import_export.cpp#L22",
+      "note": "Reads and writes MDL V3000 connection tables (both input and output), with MDL SD V3000 used as the standard MDL export format over V2000."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/schrodinger/sketcher/blob/v2026-4/src/schrodinger/sketcher/dialog/file_import_export.cpp#L26-L27",
+      "note": "Reads and writes SMARTS and Extended SMARTS query patterns for both molecules and reactions (both input and output) via import/paste, export/copy and the C++/WASM Format API."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/schrodinger/sketcher/blob/v2026-4/src/schrodinger/rdkit_extensions/convert.cpp#L735-L755",
+      "note": "Reads and writes Reaction SMILES and Extended Reaction SMILES (both input and output) via file import/paste, export/copy and the C++/WASM APIs."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/schrodinger/sketcher/blob/v2026-4/src/schrodinger/sketcher/dialog/file_save_image_dialog.cpp#L46-L55",
+      "note": "The Save Image popup provides a Transparent background checkbox setting Qt::transparent on ARGB32 PNG exports, and RenderOptions::background_color defaults to Qt::transparent in the C++ and WASM image APIs."
+    }
+  },
+  "p48": {
+    "aromaticity": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/ksharindam/chemcanvas/blob/v0.15.2/chemcanvas/tools.py#L350-L395",
+      "note": "Select tool action Convert to Aromatic Form converts detected aromatic rings into delocalized aromatic bonds with a ring circle. Only one direction is exposed in the UI."
+    },
+    "mol-v3000": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/ksharindam/chemcanvas/blob/v0.15.2/chemcanvas/fileformat_molfile.py#L12",
+      "note": "Molfile parser and writer explicitly support only V2000 connection tables and state that V3000 is not supported."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/ksharindam/chemcanvas/blob/v0.15.2/chemcanvas/fileformat_molfile.py#L50-L64",
+      "note": "Reads multi-record SDF files separated by $$$$ and loads each record onto its own navigable document page. Input only because writable formats list only MOL."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/ksharindam/chemcanvas/blob/v0.15.2/chemcanvas/canvas.py#L746-L765",
+      "note": "PNG export defaults to a transparent background using Format_ARGB32 filled with Qt.GlobalColor.transparent, configurable in Export Settings."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/ksharindam/chemcanvas/blob/v0.15.2/chemcanvas/fileformat_svg.py#L13-L70",
+      "note": "Export → SVG (editable) embeds ccdx chemical structure XML inside the SVG file, and opening that SVG restores editable atoms and bonds."
+    }
+  },
+  "p49": {
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/thisThisYoung/ChemThisTry/blob/v0.2.0/src/components/sketcher/Sketcher.tsx#L5720-L5721",
+      "note": "Sketcher top toolbar exposes separate Aromatize and Dearomatize buttons calling Ketcher structService to convert rings in both directions."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/thisThisYoung/ChemThisTry/blob/v0.2.0/src/components/sketcher/Sketcher.tsx#L4857-L4878",
+      "note": "Sketcher top toolbar exposes an explicit-hydrogens button that calls Ketcher toggleExplicitHydrogens to add explicit bonded hydrogens and remove them again."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/thisThisYoung/ChemThisTry/blob/v0.2.0/src/components/sketcher/Sketcher.tsx#L5122",
+      "note": "Sketcher left toolbox exposes the enhanced-stereo tool to assign and edit ABS, AND, and OR stereo groups on stereocenters."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/thisThisYoung/ChemThisTry/blob/v0.2.0/src/components/sketcher/Sketcher.tsx#L5015-L5029",
+      "note": "Sketcher writes V3000 MOL output via getMolfile('v3000'), and Sketcher and embed3d.ts read both V2000 and V3000 MOL input files."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/thisThisYoung/ChemThisTry/blob/v0.2.0/src/components/moleculer/Moleculer.tsx#L1844-L1847",
+      "note": "The 3D viewer loads successive SD records as frames. Generating coordinates for flat records can replace the set."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/thisThisYoung/ChemThisTry/blob/v0.2.0/src/components/moleculer/Moleculer.tsx#L4109-L4112",
+      "note": "Moleculer 3D viewer provides a transparent background toggle defaulting to on for PNG image export, and Canvas exports figures with a transparent background."
+    }
+  },
+  "p52": {
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/vosslab/ferrum-chemical-forge/blob/32b56fa043414ba58fcf0f4a42a5268d868e6637/docs/active_plans/audits/ferrum_qt_capability_matrix.md#L61",
+      "note": "Rust-owned atom numbering and mark visibility toggles persist across edit history and CDML save and reopen."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/vosslab/ferrum-chemical-forge/blob/32b56fa043414ba58fcf0f4a42a5268d868e6637/docs/FILE_FORMATS.md#L93-L101",
+      "note": "Reads and writes MDL molfile V3000 and SDF V3000 via ferrum convert, ferrum document export-sdf, and Qt chemistry import and export using the trusted chemistry runtime."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/vosslab/ferrum-chemical-forge/blob/32b56fa043414ba58fcf0f4a42a5268d868e6637/docs/FILE_FORMATS.md#L26-L38",
+      "note": "Imports bounded multi-record SDF input up to 100,000 records and writes multi-record SDF V2000 or V3000 output for two or more selected direct molecule roots."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/vosslab/ferrum-chemical-forge/blob/32b56fa043414ba58fcf0f4a42a5268d868e6637/docs/FERRUM_API_CONTRACT.md#L49",
+      "note": "The document query API reads SMARTS patterns and returns match summaries. Individual matched atoms are not highlighted."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/vosslab/ferrum-chemical-forge/blob/32b56fa043414ba58fcf0f4a42a5268d868e6637/docs/FILE_FORMATS.md#L133",
+      "note": "ferrum render and desktop Export produce transparent raster PNG output at one pixel per Rust page point."
+    },
+    "editable-images": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/vosslab/ferrum-chemical-forge/blob/32b56fa043414ba58fcf0f4a42a5268d868e6637/docs/FILE_FORMATS.md#L31-L35",
+      "note": "Accepts external CD-SVG input only and explicitly does not export editable CD-SVG or reopen its own exported SVG, PDF, or PNG artifacts as drawings."
+    }
+  },
+  "p61": {
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/joe-glass/glass/blob/e210ea7a1b88c87ff98ea1793ad29417e43061bc/fileIO.js#L238-L275",
+      "note": "The SD reader separates the records and returns each molecule with its property data."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/joe-glass/glass/blob/e210ea7a1b88c87ff98ea1793ad29417e43061bc/fileIO.js#L293-L408",
+      "note": "SMILES export uses the first reaction arrow to separate the reactants and products."
+    }
+  },
+  "p66": {
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://www.bondcraft.net/assets/main-dTGFL_w5.js",
+      "note": "Menu commands convert aromatic rings between With Circles and Kekule Structure representations."
+    },
+    "hydrogens": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://www.bondcraft.net/assets/MolecularViewer3DModal--9jr966m.js",
+      "note": "BondCraft 3D provides an Add Missing Hydrogens command to add bonded hydrogens to a 3D structure or selection."
+    },
+    "reaction-balance": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.bondcraft.net/changelog/",
+      "note": "Structure Check verifies elemental balance across drawn reactions and notes when a reaction balances only with agents at the arrow."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.bondcraft.net/changelog/",
+      "note": "Double-clicking an R/S label assigns stereocenters to absolute, AND (&1) or OR (or1) groups, read and written in MOL, SDF, RXN, RDF, CDXML and CDX."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://www.bondcraft.net/assets/MolecularViewer3DModal--9jr966m.js",
+      "note": "BondCraft 3D provides an Optimize Structure command that energy-minimizes 3D coordinates for a whole molecule or selected atoms."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://www.bondcraft.net/assets/translations-C8BXZ5Ax.js",
+      "note": "Reads and writes MOL V3000 connection tables via file import and Export Structure (Molfile V3000)."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.bondcraft.net/changelog/",
+      "note": "Opens multi-record SD files onto the canvas (up to 50 records placed) and reads up to 10 records in Structure Check List."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Reads and writes reaction SMILES via paste, import and Copy As."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.bondcraft.net/changelog/",
+      "note": "Exports 2D PNGs (including publication PNG at 600 dpi or higher) and 3D viewer PNGs with a selectable transparent background."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.bondcraft.net/#manual",
+      "note": "Saves editable SVG files with embedded bondcraft-data metadata that reopen as editable projects via Load (JSON/SVG)."
+    }
+  },
+  "p67": {
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/chem/aromatic.ts#L240-L331",
+      "note": "Alt+K switches single and fused rings between aromatic bonds and alternating single and double bonds."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/chem/hydrogens.ts#L380-L437",
+      "note": "Show and Hide Explicit Hydrogens add and remove bonded atoms. The command keeps stereochemically important or charged hydrogens."
+    },
+    "atom-numbering": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/editor/editor.ts#L10452-L10455",
+      "note": "Style assigns numbers one atom at a time. The NMR panel can overlay numbers for assigned atoms."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/chem/scheme-layout.ts#L434-L485",
+      "note": "Clean Up Reaction aligns and spaces the reactants and products around a reaction arrow."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/main.ts#L22146-L22177",
+      "note": "Assign absolute, AND and OR groups to selected centers. V3000 and CXSMILES preserve them."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/chem/analysis.ts#L513-L559",
+      "note": "The Analysis panel plots multiple peaks with calculated m/z values and relative intensities."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/main.ts#L22353-L22485",
+      "note": "Expand Generic Structure generates up to 200 distinct molecules from R-groups, atom lists and variable ring attachments."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/chem/model3d-build.ts#L365-L545",
+      "note": "The viewer minimizes conformers with MMFF94s+. Desktop can refine them further with a local GFN2-xTB installation."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/chem/molfile.ts#L346-L411",
+      "note": "Reads and writes V3000 connection tables. The command-line save operation also offers --v3000."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/io/sheet-files.ts#L316-L360",
+      "note": "File → Open loads SD records into a spreadsheet. The editor can also write multirecord SD files."
+    },
+    "inchi": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/cli/engine.ts#L92-L101",
+      "note": "The CLI and MCP server generate full InChIs and keys offline with RDKit. InChI input is unsupported."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/io/picture-drawing.ts#L44-L520",
+      "note": "PNG, SVG and PDF exports embed CDXML that File → Open can restore as editable chemistry."
+    },
+    "cli": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/cli/main.ts#L1-L80",
+      "note": "The Node command-line package converts, draws and inspects structures without opening the editor."
+    },
+    "mcp-agents": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nathanohare/Chemweave/blob/91b411d85cb405968c829006df587af4119c510f/src/cli/mcp.ts#L70-L405",
+      "note": "The chemweave mcp command runs a local server for drawing, conversion, stereochemistry and desktop editing."
+    }
+  },
+  "p68": {
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L117",
+      "note": "chem.aromaticity_convert converts supported ring systems between aromatic and Kekulé bonds in one undoable transaction under chemifree-aromaticity-2."
+    },
+    "reaction-cleanup": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L126",
+      "note": "layout.reaction is explicitly unimplemented and returns outcome unsupported with diagnostic operation_not_implemented."
+    },
+    "reaction-balance": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/roadmap/implementation-roadmap.json#L2033-L2049",
+      "note": "Reaction data model and stoichiometry calculations are unimplemented and remain planned roadmap tasks."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L3020-L3031",
+      "note": "Supports creating and editing absolute, and, and or enhanced stereo groups across tetrahedral centers with MOL V3000 and CXSMILES round-trip."
+    },
+    "isotope-pattern": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L2258-L2264",
+      "note": "chem.properties computes isotope distributions with peak masses and relative abundances when a compatible external mass and isotope abundance dataset is registered."
+    },
+    "enumeration": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/roadmap/implementation-roadmap.json#L2850-L2868",
+      "note": "R-group definitions and combinatorial enumeration are unimplemented and remain planned."
+    },
+    "geometry-optimization": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1435",
+      "note": "Stores optional 3D coordinates per atom with no 3D structure generation engine, conformer search, minimization, or 3D viewer."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1835-L1845",
+      "note": "Reads and writes a bounded MOL and SDF V3000 profile including bond stereo and enhanced stereo collections, refusing unsupported CTAB fields explicitly."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L1837-L1839",
+      "note": "document.import previews all records in a multi-record SD file and imports a chosen one-based record. document.export writes 1 to 128 records per SDF."
+    },
+    "reaction-smiles": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/roadmap/implementation-roadmap.json#L2063-L2077",
+      "note": "SMILES read and write cover single-molecule OpenSMILES only. Reaction SMILES, RXN, and SMIRKS remain planned."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L2222",
+      "note": "document.export for PNG and the web PNG picture panel default to a transparent background and also offer white."
+    },
+    "editable-images": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/docs/CONTRACT.md#L2220",
+      "note": "SVG, PDF, and PNG are export only, and document.import refuses PNG and PDF as unsupported_format."
+    }
+  },
+  "p69": {
+    "reaction-cleanup": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/dhsohn/Chemvas/blob/v0.36.0/app/chemvas/features/reaction_assembly/service.py#L17-L35",
+      "note": "The CDXML assembly API handles reaction layout. An interactive cleanup command for a drawn scheme is unconfirmed."
+    },
+    "mol-v3000": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/dhsohn/Chemvas/blob/v0.36.0/app/chemvas/core/molfile.py#L459-L461",
+      "note": "Explicitly refuses V3000 molfiles on import and limits MDL MOL support to a V2000 subset."
+    },
+    "multi-sdf": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/dhsohn/Chemvas/blob/v0.36.0/docs/REFERENCE.md#L298-L300",
+      "note": "Official reference documentation explicitly lists multi-molecule SDF import and export as unsupported in v0.36.0."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/dhsohn/Chemvas/blob/v0.36.0/app/chemvas/features/export/dialog.py#L31-L32",
+      "note": "Figure export dialog offers a Transparent background option (defaulting to transparent) for PNG exports."
+    }
+  },
+  "p70": {
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/HiroYokoyama/python_molecular_editor/blob/v5.5.0/moleditpy/src/moleditpy/ui/edit_actions_logic.py#L648-L845",
+      "note": "Edit menu commands add explicit bonded hydrogen atoms from implicit valences and remove explicit hydrogens again while preserving stereocenter configurations."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/HiroYokoyama/python_molecular_editor/blob/v5.5.0/manual/manual.md#L381-L385",
+      "note": "View → 3D Atom Info Display shows 0-based or 1-based atom indices (RDKit Index, Original ID, or XYZ Index) above atoms in the 3D view. Display is in the 3D viewport."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/HiroYokoyama/python_molecular_editor/blob/v5.5.0/manual/manual.md#L261-L264",
+      "note": "Edit → Optimize 3D (Ctrl+L) and the Optimize 3D button minimize 3D coordinates using MMFF94s, MMFF94, or UFF force fields after initial 2D-to-3D conversion."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/HiroYokoyama/python_molecular_editor/blob/v5.5.0/moleditpy/src/moleditpy/core/molecular_data.py#L104-L108",
+      "note": "Reads V3000 MOL and SDF input files and writes V3000 MOL output automatically when a structure exceeds 999 atoms or bonds or contains dative bonds to metals."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/HiroYokoyama/python_molecular_editor/blob/v5.5.0/moleditpy/src/moleditpy/ui/sdf_record_dialog.py#L32-L55",
+      "note": "Importing a multi-record SDF opens a Select Molecule dialog listing entries by record number, name, and formula so the user can load a chosen record. Read support via record selector."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/HiroYokoyama/python_molecular_editor/blob/v5.5.0/moleditpy/src/moleditpy/ui/export_logic.py#L741-L803",
+      "note": "Both 2D and 3D PNG exports prompt the user to save with a transparent background."
+    }
+  },
+  "p71": {
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/kent-tokyo/chematic-draw/blob/v3.7.0/web/src/renderer/components/modals/SettingsModal.tsx#L109-L112",
+      "note": "Settings checkbox Show atom numbers toggles atom number display on the canvas and exported figures."
+    },
+    "reaction-balance": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/kent-tokyo/chematic-draw/blob/v3.7.0/web/src/renderer/hooks/useReactionStepEditing.ts#L83-L93",
+      "note": "Reaction panel displays per-step atom and charge balance status and offers a Suggest coefficients button that calculates balancing stoichiometric coefficients within a bounded search space."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/kent-tokyo/chematic-draw/blob/v3.7.0/web/src/renderer/components/sidebar/MassReportSection.tsx#L50-L56",
+      "note": "Mass report calculates and displays multiple isotope peak masses and relative intensities (up to 12 peaks)."
+    },
+    "enumeration": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/kent-tokyo/chematic-draw/blob/v3.7.0/web/src/renderer/components/inspector/QueryEditorSection.tsx#L116-L150",
+      "note": "The query editor expands one substituent or polymer repeat count at a time. It does not generate a set in one operation."
+    },
+    "geometry-optimization": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/kent-tokyo/chematic-draw/blob/v3.7.0/web/src/renderer/components/sidebar/Viewer3DPanel.tsx#L259-L266",
+      "note": "Find conformers applies MMFF94 minimization during conformer search. A separate command for existing coordinates is unconfirmed."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/kent-tokyo/chematic-draw/blob/v3.7.0/web/src/components/BrowserDocumentToolbar.tsx#L274-L276",
+      "note": "Reads V3000 MOL input files and writes V3000 MOL output via the MOL V3000 export button."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/kent-tokyo/chematic-draw/blob/v3.7.0/web/src/components/BrowserDocumentToolbar.tsx#L148-L163",
+      "note": "Opening a multi-record SDF prompts for a record number, and the Compounds table loads multi-record SDF files for browsing, filtering, and batch conversion. Supports multi-record SDF input and batch export."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/kent-tokyo/chematic-draw/blob/v3.7.0/web/src/renderer/components/sidebar/InspectorPanel.tsx#L87-L116",
+      "note": "Reads SMARTS queries for canvas substructure search and Compound Table filtering, and writes a deterministic SMARTS subset from the Query Editor."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/kent-tokyo/chematic-draw/blob/v3.7.0/CHANGELOG.md#L12",
+      "note": "Reads and writes Reaction SMILES with separate reactants, agents, and products via reaction import and the Reaction SMILES export button."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/kent-tokyo/chematic-draw/blob/v3.7.0/web/src/renderer/components/modals/SettingsModal.tsx#L125-L133",
+      "note": "Settings checkbox Transparent PNG background exports PNG figures with a transparent background."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/kent-tokyo/chematic-draw/blob/v3.7.0/web/src/renderer/lib/figureData.ts#L70-L195",
+      "note": "Embeds editable drawing session data in exported PNG (iTXt), SVG (metadata), and PDF files when enabled in Settings, and reopens editable drawings from PNG, SVG, PDF, DOCX, PPTX, and XLSX files."
+    }
+  },
+  "p73": {
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://www.labcanvas.com/moldraw/assets/index-Cm_g6Cro.js",
+      "note": "The 3D cleanup command minimizes the existing geometry when run again in 3D mode."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://www.labcanvas.com/moldraw/assets/index-Cm_g6Cro.js",
+      "note": "The Copy as menu writes MOL V3000 text to the clipboard."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://www.labcanvas.com/moldraw/assets/index-Cm_g6Cro.js",
+      "note": "The editor can import .sma and .smarts query files. The download menu also lists SMARTS."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://www.labcanvas.com/moldraw/assets/index-Cm_g6Cro.js",
+      "note": "Paste SMILES reads CCO>>CC=O as two participants and an arrow."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://www.labcanvas.com/moldraw/assets/RasterExportDialog-CC9nLqxI.js",
+      "note": "The figure export dialog and Copy as PNG support transparent backgrounds."
+    }
+  },
+  "p77": {
+    "mol-v3000": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/dreamlovesu32/chemsema/blob/v1.0.0-beta.8/crates/chemcore-engine/src/sdf.rs#L265-L267",
+      "note": "Explicitly rejects V3000 molfiles on import with an error and exports V2000 SDF only."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/dreamlovesu32/chemsema/blob/v1.0.0-beta.8/crates/chemcore-engine/src/sdf.rs#L42-L80",
+      "note": "Parses every $$$$-delimited record in a multi-record SD file into separate editable molecule objects laid out on the document and exports multi-record SDF (both input and output)."
+    }
+  },
+  "p78": {
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/OvOHongYu/molecule-builder/blob/4e260930e92e80f115aa174b184ee76889e5ed02/src/components/LeftPanel.tsx#L109",
+      "note": "Left panel provides a Show Atom Numbers toggle (showAtomIds) that displays sequential atom IDs on the canvas."
+    },
+    "reaction-balance": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/OvOHongYu/molecule-builder/blob/4e260930e92e80f115aa174b184ee76889e5ed02/src/engine/balance.ts#L1-L55",
+      "note": "Reaction view checks elemental conservation across reactants and products and computes smallest positive integer stoichiometric coefficients with a one-click balance button using exact rational RREF."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/OvOHongYu/molecule-builder/blob/4e260930e92e80f115aa174b184ee76889e5ed02/src/lib/exportReaction.ts#L209-L225",
+      "note": "Reaction View writes SMILES with reactants, agents and products. Stoichiometric coefficients are omitted."
+    },
+    "transparent-png": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/OvOHongYu/molecule-builder/blob/4e260930e92e80f115aa174b184ee76889e5ed02/src/lib/exportFile.ts#L70-L76",
+      "note": "Both molecule and reaction PNG export fill the canvas with white."
+    }
+  },
+  "p79": {
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/joreitz/chemable/blob/v1.3.2/src/chemistry/atom-numbers.ts#L1-L41",
+      "note": "Assigns persistent automatic or manual atom numbers (Atom.num) across carbon atoms from the context menu independently of reaction atom mapping."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/joreitz/chemable/blob/v1.3.2/src/export.ts#L466-L475",
+      "note": "The Style panel’s transparent export setting omits the white background from PNG files."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/joreitz/chemable/blob/v1.3.2/src/io/project.ts#L266-L275",
+      "note": "Exported SVG files store the drawing as JSON. Opening them restores the editable structure."
+    }
+  },
+  "p89": {
+    "enumeration": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/wxyhgk/structura/blob/3d2366d69c01582871105bd373004217a492e4d2/packages/react/src/editor/hooks/useEditorHandle.ts#L75-L76",
+      "note": "EditorHandle.enumerate() and @structura/markush expand Markush R-groups, variable lists and repeat brackets into distinct concrete molecules and multi-record SDF output."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/wxyhgk/structura/blob/3d2366d69c01582871105bd373004217a492e4d2/packages/core/src/molfile.ts#L29-L49",
+      "note": "Reads V3000 molfiles via molfile/v3000.ts and writes V3000 via toV3000 whenever atom or bond counts exceed V2000's 999 limit (both input and output)."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/wxyhgk/structura/blob/3d2366d69c01582871105bd373004217a492e4d2/packages/core/src/sdf.ts#L21-L60",
+      "note": "Reads multi-record SD files into multiple editor molecules via readSdf and readMolText and exports multi-record SDF via toSdf (both input and output)."
+    }
+  },
+  "p93": {
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://chempencil.app/tutorials/isotope-pattern.html",
+      "note": "Window → Show Mass Spectrum (Mac) and View → Mass Spectrum (Windows) simulate molecular-ion isotope distributions with a plotted Spectrum tab and a Peaks table of m/z and relative intensities."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://chempencil.app/",
+      "note": "The vendor lists V3000 under readable MOL formats."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://chempencil.app/",
+      "note": "The vendor lists SMARTS under clipboard formats. File import and export are unconfirmed."
+    },
+    "transparent-png": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://chempencil.app/tutorials/structures-in-word-powerpoint.html",
+      "note": "The export guide specifies white backgrounds for PNG and TIFF pictures on Mac and Windows."
+    }
+  },
+  "p113": {
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/CubicZnS/ai-chemical-drawing/blob/d07af9cb02e79df13e93afc6d415217b091c7bf9/lib/use-ketcher.ts#L205-L213",
+      "note": "The host converts aromatic bonds to alternating bonds on load. The toolbar offers Aromatize to reverse the conversion."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/CubicZnS/ai-chemical-drawing/blob/d07af9cb02e79df13e93afc6d415217b091c7bf9/lib/use-ketcher.ts#L234-L242",
+      "note": "The export panel calls the embedded editor’s V3000 MOL writer."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/CubicZnS/ai-chemical-drawing/blob/d07af9cb02e79df13e93afc6d415217b091c7bf9/README.md#L61-L82",
+      "note": "Reads reaction SMILES (reactants → agents → products) from AI generation into Ketcher via setMolecule() and writes reaction SMILES output through Copy SMILES (ketcher.getSmiles())."
+    }
+  },
+  "p114": {
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://atomlens.app/atomlens/help/formats-and-tools.html",
+      "note": "Reads .mol and .sdf input in V2000 or V3000 syntax and writes single-structure MDL Molfile (V3000) via File → Export."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://atomlens.app/atomlens/help/formats-and-tools.html",
+      "note": "Opens multi-record SDF files with record selection, splits multi-structure SDF files into individual records or CSV attribute tables, and exports multi-structure SDF files."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://atomlens.app/atomlens/help/formats-and-tools.html",
+      "note": "Reads .rsmi reaction SMILES directly, splits multi-reaction SMILES files into .rsmi or .rxn, and exports whole reactions as .rsmi."
+    }
+  },
+  "p124": {
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://chempirical.com/_/310bhqcbuj/covalent/app.js",
+      "note": "Clean Up (cleanUp) runs cleanFragments and lineUpScheme when a reaction scheme is present to arrange reactants, arrows and products."
+    },
+    "reaction-balance": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://chempirical.com/_/310bhqcbuj/chem/reaction.js",
+      "note": "Checks elemental atom and charge balance across reactants and products via balanceOf and displays Atom-balanced or per-element deltas in the inspector."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://chempirical.com/_/310bhqcbuj/chem/molfile.js",
+      "note": "Reads V3000 MOL blocks via readV3000 and writes V3000 MOL files via the MOL file (V3000) export option or automatically for coordination and quadruple bonds (both input and output)."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://chempirical.com/_/310bhqcbuj/chem/reaction.js",
+      "note": "Reads reaction SMILES on paste or import and writes reaction SMILES via Copy SMILES when a reaction arrow is present (both input and output)."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://chempirical.com/_/310bhqcbuj/ui/picture.js",
+      "note": "Exported PNGs and SVGs embed structure payloads in PNG tEXt/iTXt chunks and SVG metadata blocks that fileText and transferText decode back into editable drawings on reopen or paste."
+    }
+  },
+  "p135": {
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://vibyverse.com/vibe-sketcher/docs/scheme.html",
+      "note": "Tidy scheme arranges reactants, arrows and products."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://vibyverse.com/vibe-sketcher/docs/api/vibesketcher.document.enumeration.html",
+      "note": "Provides finite, exhaustive R-group enumeration (enumerate_rgroups) that expands constraint-valid combinations while preserving the generic drawing."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://vibyverse.com/vibe-sketcher/docs/api/vibesketcher.chem.relax.html",
+      "note": "Relaxes 3D conformers with FIRE minimization on caller-selected MMFF94 or UFF force fields separately from initial embed_3d conformer generation."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://vibyverse.com/vibe-sketcher/docs/formats.html",
+      "note": "Reads and writes MOL V3000 connection tables (both input and output), using V3000 beyond 999 atoms or bonds and for R-group core exports."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://vibyverse.com/vibe-sketcher/docs/formats.html",
+      "note": "The SD reader and writer handle individual species as separate records with property fields."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://vibyverse.com/vibe-sketcher/docs/atom_queries.html",
+      "note": "Accepts bounded RDKit SMARTS query patterns with formal charge, aromatic, ring and optional stereochemistry predicates across the browser, SDK and MCP."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://vibyverse.com/vibe-sketcher/docs/formats.html",
+      "note": "Reads and writes reaction SMILES with separate reactants, reagents and products."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://vibyverse.com/vibe-sketcher/docs/figures.html#open-the-figure-again-for-editing",
+      "note": "SVG, PNG and PDF include an editable .vsk document by default. Use Import → Drawing in a figure to recover it."
+    }
+  },
+  "p140": {
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://getathanor.app/docs/structures/lewis-and-bond-line",
+      "note": "Structure → Convert → Convert to Lewis structure draws every hydrogen as a bonded atom, and Convert to bond-line restores implicit hydrogens."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://getathanor.app/docs/structures/display-carbons-and-atom-numbers",
+      "note": "Displays automatic atom numbers across the page via View → Chemistry display → Show atom numbers or per structure under Properties → Display, independently of reaction maps."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://getathanor.app/docs/reactions/clean-up-reaction",
+      "note": "Structure → Clean up reaction (Ctrl+Shift+X) lines up reactants, arrow and products in a row with even spacing."
+    },
+    "reaction-balance": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://getathanor.app/docs/reactions/balance-an-equation",
+      "note": "Analyze → Balance equation checks drawn reactions for balancing coefficients, and Analyze → Balance a typed equation computes coefficients (as written, acidic or basic) with oxidation states."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://getathanor.app/docs/structures/stereo-groups",
+      "note": "Structure → Stereo assigns drawn stereocenters to absolute, numbered AND (&1, &2) or numbered OR (or1, or2) groups, or clears groups."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://getathanor.app/docs/research/enumerate-r-groups",
+      "note": "Analyze → Data and tables → Enumerate R-groups expands R1 and R2 definitions into individual structures on the canvas, and Enumerate a library expands reaction building blocks."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://getathanor.app/app/assets/index-CaKqYYbe.js",
+      "note": "3D view provides a UFF force-field Optimize command to minimize 3D molecular energy, plus conformer search with energy minimization."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://getathanor.app/docs/files/mol-and-sdf",
+      "note": "Reads and writes MOL V3000 (and V2000) connection tables via Open, Export (MOL or SDF) and Copy as molfile (copies V3000)."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://getathanor.app/docs/files/mol-and-sdf",
+      "note": "Opening a multi-record SDF places every record on the page, named from its Name field."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://getathanor.app/docs/reactions/draw-a-reaction",
+      "note": "Reads reaction SMILES (reactants>>products with optional reagents) via Quick insert (/) to place reactants, arrow and products together. Reaction SMILES export is unverified."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://getathanor.app/docs/troubleshooting/export-looks-wrong",
+      "note": "Export panel writes PNG files at 300, 600 or 1200 dpi with Transparent background selected by default, alongside White and Black options."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://getathanor.app/docs/troubleshooting/export-looks-wrong",
+      "note": "Exported PNG files embed Athanor structure data in PNG tEXt metadata so pasting or reopening them in Athanor restores editable chemistry."
+    }
+  },
+  "p143": {
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L4082-L4098",
+      "note": "Draw and change single, double and triple bonds with the tool rail or hover keys."
+    },
+    "special-bonds": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/apps/desktop/src/App.tsx#L2637-L2665",
+      "note": "Quadruple and dashed bonds are available. The dative tool applies a dashed style, so a directional dative bond is unconfirmed."
+    },
+    "double-bond-side": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L4135-L4144",
+      "note": "With the pointer over a double bond, L, C and R choose left, center and right."
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/draw_ops.rs#L51-L60",
+      "note": "Stamp or fuse benzene, cyclopentadiene and saturated rings with three to eight atoms."
+    },
+    "conformers": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/draw_ops.rs#L342-L356",
+      "note": "Templates include chair and boat forms. Shift+F flips a chair."
+    },
+    "chains": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/draw_ops.rs#L178-L185",
+      "note": "Drag the chain tool to set the length of a zigzag chain with a live carbon count."
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-model/src/templates.rs#L16",
+      "note": "The built-in set includes heterocycles, ligands, protecting groups and amino acids."
+    },
+    "abbreviations": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/superatoms.rs#L486",
+      "note": "Groups including Ph, Boc and OMe carry structures for formula and mass calculations."
+    },
+    "atom-labels": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/draw_ops.rs#L1645-L1705",
+      "note": "Set elements, labels, charges and hydrogen isotopes directly. General isotope masses are retained on import."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L1805-L1855",
+      "note": "The Atom # toggle numbers the non-dummy atoms independently of reaction maps."
+    },
+    "radicals": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/apps/desktop/src/components/SchemeStylePanel.tsx#L758-L805",
+      "note": "Place radical dots and adjust the orientation and color of radical lobes."
+    },
+    "keyboard-drawing": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/apps/desktop/src/data/keymaps.ts#L150-L220",
+      "note": "Hover shortcuts apply elements, rings, bond orders and stereochemistry."
+    },
+    "selection-tools": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/draw_ops.rs#L297-L337",
+      "note": "Lasso selections can move, rotate and flip. Resize controls cover shapes and stamps."
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-model/src/scheme.rs#L526-L536",
+      "note": "Includes forward, equilibrium, resonance and retrosynthetic arrows."
+    },
+    "reaction-cleanup": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-ai/src/scheme_builder.rs#L845",
+      "note": "The assistant or MCP server lays out a new scheme. Rearranging a hand-drawn scheme in one command is unconfirmed."
+    },
+    "mechanism-arrows": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-model/src/scheme.rs#L533-L535",
+      "note": "Curved arrows and fishhooks have editable control points."
+    },
+    "reaction-data": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L2074-L2200",
+      "note": "Reaction SMILES import preserves reactant, agent and product graphs."
+    },
+    "atom-mapping": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/organic_ops.rs#L645-L720",
+      "note": "The engine matches atoms when comparing reaction steps. Manual map editing is unconfirmed."
+    },
+    "orbitals": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-model/src/scheme.rs#L567-L574",
+      "note": "Place oriented p-orbital lobes and adjust their color and angle."
+    },
+    "rich-text": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/apps/desktop/src/components/RichTextToolbar.tsx#L26-L97",
+      "note": "Captions support font changes, emphasis, subscripts and superscripts."
+    },
+    "shapes": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-model/src/scheme.rs#L617-L691",
+      "note": "Includes editable callouts, header bars and brackets for transition states and charged groups."
+    },
+    "align": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/scheme_ops.rs#L753-L775",
+      "note": "Align objects by edges or centers and distribute them horizontally or vertically."
+    },
+    "groups": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/draw_ops.rs#L382-L393",
+      "note": "Group canvas items to move them together or ungroup them to edit them separately."
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L3959",
+      "note": "Desktop Clean Up 2D uses RDKit CoordGen. The browser edition showed the command as unavailable."
+    },
+    "journal-styles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L1507-L1531",
+      "note": "Presets include ACS, RSC, Wiley, Nature Research and slides."
+    },
+    "custom-styles": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-model/src/style.rs#L39-L79",
+      "note": "Desktop loads TOML style files and stores overrides in documents. An in-app preset editor is unconfirmed."
+    },
+    "color": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/apps/desktop/src/components/SchemeStylePanel.tsx#L20-L35",
+      "note": "Set colors for individual atoms, bonds, arrows, stamps, outlines and text runs."
+    },
+    "color-highlight": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/apps/desktop/src/components/SchemeStylePanel.tsx#L36-L50",
+      "note": "Apply colored halos to atoms and translucent fills to rings."
+    },
+    "pages": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-render/src/si_pdf.rs#L1-L98",
+      "note": "The supporting information compiler produces multipage PDFs. Drawing uses one canvas per compound."
+    },
+    "tlc-tables": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/apps/desktop/src-tauri/src/v05_commands.rs#L320-L322",
+      "note": "The TLC editor has two to eight lanes, draggable spots and seven stain presets."
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-model/src/lint.rs#L621",
+      "note": "Checks include valence, formal charge, wedge stereochemistry and metal coordination."
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L1805-L1860",
+      "note": "Desktop uses RDKit to calculate R/S and E/Z descriptors."
+    },
+    "enhanced-stereo": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-model/src/import.rs#L752-L772",
+      "note": "V3000, CDX and CDXML preserve imported stereo groups. Assigning or editing groups in the editor is unconfirmed."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-rdkit-bridge/src/isotope.rs#L70-L401",
+      "note": "The isotope simulator calculates peak masses and relative intensities for a selected ion."
+    },
+    "properties": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-rdkit-bridge/src/descriptors.rs#L304",
+      "note": "The property panel calculates Crippen cLogP, Ertl polar surface area and drug-likeness estimates."
+    },
+    "name-to-structure": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-model/src/naming.rs#L105-L115",
+      "note": "An offline library resolves common names and CAS numbers. The parser also accepts systematic names."
+    },
+    "nmr-prediction": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/nmr-dsp/src/predict.rs",
+      "note": "Predicts proton and carbon-13 shifts from drawings and 3D conformers offline."
+    },
+    "markush": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/apps/desktop/src/data/keymaps.ts#L181-L183",
+      "note": "Supports generic substituents and R-group labels. The data model includes R-group tables, with no confirmed table editor."
+    },
+    "polymers": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/apps/desktop/src/canvas/DrawCanvas.tsx#L4552-L4575",
+      "note": "Imported repeat units retain metadata. The drawing tool places a visual bracket labeled n."
+    },
+    "biomolecules": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-model/src/helm.rs#L169",
+      "note": "Builds peptides and modified oligonucleotides from sequences or HELM notation."
+    },
+    "database-lookup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-lookup/src/federated.rs",
+      "note": "Open Lookup can query PubChem and ChEMBL when online search is enabled."
+    },
+    "geometry-optimization": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L10359-L10371",
+      "note": "Desktop refines newly generated conformers with MMFF94s or UFF. The browser uses a simpler model. Separate minimization of existing coordinates is unconfirmed."
+    },
+    "cdxml": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L6319",
+      "note": "Reads and writes CDXML files and supports CDXML text on the desktop clipboard."
+    },
+    "cdx": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L6314",
+      "note": "The Rust engine reads and writes binary CDX on desktop and in the browser."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-model/src/import.rs#L343",
+      "note": "Reads and writes V3000 connection tables through import and export."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L6205-L6270",
+      "note": "The first SD record opens on the active canvas. Additional molecules appear as separate entries in the study."
+    },
+    "inchi": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-ai/src/tools.rs#L4230-L4234",
+      "note": "The desktop MCP analyze_molecule tool returns full InChI strings and keys. The inspector exposes the key only."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L2074-L2200",
+      "note": "Reads both reactants>>products and reactants>agents>products and lays out the reaction."
+    },
+    "pdf-export": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-render/src/pdf.rs#L26-L36",
+      "note": "Exports vector PDF 1.4 with outlined text."
+    },
+    "png-export": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-render/src/png.rs#L37-L129",
+      "note": "The interface offers 300, 600 and 1,200 dpi PNG export. The MCP export uses 600 dpi."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-render/src/png.rs#L112-L118",
+      "note": "PNG export lets you choose white or transparent backgrounds."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-engine/src/backend.rs#L6276-L6306",
+      "note": "PNG, PDF and SVG exports can store an embedded scene that reopens as an editable drawing."
+    },
+    "clipboard-chemdraw": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-clipboard/src/types.rs#L1367-L1385",
+      "note": "Desktop copies CDX and CDXML. Paste skips binary CDX and looks for another compatible clipboard format."
+    },
+    "office": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-clipboard/src/emf_comment.rs#L20-L34",
+      "note": "Embedded scene data can travel in Office pictures for editing back in BondSmith. In-place DOCX updates are experimental."
+    },
+    "office-ole": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/chem-clipboard/src/windows.rs#L6-L7",
+      "note": "The Windows implementation uses the clipboard without registering an OLE object server."
+    },
+    "ts-api": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-wasm/src/lib.rs#L78-L147",
+      "note": "The browser build exposes JavaScript bindings to the Rust engine. A separately documented SDK is unconfirmed."
+    },
+    "cli": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-cli/src/main.rs#L19-L91",
+      "note": "The command-line tool can compile supporting information as PDF, DOCX or LaTeX without opening the editor."
+    },
+    "mcp-agents": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/crates/bondsmith-ai/src/tools.rs#L1870-L3318",
+      "note": "The desktop package includes a local MCP server for chemistry, reaction schemes, spectra and exports."
+    },
+    "embed": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/docs/site/developers/index.html#L422-L458",
+      "note": "The full WebAssembly build includes chemical drawing. A smaller build embeds read-only structures and spectra."
+    },
+    "ai-assistant": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/jameshyojaelee/BondSmith/blob/v1.3.3/apps/desktop/src/components/AiAssistantDrawer.tsx#L195",
+      "note": "The desktop assistant can use configured cloud or local providers for drawing and analysis."
+    }
+  },
+  "p144": {
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/opendraw-dev/opendraw/blob/d0c3d655c39286b59bad4f4f90a255f94be8ff0d/index.html#L2860",
+      "note": "Structure → Show atom numbers displays sequential atom numbers across molecules, alongside per-atom custom numbers via apostrophe."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/opendraw-dev/opendraw/blob/d0c3d655c39286b59bad4f4f90a255f94be8ff0d/index.html#L2334",
+      "note": "Clean up reaction layout (Shift+X) and Clean up structures and reaction (Shift+Ctrl+K) arrange reactants and products around reaction arrows in one command."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/opendraw-dev/opendraw/blob/d0c3d655c39286b59bad4f4f90a255f94be8ff0d/index.html#L1022",
+      "note": "Calculates m/z values and relative abundances for multiple isotope peaks across ion adducts in the sidebar and compound info panel."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/opendraw-dev/opendraw/blob/d0c3d655c39286b59bad4f4f90a255f94be8ff0d/cli/lib/engine.js#L148",
+      "note": "The CLI and embed API accept V3000 input through RDKit. Desktop Open and MOL export use V2000."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/opendraw-dev/opendraw/blob/d0c3d655c39286b59bad4f4f90a255f94be8ff0d/index.html#L2988-L2991",
+      "note": "Save As dialog offers a Transparent background checkbox for PNG export, and the CLI accepts --transparent."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/opendraw-dev/opendraw/blob/d0c3d655c39286b59bad4f4f90a255f94be8ff0d/index.html#L2991",
+      "note": "Exported PNG files embed OpenDraw document JSON in a ZMDraw text chunk and reopen as editable atoms and bonds through File → Open."
+    }
+  },
+  "p147": {
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/build.ts#L25-L40",
+      "note": "Draw or change single, double and triple bonds in the Bonds palette or with keys 1, 2 and 3."
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/build.ts#L25-L40",
+      "note": "The palette includes solid and hashed wedges, hollow wedges and wavy bonds."
+    },
+    "special-bonds": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/ui/bond-properties.ts#L10-L14",
+      "note": "The palette includes dative, quadruple, hydrogen, ionic and zero-order bonds."
+    },
+    "double-bond-side": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/bond.ts#L25",
+      "note": "Double bonds can be placed on the left, right or center, or positioned automatically."
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/build.ts#L189-L199",
+      "note": "Includes three- to eight-membered rings and a benzene tool with an aromatic circle option."
+    },
+    "conformers": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/build.ts#L187-L199",
+      "note": "The ring palette includes cyclohexane chair and flipped-chair tools."
+    },
+    "chains": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/chain.ts#L17",
+      "note": "Drag to draw a zigzag carbon chain with a live atom count."
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/template.ts#L149",
+      "note": "The built-in library has 260 templates in ten categories, including heterocycles and amino acids."
+    },
+    "custom-templates": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/app/live-structures.ts#L460",
+      "note": "Save a selection to the local Structure Library and insert it in another drawing."
+    },
+    "abbreviations": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/abbrev.py#L240-L360",
+      "note": "The abbreviation library expands groups including Ph, Boc and OMe."
+    },
+    "atom-labels": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/ui/atom-properties.ts#L41",
+      "note": "Set elements, formal charges, isotope masses and custom labels in atom properties."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/hydrogens.py#L48-L120",
+      "note": "Add and remove explicit hydrogens while retaining isotopic, charged, mapped and bridging hydrogen atoms."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/ui/atom-properties.ts#L264-L275",
+      "note": "Toggle Atom Numbers displays numbers independently of reaction maps. Atom Properties edits them."
+    },
+    "radicals": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/render/atom.ts#L121",
+      "note": "Add radical dots, singlet or triplet diradicals and up to four lone pairs."
+    },
+    "keyboard-drawing": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/hotkeys.ts#L87-L140",
+      "note": "Hover shortcuts set elements, charges, radicals and bond orders."
+    },
+    "selection-tools": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/select.ts#L36",
+      "note": "Marquee and lasso selections can be scaled, rotated and flipped."
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/render/arrow.ts#L86",
+      "note": "Includes forward, equilibrium, reversible, resonance and retrosynthetic arrows."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/scheme.py#L438",
+      "note": "The reaction layout command aligns reactants, products, plus signs and conditions with even spacing."
+    },
+    "mechanism-arrows": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/curved.ts#L148",
+      "note": "Edit the curvature and endpoints of full-headed and fishhook arrows."
+    },
+    "atom-mapping": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/mapping.py#L175",
+      "note": "Indigo can assign maps automatically. Individual map numbers are editable."
+    },
+    "orbitals": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/orbital.ts#L10",
+      "note": "Attach s, p, d and hybrid orbital symbols to atoms and rotate them in 15° increments."
+    },
+    "rich-text": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/text-editor.ts#L30",
+      "note": "Captions support changes of font, size, color and emphasis within a text block."
+    },
+    "shapes": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/shape.ts#L18",
+      "note": "Draw and edit rectangles, ellipses, polygons, polylines and curves."
+    },
+    "align": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/transform.ts#L267",
+      "note": "Align selected objects by edges or centers and distribute them horizontally or vertically."
+    },
+    "groups": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/app/object-commands.ts#L251",
+      "note": "Group objects and select individual members inside nested groups."
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/layout.py#L222",
+      "note": "Clean Up Structure works on a selection. Lay Out Structure recalculates a complete layout."
+    },
+    "journal-styles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/engine/model.ts#L509",
+      "note": "Nine built-in drawing styles include Journal standard (1996) and journal-specific variants."
+    },
+    "custom-styles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/app/style-commands.ts#L576-L600",
+      "note": "Edit document parameters, save presets in a document, or export and import styles."
+    },
+    "color": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/app/style-commands.ts#L561",
+      "note": "Set colors for individual atoms, bonds, text runs and objects."
+    },
+    "pages": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/app/page-commands.ts#L123-L175",
+      "note": "Reorder pages and set each page’s size and orientation separately."
+    },
+    "pictures": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/image.ts#L86",
+      "note": "Embed PNG, JPEG, GIF, WebP and SVG images in a drawing."
+    },
+    "tlc-tables": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/canvas/tools/tlc.ts#L27",
+      "note": "Edit TLC lanes, labels and spots with updated retention factors."
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/check.py#L9-L155",
+      "note": "The editor flags valence errors as you draw. Additional checks cover stereochemistry and overlapping objects."
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/perceive.py#L206",
+      "note": "RDKit assigns R/S and E/Z descriptors. FormChem also labels axial stereochemistry."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/app/chem-commands.ts#L571-L578",
+      "note": "Assign and edit absolute, AND and OR groups on selected stereocenters."
+    },
+    "name-to-structure": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/names/parser.py#L518",
+      "note": "An offline dictionary and parser turn common names and supported systematic names into structures."
+    },
+    "markush": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/markush.py#L9-L165",
+      "note": "Supports R1–R32 with occurrence rules, conditional substitutions, atom lists and exclusions."
+    },
+    "polymers": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/derive.py#L88",
+      "note": "Repeat brackets can cross two bonds. Polymer formula calculations use the repeat unit."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/markush.py#L158",
+      "note": "Expands Markush sites into individual compounds while applying occurrence and conditional R-group rules."
+    },
+    "biomolecules": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/helm/parser.py#L316",
+      "note": "Builds structures from HELM peptide and RNA notation and imports FASTA sequences."
+    },
+    "image-to-structure": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/docs/PARITY.md#L648",
+      "note": "Ordinary pictures have no optical recognition. FormChem can reopen drawings embedded in its own exports."
+    },
+    "database-lookup": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/three_d/fetch.py#L7-L36",
+      "note": "Retrieves macromolecules by RCSB PDB ID with consent. Small-molecule database search is local."
+    },
+    "crystals": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/three_d/crystal.py#L62-L165",
+      "note": "Opens small-molecule CIF files with the unit cell and symmetry-related molecules."
+    },
+    "cdxml": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chem/cdxio.py#L421-L680",
+      "note": "Indigo reads and writes CDXML structures, reactions and text. Some styling can change."
+    },
+    "cdx": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/docs/FORMATS.md#L44-L45",
+      "note": "Desktop reads and writes binary CDX through Indigo. Query structures cannot be written and graphics or radicals can be lost."
+    },
+    "pdf-export": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/pictures/pdf.py#L181",
+      "note": "Exports single-page vector PDF with outlined glyphs and a searchable text layer."
+    },
+    "png-export": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/ui/export-dialog.ts#L30-L33",
+      "note": "PNG export offers 72 to 1,200 dpi and defaults to 300 dpi."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/ui/export-dialog.ts#L13-L33",
+      "note": "Export Picture defaults to a transparent background. The command-line renderer also accepts --transparent."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/embedded_source.py#L47-L125",
+      "note": "PNG, SVG and PDF exports can embed the drawing as JSON. Opening the image restores editable objects."
+    },
+    "clipboard-chemdraw": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/app/clipboard.ts#L434-L439",
+      "note": "Copy As offers CDXML and MOL text. The desktop clipboard does not publish native ChemDraw binary data."
+    },
+    "office-ole": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/docs/PARITY.md#L344",
+      "note": "The project excludes a Windows OLE server from its scope."
+    },
+    "cli": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/cli.py#L7",
+      "note": "The formchem command converts files and renders SVG and PNG without the desktop window."
+    },
+    "plugins": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/frontend/src/extensions/host.ts#L818",
+      "note": "The Form Extension Contract lets sandboxed extensions read or change a drawing with permission."
+    },
+    "embed": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/docs/PARITY.md#L905",
+      "note": "The project lists an embeddable editor and standalone HTML viewer as unimplemented."
+    },
+    "ai-assistant": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nodemode-dev/formchem/blob/v0.19.1/backend/app/services/chat/engine.py#L14-L62",
+      "note": "The Chat tab can use a configured agent session or model provider to edit a drawing."
+    }
+  },
+  "p151": {
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nosidak/chiralcraft/blob/v1.2.1/crates/chiralcraft-app/src/main.rs#L7996-L7998",
+      "note": "View menu checkbox Show Atom Numbers and the ToggleAtomNumbers hotkey toggle atom number display across molecules on the canvas."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nosidak/chiralcraft/blob/v1.2.1/crates/chiralcraft-app/src/command_palette.rs#L76-L78",
+      "note": "Clean Up Reaction command (Shift+Ctrl+X) in the Command Palette and Structure panel arranges and aligns reactants, reaction arrows, and products in one step."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nosidak/chiralcraft/blob/v1.2.1/crates/chiralcraft-app/src/pro_panels.rs#L318-L320",
+      "note": "Stereochemistry controls assign and clear Absolute, Or, and And stereo groups on stereocenters with CDXML and MDL V3000 persistence."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/nosidak/chiralcraft/blob/v1.2.1/docs/FEATURES.md#L65",
+      "note": "HRMS Isotope Envelope & Adduct Simulator calculates multi-peak exact mass isotope patterns with profile and centroid intensities, configurable resolution, and ESI+ and ESI- adducts."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/nosidak/chiralcraft/blob/v1.2.1/docs/FEATURES.md#L112",
+      "note": "Markush R-Group Library & SAR Table expands R1 and R2 substituent combinations onto a scaffold into a set of distinct molecules for canvas grids or SDF and CSV export."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/nosidak/chiralcraft/blob/v1.2.1/docs/FEATURES.md#L137",
+      "note": "Optimize 3D Geometry (UFF Force-Field) runs pure-Rust UFF-Lite force-field energy minimization on 3D coordinates."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/nosidak/chiralcraft/blob/v1.2.1/docs/FEATURES.md#L66",
+      "note": "Multi-Compound SDF / SMILES Screening Browser loads multi-record SDF files for browsing, filtering, sorting, and stamping records onto the canvas. Also writes multi-record SDF output."
+    },
+    "smarts": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/nosidak/chiralcraft/blob/v1.2.1/docs/FEATURES.md#L51",
+      "note": "Offline SMILES & SMARTS-Lite Substructure Search (Ctrl+Shift+S) reads a SMARTS-Lite query subset for canvas highlighting and library filtering. Input only with subset syntax."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/nosidak/chiralcraft/blob/v1.2.1/crates/chiralcraft-doc/src/lib.rs#L1995-L2035",
+      "note": "Exports and reopens editable PNG (tEXt chunk ChiralCraftDocument), editable SVG (metadata), and editable Vector PDF 1.4 carrying lossless embedded CDXML structure data."
+    }
+  },
+  "p152": {
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/59ff8790053679c5f8f87083c45896df36a4075b/frontend/dist/js/ui.js#L1187",
+      "note": "View menu toggles showAtomNumbers to display atom numbers across structures independently of reaction maps."
+    },
+    "enhanced-stereo": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/59ff8790053679c5f8f87083c45896df36a4075b/frontend/dist/js/molfile.js#L571",
+      "note": "Preserves imported AND (STERAC) and OR (STEREL) enhanced stereo groups through V3000 MOL, SDF, and CDXML export. No UI command creates or edits stereo groups."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/59ff8790053679c5f8f87083c45896df36a4075b/frontend/dist/js/molfile.js#L1",
+      "note": "Reads and writes V2000 and V3000 MOL and SDF connection tables, switching to V3000 for enhanced stereo groups or structures beyond V2000 limits."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Nanamiwww/OpenDraw/blob/59ff8790053679c5f8f87083c45896df36a4075b/README.en.md#L80",
+      "note": "Imports single- or multi-record SD files and exports multi-record SD files with one record per entry."
+    }
+  },
+  "p153": {
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/src/openchem/app/main_window.py#L3294-L3298",
+      "note": "Structure → Aromatize and Structure → Dearomatize invoke the embedded Ketcher commands to convert aromatic rings between aromatic and Kekule alternating bond forms in both directions."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/src/openchem/app/main_window.py#L3320-L3324",
+      "note": "Structure → Add/Remove Explicit Hydrogens and View → 2D Structure Display → Toggle Explicit Hydrogens invoke the embedded Ketcher command to add explicit bonded hydrogens and remove them again."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/src/openchem/app/main_window.py#L3931-L3970",
+      "note": "View → 2D Structure Display → Atom Numbers overlays either molfile-order drawing atom numbers or IUPAC locants beside atoms on the 2D canvas."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/src/openchem/app/main_window.py#L3822-L3873",
+      "note": "Embedded Ketcher drawing controls assign and edit ABS, AND, and OR stereo groups on stereocenters, paired with View → 2D Structure Display options for stereo flags and stereo group labels."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/src/openchem/chem/mass_spectrum.py#L80-L120",
+      "note": "Built-in Mass Spectrum calculator computes multi-peak isotope masses and relative intensities across the isotope envelope from natural isotopic abundances."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/src/openchem/chem/conformer_providers.py#L191-L210",
+      "note": "Structure → Generate Conformers optimizes 3D conformers with RDKit MMFF force-field energy minimization, and Tools → ORCA Geometry Optimization runs external ORCA optimization."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/src/openchem/chem/io_backends.py#L31-L40",
+      "note": "Reads V2000 and V3000 MOL and SDF input files through RDKit MolFromMolFile and SDMolSupplier. Output via MolToMolFile and SDWriter writes V2000 by default and switches to V3000 when RDKit requires V3000 features."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/xaerogonzo/OpenChem-Studio/blob/v0.12.0/src/openchem/chem/io_backends.py#L31-L40",
+      "note": "File → Import Molecule reads all records from a multi-record SDF input file via SDMolSupplier and adds each molecule to the project. Export writes one molecule per SDF file."
+    }
+  },
+  "p154": {
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md#L22-L25",
+      "note": "The Analyze menu includes built-in force-field geometry optimization, alongside optional MOPAC and xtb optimization for molecules up to 50 atoms."
+    }
+  },
+  "p155": {
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/atoms-and-bonds",
+      "note": "The bond tools and keys 1, 2 and 3 set single, double and triple bonds."
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/wedge-and-hash-bonds",
+      "note": "Draw solid and hashed wedges, wavy bonds and crossed double bonds."
+    },
+    "special-bonds": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/structures/dative-bonds",
+      "note": "Includes dative arrows and haptic bonds for metal complexes."
+    },
+    "double-bond-side": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/atoms-and-bonds",
+      "note": "Clicking a double bond moves the second line. Centered placement is unconfirmed."
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/rings-and-templates",
+      "note": "Includes dedicated benzene and small carbocycle tools."
+    },
+    "conformers": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/structures/chair-newman-haworth-fischer",
+      "note": "The chair and flipped-chair templates include axial and equatorial positions."
+    },
+    "chains": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/atoms-and-bonds",
+      "note": "Drag the Chain tool to choose the length of a zigzag chain."
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/rings-and-templates",
+      "note": "Five template libraries include heterocycles, fused rings and steroids."
+    },
+    "custom-templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/rings-and-templates",
+      "note": "Save a selection or page to My templates for reuse."
+    },
+    "abbreviations": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/structures/abbreviations-and-generic-labels",
+      "note": "Expand labels such as Ph, Boc, OMe and Bpin into chemical structures."
+    },
+    "atom-labels": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/periodic-table",
+      "note": "Set element and custom labels, formal charges and isotope masses."
+    },
+    "radicals": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/structures/charges-radicals-lone-pairs",
+      "note": "Place radical dots and up to three lone pairs on an atom."
+    },
+    "keyboard-drawing": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/shortcuts/keyboard-shortcuts",
+      "note": "Hover keys set elements, charges, radicals and ring sizes."
+    },
+    "selection-tools": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/select-move-erase",
+      "note": "Box and lasso selections support rotation, flips and scaling."
+    },
+    "perspective": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/structures/haptic-bonds",
+      "note": "Ring controls switch between face-on and side-on views. General tilting of a drawing is unconfirmed."
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/reactions/reaction-arrows",
+      "note": "Includes forward, equilibrium, unequal equilibrium and retrosynthetic arrows."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/arranging/group-align-space",
+      "note": "Scheme row aligns the selected reactants, arrows and products and spaces them by a gap measured in bond lengths."
+    },
+    "mechanism-arrows": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/reactions/curved-arrow-mechanisms",
+      "note": "Curved arrows and fishhooks show electron pairs and single electrons."
+    },
+    "atom-mapping": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/atoms-and-bonds",
+      "note": "Set individual atom map numbers and toggle their display independently of ordinary numbering."
+    },
+    "orbitals": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/shapes",
+      "note": "Attach and orient s and p orbitals or individual orbital lobes."
+    },
+    "rich-text": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/text/add-text-and-captions",
+      "note": "Labels support font and size changes, emphasis, subscripts and superscripts."
+    },
+    "shapes": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/shapes",
+      "note": "Draw resizable rectangles, rounded rectangles, ellipses and lines with optional dashed outlines."
+    },
+    "align": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/arranging/group-align-space",
+      "note": "Align objects along edges or centers and distribute the space between them."
+    },
+    "groups": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/arranging/group-align-space",
+      "note": "Group structures, arrows and text to move them as a unit."
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/structures/clean-up-structure",
+      "note": "Clean up structure recalculates the selected drawing or the entire page."
+    },
+    "journal-styles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/styles/journal-styles",
+      "note": "ACS 1996, RSC, Nature Reviews and Slides presets adjust the drawing dimensions."
+    },
+    "custom-styles": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/styles/journal-styles",
+      "note": "Save custom bond and label settings with the project. Reusable named presets are unconfirmed."
+    },
+    "color": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/styles/colors-and-highlights",
+      "note": "Apply colors to selected atoms, bonds, arrows, text and shapes."
+    },
+    "color-highlight": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/styles/colors-and-highlights",
+      "note": "Highlight atoms or bonds with colored halos that carry over to SVG, PDF and PNG."
+    },
+    "pages": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/files-and-sharing/pages-and-versions",
+      "note": "Projects have page tabs, preset and custom page sizes, and multipage PDF export."
+    },
+    "tlc-tables": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/drawing/shapes",
+      "note": "Insert an editable TLC plate with up to 20 lanes."
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/troubleshooting/warnings-explained",
+      "note": "Excess valence appears in red with a warning linked to the affected atom."
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/structures/show-rs-ez",
+      "note": "Show stereochemistry calculates R/S and E/Z descriptors on the drawing and exports."
+    },
+    "name-to-structure": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/names-and-search/name-to-structure",
+      "note": "The command bar accepts compound names and CAS numbers."
+    },
+    "structure-to-name": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/names-and-search/structure-to-name",
+      "note": "Looks up systematic names in PubChem over the internet. Results depend on database coverage."
+    },
+    "markush": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/structures/abbreviations-and-generic-labels",
+      "note": "Generic R-group labels survive MOL export. Atom lists and alternative group tables are unsupported."
+    },
+    "polymers": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/structures/brackets-and-polymers",
+      "note": "Brackets crossing bonds define repeat units for polymer formula calculations."
+    },
+    "biomolecules": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/structures/peptides-and-dna",
+      "note": "Builds peptides of up to 40 residues and single-stranded DNA or RNA of up to 12 bases from sequence text."
+    },
+    "image-to-structure": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://lonepair.app/tools/structure-to-smiles",
+      "note": "The editor cannot recognize chemical structures from plain images or scans."
+    },
+    "database-lookup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/names-and-search/name-to-structure",
+      "note": "Fetches structures from PubChem by name or CAS number."
+    },
+    "crystals": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://lonepair.app/help/troubleshooting/file-will-not-open",
+      "note": "The editor declines CIF files and does not display crystal structures."
+    },
+    "cli": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://lonepair.app/tools/cdxml-to-mol",
+      "note": "The documented lonepair convert and lonepair draw commands convert files and render figures without a browser."
+    },
+    "mcp-agents": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/saadnaseem/lonepair.app/blob/7151adbbd9957146bbacba3ac4f7ea56f601adee/README.md",
+      "note": "A separate hosted MCP server offers drawing, conversion and analysis tools. The linked repository documents this connector."
+    },
+    "embed": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://lonepair.app/ketcher-alternative",
+      "note": "Embedding is limited to a read-only structure with a link to open the editor separately."
+    }
+  }
+}

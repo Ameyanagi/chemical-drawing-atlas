@@ -2,7 +2,7 @@
   "id": "p104",
   "slug": "sketchem",
   "name": "SketChem",
-  "rank": 93,
+  "rank": 95,
   "tier": "alternative",
   "tierReason": "Its implemented interface focuses on molecular structure input, and publication-grade document output is unverified.",
   "summary": "A browser-based editor for creating and editing 2D chemical structures.",

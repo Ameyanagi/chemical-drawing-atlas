@@ -2,7 +2,7 @@
   "id": "p133",
   "slug": "sketchscape",
   "name": "SketchScape",
-  "rank": 58,
+  "rank": 61,
   "tier": "alternative",
   "tierReason": "A standalone 2D editor with structure cleanup, reaction arrows, captions and PNG output can produce simple chemical figures.",
   "summary": "A local browser editor for drawing molecules and reactions, with basic naming and rotatable 3D models.",

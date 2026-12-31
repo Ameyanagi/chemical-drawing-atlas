@@ -2,7 +2,7 @@
   "id": "p77",
   "slug": "chemsema",
   "name": "ChemSema",
-  "rank": 51,
+  "rank": 53,
   "tier": "alternative",
   "tierReason": "Its standalone editor creates editable 2D chemical figures and reaction schemes with vector export and Office integration.",
   "summary": "Chemical drawing editor for structures, reaction schemes, ChemDraw file exchange, and editable Office documents.",
@@ -502,6 +502,18 @@
       "evidence": "docs",
       "source": "https://github.com/dreamlovesu32/chemsema/blob/8e6f995eae65d426b5cffc9446b772ec0ab7eaee/docs/molecular-coloring-rules.zh-CN.md",
       "note": "Highlight command adds colored atom circles and bond bands."
+    },
+    "mol-v3000": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/dreamlovesu32/chemsema/blob/v1.0.0-beta.8/crates/chemcore-engine/src/sdf.rs#L265-L267",
+      "note": "Explicitly rejects V3000 molfiles on import with an error and exports V2000 SDF only."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/dreamlovesu32/chemsema/blob/v1.0.0-beta.8/crates/chemcore-engine/src/sdf.rs#L42-L80",
+      "note": "Parses every $$$$-delimited record in a multi-record SD file into separate editable molecule objects laid out on the document and exports multi-record SDF (both input and output)."
     }
   },
   "caveats": [

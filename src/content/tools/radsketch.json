@@ -2,7 +2,7 @@
   "id": "p86",
   "slug": "radsketch",
   "name": "RadSketch",
-  "rank": 67,
+  "rank": 70,
   "tier": "alternative",
   "tierReason": "It is a standalone 2D structure and reaction drawing editor with figure export, although implementation defects limit publication use.",
   "summary": "An experimental browser-based chemical structure sketcher with templates, valence checks, and PNG and MOL export.",

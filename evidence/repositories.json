@@ -34,9 +34,9 @@
     "stars": 970,
     "checkedOn": "2026-12-31",
     "firstCommit": "2010-11-04",
-    "commits": 8327,
+    "commits": 8329,
     "contributors": 271,
-    "pushedAt": "2026-12-31T04:01:37Z",
+    "pushedAt": "2026-12-31T08:36:51Z",
     "archived": false
   },
   "p18": {
@@ -141,7 +141,7 @@
   },
   "p37": {
     "url": "https://github.com/openbabel/openbabel",
-    "stars": 1425,
+    "stars": 1426,
     "checkedOn": "2026-12-31",
     "firstCommit": "2001-11-27",
     "commits": 6625,
@@ -226,9 +226,9 @@
     "stars": 19,
     "checkedOn": "2026-12-31",
     "firstCommit": "2026-12-01",
-    "commits": 100,
+    "commits": 104,
     "contributors": 2,
-    "pushedAt": "2026-12-31T06:29:44Z",
+    "pushedAt": "2026-12-31T08:36:07Z",
     "archived": false
   },
   "p50": {
@@ -398,9 +398,9 @@
     "stars": 12,
     "checkedOn": "2026-12-31",
     "firstCommit": "2026-10-12",
-    "commits": 3048,
+    "commits": 3067,
     "contributors": 6,
-    "pushedAt": "2026-12-31T06:45:00Z",
+    "pushedAt": "2026-12-31T08:49:23Z",
     "archived": false
   },
   "p68": {
@@ -438,9 +438,9 @@
     "stars": 3,
     "checkedOn": "2026-12-31",
     "firstCommit": "2026-06-06",
-    "commits": 467,
+    "commits": 468,
     "contributors": 3,
-    "pushedAt": "2026-12-27T00:59:43Z",
+    "pushedAt": "2026-12-31T08:16:10Z",
     "archived": false
   },
   "p72": {
@@ -705,12 +705,12 @@
   },
   "p143": {
     "url": "https://github.com/jameshyojaelee/BondSmith",
-    "stars": 17,
+    "stars": 18,
     "checkedOn": "2026-12-31",
     "firstCommit": "2026-12-20",
-    "commits": 112,
+    "commits": 113,
     "contributors": 2,
-    "pushedAt": "2026-12-30T17:25:45Z",
+    "pushedAt": "2026-12-31T06:55:58Z",
     "archived": false
   },
   "p144": {

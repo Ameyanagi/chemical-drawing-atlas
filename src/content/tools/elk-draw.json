@@ -1,6 +1,6 @@
 {
   "id": "p154",
-  "rank": 60,
+  "rank": 62,
   "features": {
     "bonds-core": {
       "status": "partial",
@@ -189,6 +189,12 @@
       "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md",
       "note": null,
       "evidence": "ui"
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/AllexSpectra/Elk_Draw/blob/v1.1.3/README.md#L22-L25",
+      "note": "The Analyze menu includes built-in force-field geometry optimization, alongside optional MOPAC and xtb optimization for molecules up to 50 atoms."
     }
   },
   "hands": {

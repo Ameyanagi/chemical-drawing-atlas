@@ -2,7 +2,7 @@
   "id": "p78",
   "slug": "molecule-builder",
   "name": "Molecule Builder (OvOHongYu)",
-  "rank": 41,
+  "rank": 43,
   "tier": "alternative",
   "tierReason": "A standalone 2D molecule editor with cleanup and vector figure export, despite its limited chemistry scope.",
   "summary": "A browser-based workbench for drawing small organic molecules and assembling reaction schemes.",
@@ -548,6 +548,30 @@
       "evidence": "docs",
       "source": "https://github.com/OvOHongYu/molecule-builder/blob/4e260930e92e80f115aa174b184ee76889e5ed02/src/render/hitareas.tsx#L27-L72",
       "note": "Fixed blue selection halos only; no persistent highlight styling."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/OvOHongYu/molecule-builder/blob/4e260930e92e80f115aa174b184ee76889e5ed02/src/components/LeftPanel.tsx#L109",
+      "note": "Left panel provides a Show Atom Numbers toggle (showAtomIds) that displays sequential atom IDs on the canvas."
+    },
+    "reaction-balance": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/OvOHongYu/molecule-builder/blob/4e260930e92e80f115aa174b184ee76889e5ed02/src/engine/balance.ts#L1-L55",
+      "note": "Reaction view checks elemental conservation across reactants and products and computes smallest positive integer stoichiometric coefficients with a one-click balance button using exact rational RREF."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/OvOHongYu/molecule-builder/blob/4e260930e92e80f115aa174b184ee76889e5ed02/src/lib/exportReaction.ts#L209-L225",
+      "note": "Reaction View writes SMILES with reactants, agents and products. Stoichiometric coefficients are omitted."
+    },
+    "transparent-png": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/OvOHongYu/molecule-builder/blob/4e260930e92e80f115aa174b184ee76889e5ed02/src/lib/exportFile.ts#L70-L76",
+      "note": "Both molecule and reaction PNG export fill the canvas with white."
     }
   },
   "caveats": [

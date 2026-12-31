@@ -2,7 +2,7 @@
   "id": "p38",
   "slug": "avogadro",
   "name": "Avogadro",
-  "rank": 103,
+  "rank": 104,
   "tier": "related",
   "tierReason": "Avogadro builds and visualizes 3D molecular models rather than authoring publication-grade 2D chemical drawing documents.",
   "summary": "A desktop editor for building, optimizing, and visualizing three-dimensional molecules and materials.",

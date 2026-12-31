@@ -2,7 +2,7 @@
   "id": "p119",
   "slug": "chemeditor-chemrise",
   "name": "Chemeditor (Chemrise)",
-  "rank": 31,
+  "rank": 34,
   "tier": "alternative",
   "tierReason": "It creates complete 2D chemistry documents with editable Ketcher structures, rich text, HTML saving, and PDF printing.",
   "summary": "Browser-based editor for chemistry articles, reaction equations, and embedded molecular structure drawings.",
