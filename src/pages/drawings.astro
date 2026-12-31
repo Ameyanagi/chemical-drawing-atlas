@@ -246,9 +246,12 @@ const tally = (tools: number, pictures: number, noun: string) => `${tools} tools
       : undefined;
     const marker = tile ?? group?.section;
     const before = marker?.getBoundingClientRect().top;
-    if (!change() || !marker || before === undefined) return;
+    const changed = change();
+    if (!marker || before === undefined) return;
     setBarHeight();
     const newLine = bar?.getBoundingClientRect().bottom ?? line;
+    // The filter status line can wrap to another line with the same tiles showing; a taller or shorter bar counts too.
+    if (!changed && Math.abs(newLine - line) < 1) return;
     const box = marker.getBoundingClientRect();
     const rest = tile ? (before + box.height <= newLine ? newLine : before)
       : byTile && headingShown ? before + newLine - line
