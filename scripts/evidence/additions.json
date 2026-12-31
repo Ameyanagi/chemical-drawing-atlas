@@ -3803,16 +3803,16 @@
     "slug": "wa-chem",
     "name": "WA Chem",
     "tierReason": null,
-    "summary": "WA Chem draws structures and reaction schemes on Apple devices and in a self-hosted web editor. The Apple app also offers on-device image recognition.",
+    "summary": "WA Chem lets guests draw structures and reactions for free in a self-hosted web editor. The separately sold Apple app also offers on-device image recognition.",
     "website": "https://wa-chem.fuluwa.top",
     "repo": null,
     "docs": "https://github.com/huluxiaohuowa/wachem-web/blob/v0.1.81/README.md",
     "vendor": "建星 胡",
     "license": {
-      "kind": "commercial",
+      "kind": "freemium",
       "spdx": null,
-      "text": "The Apple app is paid. The publisher also distributes a self-hosted web package. We found no open-source license grant for the full product.",
-      "source": "https://apps.apple.com/us/app/wa-chem/id6809643025"
+      "text": "The self-hosted web editor offers a free guest session. The Apple app requires a purchase. We found no open-source license grant for the full product.",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p189"
     },
     "price": {
       "text": "The Apple app costs US$3.99 once. We used the self-hosted editor in guest mode without payment.",
