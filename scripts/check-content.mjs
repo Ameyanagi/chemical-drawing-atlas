@@ -22,7 +22,9 @@ for (const [toolId, rows] of Object.entries(checks)) {
   assert(tool && tool.tier !== 'related', `Unknown comparison tool ${toolId}`);
   for (const [id, check] of Object.entries(rows)) {
     assert(ids.has(id), `Unknown feature ${id} for ${toolId}`);
-    assert(['docs', 'source'].includes(check.evidence), `Record hands-on results in the capture manifest for ${toolId} ${id}`);
+    assert(['docs', 'source', 'ui'].includes(check.evidence) && !check.shot,
+      `Record tests and screenshots in the capture manifest for ${toolId} ${id}`);
+    if (check.evidence === 'ui') assert(check.testedVersion, `Missing original run for ${toolId} ${id}`);
     assert(check.source && check.note, `Missing feature evidence for ${toolId} ${id}`);
     const result = tool.features[id];
     if (result?.evidence === 'tested' || result?.shot) continue;

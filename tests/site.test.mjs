@@ -308,6 +308,15 @@ test('Reaction and file checks distinguish direct results, loss of query meaning
   const molTouch = bySlug('moltouch');
   assert.equal(molTouch['transparent-png'].evidence, 'tested');
   assert.match(molTouch['mol-sdf'].shot.fromRun, /5 Nov 2026/);
+  const octet = bySlug('octet-draw')['transparent-png'];
+  assert.equal(octet.evidence, 'ui');
+  assert.match(octet.testedVersion, /1\.1\.0 on 5 Nov 2026/);
+  assert.match(octet.source, /\/shots\/octet-draw\/png-export\/$/);
+  assert.match(bySlug('reactio-draw')['reaction-smiles'].note, /reactants>>products/);
+  const cubic = bySlug('ai-chemical-drawing');
+  assert.match(cubic['reaction-smiles'].note, /reactants>agents>products/);
+  assert.equal(cubic.aromaticity.evidence, 'docs');
+  assert.match(cubic.aromaticity.note, /Aromatize and Dearomatize/);
 });
 
 test('The issue submissions and the two OpenDraw projects keep distinct, checked runs', () => {

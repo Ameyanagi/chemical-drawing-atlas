@@ -511,9 +511,9 @@
     },
     "aromaticity": {
       "status": "yes",
-      "evidence": "source",
-      "source": "https://github.com/CubicZnS/ai-chemical-drawing/blob/d07af9cb02e79df13e93afc6d415217b091c7bf9/lib/use-ketcher.ts#L205-L213",
-      "note": "The host converts aromatic bonds to alternating bonds on load. The toolbar offers Aromatize to reverse the conversion."
+      "evidence": "docs",
+      "source": "https://github.com/epam/ketcher/blob/v3.18.0/documentation/help.md#L68",
+      "note": "The embedded Ketcher 3.18 toolbar has Aromatize and Dearomatize for an existing ring. We tested both in standalone Ketcher. The host also converts aromatic rings to alternating bonds on load."
     },
     "mol-v3000": {
       "status": "yes",
@@ -525,7 +525,7 @@
       "status": "yes",
       "evidence": "docs",
       "source": "https://github.com/CubicZnS/ai-chemical-drawing/blob/d07af9cb02e79df13e93afc6d415217b091c7bf9/README.md#L61-L82",
-      "note": "Reads reaction SMILES (reactants → agents → products) from AI generation into Ketcher via setMolecule() and writes reaction SMILES output through Copy SMILES (ketcher.getSmiles())."
+      "note": "Ketcher reads generated reaction SMILES in the form reactants>agents>products. Copy SMILES exports the reaction."
     }
   },
   "caveats": [

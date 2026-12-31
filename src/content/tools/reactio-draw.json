@@ -685,7 +685,7 @@
       "status": "yes",
       "evidence": "source",
       "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L26822-L26838",
-      "note": "Reads reaction SMILES with → separators on paste or file open and writes reaction SMILES with >> separators and optional CXSMILES extensions."
+      "note": "Paste and Open recognize reaction SMILES with > separators. Export writes reactants>>products and can include CXSMILES extensions."
     },
     "transparent-png": {
       "status": "yes",

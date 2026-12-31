@@ -34,7 +34,7 @@ bun run test    # generated pages and internal links
 | `evidence/CAPTURE.md` | The brief for each hands-on run |
 | `scripts/evidence/tiers.json` | Which tools are compared and which are only listed |
 | `scripts/evidence/additions.json` | Sourced entries added since the original research pass |
-| `scripts/evidence/feature-checks.json` | Follow-up feature checks by tool and feature ID. The merge keeps hands-on results and screenshots. |
+| `scripts/evidence/feature-checks.json` | Follow-up checks against manuals, source code and dated screenshots. The merge preserves completed tests and their images. |
 | `scripts/evidence/overrides.json` | Hand-written corrections applied last |
 | `evidence/versions.json` | Dated release checks, including unnumbered and historical builds |
 | `evidence/repositories.json` | Dated GitHub counts and the last verified statistics for unavailable projects |

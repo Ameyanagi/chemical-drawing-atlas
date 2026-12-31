@@ -562,9 +562,10 @@
     },
     "transparent-png": {
       "status": "yes",
-      "evidence": "source",
-      "note": "The November 2026 export dialog shows a transparent background selected at 600 dpi. The editor could not be retested in December.",
-      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/d06b8d7ab103afd06bc112d6a3e49747e24a2f75/public/evidence/octet-draw/f-png-export.webp"
+      "evidence": "ui",
+      "testedVersion": "1.1.0 on 5 Nov 2026, macOS 27.0.1 arm64",
+      "note": "The PNG export dialog showed Transparent selected at 600 dpi. We could not retest the editor in December.",
+      "source": "https://atlas.reshiki.com/shots/octet-draw/png-export/"
     }
   },
   "caveats": [

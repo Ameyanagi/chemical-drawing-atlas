@@ -374,7 +374,7 @@
       "status": "yes",
       "evidence": "source",
       "source": "https://github.com/Paivel/reactio-draw/blob/988c8a02046ae83a9b9ef3c642d6f03f7c76b267/index.html#L26822-L26838",
-      "note": "Reads reaction SMILES with → separators on paste or file open and writes reaction SMILES with >> separators and optional CXSMILES extensions."
+      "note": "Paste and Open recognize reaction SMILES with > separators. Export writes reactants>>products and can include CXSMILES extensions."
     },
     "transparent-png": {
       "status": "yes",
@@ -940,9 +940,10 @@
     },
     "transparent-png": {
       "status": "yes",
-      "evidence": "source",
-      "note": "The November 2026 export dialog shows a transparent background selected at 600 dpi. The editor could not be retested in December.",
-      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/d06b8d7ab103afd06bc112d6a3e49747e24a2f75/public/evidence/octet-draw/f-png-export.webp"
+      "evidence": "ui",
+      "testedVersion": "1.1.0 on 5 Nov 2026, macOS 27.0.1 arm64",
+      "note": "The PNG export dialog showed Transparent selected at 600 dpi. We could not retest the editor in December.",
+      "source": "https://atlas.reshiki.com/shots/octet-draw/png-export/"
     }
   },
   "p46": {
@@ -1692,9 +1693,9 @@
   "p113": {
     "aromaticity": {
       "status": "yes",
-      "evidence": "source",
-      "source": "https://github.com/CubicZnS/ai-chemical-drawing/blob/d07af9cb02e79df13e93afc6d415217b091c7bf9/lib/use-ketcher.ts#L205-L213",
-      "note": "The host converts aromatic bonds to alternating bonds on load. The toolbar offers Aromatize to reverse the conversion."
+      "evidence": "docs",
+      "source": "https://github.com/epam/ketcher/blob/v3.18.0/documentation/help.md#L68",
+      "note": "The embedded Ketcher 3.18 toolbar has Aromatize and Dearomatize for an existing ring. We tested both in standalone Ketcher. The host also converts aromatic rings to alternating bonds on load."
     },
     "mol-v3000": {
       "status": "yes",
@@ -1706,7 +1707,7 @@
       "status": "yes",
       "evidence": "docs",
       "source": "https://github.com/CubicZnS/ai-chemical-drawing/blob/d07af9cb02e79df13e93afc6d415217b091c7bf9/README.md#L61-L82",
-      "note": "Reads reaction SMILES (reactants → agents → products) from AI generation into Ketcher via setMolecule() and writes reaction SMILES output through Copy SMILES (ketcher.getSmiles())."
+      "note": "Ketcher reads generated reaction SMILES in the form reactants>agents>products. Copy SMILES exports the reaction."
     }
   },
   "p114": {
