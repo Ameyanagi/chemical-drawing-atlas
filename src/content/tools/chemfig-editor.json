@@ -2,7 +2,7 @@
   "id": "p63",
   "slug": "chemfig-editor",
   "name": "ChemFig Editor",
-  "rank": 108,
+  "rank": 104,
   "tier": "related",
   "tierReason": "It compiles and previews user-written ChemFig/LaTeX source without providing a ChemDraw-style graphical drawing-document workflow.",
   "summary": "Browser interface for writing ChemFig/LaTeX code and compiling chemical structure images.",
@@ -44,14 +44,7 @@
   "languages": [
     "Python"
   ],
-  "features": {
-    "png-export": {
-      "status": "yes",
-      "source": null,
-      "note": "The editor exported both PNGs at 300 dpi.",
-      "evidence": "tested"
-    }
-  },
+  "features": {},
   "caveats": [
     "UI exports PNG and .tex; the intermediate PDF is deleted.",
     "Conda instructions name environment.yml; the repository file is eviroment.yml.",

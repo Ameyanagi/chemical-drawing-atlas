@@ -2,7 +2,7 @@
   "id": "p36",
   "slug": "rdkit",
   "name": "RDKit / MolDraw2D",
-  "rank": 99,
+  "rank": 108,
   "tier": "related",
   "tierReason": "RDKit/MolDraw2D is a cheminformatics and depiction library without an interactive chemical drawing document editor.",
   "summary": "A cheminformatics library for generating 2D molecular depictions from code.",
@@ -45,32 +45,7 @@
     "C++",
     "Python"
   ],
-  "features": {
-    "python-api": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "tested"
-    },
-    "smiles": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "tested"
-    },
-    "mol-sdf": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "tested"
-    },
-    "svg-export": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "tested"
-    }
-  },
+  "features": {},
   "caveats": [
     "Requires programming; no standalone chemical drawing document editor.",
     "Current PyPI macOS wheels support Apple Silicon only.",

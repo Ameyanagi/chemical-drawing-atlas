@@ -2,7 +2,7 @@
   "id": "p18",
   "slug": "molview-org",
   "name": "MolView.org",
-  "rank": 103,
+  "rank": 105,
   "tier": "related",
   "tierReason": "MolView.org focuses on 3D visualization, and its basic sketcher lacks reaction mechanisms, custom styles and SVG export for publication document work.",
   "summary": "A browser-based tool for sketching molecules, exploring chemical databases and visualizing structures in 3D.",
@@ -47,26 +47,7 @@
     "HTML",
     "Less"
   ],
-  "features": {
-    "mol-sdf": {
-      "status": "yes",
-      "source": "https://github.com/molview/molview/releases/tag/v2.4.6",
-      "note": "Loaded the supplied MOL and SDF files and saved both MOL files. SDF export was not tested.",
-      "evidence": "tested"
-    },
-    "model-3d": {
-      "status": "yes",
-      "source": "https://github.com/molview/molview/releases/tag/v2.4.6",
-      "note": "A drag rotated the supplied cholesterol model in GLmol.",
-      "evidence": "tested"
-    },
-    "smiles": {
-      "status": "partial",
-      "source": "https://github.com/molview/molview/releases/tag/v2.4.6",
-      "note": "Caffeine exported correctly. Paclitaxel SMILES changed connectivity on two runs.",
-      "evidence": "tested"
-    }
-  },
+  "features": {},
   "caveats": [
     "Legacy app is deprecated and receives only critical bug fixes.",
     "These drawings come from the v2.4.6 MolPad and GLmol components running locally. The hosted service was not tested.",

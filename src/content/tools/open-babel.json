@@ -2,7 +2,7 @@
   "id": "p37",
   "slug": "open-babel",
   "name": "Open Babel",
-  "rank": 98,
+  "rank": 106,
   "tier": "related",
   "tierReason": "Open Babel converts chemical data and generates depictions, but its conversion GUI does not provide ChemDraw-style drawing document authoring.",
   "summary": "A chemical data conversion toolkit for translating file formats, analyzing molecules, and generating molecular depictions.",
@@ -44,32 +44,7 @@
   "languages": [
     "C++"
   ],
-  "features": {
-    "cli": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "tested"
-    },
-    "svg-export": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "tested"
-    },
-    "smiles": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "tested"
-    },
-    "mol-sdf": {
-      "status": "partial",
-      "source": null,
-      "note": "The paclitaxel 2D MOL differed in stereochemistry.",
-      "evidence": "tested"
-    }
-  },
+  "features": {},
   "caveats": [
     "The GUI converts chemical data and displays structures in an external browser.",
     "PNG depiction requires a build with Cairo.",

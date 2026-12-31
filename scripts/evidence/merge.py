@@ -98,7 +98,7 @@ def fit_svg(page, source: Path, target: Path) -> None:
     if box := svg_attr(root, "viewBox"):
         x, y, width, height = map(float, re.split(r"[\s,]+", box.strip()))
     else:
-        sizes = [re.fullmatch(r"([\d.]+)([a-z]*)", svg_attr(root, key) or "") for key in ("width", "height")]
+        sizes = [re.fullmatch(r"([\d.]+)([a-z]*)", (svg_attr(root, key) or "").strip()) for key in ("width", "height")]
         if not all(sizes):
             shutil.copyfile(source, target)
             return
@@ -354,8 +354,6 @@ for path in paths:
             value.update(status="unknown", evidence="none")  # An unsourced claim is not a claim.
         if value["status"] == "unknown":
             value["evidence"] = "none"
-    if tier_of.get(tool_id) == "related":
-        features = {}
     record["platforms"] = {key: bool(record["platforms"].get(key)) for key in PLATFORMS}
     record["price"] = {"text": record["price"].get("text") or "Not published", "source": record["price"].get("source")}
     record["license"]["kind"] = record["license"].get("kind") or "unclear"
@@ -457,6 +455,9 @@ for tool in records:
     if version := versions["tools"].get(tool["id"]):
         tool["version"] = {**version, "checkedOn": versions["checkedOn"]}
     apply_overrides(tool)
+    # Related tools can supply drawings but are outside the feature comparison.
+    if tool["tier"] == "related":
+        tool["features"] = {}
 if paths or selected:
     browser.close()
     playwright.stop()

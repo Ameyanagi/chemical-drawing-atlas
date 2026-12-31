@@ -2,7 +2,7 @@
   "id": "p60",
   "slug": "molpad",
   "name": "MolPad",
-  "rank": 104,
+  "rank": 100,
   "tier": "embeddable",
   "tierReason": "MolPad is primarily a React structure-input component with a custom JMol API and basic drawing tools.",
   "summary": "A React component for drawing and editing molecular structures in web applications.",

@@ -443,7 +443,7 @@
     },
     "clipboard-chemdraw": {
       "status": "unknown",
-      "evidence": "docs",
+      "evidence": "none",
       "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/README.md#L96",
       "note": "The web editor copies and imports CDXML text. Direct exchange with ChemDraw remains unverified."
     },

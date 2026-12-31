@@ -2,7 +2,7 @@
   "id": "p40",
   "slug": "pubchem-sketcher",
   "name": "PubChem Sketcher",
-  "rank": 102,
+  "rank": 107,
   "tier": "related",
   "tierReason": "Its documented workflow creates PubChem query structures and exports them for further publication cleanup in ChemDraw, rather than authoring complete drawing documents.",
   "summary": "A browser editor for drawing chemical structures as PubChem search queries and exporting structure files or images.",
@@ -44,86 +44,7 @@
   "languages": [
     "JavaScript"
   ],
-  "features": {
-    "bonds-core": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "ui"
-    },
-    "stereo-bonds": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "ui"
-    },
-    "rings": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "ui"
-    },
-    "abbreviations": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "ui"
-    },
-    "atom-labels": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "ui"
-    },
-    "inchi": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "ui"
-    },
-    "cdxml": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "ui"
-    },
-    "cdx": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "ui"
-    },
-    "png-export": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "ui"
-    },
-    "pdf-export": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "ui"
-    },
-    "smiles": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "tested"
-    },
-    "svg-export": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "tested"
-    },
-    "mol-sdf": {
-      "status": "yes",
-      "source": null,
-      "note": null,
-      "evidence": "tested"
-    }
-  },
+  "features": {},
   "caveats": [
     "Editing and rendering require a connection to PubChem servers.",
     "The manual documents only one undoable operation.",

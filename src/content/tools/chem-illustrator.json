@@ -464,7 +464,7 @@
     "inchi": {
       "status": "partial",
       "evidence": "docs",
-      "source": "https://raw.githubusercontent.com/nathanohare/Chem-Illustrator/5f875b5c78203ec7d6cbce1ff5de43b7a466ac64/docs/guide/sheets.md",
+      "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.388/docs/guide/sheets.md#the-compound-data-type",
       "note": "InChI available through online PubChem compound lookup."
     },
     "rxn": {

@@ -492,6 +492,9 @@
       "notice": "https://github.com/nathanohare/Chemweave/blob/v0.1.388/THIRD-PARTY-NOTICES.md"
     },
     "features": {
+      "inchi": {
+        "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.388/docs/guide/sheets.md#the-compound-data-type"
+      },
       "office-ole": {
         "note": "On Windows, Office objects reopen in Chemweave. Saving updates the Office document.",
         "source": "https://github.com/nathanohare/Chemweave/blob/v0.1.388/docs/guide/files-and-sharing.md#editing-drawings-inside-word-powerpoint-and-excel-windows"
@@ -855,7 +858,7 @@
       },
       "clipboard-chemdraw": {
         "status": "unknown",
-        "evidence": "docs",
+        "evidence": "none",
         "note": "The web editor copies and imports CDXML text. Direct exchange with ChemDraw remains unverified.",
         "source": "https://github.com/EunhakChoi/chemifree/blob/f6a7ae4d9216e76242bb6e078f12126e711f2e6a/README.md#L96"
       },

@@ -79,6 +79,25 @@ test('Main canvas screenshots are in the table, and ChemDraw has none', async ()
   for (const file of ['canvas.webp', 'canvas-light.webp', 'canvas-dark.webp']) await assert.rejects(fs.access(path.join(root, 'evidence/chemdraw', file)));
 });
 
+test('Every SVG specimen scales in the gallery and enlarged view', async () => {
+  for (const tool of tools) {
+    for (const { image } of tool.hands?.captures ?? []) {
+      if (!image?.endsWith('.svg')) continue;
+      const svg = await fs.readFile(path.join(root, image), 'utf8');
+      const tag = svg.match(/<svg\b[^>]*>/)?.[0] ?? '';
+      const box = tag.match(/\bviewBox="([^"]+)"/)?.[1].trim().split(/[\s,]+/).map(Number);
+      assert(box?.length === 4 && box.every(Number.isFinite) && box[2] > 0 && box[3] > 0, image);
+      assert.doesNotMatch(tag, /\s(?:width|height)\s*=/, image);
+    }
+  }
+});
+
+test('Related tools keep drawings outside the feature comparison', () => {
+  const related = tools.filter((tool) => tool.tier === 'related');
+  assert(related.some((tool) => tool.hands?.captures.some((capture) => capture.image)));
+  for (const tool of related) assert.deepEqual(tool.features, {}, tool.name);
+});
+
 test('The comparison table starts with the chosen tools', async () => {
   const compare = await fs.readFile(path.join(root, 'compare/index.html'), 'utf8');
   const checked = [...compare.matchAll(/<input type="checkbox" value="([^"]+)" checked/g)].map((match) => match[1]).sort();

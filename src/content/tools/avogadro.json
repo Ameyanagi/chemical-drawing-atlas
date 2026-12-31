@@ -2,7 +2,7 @@
   "id": "p38",
   "slug": "avogadro",
   "name": "Avogadro",
-  "rank": 107,
+  "rank": 103,
   "tier": "related",
   "tierReason": "Avogadro builds and visualizes 3D molecular models rather than authoring publication-grade 2D chemical drawing documents.",
   "summary": "A desktop editor for building, optimizing, and visualizing three-dimensional molecules and materials.",
@@ -44,14 +44,7 @@
   "languages": [
     "C++"
   ],
-  "features": {
-    "model-3d": {
-      "status": "yes",
-      "source": "https://github.com/OpenChemistry/avogadroapp/releases/tag/2.1.0",
-      "note": "Rotated the 74-atom model in the default ball-and-stick view. The cholesterol MOL retained the full InChIKey.",
-      "evidence": "tested"
-    }
-  },
+  "features": {},
   "caveats": [
     "SVG export projects the 3D model rather than laying out a 2D chemical document.",
     "Input generators require a configured Python environment."
