@@ -560,34 +560,44 @@ export function initComparePage() {
       } else if (!hasOverflow) {
         scrollRange.textContent = `${total} ${total === 1 ? 'column' : 'columns'}`;
       } else {
-        const firstColWidth = headerRow!.children[0]?.getBoundingClientRect().width ?? 0;
         const wrapRect = wrap.getBoundingClientRect();
-        const visibleLeft = wrapRect.left + firstColWidth + 4;
-        const visibleRight = wrapRect.right - 4;
+        const stickyRight = getStickyHeader().getBoundingClientRect().right;
+        const viewportRight = wrapRect.right;
         let firstVisible = 0;
         let lastVisible = 0;
+        let bestIdx = 0;
+        let bestOverlap = 0;
         for (let i = 0; i < total; i++) {
           const th = headerRow!.children[i + 1];
           if (!th) continue;
           const rect = th.getBoundingClientRect();
-          if (rect.right > visibleLeft && rect.left < visibleRight) {
+          const overlap = Math.min(rect.right, viewportRight) - Math.max(rect.left, stickyRight);
+          if (overlap > bestOverlap) {
+            bestOverlap = overlap;
+            bestIdx = i + 1;
+          }
+          const minReadable = Math.min(rect.width * 0.5, 64);
+          if (overlap >= minReadable) {
             if (firstVisible === 0) firstVisible = i + 1;
             lastVisible = i + 1;
           }
         }
+        if (firstVisible === 0 && bestIdx > 0) {
+          firstVisible = bestIdx;
+          lastVisible = bestIdx;
+        }
         scrollRange.textContent =
-          firstVisible > 0
-            ? `Columns ${firstVisible}–${lastVisible} of ${total}`
-            : `${total} columns`;
+          firstVisible === 0
+            ? `${total} columns`
+            : firstVisible === lastVisible
+              ? `Column ${firstVisible} of ${total}`
+              : `Columns ${firstVisible}–${lastVisible} of ${total}`;
       }
     }
 
     // Track active vertical section inside #matrix-wrap.
     if (sectionButtons.size > 0) {
-      const stickyHeader =
-        headerRow!.querySelector<HTMLElement>('th.compare-corner')
-        ?? (headerRow!.firstElementChild as HTMLElement | null)
-        ?? headerRow!;
+      const stickyHeader = getStickyHeader();
       const headerHeight = stickyHeader.getBoundingClientRect().height || 44;
       const wrapTop = wrap.getBoundingClientRect().top + headerHeight + 12;
       const visibleBodies = sectionBodies.filter((b) => !b.hidden);
@@ -799,6 +809,21 @@ export function initComparePage() {
     if (focusTarget) focusTarget.focus();
   }
 
+  function getStickyHeader(): HTMLElement {
+    return (
+      headerRow!.querySelector<HTMLElement>('th.compare-corner')
+      ?? (headerRow!.firstElementChild as HTMLElement | null)
+      ?? headerRow!
+    );
+  }
+
+  function columnSnapLeft(th: HTMLElement): number {
+    const maxScrollLeft = Math.max(0, wrap!.scrollWidth - wrap!.clientWidth);
+    const stickyRight = getStickyHeader().getBoundingClientRect().right;
+    const target = Math.round(wrap!.scrollLeft + (th.getBoundingClientRect().left - stickyRight));
+    return Math.max(0, Math.min(maxScrollLeft, target));
+  }
+
   function ensureTableVisible(target: HTMLElement, minVisibleBelow = 0) {
     const rect = target.getBoundingClientRect();
     if (rect.top >= 0 && rect.bottom + minVisibleBelow <= window.innerHeight) return;
@@ -814,9 +839,8 @@ export function initComparePage() {
     const th = headerRow!.querySelector<HTMLElement>(`th[data-tool="${slug}"]`);
     if (!th || !wrap) return;
     const behavior = prefersReducedMotion() ? 'auto' : 'smooth';
-    ensureTableVisible(th);
-    const firstColWidth = headerRow!.children[0]?.getBoundingClientRect().width ?? 0;
-    const targetLeft = Math.max(0, th.offsetLeft - firstColWidth - 8);
+    ensureTableVisible(getStickyHeader());
+    const targetLeft = columnSnapLeft(th);
     wrap.scrollTo({
       left: targetLeft,
       behavior,
@@ -831,10 +855,7 @@ export function initComparePage() {
     const tbody = matrix!.querySelector<HTMLElement>(`tbody[data-section-id="${sectionId}"]`);
     if (!tbody || tbody.hidden || !wrap) return;
     const behavior = prefersReducedMotion() ? 'auto' : 'smooth';
-    const stickyHeader =
-      headerRow!.querySelector<HTMLElement>('th.compare-corner')
-      ?? (headerRow!.firstElementChild as HTMLElement | null)
-      ?? headerRow!;
+    const stickyHeader = getStickyHeader();
     const headerHeight = stickyHeader.getBoundingClientRect().height || 44;
     const targetTop = Math.max(0, tbody.offsetTop - headerHeight);
     const maxScrollTop = Math.max(0, wrap.scrollHeight - wrap.clientHeight);
@@ -982,12 +1003,56 @@ export function initComparePage() {
     scrollToSection(btn.dataset.jumpSection);
   });
 
-  // Horizontal scroll buttons.
+  // Horizontal scroll buttons snap to actual rendered column boundaries past the sticky Feature column.
   const panHorizontal = (direction: -1 | 1) => {
-    const firstColWidth = headerRow!.children[0]?.getBoundingClientRect().width ?? 0;
-    const step = Math.max(220, Math.round((wrap.clientWidth - firstColWidth) * 0.75));
-    wrap.scrollBy({
-      left: direction * step,
+    const maxScrollLeft = Math.max(0, wrap.scrollWidth - wrap.clientWidth);
+    if (maxScrollLeft <= 2) return;
+    const current = wrap.scrollLeft;
+    if ((direction < 0 && current <= 2) || (direction > 0 && current >= maxScrollLeft - 2)) return;
+
+    const wrapRect = wrap.getBoundingClientRect();
+    const stickyRight = getStickyHeader().getBoundingClientRect().right;
+    const viewportRight = wrapRect.right;
+    const visibleWidth = Math.max(1, viewportRight - stickyRight);
+    const cols = [...headerRow!.querySelectorAll<HTMLElement>('th[data-tool]')];
+    const eps = 2;
+    let targetLeft: number;
+
+    if (direction > 0) {
+      // Align the first column extending past the right edge (and starting past the sticky column) flush with stickyRight.
+      const next = cols.find((th) => {
+        const rect = th.getBoundingClientRect();
+        return rect.right > viewportRight + eps && rect.left > stickyRight + eps;
+      });
+      targetLeft = next ? columnSnapLeft(next) : maxScrollLeft;
+    } else {
+      // Find the rightmost column clipped or hidden behind the sticky column, then step as far left
+      // as keeps that column fully visible (or align it directly on very narrow screens).
+      let anchorIdx = -1;
+      for (let i = 0; i < cols.length; i++) {
+        if (cols[i].getBoundingClientRect().left < stickyRight - eps) anchorIdx = i;
+        else break;
+      }
+      if (anchorIdx < 0) {
+        targetLeft = 0;
+      } else {
+        const anchorRight = cols[anchorIdx].getBoundingClientRect().right;
+        let chosen = cols[anchorIdx];
+        for (let i = 0; i <= anchorIdx; i++) {
+          if (anchorRight - cols[i].getBoundingClientRect().left <= visibleWidth + eps) {
+            chosen = cols[i];
+            break;
+          }
+        }
+        targetLeft = columnSnapLeft(chosen);
+      }
+    }
+
+    if (direction > 0 && targetLeft <= current + 1) targetLeft = maxScrollLeft;
+    if (direction < 0 && targetLeft >= current - 1) targetLeft = 0;
+
+    wrap.scrollTo({
+      left: Math.max(0, Math.min(maxScrollLeft, targetLeft)),
       behavior: prefersReducedMotion() ? 'auto' : 'smooth',
     });
   };

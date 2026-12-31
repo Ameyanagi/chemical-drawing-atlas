@@ -151,6 +151,8 @@ html:has(dialog[open]) { overflow: hidden; }
   .segmented input { @apply sr-only; }
   .gallery-toggle { @apply inline-flex shrink-0 items-baseline gap-1.5 py-1.5 whitespace-nowrap; }
   .gallery-toggle .count { @apply text-[0.85rem] tabular-nums opacity-70; }
+  /* The last section can always reach the top under the sticky bar, even when a filter leaves it short or empty. */
+  .gallery > [data-gallery-section]:last-child { min-height: calc(100svh - var(--gallery-bar, 6.5rem) - 0.75rem); }
   .gallery-empty { @apply border-line text-muted rounded-md border border-dashed px-4 py-6 text-center; }
   /* Tile size applies from sm up, where the switch is shown; phones keep two columns. */
   .gallery[data-size='s'] .wall { @apply sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6; }

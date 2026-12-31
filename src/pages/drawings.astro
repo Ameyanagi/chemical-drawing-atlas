@@ -171,19 +171,21 @@ const tally = (tools: number, pictures: number, noun: string) => `${tools} tools
   }
 
   let announce = 0;
-  function apply({ write = true } = {}) {
+  /** Shows the tiles the filters allow and returns whether any tile appeared or disappeared. */
+  function apply({ write = true } = {}): boolean {
     const query = input?.value.trim() ?? '';
     const pictures = picturesOnly?.checked ?? false;
     const terms = normalize(query).split(' ').filter(Boolean);
     const matched = new Set<string>();
     let picturesMatching = 0;
+    let toggled = false;
     for (const group of groups) {
       let shown = 0;
       for (const { tile, tool, key, picture } of group.tiles) {
         const named = terms.every((term) => key.includes(term));
         if (named && picture) picturesMatching += 1;
         const hit = named && (!pictures || picture);
-        tile.hidden = !hit;
+        if (tile.hidden === hit) { tile.hidden = !hit; toggled = true; }
         if (hit) { shown += 1; matched.add(tool); }
       }
       if (group.wall) group.wall.hidden = shown === 0;
@@ -204,25 +206,70 @@ const tally = (tools: number, pictures: number, noun: string) => `${tools} tools
     announce = window.setTimeout(() => { if (live) live.textContent = message; }, 500);
     // Filters go in the address, so a filtered gallery can be shared; the section anchor stays as it was.
     // A state restored from history is shown as it is, without rewriting its address.
-    if (!write) return;
-    const url = new URL(location.href);
-    if (terms.length) url.searchParams.set('q', query); else url.searchParams.delete('q');
-    if (pictures) url.searchParams.set('images', '1'); else url.searchParams.delete('images');
-    history.replaceState(history.state, '', url);
+    if (write) {
+      const url = new URL(location.href);
+      if (terms.length) url.searchParams.set('q', query); else url.searchParams.delete('q');
+      if (pictures) url.searchParams.set('images', '1'); else url.searchParams.delete('images');
+      history.replaceState(history.state, '', url);
+    }
+    return toggled;
   }
 
-  input?.addEventListener('input', () => apply());
-  picturesOnly?.addEventListener('change', () => apply());
+  // Filtering or resizing tiles by hand keeps the reader's place, judged from what is on screen rather than from a
+  // possibly stale address. Nothing moves while the introduction is still on screen (the bar is not pinned yet), or when
+  // `change` reports that the layout is unchanged.
+  const HEADING_GAP = 12; // The 0.75rem the CSS adds below the bar for section links.
+
+  // The section being read: the one running under the bar, unless it is nearly finished and the next heading is already
+  // in the upper half of the screen (where the highlighted section link also points).
+  function readingGroup(line: number) {
+    const boxes = groups.map((group) => group.section.getBoundingClientRect());
+    const under = boxes.findIndex((box) => box.bottom > line);
+    if (under < 0) return undefined;
+    const next = boxes[under + 1];
+    const nextInView = boxes[under].top < line && next && next.top >= line && next.top < (line + innerHeight) / 2;
+    return groups[nextInView ? under + 1 : under];
+  }
+
+  // A filter change brings the reading section's heading to rest just under the bar, even while a search matches nothing
+  // there, so that section keeps the reading line and is still the one being read on the next edit. A tile size change
+  // keeps an on-screen heading where it is; partway down a section it keeps the first tile still showing at its height on
+  // screen, unless that tile was mostly under the bar and has shrunk out of sight, in which case it rests just below it.
+  function keepPlace(change: () => boolean, { byTile = false } = {}) {
+    const barBox = bar?.getBoundingClientRect();
+    const line = barBox?.bottom ?? 0;
+    const group = barBox && barBox.top <= 1 ? readingGroup(line) : undefined;
+    const heading = group?.section.getBoundingClientRect().top;
+    const headingShown = heading !== undefined && heading >= line;
+    const tile = byTile && group && !headingShown
+      ? group.tiles.find(({ tile }) => !tile.hidden && tile.getBoundingClientRect().bottom > line)?.tile
+      : undefined;
+    const marker = tile ?? group?.section;
+    const before = marker?.getBoundingClientRect().top;
+    if (!change() || !marker || before === undefined) return;
+    setBarHeight();
+    const newLine = bar?.getBoundingClientRect().bottom ?? line;
+    const box = marker.getBoundingClientRect();
+    const rest = tile ? (before + box.height <= newLine ? newLine : before)
+      : byTile && headingShown ? before + newLine - line
+        : newLine + HEADING_GAP;
+    const delta = box.top - rest;
+    if (Math.abs(delta) >= 1) window.scrollBy({ top: delta, behavior: 'instant' });
+  }
+  const filterInPlace = () => keepPlace(() => apply());
+
+  input?.addEventListener('input', filterInPlace);
+  picturesOnly?.addEventListener('change', filterInPlace);
   input?.addEventListener('keydown', (event) => {
     if (event.key !== 'Escape') return;
-    if (input.value) { input.value = ''; apply(); } else input.blur();
+    if (input.value) { input.value = ''; filterInPlace(); } else input.blur();
     event.stopPropagation();
   });
   document.querySelector('[data-gallery-clear]')?.addEventListener('click', () => {
     if (input) input.value = '';
     if (picturesOnly) picturesOnly.checked = false;
-    apply();
-    input?.focus();
+    filterInPlace();
+    input?.focus({ preventScroll: true });
   });
 
   // "/" jumps to the filter from anywhere on the page, as on many reference sites.
@@ -241,7 +288,11 @@ const tally = (tools: number, pictures: number, noun: string) => `${tools} tools
   if (currentSize) currentSize.checked = true;
   sizes?.addEventListener('change', (event) => {
     const size = (event.target as HTMLInputElement).value;
-    if (gallery) gallery.dataset.size = size;
+    keepPlace(() => {
+      if (!gallery || gallery.dataset.size === size) return false;
+      gallery.dataset.size = size;
+      return true;
+    }, { byTile: true });
     try { localStorage.setItem('gallery-size', size); } catch {}
   });
 
