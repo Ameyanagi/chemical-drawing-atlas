@@ -1,0 +1,356 @@
+{
+  "id": "p158",
+  "rank": 90,
+  "features": {
+    "smiles": {
+      "status": "yes",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/USER_GUIDE.md",
+      "note": "The SMILES output tab returned both reference structures.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/bime/f-smiles.webp",
+        "caption": "The SMILES output tab returned both reference structures."
+      }
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/USER_GUIDE.md",
+      "note": "Saved caffeine and paclitaxel as vector drawings using the editor’s SVG export.",
+      "evidence": "tested"
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/USER_GUIDE.md",
+      "note": "Imported caffeine from MOL and read back both structures as MOL. SDF was not tested.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/bime/f-mol-sdf.webp",
+        "caption": "Imported caffeine from MOL and read back both structures as MOL. SDF was not tested."
+      }
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "source": "https://asad.github.io/bime-dist/docs.html",
+      "note": "Saved a V3000 MOL file and recovered the full paclitaxel identifier.",
+      "evidence": "tested"
+    },
+    "smarts": {
+      "status": "partial",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#smarts",
+      "note": "Two of nine queries lost matches in BIME after export. [#7] became N and [#6]=[#8] became C=O. A third, [N,O], gained matches in RDKit.",
+      "evidence": "tested"
+    },
+    "valence-check": {
+      "status": "yes",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/js/workbench.js",
+      "note": "The inspector reported one bond crossing in the default paclitaxel layout.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/bime/f-valence-check.webp",
+        "caption": "The inspector reported one bond crossing in the default paclitaxel layout."
+      }
+    },
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/USER_GUIDE.md",
+      "note": "Single, double and triple bond tools and shortcuts 1, 2 and 3 draw and cycle bond orders."
+    },
+    "stereo-bonds": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/editor/Tools.js",
+      "note": "StereoBondTool cycles bonds through plain, wedge and hash without a wavy bond tool."
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/USER_GUIDE.md",
+      "note": "Ring toolbar drops benzene, cyclohexane and additional rings onto the canvas."
+    },
+    "chains": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/USER_GUIDE.md",
+      "note": "Chain tool draws zig-zag carbon chains."
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/README.md",
+      "note": "Workbench provides visual templates alongside a searchable built-in library of 1181 compounds."
+    },
+    "atom-labels": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/USER_GUIDE.md",
+      "note": "Edit tools modify element symbols, charges and isotopes on selected atoms."
+    },
+    "keyboard-drawing": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/USER_GUIDE.md",
+      "note": "Hotkeys set elements and bond orders under the cursor, and keyboard build mode grows structures with arrow keys."
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/USER_GUIDE.md",
+      "note": "Supports forward, reverse, reversible, resonance and retrosynthetic arrows with conditions and yield."
+    },
+    "mechanism-arrows": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/USER_GUIDE.md",
+      "note": "Supports curved double-barb electron-pair arrows and single-barb radical arrows."
+    },
+    "reaction-data": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/USER_GUIDE.md",
+      "note": "Stores reactions as machine-readable reaction SMILES and MDL RXN files."
+    },
+    "reaction-balance": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/js/workbench.js",
+      "note": "Workbench checks atom balance across drawn reactions."
+    },
+    "atom-mapping": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/USER_GUIDE.md",
+      "note": "Supports manual atom mapping and automatic atom-atom mapping with bond-change detection and quality grades."
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/USER_GUIDE.md",
+      "note": "Clean 2D runs the native 2D layout engine on the current structure."
+    },
+    "color-highlight": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/USER_GUIDE.md",
+      "note": "Highlights reaction centers, bond changes and mapped atoms with customizable color overrides."
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://asad.github.io/bime-dist/docs.html",
+      "note": "Computes Cahn-Ingold-Prelog R/S and E/Z labels automatically."
+    },
+    "formula-mass": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/js/workbench.js",
+      "note": "Workbench insights panel computes molecular formula and molecular weight."
+    },
+    "markush": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/editor/Tools.js",
+      "note": "R-group tools assign R1 through R32 labels with attachment points and member definitions."
+    },
+    "database-lookup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://asad.github.io/bime-dist/docs.html",
+      "note": "Optional workbench compound lookup loads structures by name, CAS, IUPAC name, formula, CID, InChI or InChIKey."
+    },
+    "rxn": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/USER_GUIDE.md",
+      "note": "Reads and writes MDL RXN files."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/USER_GUIDE.md",
+      "note": "Reads and writes reaction SMILES separating reactants and products."
+    },
+    "pdf-export": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/editor/ImageExport.js",
+      "note": "Opens a print-ready HTML window containing the print SVG for browser PDF printing rather than writing a PDF file directly."
+    },
+    "png-export": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/editor/ImageExport.js#L331-L369",
+      "note": "The exporter supports 4× scaling. Print resolution was not established."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/USER_GUIDE.md",
+      "note": "Includes a one-click Transparent PNG preset rasterized at 4x scale."
+    },
+    "ts-api": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://asad.github.io/bime-dist/docs.html",
+      "note": "Documents the MolEditor, ImageExport and CIPStereo JavaScript APIs and callbacks."
+    },
+    "cli": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/CLI.md",
+      "note": "Headless bime CLI parses, cleans, atom-maps and exports SVG, MOL, SDF, RXN and SMILES."
+    },
+    "embed": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/README.md",
+      "note": "Embeds in any web page using one script tag and a new MolEditor call."
+    }
+  },
+  "hands": {
+    "testedVersion": "3.0.5",
+    "testedOn": "2026-12-31",
+    "platform": "Chromium on macOS 27.0.1, Apple M1",
+    "route": "hosted",
+    "artifact": "https://asad.github.io/bime-dist/workbench.html",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/bime/simple.svg",
+        "note": "The default SVG includes a watermark and provenance footer.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/bime/complex.svg",
+        "note": "The inspector reported a bond crossing. V2000 and V3000 outputs retained the reference structure.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": null,
+        "image": null,
+        "note": "No rotatable cholesterol view verified.",
+        "structure": null
+      }
+    ],
+    "canvas": "evidence/bime/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": []
+  },
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "bime",
+  "name": "BIME",
+  "tierReason": null,
+  "summary": "A dependency-free JavaScript browser editor and headless CLI for 2D structures, SMARTS queries, reactions, atom-atom mapping and curved-arrow mechanisms.",
+  "website": "https://asad.github.io/bime-dist/workbench.html",
+  "repo": "https://github.com/asad/bime-dist",
+  "docs": "https://asad.github.io/bime-dist/docs.html",
+  "vendor": "BioInception PVT LTD",
+  "license": {
+    "kind": "open-source",
+    "spdx": "Apache-2.0",
+    "text": "Apache-2.0",
+    "source": "https://github.com/asad/bime-dist/blob/v3.0.5/LICENSE.txt"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/asad/bime-dist/blob/v3.0.5/USER_GUIDE.md"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": false,
+    "linux": false,
+    "web": true,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "SVG",
+    "chemistry": "Native JavaScript engine with 16-step 2D layout and RDT atom mapper",
+    "ui": "Browser JavaScript",
+    "source": "https://asad.github.io/bime-dist/docs.html"
+  },
+  "languages": [
+    "JavaScript"
+  ],
+  "caveats": [
+    "The interactive workbench runs in a browser with zero external runtime dependencies. Standalone headless CLI binaries are also published for macOS, Linux and Windows.",
+    "Exports include a provenance stamp and watermark unless disabled with opt-out flags or publication presets.",
+    "The common-name lookup is separate from systematic naming. The aromatic circle toggle changes the display only."
+  ],
+  "references": [
+    "https://asad.github.io/bime-dist/workbench.html",
+    "https://github.com/asad/bime-dist/releases/tag/v3.0.5",
+    "https://github.com/asad/bime-dist/actions/runs/50830975287/job/156877992205",
+    "https://github.com/asad/bime-dist/blob/v3.0.5/README.md",
+    "https://asad.github.io/bime-dist/docs.html",
+    "https://github.com/asad/bime-dist/blob/v3.0.5/USER_GUIDE.md",
+    "https://github.com/asad/bime-dist/blob/v3.0.5/CLI.md",
+    "https://github.com/asad/bime-dist/blob/v3.0.5/LICENSE.txt",
+    "https://github.com/asad/bime-dist/blob/v3.0.5/NOTICE",
+    "https://github.com/asad/bime-dist/blob/v3.0.5/CITATION.cff",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md",
+    "https://github.com/asad/bime-dist/blob/v3.0.5/editor/MolEditor.js#L1837-L1844",
+    "https://github.com/asad/bime-dist/blob/v3.0.5/editor/MolEditor.js#L4968-L4996"
+  ],
+  "builtOn": {
+    "relation": "original",
+    "editor": null,
+    "libraries": [],
+    "source": "https://github.com/asad/bime-dist/blob/v3.0.5/README.md",
+    "note": "Pure JavaScript implementation with zero runtime dependencies. Includes numeric parameters derived from EMBL-EBI Rhea data."
+  },
+  "appKind": {
+    "desktop": false,
+    "web": true
+  },
+  "embedding": {
+    "methods": [
+      "script tag"
+    ],
+    "package": "bime-dist",
+    "limit": "Load the signed single bundle or all 15 module scripts in documented order.",
+    "how": "Include dist/bime.min.js and initialize new MolEditor with a container ID, width and height."
+  },
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": [],
+    "notice": "https://github.com/asad/bime-dist/blob/v3.0.5/NOTICE",
+    "source": "https://github.com/asad/bime-dist/blob/v3.0.5/NOTICE"
+  },
+  "tier": "embeddable",
+  "version": {
+    "name": "3.0.5",
+    "date": "2026-12-21",
+    "source": "https://github.com/asad/bime-dist/releases/tag/v3.0.5",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/asad/bime-dist",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-07-12",
+    "commits": 3,
+    "contributors": 1,
+    "pushedAt": "2026-12-21T15:12:12Z",
+    "archived": false
+  }
+}

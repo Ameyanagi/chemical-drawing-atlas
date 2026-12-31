@@ -1,0 +1,88 @@
+{
+  "id": "p184",
+  "rank": 196,
+  "features": {},
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "slice-designer",
+  "name": "SLICE Designer",
+  "tierReason": "The editor is designed for writing reaction rules and transformations. We did not find a general figure layout workflow.",
+  "summary": "Create reaction transformations by combining SMARTS patterns with chemical rules for structure generation.",
+  "website": "https://github.com/tarasovan/SLICE-public",
+  "repo": "https://github.com/tarasovan/SLICE-public",
+  "docs": "https://github.com/tarasovan/SLICE-public/blob/v1.0.3/README.md",
+  "vendor": "tarasovan",
+  "license": {
+    "kind": "open-source",
+    "spdx": "MIT",
+    "text": "MIT",
+    "source": "https://github.com/tarasovan/SLICE-public"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/tarasovan/SLICE-public"
+  },
+  "platforms": {
+    "macos": true,
+    "windows": true,
+    "linux": true,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": false
+  },
+  "engine": {
+    "rendering": null,
+    "chemistry": null,
+    "ui": null,
+    "source": "https://github.com/tarasovan/SLICE-public/blob/v1.0.3/README.md"
+  },
+  "languages": [
+    "Java"
+  ],
+  "caveats": [
+    "The v1.0.3 release links to SLICEDesigner-1.0.0.Setup.exe. We could not confirm the version inside the installer.",
+    "The macOS and Linux downloads are separate 1.0.0 releases. The 1.0.3 tag only links the Windows installer."
+  ],
+  "references": [
+    "https://github.com/tarasovan/SLICE-public",
+    "https://github.com/tarasovan/SLICE-public/releases/tag/v1.0.3",
+    "https://github.com/tarasovan/SLICE-public/blob/v1.0.3/README.md",
+    "https://github.com/tarasovan/SLICE-public/releases/tag/v1.0.0macos-x64",
+    "https://github.com/tarasovan/SLICE-public/releases/tag/v1.0.0-mac-silicon",
+    "https://github.com/tarasovan/SLICE-public/releases/tag/v1.0.0-linux"
+  ],
+  "builtOn": null,
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "related",
+  "version": {
+    "name": "1.0.3",
+    "date": "2026-02-03",
+    "source": "https://github.com/tarasovan/SLICE-public/releases/tag/v1.0.3",
+    "note": "Release tag only. The linked installer has 1.0.0 in its filename.",
+    "current": false,
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/tarasovan/SLICE-public",
+    "stars": 2,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2025-07-07",
+    "commits": 46,
+    "contributors": 3,
+    "pushedAt": "2026-02-03T17:31:54Z",
+    "archived": false
+  }
+}

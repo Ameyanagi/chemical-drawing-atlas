@@ -1,0 +1,306 @@
+{
+  "id": "p160",
+  "rank": 117,
+  "features": {
+    "svg-export": {
+      "status": "yes",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/README.md",
+      "note": "Saved caffeine and paclitaxel as vector drawings using the editor’s SVG export.",
+      "evidence": "tested"
+    },
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/DESIGN.md",
+      "note": "Supports single, double and triple bonds with hover bond-order cycling."
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/DESIGN.md",
+      "note": "Bond geometry supports wedge, hash and wavy bonds across canvas, SVG and PNG output."
+    },
+    "double-bond-side": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/DESIGN.md",
+      "note": "Supports centered, left, right and either double-bond alignments."
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/README.md",
+      "note": "Keys 3 through 8 and the ring palette place spiro and bond-fused rings."
+    },
+    "chains": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/DESIGN.md",
+      "note": "Dragging from a vertex pulls out a 1 to 24 bond zig-zag chain."
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/DESIGN.md",
+      "note": "Includes 61 ring templates plus searchable functional groups and counterions."
+    },
+    "abbreviations": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/engine/chem-core/src/abbreviations.rs",
+      "note": "Functional-group abbreviations offer autocomplete and condensed-label graph expansion for export."
+    },
+    "atom-labels": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/README.md",
+      "note": "Supports element labels, formal charges and counterions. Interactive isotope editing is unconfirmed, though isotopes are parsed on MOL import."
+    },
+    "keyboard-drawing": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/README.md",
+      "note": "Hovering an atom and pressing element keys or plus and minus assigns elements and formal charges."
+    },
+    "selection-tools": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/README.md",
+      "note": "Includes marquee and lasso selection with rotation dial and mirror flips. Free structure resizing is unconfirmed."
+    },
+    "reaction-arrows": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/engine/web-ui/src/reaction_arrow.rs",
+      "note": "Supports a primary reaction arrow with draggable endpoints. Equilibrium, resonance and retrosynthetic arrows are unconfirmed."
+    },
+    "rich-text": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/engine/drawer/src/export.rs",
+      "note": "Text annotations preserve bold, italic and underline styles. Subscript and superscript formatting in free text is unconfirmed."
+    },
+    "shapes": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/DESIGN.md",
+      "note": "Supports resizable visual guide rectangles. Brackets and free curves are unconfirmed."
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/README.md",
+      "note": "Automatic 2D coordinate cleanup runs inside the Rust WebAssembly engine."
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/DESIGN.md",
+      "note": "Validates atom valences and displays persistent hypervalence error underglow."
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/README.md",
+      "note": "Perceives and renders R/S and E/Z stereochemistry badges."
+    },
+    "formula-mass": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/engine/web-ui/src/molecular_info.rs",
+      "note": "Overlays report molecular formula, molecular weight, exact mass and LCMS protecting-group mass chips."
+    },
+    "properties": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/engine/web-ui/src/chem_naming/mod.rs",
+      "note": "WASM analysis module computes Wildman-Crippen cLogP and Ertl TPSA."
+    },
+    "cdxml": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/README.md",
+      "note": "Imports and exports ChemDraw CDXML."
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/README.md",
+      "note": "Imports and exports MOL V2000 and SDF."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/engine/chem-core/src/import/mol.rs",
+      "note": "Imports MOL V3000 blocks while exporting MOL V2000."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/engine/chem-core/src/import/mol.rs",
+      "note": "Decodes multi-record SDF files into one unified scene."
+    },
+    "smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/README.md",
+      "note": "Imports, pastes and exports SMILES."
+    },
+    "smarts": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/engine/drawer/src/session/smarts.rs#L121-L126",
+      "note": "Substructure search accepts a subset of SMARTS and selects matching atoms. Query export was not established."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/README.md",
+      "note": "Copies transparent light-mode PNG directly to the clipboard."
+    },
+    "embed": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/README.md",
+      "note": "Embeds natively inside Rust WebAssembly electronic lab notebooks via SnapChemDrawer."
+    }
+  },
+  "hands": {
+    "testedVersion": "1.16.0",
+    "testedOn": "2026-12-31",
+    "platform": "Chromium on macOS 27.0.1, Apple M1",
+    "route": "hosted",
+    "artifact": "https://zogentry.github.io/snapdraw/",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/snapdraw/simple.svg",
+        "note": "ChemDraw opened the exported CDXML without a structure warning.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/snapdraw/complex.svg",
+        "note": "Distorted phenyl rings, crossing bonds and overlapping labels. ChemDraw flagged a stereobond between two stereocenters in the CDXML.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": null,
+        "image": null,
+        "note": "No rotatable cholesterol view verified.",
+        "structure": null
+      }
+    ],
+    "canvas": "evidence/snapdraw/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": []
+  },
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "snapdraw",
+  "name": "SnapDraw",
+  "tierReason": null,
+  "summary": "An offline browser structure editor compiled from pure Rust to WebAssembly, with immediate-mode Canvas2D rendering, 61 ring templates, SMARTS functional-group perception and CDXML, MOL, SDF and SVG exchange.",
+  "website": "https://zogentry.github.io/snapdraw/",
+  "repo": "https://github.com/zogentry/snapdraw",
+  "docs": "https://github.com/zogentry/snapdraw/blob/v1.16.0/README.md",
+  "vendor": null,
+  "license": {
+    "kind": "open-source",
+    "spdx": "MIT",
+    "text": "MIT",
+    "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/LICENSE"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/README.md"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": false,
+    "linux": false,
+    "web": true,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "HTML5 Canvas2D",
+    "chemistry": "Pure Rust WebAssembly engine",
+    "ui": "Rust WebAssembly with zero JavaScript framework dependencies",
+    "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/DESIGN.md"
+  },
+  "languages": [
+    "Rust"
+  ],
+  "caveats": [
+    "Builds into a self-contained single-file HTML bundle under 1 MB with zero network calls.",
+    "Designed to embed natively inside Rust WebAssembly electronic lab notebooks via SnapChemDrawer."
+  ],
+  "references": [
+    "https://zogentry.github.io/snapdraw/",
+    "https://github.com/zogentry/snapdraw/releases/tag/v1.16.0",
+    "https://github.com/zogentry/snapdraw/actions/runs/49730178794/job/153194818945",
+    "https://github.com/zogentry/snapdraw/blob/v1.16.0/README.md",
+    "https://github.com/zogentry/snapdraw/blob/v1.16.0/DESIGN.md",
+    "https://github.com/zogentry/snapdraw/blob/v1.16.0/LICENSE",
+    "https://github.com/zogentry/snapdraw/blob/v1.16.0/Cargo.toml",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md"
+  ],
+  "builtOn": {
+    "relation": "original",
+    "editor": null,
+    "libraries": [],
+    "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/DESIGN.md",
+    "note": "Pure Rust workspace compiled to WebAssembly with zero JavaScript canvas or chemistry runtime dependencies."
+  },
+  "appKind": {
+    "desktop": false,
+    "web": true
+  },
+  "embedding": {
+    "methods": [
+      "WebAssembly"
+    ],
+    "package": null,
+    "limit": "Exposed through the Rust SnapChemDrawer facade rather than a standalone npm package.",
+    "how": "Construct SnapChemDrawer with DrawerOptions and call mount on a host DOM element."
+  },
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "embeddable",
+  "version": {
+    "name": "1.16.0",
+    "date": "2026-12-16",
+    "source": "https://github.com/zogentry/snapdraw/releases/tag/v1.16.0",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/zogentry/snapdraw",
+    "stars": 1,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-13",
+    "commits": 50,
+    "contributors": 1,
+    "pushedAt": "2026-12-16T05:53:53Z",
+    "archived": false
+  }
+}

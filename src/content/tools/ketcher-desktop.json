@@ -1,0 +1,148 @@
+{
+  "id": "p183",
+  "rank": 176,
+  "features": {
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md#L11-L25",
+      "note": "Includes the Ketcher template library."
+    },
+    "custom-templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md#L11-L25",
+      "note": "The desktop distribution supports user templates."
+    },
+    "reaction-data": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md#L11-L25",
+      "note": "Reaction structures can be exchanged through RXN."
+    },
+    "biomolecules": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md#L11-L25",
+      "note": "The main toolbar switches to macromolecule editing."
+    },
+    "model-3d": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md#L11-L25",
+      "note": "The standalone desktop distribution uses Miew for interactive 3D viewing."
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md#L11-L25",
+      "note": "Reads and writes MOL files. The stable desktop guide does not specify SDF."
+    },
+    "smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md#L11-L25",
+      "note": "The desktop guide lists ChemAxon Extended SMILES for import and export."
+    },
+    "inchi": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md#L11-L25",
+      "note": "Reads and writes InChI."
+    },
+    "rxn": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md#L11-L25",
+      "note": "The desktop guide lists loading and saving RXN files."
+    }
+  },
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "ketcher-desktop",
+  "name": "Ketcher Desktop",
+  "tierReason": null,
+  "summary": "A desktop package of Ketcher that runs the standalone editor offline within Electron.",
+  "website": "https://katalystnord.github.io/ketcher-desktop/",
+  "repo": "https://github.com/katalystnord/ketcher-desktop",
+  "docs": "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md",
+  "vendor": "katalystnord",
+  "license": {
+    "kind": "open-source",
+    "spdx": "Apache-2.0",
+    "text": "Apache-2.0",
+    "source": "https://github.com/katalystnord/ketcher-desktop"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/katalystnord/ketcher-desktop"
+  },
+  "platforms": {
+    "macos": true,
+    "windows": true,
+    "linux": true,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "Ketcher",
+    "chemistry": "Indigo",
+    "ui": "Electron",
+    "source": "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md"
+  },
+  "languages": [
+    "JavaScript"
+  ],
+  "caveats": [
+    "The comparison follows the stable desktop release. The separate 3.23.0-rc.1 build is a release candidate."
+  ],
+  "references": [
+    "https://github.com/katalystnord/ketcher-desktop",
+    "https://github.com/katalystnord/ketcher-desktop/releases/tag/v3.21.0",
+    "https://github.com/katalystnord/ketcher-desktop/releases/tag/v3.23.0-rc.1",
+    "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md"
+  ],
+  "builtOn": {
+    "relation": "wrapper",
+    "editor": "Ketcher",
+    "libraries": [
+      "Miew",
+      "Indigo"
+    ],
+    "source": "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md",
+    "note": "This desktop distribution packages Ketcher with its WebAssembly chemistry engine and Miew viewer."
+  },
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "3.21.0",
+    "date": "2026-11-29",
+    "source": "https://github.com/katalystnord/ketcher-desktop/releases/tag/v3.21.0",
+    "note": "Stable desktop package. A newer 3.23.0-rc.1 prerelease is also available.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/katalystnord/ketcher-desktop",
+    "stars": 6,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-06-04",
+    "commits": 74,
+    "contributors": 1,
+    "pushedAt": "2026-12-30T17:04:37Z",
+    "archived": false
+  }
+}

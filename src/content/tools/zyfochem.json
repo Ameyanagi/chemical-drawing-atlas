@@ -1,0 +1,311 @@
+{
+  "id": "p179",
+  "rank": 76,
+  "features": {
+    "smiles": {
+      "status": "yes",
+      "source": "https://github.com/Dudo-z/ZyfoChem",
+      "note": "Import and export worked for both reference molecules.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/zyfochem/f-smiles.webp",
+        "caption": "Import and export worked for both reference molecules."
+      }
+    },
+    "mol-sdf": {
+      "status": "partial",
+      "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md",
+      "note": "Verified V2000 and V3000 export. The guide also describes MOL import. SDF exchange was not tested.",
+      "evidence": "tested"
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": "https://github.com/Dudo-z/ZyfoChem",
+      "note": "Native SVG includes scalable text and paths.",
+      "evidence": "tested"
+    },
+    "png-export": {
+      "status": "yes",
+      "source": "https://github.com/Dudo-z/ZyfoChem",
+      "note": "Default transparent 4× PNG. Metadata reports 384 dpi.",
+      "evidence": "tested"
+    },
+    "formula-mass": {
+      "status": "yes",
+      "source": "https://github.com/Dudo-z/ZyfoChem",
+      "note": "The properties panel reported the expected formulas and molecular weights.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/zyfochem/f-formula-mass.webp",
+        "caption": "The properties panel reported the expected formulas and molecular weights."
+      }
+    },
+    "valence-check": {
+      "status": "yes",
+      "source": "https://github.com/Dudo-z/ZyfoChem",
+      "note": "Check Structure flagged overlapping bonds and chirality in paclitaxel.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/zyfochem/f-valence-check.webp",
+        "caption": "Check Structure flagged overlapping bonds and chirality in paclitaxel."
+      }
+    },
+    "rings": {
+      "status": "yes",
+      "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md#L45-L48",
+      "note": "The bottom toolbar includes common ring sizes and benzene.",
+      "evidence": "ui",
+      "shot": {
+        "image": "evidence/zyfochem/f-rings.webp",
+        "caption": "The bottom toolbar includes common ring sizes and benzene."
+      }
+    },
+    "bonds-core": {
+      "status": "yes",
+      "source": "https://github.com/Dudo-z/ZyfoChem",
+      "note": "Single, double and triple bond buttons visible.",
+      "evidence": "ui"
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "source": "https://github.com/Dudo-z/ZyfoChem",
+      "note": "Solid, hashed and wavy bond tools visible.",
+      "evidence": "ui"
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "source": "https://github.com/Dudo-z/ZyfoChem",
+      "note": "Exported both structures in V3000 and recovered their reference identifiers.",
+      "evidence": "tested"
+    },
+    "transparent-png": {
+      "status": "yes",
+      "source": "https://github.com/Dudo-z/ZyfoChem",
+      "note": "The default 2D PNG files had a transparent background.",
+      "evidence": "tested"
+    },
+    "double-bond-side": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md#L43-L59",
+      "note": "The Structure menu cycles the side of a double bond. The available positions are not specified."
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md#L43-L59",
+      "note": "The fragment palette includes heterocycles, esters and urethanes."
+    },
+    "abbreviations": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md#L43-L59",
+      "note": "Ph and other groups can be inserted, collapsed and expanded."
+    },
+    "atom-labels": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md#L43-L59",
+      "note": "The atom dialog handles charge and isotope. The text tool accepts labels at bond endpoints."
+    },
+    "radicals": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md#L43-L59",
+      "note": "The electron panel can toggle a doublet radical on an atom."
+    },
+    "keyboard-drawing": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md#L43-L59",
+      "note": "Hover over an endpoint and type a fragment such as Ph to replace it."
+    },
+    "selection-tools": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md#L21-L23",
+      "note": "Lasso, rotation and reflection are documented. Resizing was not confirmed."
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md#L71-L75",
+      "note": "The palette includes forward, equilibrium, resonance and retrosynthetic arrows."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md#L71-L75",
+      "note": "Arrange left to right lays out a single reaction and inserts an arrow and plus signs."
+    },
+    "mechanism-arrows": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md#L71-L75",
+      "note": "The arrow menu includes curves. Electron-pushing head styles were not confirmed."
+    },
+    "rich-text": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md#L71-L75",
+      "note": "The text tool formats reaction captions. The range of font and script controls was not established."
+    },
+    "align": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md#L21-L23",
+      "note": "Reaction objects can be aligned."
+    },
+    "groups": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md#L21-L23",
+      "note": "Related drawing objects can be grouped and moved together."
+    },
+    "journal-styles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md#L21-L23",
+      "note": "Corey and ACS Document 1996 presets are included."
+    }
+  },
+  "hands": {
+    "testedVersion": "1.1.1",
+    "testedOn": "2026-12-31",
+    "platform": "Windows 11 x64, packaged web app in Chromium",
+    "route": "zip",
+    "artifact": "https://codeload.github.com/Dudo-z/ZyfoChem/zip/81d79f30cc9748f40a12f4d37263af97470d0d4a",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/zyfochem/simple.svg",
+        "note": "Default Corey Style. Formula and mass visible.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/zyfochem/complex.svg",
+        "note": "O and HO collide. Exports replace one ABS marker with eleven local abs labels.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": null,
+        "image": null,
+        "note": "No rotatable model found. Cholesterol input skipped.",
+        "structure": null
+      }
+    ],
+    "canvas": "evidence/zyfochem/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "About reports ZyfoChem 1.1.1, Ketcher 3.21.0 and Indigo 1.49.0.",
+      "Unmodified app files served locally in Chromium on Windows. Launcher untested.",
+      "Caffeine is legible. Paclitaxel has overlapping bonds and a collision between O and HO.",
+      "The canvas shows one ABS marker. Both image exports repeat abs at eleven centers.",
+      "No rotatable model found. The 3D Structure checkbox belongs to validation."
+    ]
+  },
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "zyfochem",
+  "name": "ZyfoChem",
+  "tierReason": null,
+  "summary": "An offline Windows package that adds drawing styles, scheme alignment and chemical property readouts to Ketcher.",
+  "website": "https://github.com/Dudo-z/ZyfoChem",
+  "repo": "https://github.com/Dudo-z/ZyfoChem",
+  "docs": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md",
+  "vendor": "Dudo-z",
+  "license": {
+    "kind": "free",
+    "spdx": null,
+    "text": "Free for individuals and organizations. Modification and redistribution of the original material require permission, subject to the license terms.",
+    "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/LICENSE"
+  },
+  "price": {
+    "text": "Free, including at work",
+    "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md#18-license"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": true,
+    "linux": false,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "Ketcher",
+    "chemistry": "Indigo",
+    "ui": null,
+    "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md"
+  },
+  "languages": [
+    "JavaScript",
+    "HTML"
+  ],
+  "caveats": [
+    "We opened the unmodified packaged web assets in Chromium on Windows 11. The Windows launcher was not tested.",
+    "The paclitaxel export replaced the canvas’s single ABS marker with 11 local abs labels."
+  ],
+  "references": [
+    "https://github.com/Dudo-z/ZyfoChem",
+    "https://github.com/Dudo-z/ZyfoChem/tree/81d79f30cc9748f40a12f4d37263af97470d0d4a",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#what-the-windows-tests-added",
+    "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md",
+    "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/LICENSE",
+    "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md#18-license"
+  ],
+  "builtOn": {
+    "relation": "wrapper",
+    "editor": "Ketcher",
+    "libraries": [
+      "Indigo"
+    ],
+    "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md",
+    "note": "The About screen reported Ketcher 3.21.0 and Indigo 1.49.0."
+  },
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "1.1.1",
+    "date": null,
+    "source": "https://github.com/Dudo-z/ZyfoChem/tree/81d79f30cc9748f40a12f4d37263af97470d0d4a",
+    "note": "The About screen and README identify 1.1.1. We found no numbered release tag.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/Dudo-z/ZyfoChem",
+    "stars": 2,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-20",
+    "commits": 1,
+    "contributors": 1,
+    "pushedAt": "2026-12-20T03:27:17Z",
+    "archived": false
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "id": "p164",
+  "rank": 113,
+  "features": {
+    "smiles": {
+      "status": "partial",
+      "source": "https://chemillusion.com/generator",
+      "note": "Type accepted both structures. We verified the MOL files only.",
+      "evidence": "tested",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "source": "https://chemillusion.com/generator",
+      "note": "Downloaded V3000 MOL. Paclitaxel retained all 11 centers in an absolute stereo group.",
+      "evidence": "tested",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "model-3d": {
+      "status": "yes",
+      "source": "https://chemillusion.com/generator",
+      "note": "The CineMol preview rotated cholesterol about the X and Y axes.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/mymol-web/f-model-3d.webp",
+        "caption": "The CineMol preview rotated cholesterol about the X and Y axes."
+      },
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "hydrogens": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://chemillusion.com/products/mymol",
+      "note": "Molecular Wand can display explicit hydrogens. Converting them back to implicit hydrogen counts was not verified.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "color": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://chemillusion.com/products/mymol",
+      "note": "Molecular Wand can change atom label colors and fill rings.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "color-highlight": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://chemillusion.com/products/mymol",
+      "note": "Molecular Wand can highlight bonds and draw halos.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "cdxml": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://chemillusion.com/products/mymol",
+      "note": "Open ChemDraw XML files for editing and export CDXML."
+    },
+    "cdx": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://chemillusion.com/products/mymol",
+      "note": "Opens binary CDX files for editing. Binary export was not established."
+    },
+    "svg-export": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://chemillusion.com/products/mymol",
+      "note": "Export editable SVG figures from the web workspace.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "pdf-export": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://chemillusion.com/products/mymol",
+      "note": "PDF is an export option. The publisher does not specify whether structure figures stay vector."
+    },
+    "png-export": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://chemillusion.com/products/mymol",
+      "note": "PNG figure export is available. The 300 dpi claim is specific to NMR plots."
+    },
+    "editable-images": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://chemillusion.com/products/mymol",
+      "note": "The browser exporter includes a structure in the editable SVG drawing, including the two ink styles.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "office": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://chemillusion.com/products/mymol",
+      "note": "The Word and PowerPoint add-in inserts editable chemistry figures on Windows, Mac and the web."
+    }
+  },
+  "hands": {
+    "testedVersion": null,
+    "testedOn": "2026-12-31",
+    "platform": "Chromium on macOS 27.0.1, Apple M1",
+    "route": "hosted",
+    "artifact": "https://chemillusion.com/generator",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/mymol-web/simple.png",
+        "note": "Downloaded the V3000 file without signing in.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/mymol-web/complex.png",
+        "note": "The V3000 file placed all 11 centers in an absolute stereo group.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/mymol-web/threed.png",
+        "note": "CineMol preview rotated on two axes. The exported MOL came from the 2D canvas.",
+        "structure": "match"
+      }
+    ],
+    "canvas": "evidence/mymol-web/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": []
+  },
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "mymol-web",
+  "name": "MyMol Web (ChemIllusion)",
+  "tierReason": null,
+  "summary": "ChemIllusion’s browser workspace combines a Ketcher drawing canvas with teaching figures, slide layouts and molecular illustrations.",
+  "website": "https://chemillusion.com/generator",
+  "repo": null,
+  "docs": "https://chemillusion.com/products/mymol",
+  "vendor": "ChemIllusion",
+  "license": {
+    "kind": "freemium",
+    "spdx": null,
+    "text": "Hosted service with free tools and optional paid plans.",
+    "source": "https://chemillusion.com/products/mymol"
+  },
+  "price": {
+    "text": "Free drawing tools. MyMol Plus costs US$10/month or US$99/year.",
+    "source": "https://chemillusion.com/products/mymol"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": false,
+    "linux": false,
+    "web": true,
+    "ios": false,
+    "android": false,
+    "offline": false
+  },
+  "engine": {
+    "rendering": "Ketcher",
+    "chemistry": "RDKit",
+    "ui": null,
+    "source": "https://chemillusion.com/generator"
+  },
+  "languages": [],
+  "caveats": [
+    "We checked the browser generator without signing in. The mobile apps and Office add-ins have separate workflows.",
+    "We verified free access to the text input, MOL download and 3D viewer. Plan requirements for the Office add-in and other export options were not established."
+  ],
+  "references": [
+    "https://chemillusion.com/generator",
+    "https://chemillusion.com/products/mymol",
+    "https://chemillusion.com/pricing/roles",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md"
+  ],
+  "builtOn": {
+    "relation": "wrapper",
+    "editor": "Ketcher",
+    "libraries": [
+      "RDKit",
+      "CineMol"
+    ],
+    "source": "https://chemillusion.com/generator",
+    "note": "The web editor uses Ketcher. CineMol supplies the 3D preview."
+  },
+  "appKind": {
+    "desktop": false,
+    "web": true
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [
+    {
+      "name": "Free",
+      "level": "free",
+      "price": "Free"
+    },
+    {
+      "name": "MyMol Plus",
+      "level": "paid",
+      "price": "US$10/month or US$99/year"
+    }
+  ],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "alternative",
+  "version": {
+    "name": null,
+    "date": null,
+    "source": "https://chemillusion.com/generator",
+    "note": "The hosted generator did not expose a release number.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": null
+}

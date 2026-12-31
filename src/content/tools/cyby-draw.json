@@ -2,7 +2,7 @@
   "id": "p64",
   "slug": "cyby-draw",
   "name": "CyBy-Draw",
-  "rank": 138,
+  "rank": 166,
   "tier": "embeddable",
   "tierReason": "Its Idris widget API and example browser sketcher focus on molecular structure input rather than publication document layout.",
   "summary": "A browser molecular structure editor with an Idris API and SVG export.",

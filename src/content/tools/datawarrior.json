@@ -1,0 +1,95 @@
+{
+  "id": "p196",
+  "rank": 186,
+  "features": {},
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "datawarrior",
+  "name": "DataWarrior / Osiris",
+  "tierReason": "DataWarrior is built around analysis tables and structure filters. Its sketcher enters molecules and search fragments into that workflow.",
+  "summary": "An interactive analysis application with a built-in editor for compounds, reactions and query fragments. Its query features can constrain atoms and bonds.",
+  "website": "https://openmolecules.org/datawarrior/index.html",
+  "repo": "https://github.com/thsa/datawarrior",
+  "docs": "https://openmolecules.org/help/chemistry.html",
+  "vendor": "OpenMolecules",
+  "license": {
+    "kind": "open-source",
+    "spdx": "GPL-3.0-or-later",
+    "text": "Source under GPL-3.0-or-later. The distributor lists separate terms for its installers.",
+    "source": "https://github.com/thsa/datawarrior/blob/master/README.md#license"
+  },
+  "price": {
+    "text": "Free for academic and commercial use. The distributed application may not be resold.",
+    "source": "https://openmolecules.org/datawarrior/index.html"
+  },
+  "platforms": {
+    "macos": true,
+    "windows": true,
+    "linux": true,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": false
+  },
+  "engine": {
+    "rendering": null,
+    "chemistry": "OpenChemLib",
+    "ui": null,
+    "source": "https://github.com/thsa/datawarrior"
+  },
+  "languages": [
+    "Java"
+  ],
+  "caveats": [
+    "The installer is 6.1.0. In-app updates may install a later version.",
+    "Query features stored in ID-Codes do not establish SMARTS file interchange."
+  ],
+  "references": [
+    "https://openmolecules.org/help/chemistry.html",
+    "https://openmolecules.org/datawarrior/download.html",
+    "https://github.com/thsa/datawarrior",
+    "https://github.com/thsa/datawarrior/blob/master/README.md#license",
+    "https://openmolecules.org/datawarrior/index.html"
+  ],
+  "builtOn": {
+    "relation": null,
+    "editor": null,
+    "libraries": [
+      "OpenChemLib",
+      "FXMolViewer"
+    ],
+    "source": "https://github.com/thsa/datawarrior",
+    "note": null
+  },
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "related",
+  "version": {
+    "name": "6.1.0",
+    "date": null,
+    "source": "https://openmolecules.org/datawarrior/download.html",
+    "note": "Latest published installer. Automatic updates can install a newer build.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/thsa/datawarrior",
+    "stars": 171,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2021-01-20",
+    "commits": 712,
+    "contributors": 3,
+    "pushedAt": "2026-12-27T23:16:55Z",
+    "archived": false
+  }
+}

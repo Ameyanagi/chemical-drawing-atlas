@@ -14,13 +14,15 @@ const feature = z.object({
   planLevel: z.enum(['free', 'account', 'paid']).optional(),
   testedVersion: z.string().optional(),
 });
+const identityResult = z.enum(['match', 'stereo', 'mismatch']);
 const capture = z.object({
   fixture: z.enum(['simple', 'complex', 'threed']),
   result: z.enum(['ok', 'failed', 'unsupported']),
   input: z.string().nullable(),
   image: z.string().nullable(),
   note: z.string().nullable(),
-  structure: z.enum(['match', 'stereo', 'mismatch']).nullable(),
+  structure: identityResult.nullable(),
+  coordinateCheck: identityResult.optional(),
 });
 
 const builtOn = z.object({

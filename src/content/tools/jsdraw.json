@@ -2,7 +2,7 @@
   "id": "p31",
   "slug": "jsdraw",
   "name": "JSDraw",
-  "rank": 127,
+  "rank": 150,
   "tier": "embeddable",
   "tierReason": "JSDraw is primarily a JavaScript framework for embedding chemical and biological structure editing in other applications.",
   "summary": "A commercial JavaScript SDK for embedding chemical and biological structure editors in web applications.",

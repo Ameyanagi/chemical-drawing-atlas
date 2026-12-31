@@ -1,0 +1,93 @@
+{
+  "id": "p180",
+  "rank": 194,
+  "features": {},
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "molquill",
+  "name": "MolQuill",
+  "tierReason": "MolQuill generates drawings from instructions. Editing the resulting structures and layout takes place in ChemDraw.",
+  "summary": "Generate editable ChemDraw files, vector figures and raster previews from structured requests or an assistant.",
+  "website": "https://huangchengzhi123.github.io/molquill-chemdraw/",
+  "repo": "https://github.com/huangchengzhi123/molquill-chemdraw",
+  "docs": "https://github.com/huangchengzhi123/molquill-chemdraw/blob/v0.4.0/README.md",
+  "vendor": "huangchengzhi123",
+  "license": {
+    "kind": "open-source",
+    "spdx": "MIT",
+    "text": "MIT",
+    "source": "https://github.com/huangchengzhi123/molquill-chemdraw"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/huangchengzhi123/molquill-chemdraw"
+  },
+  "platforms": {
+    "macos": true,
+    "windows": true,
+    "linux": true,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "SVG",
+    "chemistry": "RDKit",
+    "ui": "Command line and MCP",
+    "source": "https://github.com/huangchengzhi123/molquill-chemdraw/blob/v0.4.0/README.md"
+  },
+  "languages": [
+    "Python"
+  ],
+  "caveats": [
+    "The portable CLI needs Python 3.11 or newer and compatible RDKit packages. Native CDX checks need a licensed Windows copy of ChemDraw.",
+    "We inspected the publisher’s sample CDXML. Its three structures matched the stated formulas and each had one S center. We did not run the generator."
+  ],
+  "references": [
+    "https://github.com/huangchengzhi123/molquill-chemdraw/blob/v0.4.0/gallery/series.cdxml",
+    "https://github.com/huangchengzhi123/molquill-chemdraw/releases/tag/v0.4.0",
+    "https://github.com/huangchengzhi123/molquill-chemdraw/blob/v0.4.0/README.md",
+    "https://github.com/huangchengzhi123/molquill-chemdraw",
+    "https://github.com/huangchengzhi123/molquill-chemdraw/blob/v0.4.0/skills/molquill-chemdraw/references/runtime.md"
+  ],
+  "builtOn": {
+    "relation": null,
+    "editor": null,
+    "libraries": [
+      "RDKit"
+    ],
+    "source": "https://github.com/huangchengzhi123/molquill-chemdraw/blob/v0.4.0/README.md",
+    "note": null
+  },
+  "appKind": {
+    "desktop": false,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "related",
+  "version": {
+    "name": "0.4.0",
+    "date": "2026-12-26",
+    "source": "https://github.com/huangchengzhi123/molquill-chemdraw/releases/tag/v0.4.0",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/huangchengzhi123/molquill-chemdraw",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-24",
+    "commits": 15,
+    "contributors": 3,
+    "pushedAt": "2026-12-26T17:14:57Z",
+    "archived": false
+  }
+}

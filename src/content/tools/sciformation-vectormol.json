@@ -542,7 +542,8 @@
         "input": "sdf",
         "image": "evidence/sciformation-vectormol/threed.png",
         "note": "The 3D coordinates rotate in depth on the canvas.",
-        "structure": "match"
+        "structure": "match",
+        "coordinateCheck": "match"
       }
     ],
     "canvas": "evidence/sciformation-vectormol/canvas.webp",

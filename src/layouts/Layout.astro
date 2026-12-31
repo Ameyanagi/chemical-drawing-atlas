@@ -6,7 +6,7 @@ import { href } from '../lib/paths';
 interface Props { title?: string; description?: string }
 const {
   title,
-  description = 'A hands-on comparison of chemical drawing tools with ChemDraw: the same molecules drawn by every tool, plus features, engines, sizes and APIs with exact versions.',
+  description = 'Chemical drawing tools compared with ChemDraw. We drew up to three test molecules in each tool we could run, checked features by hand or from manuals and source code, and list the version we tested apart from the latest release.',
 } = Astro.props;
 const siteName = 'Chemical Drawing Atlas';
 const fullTitle = title ? `${title}: ${siteName}` : siteName;

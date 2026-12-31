@@ -1,0 +1,309 @@
+{
+  "id": "p175",
+  "rank": 100,
+  "features": {
+    "smiles": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#additional-checks-before-publication",
+      "note": "Pasted both reference SMILES. Each saved SMILES matched the input molecule.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/tsdraw/f-smiles.webp",
+        "caption": "Pasted both reference SMILES. Each saved SMILES matched the input molecule."
+      }
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#additional-checks-before-publication",
+      "note": "Saved both structures in V2000 and pasted the paclitaxel MOL back into a fresh drawing. Its exported SMILES matched. SDF was not tested.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/tsdraw/f-mol-sdf.webp",
+        "caption": "Saved both structures in V2000 and pasted the paclitaxel MOL back into a fresh drawing. Its exported SMILES matched. SDF was not tested."
+      }
+    },
+    "png-export": {
+      "status": "partial",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#additional-checks-before-publication",
+      "note": "The default PNG measured 2,400 × 1,400 pixels with no print density specified.",
+      "evidence": "tested"
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#additional-checks-before-publication",
+      "note": "The imported drawing showed R and S labels next to the paclitaxel stereocenters.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/tsdraw/f-stereo-perception.webp",
+        "caption": "The imported drawing showed R and S labels next to the paclitaxel stereocenters."
+      }
+    },
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/help.ts#L122",
+      "note": "Draws and changes single, double and triple bonds with toolbar tools or keys 1, 2 and 3."
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/help.ts#L127",
+      "note": "Draws wedge, hashed and wavy stereo bonds."
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/help.ts#L134",
+      "note": "Provides 3- to 8-membered saturated rings plus benzene and aromatic 5-membered ring tools."
+    },
+    "abbreviations": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/help.ts#L46",
+      "note": "Types abbreviated groups such as NO2, COOH, CF3 or OMe on atoms and expands them into real atoms and bonds."
+    },
+    "atom-labels": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/help.ts#L37",
+      "note": "Sets elements from a periodic table, custom text labels, formal charges and isotopes such as 13C, D and 18F."
+    },
+    "selection-tools": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/help.ts#L160",
+      "note": "Provides lasso, rectangle and circle selection with moving and drag rotation. Flip and resize controls are unconfirmed."
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/help.ts#L171",
+      "note": "Draws forward, equilibrium, resonance and retrosynthesis arrows."
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/help.ts#L163",
+      "note": "Clean up recalculates a tidy 2D layout while keeping the drawing close to its original orientation."
+    },
+    "journal-styles": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/help.ts#L112",
+      "note": "Defaults follow ACS Document 1996 proportions. Switching among multiple journal presets is unconfirmed."
+    },
+    "custom-styles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/help.ts#L223",
+      "note": "Saves custom bond length, line width, label font, spacing and color in browser storage for reuse."
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/help.ts#L152",
+      "note": "Flags atoms with impossible valence and describes the error in the status bar."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/help.ts#L37",
+      "note": "Right-clicking an atom assigns abs, &1 and or1 enhanced stereo groups."
+    },
+    "formula-mass": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/help.ts#L197",
+      "note": "The core Molecule model computes formula and molecular weight, and the Databases Details tab fetches formula and MW from PubChem."
+    },
+    "name-to-structure": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/help.ts#L47",
+      "note": "Pasting a compound name, drug name or CAS number resolves and draws the structure via online PubChem and OPSIN lookups."
+    },
+    "structure-to-name": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/help.ts#L51",
+      "note": "Name structure fetches common, generic INN, IUPAC and trade names online from PubChem, Wikidata and Wikipedia."
+    },
+    "database-lookup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/help.ts#L50",
+      "note": "Looks up structures, similarity, bioactivity and literature in PubChem, ChEMBL and PubMed."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/import.ts#L13",
+      "note": "Reads V3000 MOL connection tables while MOL export writes V2000."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/pasteResolve.ts#L163-L165",
+      "note": "Splits pasted SD files on $$$$ delimiters into separate MOL records."
+    },
+    "inchi": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/pasteResolve.ts#L41",
+      "note": "Imports pasted InChI strings via online PubChem lookup. InChI writing is not implemented."
+    },
+    "mcp-agents": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/mcp/README.md#L7",
+      "note": "Includes a standalone Node.js stdio MCP server (mcp/tsdraw-mcp.mjs) bridging Claude Desktop to the open editor over localhost."
+    },
+    "ai-assistant": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/help.ts#L210",
+      "note": "Built-in AI chat panel connects to Claude, ChatGPT or Grok with tools to draw molecules and query chemistry databases."
+    }
+  },
+  "hands": {
+    "testedVersion": "0.34",
+    "testedOn": "2026-12-31",
+    "platform": "Chromium on macOS 27.0.1, Apple M1",
+    "route": "source",
+    "artifact": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/release/tsdraw.html",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": 366097,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/tsdraw/simple.png",
+        "note": "The MOL and SMILES outputs agreed.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/tsdraw/complex.png",
+        "note": "The default layout crosses several bonds. Saved and reopened the MOL with all 11 centers.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": null,
+        "image": null,
+        "note": "No rotatable 3D viewer was found in the standalone edition.",
+        "structure": null
+      }
+    ],
+    "canvas": "evidence/tsdraw/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "We opened the 0.34 standalone HTML file from the distribution. The newer 0.35 label in the source tree describes a different build.",
+      "Both native PNG files used a white background. The atlas removes the empty margins."
+    ]
+  },
+  "perf": null,
+  "downloadBytes": 366097,
+  "slug": "tsdraw",
+  "name": "TSDraw",
+  "tierReason": null,
+  "summary": "A TypeScript chemical structure editor shipped both as a single-file offline HTML page and as a Windows Bun-wrapped desktop installer. It supports 2D drawing, MOL and SMILES exchange, online PubChem, ChEMBL, PubMed and OPSIN lookups, an AI chat panel and a Claude Desktop MCP bridge.",
+  "website": "https://github.com/zhaowenl-ux/tsdraw",
+  "repo": "https://github.com/zhaowenl-ux/tsdraw",
+  "docs": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/README.md",
+  "vendor": "Zhaowen Luo",
+  "license": {
+    "kind": "open-source",
+    "spdx": "GPL-2.0-only",
+    "text": "GPL-2.0-only",
+    "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/package.json"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/README.md"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": true,
+    "linux": false,
+    "web": true,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "HTML5 Canvas",
+    "chemistry": "Original TypeScript core with online PubChem, ChEMBL, PubMed, Wikipedia and OPSIN lookups",
+    "ui": "TypeScript and Vite, with a local-server Bun browser launcher on Windows",
+    "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/README.md"
+  },
+  "languages": [
+    "TypeScript"
+  ],
+  "caveats": [
+    "No GitHub releases or tags are published. The README and release/ directory list version 0.34, src/app/version.ts reads 0.35 and package.json reads 0.1.0.",
+    "The Windows installer is unsigned and runs a local-server Bun launcher (desktop/launcher.ts) that opens the editor in Edge, Chrome or the default browser. Building Linux or macOS desktop launchers requires compiling from source with Bun.",
+    "Database lookups, structure naming, OPSIN name resolution and the AI assistant require internet access, and AI chat requires user-supplied Anthropic, OpenAI or xAI API keys.",
+    "We tested the distributed 0.34 HTML file. Several bonds cross in its default paclitaxel layout."
+  ],
+  "references": [
+    "https://github.com/zhaowenl-ux/tsdraw",
+    "https://github.com/zhaowenl-ux/tsdraw/tree/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8",
+    "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/README.md",
+    "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/package.json",
+    "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/help.ts",
+    "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/mcp/README.md",
+    "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/version.ts",
+    "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/desktop/launcher.ts",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#additional-checks-before-publication",
+    "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/release/tsdraw.html"
+  ],
+  "builtOn": {
+    "relation": "original",
+    "editor": null,
+    "libraries": [],
+    "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/package.json",
+    "note": "Written from scratch in TypeScript with no third-party runtime chemistry libraries."
+  },
+  "appKind": {
+    "desktop": true,
+    "web": true
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": [],
+    "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/package.json",
+    "notice": null
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "0.34",
+    "date": null,
+    "source": "https://github.com/zhaowenl-ux/tsdraw/tree/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8",
+    "note": "The standalone editor reported 0.34. The source tree contains a newer 0.35 label.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/zhaowenl-ux/tsdraw",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-11-23",
+    "commits": 15,
+    "contributors": 2,
+    "pushedAt": "2026-12-31T02:24:10Z",
+    "archived": false
+  }
+}

@@ -1,0 +1,454 @@
+{
+  "id": "p156",
+  "rank": 68,
+  "features": {
+    "smiles": {
+      "status": "yes",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/README.md",
+      "note": "Both structures imported. The Properties panel returned matching SMILES.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/csz/f-smiles.webp",
+        "caption": "Both structures imported. The Properties panel returned matching SMILES."
+      }
+    },
+    "formula-mass": {
+      "status": "yes",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/docs/acceptance-1.0.md",
+      "note": "Properties reported C₈H₁₀N₄O₂ and a molecular weight of about 194.19.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/csz/f-formula-mass.webp",
+        "caption": "Properties reported C₈H₁₀N₄O₂ and a molecular weight of about 194.19."
+      }
+    },
+    "inchi": {
+      "status": "yes",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/src/help.ts",
+      "note": "Properties reported caffeine’s InChI and InChIKey.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/csz/f-inchi.webp",
+        "caption": "Properties reported caffeine’s InChI and InChIKey."
+      }
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/README.md",
+      "note": "Saved caffeine and paclitaxel as vector drawings using the editor’s SVG export.",
+      "evidence": "tested"
+    },
+    "cdxml": {
+      "status": "yes",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/README.md",
+      "note": "Reopened the paclitaxel CDXML and exported a matching MOL file.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/csz/f-cdxml.webp",
+        "caption": "Reopened the paclitaxel CDXML and exported a matching MOL file."
+      }
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/src/help.ts",
+      "note": "Opened and saved V3000 MOL. SDF export was not tested.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/csz/f-mol-sdf.webp",
+        "caption": "Opened and saved V3000 MOL. SDF export was not tested."
+      }
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/src/help.ts",
+      "note": "The V3000 export retained all 11 stereocenters in paclitaxel.",
+      "evidence": "tested"
+    },
+    "editable-images": {
+      "status": "yes",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/README.md",
+      "note": "Reopened a caffeine SVG, extended a carbon chain and saw the formula change.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/csz/f-editable-images.webp",
+        "caption": "Reopened a caffeine SVG, extended a carbon chain and saw the formula change."
+      }
+    },
+    "model-3d": {
+      "status": "yes",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/docs/release-notes.md",
+      "note": "Rotated cholesterol and saved both 3D MOL and XYZ files.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/csz/f-model-3d.webp",
+        "caption": "Rotated cholesterol and saved both 3D MOL and XYZ files."
+      }
+    },
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/src/editor/bond-tools.ts",
+      "note": "Dedicated bond tools cover single, double and triple bonds."
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/docs/acceptance-1.0.md",
+      "note": "Supports solid wedge, hashed wedge and wavy bonds."
+    },
+    "special-bonds": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/src/editor/bond-tools.ts",
+      "note": "Supports dative donor-acceptor bonds alongside dashed hydrogen or partial bonds and dotted bonds."
+    },
+    "double-bond-side": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/docs/chemdraw-check.md",
+      "note": "Double bonds can place the second line left, right or centered."
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/docs/acceptance-1.0.md",
+      "note": "Includes ring templates and aromatic ring circles."
+    },
+    "chains": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/src/help.ts",
+      "note": "Dragging creates a zig-zag chain with a live badge showing the number of atoms."
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/docs/release-notes.md",
+      "note": "Includes built-in templates such as metal complexes and morphinan."
+    },
+    "custom-templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/docs/release-notes.md",
+      "note": "User templates are stored locally in the browser."
+    },
+    "abbreviations": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/src/help.ts",
+      "note": "Group labels such as OMe, CO2Et, Boc and PPh3 are chemically understood and can be collapsed or expanded."
+    },
+    "atom-labels": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/README.md",
+      "note": "Right-clicking an atom sets charges, partial charges, isotopes and element labels."
+    },
+    "radicals": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/README.md",
+      "note": "Atom context menus place radicals and lone pairs on atoms."
+    },
+    "keyboard-drawing": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/README.md",
+      "note": "Hovering an atom and pressing one or two keys sets elements such as Cl, Br and Fe."
+    },
+    "selection-tools": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/src/editor/editor-selection.ts",
+      "note": "Supports rectangle and lasso selection alongside scaling, mirroring and rotation."
+    },
+    "perspective": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/src/editor/rotate3d.ts",
+      "note": "Pseudo-3D rotation tilts a 2D selection in perspective while keeping stereochemical wedge orientation consistent."
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/src/help.ts",
+      "note": "Supports reaction, equilibrium, resonance, retrosynthesis, failed and planned arrows with conditions."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/src/help.ts",
+      "note": "Arrange lines up structures, arrows and plus signs on one row."
+    },
+    "mechanism-arrows": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/src/help.ts",
+      "note": "Curved electron-pushing arrows offer full heads for electron pairs and half heads for single electrons."
+    },
+    "rich-text": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/src/help.ts",
+      "note": "Text boxes support subscripts, superscripts, italics and Greek letters."
+    },
+    "shapes": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/src/help.ts",
+      "note": "Supports frames, ellipses, lines and square brackets with complex charges."
+    },
+    "align": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/src/help.ts",
+      "note": "Arrange aligns and spaces selected objects."
+    },
+    "groups": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/docs/release-notes.md",
+      "note": "Ctrl+G groups objects and preserves grouping in CDXML and CDX exports."
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/docs/acceptance-1.0.md",
+      "note": "One-click Clean tidies bond lengths and angles."
+    },
+    "journal-styles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/README.md",
+      "note": "Built-in journal presets cover ACS 1996, JACS, Angewandte Chemie, Nature, RSC and Beilstein."
+    },
+    "custom-styles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/src/help.ts",
+      "note": "Custom styles are kept in the browser and saved with drawings."
+    },
+    "color": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/src/help.ts",
+      "note": "Supports custom element color schemes, colored atoms, bonds, arrows and filled rings."
+    },
+    "color-highlight": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/src/help.ts",
+      "note": "Supports highlighter colors on structures."
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/README.md",
+      "note": "Valence errors are marked immediately on the drawing."
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/README.md",
+      "note": "RDKit calculates R/S and E/Z descriptors from the drawing."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/docs/beta-testing.md",
+      "note": "MS view simulates high-resolution isotope patterns for the selection."
+    },
+    "name-to-structure": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/src/io/structure-search.ts#L1-L7",
+      "note": "Online search uses PubChem without a key. CAS Common Chemistry requires a token. Both require a connection."
+    },
+    "database-lookup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/docs/beta-testing.md",
+      "note": "Queries PubChem or CAS Common Chemistry on demand."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/docs/release-notes.md",
+      "note": "Relaxes organic conformers with MMFF94s via OpenChemLib and metal complexes with UFF."
+    },
+    "cdx": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/README.md",
+      "note": "Opens and exports binary ChemDraw CDX files."
+    },
+    "pdf-export": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/src/io/vector.ts",
+      "note": "Writes vector PDF 1.4 directly from the export SVG."
+    },
+    "png-export": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/src/help.ts",
+      "note": "Exports PNG images at 300 or 600 dpi."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/docs/release-notes.md",
+      "note": "Copies transparent 300 dpi PNG images cropped tightly around the drawing."
+    }
+  },
+  "hands": {
+    "testedVersion": "1.0.0-rc.2",
+    "testedOn": "2026-12-31",
+    "platform": "Chromium on macOS 27.0.1, Apple M1",
+    "route": "hosted",
+    "artifact": "https://lrones.github.io/csz/",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/csz/simple.svg",
+        "note": "Properties and CDXML agree. ChemDraw opened the file without a structure warning.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/csz/complex.svg",
+        "note": "ChemDraw flagged a stereobond between two stereocenters. All 11 centers survived CDXML export.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/csz/threed.png",
+        "note": "The 3D MOL and XYZ files preserved all eight stereocenters.",
+        "structure": "match",
+        "coordinateCheck": "match"
+      }
+    ],
+    "canvas": "evidence/csz/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": []
+  },
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "csz",
+  "name": "CSZ",
+  "tierReason": null,
+  "summary": "A browser editor for organic, organometallic and coordination chemistry with IUPAC-oriented rendering, journal styles, 3D force-field pre-optimization and ChemDraw file exchange.",
+  "website": "https://lrones.github.io/csz/",
+  "repo": "https://github.com/Lrones/csz",
+  "docs": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/README.md",
+  "vendor": null,
+  "license": {
+    "kind": "open-source",
+    "spdx": "Apache-2.0",
+    "text": "Apache-2.0",
+    "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/LICENSE"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/README.md"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": false,
+    "linux": false,
+    "web": true,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "SVG",
+    "chemistry": "RDKit 2026.9.3 and OpenChemLib",
+    "ui": "TypeScript and Vite",
+    "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/THIRD_PARTY_NOTICES.md"
+  },
+  "languages": [
+    "TypeScript"
+  ],
+  "caveats": [
+    "Version 1.0.0-rc.2 is a release candidate.",
+    "Runs offline as an installable web app or single HTML file. Online structure search is optional."
+  ],
+  "references": [
+    "https://lrones.github.io/csz/",
+    "https://github.com/Lrones/csz/releases/tag/v1.0.0-rc.2",
+    "https://github.com/Lrones/csz/actions/runs/50009749056/job/154156084705",
+    "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/README.md",
+    "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/LICENSE",
+    "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/THIRD_PARTY_NOTICES.md",
+    "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/docs/acceptance-1.0.md",
+    "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/docs/release-notes.md",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md"
+  ],
+  "builtOn": {
+    "relation": "original",
+    "editor": null,
+    "libraries": [
+      "RDKit",
+      "OpenChemLib"
+    ],
+    "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/THIRD_PARTY_NOTICES.md",
+    "note": "RDKit supplies the chemistry core and stereochemical descriptors. OpenChemLib supplies 3D conformers and MMFF94s pre-optimization."
+  },
+  "appKind": {
+    "desktop": false,
+    "web": true
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": [
+      {
+        "name": "RDKit",
+        "license": "BSD-3-Clause",
+        "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/THIRD_PARTY_NOTICES.md"
+      },
+      {
+        "name": "OpenChemLib",
+        "license": "BSD-3-Clause",
+        "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/THIRD_PARTY_NOTICES.md"
+      }
+    ],
+    "notice": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/THIRD_PARTY_NOTICES.md",
+    "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/THIRD_PARTY_NOTICES.md"
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "1.0.0-rc.2",
+    "date": "2026-12-17",
+    "source": "https://github.com/Lrones/csz/releases/tag/v1.0.0-rc.2",
+    "note": "The running UI and deployed revision match this release candidate.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/Lrones/csz",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-11-29",
+    "commits": 159,
+    "contributors": 2,
+    "pushedAt": "2026-12-25T17:28:46Z",
+    "archived": false
+  }
+}

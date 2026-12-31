@@ -1,0 +1,71 @@
+{
+  "id": "p194",
+  "rank": 197,
+  "features": {},
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "smartseditor",
+  "name": "SMARTSeditor (Hamburg)",
+  "tierReason": "Its canvas defines substructure queries for matching molecules. It is specialized for query design.",
+  "summary": "A graphical SMARTS editor for building substructure patterns. Test a query against positive and negative examples and inspect the atom constraints.",
+  "website": "https://www.zbh.uni-hamburg.de/en/forschung/amd/software/smartseditor.html",
+  "repo": null,
+  "docs": "https://www.zbh.uni-hamburg.de/en/forschung/amd/software/smartseditor/smartseditor-doku.html",
+  "vendor": "University of Hamburg, ZBH",
+  "license": {
+    "kind": "free",
+    "spdx": null,
+    "text": "Available to academic and noncommercial users through the NAOMI ChemBio Suite.",
+    "source": "https://www.zbh.uni-hamburg.de/en/forschung/amd/software/smartseditor.html"
+  },
+  "price": {
+    "text": "Free for academic and noncommercial use after registration. Evaluation licenses are available.",
+    "source": "https://www.zbh.uni-hamburg.de/en/forschung/amd/software/smartseditor.html"
+  },
+  "platforms": {
+    "macos": true,
+    "windows": true,
+    "linux": true,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": false
+  },
+  "engine": {
+    "rendering": null,
+    "chemistry": null,
+    "ui": null,
+    "source": "https://www.zbh.uni-hamburg.de/en/forschung/amd/software/smartseditor/smartseditor-doku.html"
+  },
+  "languages": [],
+  "caveats": [
+    "The university lists disconnected SMARTS and stereo specifications as unsupported."
+  ],
+  "references": [
+    "https://www.zbh.uni-hamburg.de/en/forschung/amd/software/smartseditor.html",
+    "https://www.zbh.uni-hamburg.de/en/forschung/amd/software/smartseditor/smartseditor-doku.html"
+  ],
+  "builtOn": null,
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "related",
+  "version": {
+    "name": null,
+    "date": null,
+    "source": "https://www.zbh.uni-hamburg.de/en/forschung/amd/software/smartseditor.html",
+    "note": "The university describes availability through the NAOMI ChemBio Suite without a separate editor version.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": null
+}

@@ -2,7 +2,7 @@
   "id": "p115",
   "slug": "chem-sketcher",
   "name": "Chem Sketcher (Non_REM.Persona Laboratory)",
-  "rank": 144,
+  "rank": 173,
   "tier": "alternative",
   "tierReason": "An end-user chemical drawing editor with image output for reports.",
   "summary": "A browser-based editor for drawing chemical structures and estimating properties.",

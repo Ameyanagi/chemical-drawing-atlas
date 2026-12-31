@@ -89,7 +89,7 @@ export function drawingZoom(tool: Tool, fixture: Fixture) {
     drawingRunLabel(tool) ?? testedVersion(tool),
     tool.drawingStyle && `${tool.drawingStyle} style`,
     capture.input && inputNote(capture.input),
-    capture.structure && structureNotes[capture.structure],
+    captureCheckText(capture),
   ].filter(Boolean).join(', ');
   const caption = capture.note ? (summary ? `${summary}. ${capture.note}` : capture.note) : summary;
   const label = molecules.find((molecule) => molecule.id === fixture)?.label;
@@ -147,7 +147,7 @@ export const captureOf = (tool: Tool, fixture: Fixture) =>
 export const isTested = (tool: Tool) => tool.hands?.ran === true;
 
 export const hasDrawingEvidence = (tool: Tool) =>
-  Boolean(canvasImage(tool, 'light') || canvasImage(tool, 'dark') || tool.hands?.captures.some((capture) => capture.image || capture.structure));
+  Boolean(canvasImage(tool, 'light') || canvasImage(tool, 'dark') || tool.hands?.captures.some((capture) => capture.image || capture.structure || captureCheckText(capture)));
 
 const seenOn = (date: string) => {
   const parsed = new Date(date);
@@ -245,6 +245,29 @@ export const structureNotes = {
   stereo: 'stereochemistry changed in export',
   mismatch: 'structure changed in export',
 } as const;
+
+const coordinateNotes = {
+  match: 'molecular identity matched from 3D coordinates',
+  stereo: '3D coordinates gave different stereochemistry',
+  mismatch: '3D coordinates gave a different structure',
+} as const;
+
+/** Concise lowercase check summary for a capture, keeping 3D coordinate checks distinct from exported molecular records. */
+export function captureCheckText(capture: NonNullable<ReturnType<typeof captureOf>>): string | null {
+  const { structure, coordinateCheck } = capture;
+  if (capture.fixture !== 'threed' || (!capture.image && !coordinateCheck)) {
+    return structure ? structureNotes[structure] : null;
+  }
+  if (structure && coordinateCheck) {
+    if (structure === 'match' && coordinateCheck === 'match') {
+      return 'molecular identity matched in the record and from 3D coordinates';
+    }
+    return `${structureNotes[structure]}, ${coordinateNotes[coordinateCheck]}`;
+  }
+  if (coordinateCheck) return coordinateNotes[coordinateCheck];
+  if (structure) return `${structureNotes[structure]}, 3D coordinates not checked`;
+  return 'no exported record or 3D coordinates checked';
+}
 
 export function formatBytes(bytes: number | null | undefined): string {
   if (!bytes) return 'Not measured';

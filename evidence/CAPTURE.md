@@ -19,6 +19,7 @@ Steps
    - If it has no image export, `<molecule>-export.png` must show only the drawing area: no toolbars, menus, page chrome or side panels. In a browser, screenshot the canvas or svg element itself. On the desktop, crop the window capture with `uv run --no-project --python 3.12 --with pillow python`. The molecule must be fitted in view and fill most of the image.
    - Always also save a screenshot of the whole app window as `<molecule>-window.png`, with the molecule visible and fitted in view.
    - If the tool can write MOL or SMILES, save it as `<molecule>-out.mol` or `.smi` so the structure can be checked later.
+   - If the 3D viewer can export coordinates, save the model as `threed-out.mol`, `threed-out.sdf` or `threed-out.xyz`. Keep any linked 2D record separately, for example a MOL alongside an XYZ file. Record which file came from the viewer. A matching 2D record alone cannot verify the model's stereochemistry.
 4. Feature checks. Actually try each of these and record what happened: bonds-core, stereo-bonds, rings, templates, reaction-arrows, mechanism-arrows, formula-mass, name-to-structure, structure-to-name, cdxml, mol-sdf, smiles, svg-export, pdf-export, png-export, model-3d.
    Then skim the remaining ids in {REPO}/src/data/features.json by looking through menus, toolbars and dialogs, and record the ones you can see.
 5. Quit the app you launched. Leave no stray processes from this run.

@@ -2,7 +2,7 @@
   "id": "p106",
   "slug": "moled",
   "name": "moled",
-  "rank": 103,
+  "rank": 120,
   "tier": "alternative",
   "tierReason": "Its basic browser editing code is suited to integration, but does not establish a usable publication-grade drawing document workflow.",
   "summary": "A legacy JavaScript browser editor for drawing molecular structures.",

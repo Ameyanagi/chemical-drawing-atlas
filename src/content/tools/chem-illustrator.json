@@ -666,7 +666,7 @@
     "firstCommit": "2026-10-12",
     "commits": 3067,
     "contributors": 6,
-    "pushedAt": "2026-12-31T08:49:23Z",
+    "pushedAt": "2026-12-31T11:04:54Z",
     "archived": false
   },
   "hands": {
@@ -702,7 +702,8 @@
         "input": "smiles",
         "image": "evidence/chem-illustrator/threed.png",
         "note": "Default ball-and-stick model in Quick mode. The key checks the 3D MOL from the viewer.",
-        "structure": "match"
+        "structure": "match",
+        "coordinateCheck": "match"
       }
     ],
     "canvas": "evidence/chem-illustrator/canvas.webp",

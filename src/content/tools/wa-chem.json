@@ -1,0 +1,340 @@
+{
+  "id": "p189",
+  "rank": 154,
+  "features": {
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L9",
+      "note": "Draws and cycles single, double and triple bonds.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L10",
+      "note": "Draws solid wedge, hashed wedge and wavy bonds.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "special-bonds": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L11-L23",
+      "note": "Documents coordination (dative), dashed and any-bond types. Dedicated hydrogen and quadruple bonds are unconfirmed.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L12-L13",
+      "note": "Includes three- to eight-membered ring templates and benzene in Kekule or aromatic circle form.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "chains": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md#L31",
+      "note": "A zigzag chain tool is available. Dragging to set its length was not verified.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L18",
+      "note": "Includes built-in templates for rings, fused rings, heterocycles, 20 amino acids and functional-group fragments.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "atom-labels": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L16",
+      "note": "Supports in-place element labels, hydrogen counts and formal charges. Isotope labels are unconfirmed.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "radicals": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L50",
+      "note": "Supports radical dots on atoms with Molfile M RAD round-trip support.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "keyboard-drawing": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L29-L34",
+      "note": "Hovering over an atom and typing sets element symbols (including multi-character elements) and plus or minus adjusts formal charge.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "selection-tools": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L17-L38",
+      "note": "Supports lasso selection, rotation handles and proportional scaling. Flip transforms are unconfirmed.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L19",
+      "note": "Includes forward, equilibrium and resonance arrows with editable reagent text above the arrow.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L19",
+      "note": "Includes an automatic reaction layout command that aligns molecules to the arrow centerline and avoids overlap.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "reaction-data": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L65",
+      "note": "Exports reactions to RXN V2000 by partitioning reactants and products around the first arrow. RXN import is not supported.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "orbitals": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L19",
+      "note": "Includes a dedicated s and p orbital annotation tool.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L43",
+      "note": "Cleans up 2D layout for the selected fragment while keeping double-bond orientation.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "journal-styles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md#L34",
+      "note": "Provides ACS 1996 and WA display styles.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L49",
+      "note": "Checks atom valences using charged, multivalent and radical-aware rules.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "formula-mass": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L51",
+      "note": "Computes molecular formula and molecular weight accounting for implicit and explicit hydrogens.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "name-to-structure": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/wa-chem/id6809643025",
+      "note": "The publisher describes converting a limited set of IUPAC names into structures.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "structure-to-name": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/wa-chem/id6809643025",
+      "note": "The publisher describes local IUPAC naming for a limited range of structures.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "image-to-structure": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/wa-chem/id6809643025",
+      "note": "Recognizes chemical structures from images or Apple Pencil sketches locally using Core ML and the Apple Neural Engine.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "cdxml": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L64",
+      "note": "Supports subset CDXML import and CDXML export readable by ChemDraw.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "cdx": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L64",
+      "note": "Supports minimal-subset CDX binary import only. CDX export is not supported.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L59-L61",
+      "note": "Reads and writes V2000 MOL. The asset specification also describes import and export of multirecord SDF files.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/asset-account-model.md#L47-L66",
+      "note": "The asset specification says each valid SDF record becomes a selectable molecule. Multiple records can also be exported.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L62",
+      "note": "Imports and exports a common SMILES subset including tetrahedral and directional bond stereochemistry.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "rxn": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L65",
+      "note": "Exports RXN V2000 files only. RXN import is not supported.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "svg-export": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L63",
+      "note": "Exports vector SVG from the shared scene representation.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "png-export": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md#L63",
+      "note": "Exports 2x raster PNG images. Print resolution of 300 dpi or better is unconfirmed.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md#L33",
+      "note": "Copies the current selection directly as a transparent PNG.",
+      "plan": "WA Chem",
+      "planLevel": "paid"
+    }
+  },
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "wa-chem",
+  "name": "WA Chem",
+  "tierReason": null,
+  "summary": "A native SwiftUI and Metal 2D structure editor for Mac, iPad and iPhone with on-device Core ML image recognition, reaction schemes, local SDF asset libraries and ACS 1996 styling.",
+  "website": "https://wa-chem.fuluwa.top",
+  "repo": null,
+  "docs": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md",
+  "vendor": "建星 胡",
+  "license": {
+    "kind": "commercial",
+    "spdx": null,
+    "text": "Paid Apple App Store app with no subscriptions or in-app purchases. The publisher documentation states that an open-source license has not been decided.",
+    "source": "https://apps.apple.com/us/app/wa-chem/id6809643025"
+  },
+  "price": {
+    "text": "US$3.99 once for Mac, iPad and iPhone.",
+    "source": "https://apps.apple.com/us/app/wa-chem/id6809643025"
+  },
+  "platforms": {
+    "macos": true,
+    "windows": false,
+    "linux": false,
+    "web": false,
+    "ios": true,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "Metal interactive canvas with CoreGraphics export",
+    "chemistry": "Original Swift chemistry core (WAChemChemistryCore) with Core ML on-device image recognition",
+    "ui": "SwiftUI",
+    "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md"
+  },
+  "languages": [
+    "Swift"
+  ],
+  "caveats": [
+    "Requires an Apple Silicon Mac running macOS 13.0 or later, or an iPhone or iPad running iOS or iPadOS 16.0 or later. No Windows edition is planned in the short term.",
+    "A self-hosted web edition is described on the publisher site, with its first public release package listed as pending.",
+    "On-device image recognition uses a self-trained Core ML model whose weights the publisher describes as still under active training and update.",
+    "The asset specification describes multiple SDF records. An older format overview describes only the first record. CDX import covers a limited subset and RXN supports export only."
+  ],
+  "references": [
+    "https://apps.apple.com/us/app/wa-chem/id6809643025",
+    "https://itunes.apple.com/lookup?country=us&id=6809643025",
+    "https://wa-chem.fuluwa.top",
+    "https://wa-chem.fuluwa.top/privacy/",
+    "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md",
+    "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md",
+    "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/asset-account-model.md",
+    "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/DEVELOPMENT.md"
+  ],
+  "builtOn": {
+    "relation": "original",
+    "editor": null,
+    "libraries": [],
+    "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md",
+    "note": "Built as a native Swift 6 app using SwiftUI, Metal, CoreGraphics and Core ML, with zero third-party dependencies in the Apple build."
+  },
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [
+    {
+      "name": "WA Chem",
+      "level": "paid",
+      "price": "US$3.99 one-time, Mac, iPad and iPhone (2026-12-31)"
+    }
+  ],
+  "renderer": {
+    "origin": "original",
+    "name": "WAChemAppleCanvas (Metal and CoreGraphics)",
+    "language": "Swift",
+    "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md"
+  },
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "drawingStyle": "ACS 1996",
+  "tier": "alternative",
+  "version": {
+    "name": "0.1.80",
+    "date": "2026-11-21",
+    "source": "https://apps.apple.com/us/app/wa-chem/id6809643025",
+    "checkedOn": "2026-12-31"
+  },
+  "github": null
+}

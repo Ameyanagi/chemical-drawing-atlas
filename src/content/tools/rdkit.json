@@ -2,7 +2,7 @@
   "id": "p36",
   "slug": "rdkit",
   "name": "RDKit / MolDraw2D",
-  "rank": 109,
+  "rank": 126,
   "tier": "related",
   "tierReason": "RDKit/MolDraw2D is a cheminformatics and depiction library without an interactive chemical drawing document editor.",
   "summary": "A cheminformatics library for generating 2D molecular depictions from code.",

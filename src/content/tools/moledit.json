@@ -1,0 +1,279 @@
+{
+  "id": "p159",
+  "rank": 101,
+  "features": {
+    "smiles": {
+      "status": "yes",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/README.md",
+      "note": "Both SMILES inputs produced matching canonical strings in the properties panel.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/moledit/f-smiles.webp",
+        "caption": "Both SMILES inputs produced matching canonical strings in the properties panel."
+      }
+    },
+    "formula-mass": {
+      "status": "yes",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/README.md",
+      "note": "The properties panel reported C₈H₁₀N₄O₂ and a molecular weight of about 194.19.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/moledit/f-formula-mass.webp",
+        "caption": "The properties panel reported C₈H₁₀N₄O₂ and a molecular weight of about 194.19."
+      }
+    },
+    "inchi": {
+      "status": "yes",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/README.md",
+      "note": "The molecular information panel reported caffeine’s InChI and InChIKey.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/moledit/f-inchi.webp",
+        "caption": "The molecular information panel reported caffeine’s InChI and InChIKey."
+      }
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/README.md",
+      "note": "Saved caffeine and paclitaxel as vector drawings using the editor’s SVG export.",
+      "evidence": "tested"
+    },
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/README.md",
+      "note": "Single, double and triple bonds are drawn with tools 1 through 3 or cycled by clicking a bond."
+    },
+    "stereo-bonds": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/src/model/molecule.ts",
+      "note": "Supports solid wedge and hashed wedge bonds without a wavy bond type."
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/README.md",
+      "note": "Provides 3- to 8-membered ring and benzene tools with spiro and fused placement."
+    },
+    "abbreviations": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/src/chem/abbreviations.ts",
+      "note": "Functional-group nicknames such as Ph, OMe, COOH and Boc expand chemically for formula and export."
+    },
+    "atom-labels": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/README.md",
+      "note": "Supports periodic-table elements, charges and custom functional labels. Isotope editing is unconfirmed."
+    },
+    "keyboard-drawing": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/README.md",
+      "note": "Hovering an atom and pressing element keys or plus and minus updates element and charge."
+    },
+    "selection-tools": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/README.md",
+      "note": "Includes box and freehand lasso selection with rotation and flip transforms. Resizing is unconfirmed."
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/README.md",
+      "note": "Draws forward and equilibrium reaction arrows and toggles between them."
+    },
+    "reaction-data": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/src/io/convert.ts",
+      "note": "Generates reaction SMILES separating reactants and products across the first reaction arrow."
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/README.md",
+      "note": "Clean-up runs RDKit layout while keeping abbreviations and stereochemistry."
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/HANDOFF.md",
+      "note": "Valence rules track implicit hydrogens and flag valence errors."
+    },
+    "structure-to-name": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/HANDOFF.md",
+      "note": "Looks up single-fragment compound titles and IUPAC names from PubChem by InChIKey over the internet."
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/README.md",
+      "note": "Imports and exports MOL V2000 and SDF files with property fields."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/README.md",
+      "note": "Reads MOL V3000 through RDKit while exporting V2000."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/src/io/convert.ts#L157-L176",
+      "note": "The converter reads each nonempty record in an SD file."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/src/io/convert.ts",
+      "note": "Writes reaction SMILES from drawings with an arrow. Importing reaction SMILES is unconfirmed."
+    },
+    "png-export": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/src/io/image.ts",
+      "note": "Exports a 4x rasterized PNG on a white background without embedded print DPI metadata."
+    }
+  },
+  "hands": {
+    "testedVersion": "commit a550bf8bded8",
+    "testedOn": "2026-12-31",
+    "platform": "Chromium on macOS 27.0.1, Apple M1",
+    "route": "hosted",
+    "artifact": "https://sbtimlee-git.github.io/moledit/",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/moledit/simple.svg",
+        "note": "The properties panel and MOL export agreed.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/moledit/complex.svg",
+        "note": "The export kept all 11 stereocenters.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": null,
+        "image": null,
+        "note": "No rotatable cholesterol view verified.",
+        "structure": null
+      }
+    ],
+    "canvas": "evidence/moledit/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": []
+  },
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "moledit",
+  "name": "MolEdit",
+  "tierReason": null,
+  "summary": "A Korean-language browser structure editor built with TypeScript, SVG and RDKit.js, supporting ring placement, group abbreviations, reaction arrows and MOL, SDF, SMILES and image export.",
+  "website": "https://sbtimlee-git.github.io/moledit/",
+  "repo": "https://github.com/sbtimlee-git/moledit",
+  "docs": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/README.md",
+  "vendor": null,
+  "license": {
+    "kind": "unclear",
+    "spdx": null,
+    "text": "No software license is specified in the repository.",
+    "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/package.json"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/README.md"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": false,
+    "linux": false,
+    "web": true,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "SVG",
+    "chemistry": "RDKit.js 2026.9.3",
+    "ui": "TypeScript and Vite",
+    "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/package.json"
+  },
+  "languages": [
+    "TypeScript"
+  ],
+  "caveats": [
+    "The repository does not include a license file and uses placeholder package version 0.0.0.",
+    "The full build bundles RDKit.js for offline use. The single-file edition loads it from a CDN for canonical SMILES.",
+    "Shares its GitHub owner with MolPly. The exact relationship between the two repositories is unresolved."
+  ],
+  "references": [
+    "https://sbtimlee-git.github.io/moledit/",
+    "https://github.com/sbtimlee-git/moledit/tree/a550bf8bded8f5a6bde389c390962771fcf83863",
+    "https://github.com/sbtimlee-git/moledit/actions/runs/48613809394/job/149393236952",
+    "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/README.md",
+    "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/HANDOFF.md",
+    "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/package.json",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md",
+    "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/src/chem/rdkit.ts#L1-L14"
+  ],
+  "builtOn": {
+    "relation": "original",
+    "editor": null,
+    "libraries": [
+      "RDKit"
+    ],
+    "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/package.json",
+    "note": "Uses RDKit.js for canonical SMILES, InChI, V3000 import and 2D layout cleanup."
+  },
+  "appKind": {
+    "desktop": false,
+    "web": true
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "commit a550bf8bded8",
+    "date": null,
+    "source": "https://github.com/sbtimlee-git/moledit/tree/a550bf8bded8f5a6bde389c390962771fcf83863",
+    "note": "The published revision identifies the tested build. The package version is a placeholder.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/sbtimlee-git/moledit",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-09",
+    "commits": 13,
+    "contributors": 2,
+    "pushedAt": "2026-12-10T18:14:20Z",
+    "archived": false
+  }
+}

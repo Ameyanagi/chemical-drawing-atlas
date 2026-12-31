@@ -564,7 +564,8 @@
         "input": "smiles",
         "image": "evidence/bondforge/threed.png",
         "note": "Rotatable after zooming out. The PDB preserved connectivity but differed in stereochemistry.",
-        "structure": "stereo"
+        "structure": "stereo",
+        "coordinateCheck": "stereo"
       }
     ],
     "canvas": "evidence/bondforge/canvas.webp",

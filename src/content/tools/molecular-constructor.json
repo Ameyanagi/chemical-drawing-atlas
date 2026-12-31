@@ -1,0 +1,85 @@
+{
+  "id": "p193",
+  "rank": 191,
+  "features": {},
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "molecular-constructor",
+  "name": "Molecular Constructor",
+  "tierReason": "Its editor builds and optimizes 3D geometries. We could not confirm a 2D publication drawing workflow.",
+  "summary": "A free 3D molecular builder and interactive geometry optimizer for Windows, macOS, Linux, Android and iOS.",
+  "website": "https://molconstr.com/",
+  "repo": null,
+  "docs": "https://molconstr.com/faq/",
+  "vendor": "Alexander Teplukhin",
+  "license": {
+    "kind": "free",
+    "spdx": null,
+    "text": "Proprietary freeware by Alexander Teplukhin. Free to use, copy, publish and distribute for personal, academic, commercial or government use, without modification, resale or derivative works.",
+    "source": "https://molconstr.com/license/"
+  },
+  "price": {
+    "text": "Free on desktop, Android and iOS.",
+    "source": "https://molconstr.com/faq/"
+  },
+  "platforms": {
+    "macos": true,
+    "windows": true,
+    "linux": true,
+    "web": false,
+    "ios": true,
+    "android": true,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "Vulkan 1.0 on desktop and OpenGL ES 2.0 on mobile",
+    "chemistry": "Custom harmonic force-field geometry optimizer",
+    "ui": null,
+    "source": "https://molconstr.com/faq/"
+  },
+  "languages": [],
+  "caveats": [
+    "The desktop packages are 2.0.0. Google Play lists 1.5.4 and Apple lists 1.5.1. The Apple compatibility field and release notes disagree on iOS 12 support.",
+    "The desktop and mobile editions differ from the legacy Windows edition."
+  ],
+  "references": [
+    "https://play.google.com/store/apps/details?hl=en&id=com.alextepl.molconstr",
+    "https://play.google.com/store/apps/details?id=com.alextepl.molconstr&hl=en&gl=US",
+    "https://molconstr.com/",
+    "https://molconstr.com/download/",
+    "https://molconstr.com/mobile/",
+    "https://molconstr.com/faq/",
+    "https://molconstr.com/license/",
+    "https://play.google.com/store/apps/details?id=com.alextepl.molconstr&hl=en",
+    "https://apps.apple.com/us/app/molecular-constructor/id1299401504"
+  ],
+  "builtOn": {
+    "relation": "original",
+    "editor": null,
+    "libraries": [],
+    "source": "https://molconstr.com/faq/",
+    "note": "Custom 3D molecular builder and harmonic force-field optimizer across desktop and mobile."
+  },
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "related",
+  "version": {
+    "name": "1.5.4",
+    "date": "2026-09-30",
+    "source": "https://play.google.com/store/apps/details?id=com.alextepl.molconstr&hl=en&gl=US",
+    "note": "Android edition. The desktop downloads are 2.0.0 and the iOS listing is 1.5.1.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": null
+}

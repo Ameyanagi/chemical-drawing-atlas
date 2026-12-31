@@ -2,7 +2,7 @@
   "id": "p132",
   "slug": "moltouch",
   "name": "MolTouch",
-  "rank": 75,
+  "rank": 79,
   "tier": "alternative",
   "tierReason": "Its documented workflow is browser-based molecular structure input and ChemSpider search, with MOL and canvas PNG output.",
   "summary": "A touch-friendly browser editor for drawing chemical structures and saving MOL files or PNG images.",

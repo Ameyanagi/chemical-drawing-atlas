@@ -1,6 +1,6 @@
 {
   "id": "p148",
-  "rank": 86,
+  "rank": 92,
   "features": {
     "svg-export": {
       "status": "yes",
@@ -86,7 +86,8 @@
         "input": "smiles",
         "image": "evidence/mechdraw/threed.png",
         "note": "OpenChemLib generated a ball-and-stick conformer with explicit hydrogens.",
-        "structure": "match"
+        "structure": "match",
+        "coordinateCheck": "match"
       }
     ],
     "canvas": "evidence/mechdraw/canvas.webp",

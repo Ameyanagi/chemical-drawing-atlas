@@ -2,7 +2,7 @@
   "id": "p17",
   "slug": "chemstitch",
   "name": "ChemStitch",
-  "rank": 133,
+  "rank": 160,
   "tier": "alternative",
   "tierReason": "Its standalone editor produces publication figures with ACS presets, vector SVG, high-resolution PNG, and structured reaction documents.",
   "summary": "A browser-based chemical drawing editor for publication figures, property calculations, and AI-assisted structure and reaction analysis.",

@@ -1,0 +1,282 @@
+{
+  "id": "p170",
+  "rank": 153,
+  "features": {
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/docs/editor-reference.md#L44",
+      "note": "Drag to draw bonds snapped to 15-degree steps and click or use the bond popup for single, double and triple bonds."
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/docs/editor-reference.md#L47",
+      "note": "The bond popup sets solid wedges, hashed wedges and wavy bonds, and clicking again flips a wedge or hash."
+    },
+    "special-bonds": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/KNOWN-LIMITATIONS.md#L14",
+      "note": "Supports dotted hydrogen bonds and dashed transition-state partial bonds, while KNOWN-LIMITATIONS explicitly notes there are no dative bonds."
+    },
+    "double-bond-side": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/docs/editor-reference.md#L71",
+      "note": "Choosing Double again in the bond popup moves the second line to the opposite side. Centered placement is unconfirmed."
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/README.md#L65",
+      "note": "Rings of three to eight atoms snap onto bonds and atoms via tools or keys 3 to 8."
+    },
+    "conformers": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/README.md#L65",
+      "note": "Includes built-in chair, boat and envelope ring templates."
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/README.md#L65",
+      "note": "Provides a Templates panel with rings and conformational templates."
+    },
+    "custom-templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/README.md#L65",
+      "note": "Allows saving your own structures as reusable templates."
+    },
+    "abbreviations": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/README.md#L67",
+      "note": "Understands groups such as OMe, Boc, CO2Me and CH2OH chemically, expands them to atoms in one step and supports custom abbreviations."
+    },
+    "atom-labels": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/KNOWN-LIMITATIONS.md#L10",
+      "note": "Supports element symbols, free-text labels, formal charges and isotopes covered by its nuclide table."
+    },
+    "radicals": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/README.md#L69",
+      "note": "Places lone pairs and radical dots on atoms."
+    },
+    "keyboard-drawing": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/docs/editor-reference.md#L38",
+      "note": "Keys pressed with the pointer over an atom or bond apply elements, two-letter symbols, ring digits and charges."
+    },
+    "selection-tools": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/docs/editor-reference.md#L498",
+      "note": "Rectangle selection supports moving, rotating and mirroring. Lasso selection and selection resizing are unconfirmed."
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/README.md#L69",
+      "note": "Includes forward, equilibrium, resonance, retrosynthesis and branched catalytic-cycle arrows."
+    },
+    "mechanism-arrows": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/README.md#L69",
+      "note": "Draws freely curved electron-pushing arrows and single-electron fishhooks."
+    },
+    "rich-text": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/KNOWN-LIMITATIONS.md#L41",
+      "note": "Formats subscripts and superscripts in text and reagent captions. Arbitrary font selection is unconfirmed."
+    },
+    "shapes": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/docs/editor-reference.md#L1014",
+      "note": "Supports brackets and export frames. General geometric shapes and free curves are unconfirmed."
+    },
+    "align": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/docs/editor-reference.md#L574",
+      "note": "Aligns selected items to edges or centers and distributes them evenly across rows or columns."
+    },
+    "groups": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/docs/editor-reference.md#L562",
+      "note": "Groups structures, texts and arrows to move together and stores groups in .chemkova files."
+    },
+    "journal-styles": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/README.md#L64",
+      "note": "Built around ACS 1996 lengths, widths and labels. Additional journal presets are unconfirmed."
+    },
+    "pages": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/docs/editor-reference.md#L1071",
+      "note": "Supports multiple saved, resizable page frames on the canvas and exports one PDF page per frame."
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/README.md#L68",
+      "note": "Marks overvalent atoms in light orange with a plain-language warning that can be toggled off."
+    },
+    "formula-mass": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/README.md#L69",
+      "note": "Computes formula captions and molar masses for drawn structures."
+    },
+    "markush": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/docs/editor-reference.md#L342",
+      "note": "Supports R-group labels, attachment points, definitions and MDL RGfile read and write."
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/apps/chemkova/lib/src/editor/file_format.dart#L10-L13",
+      "note": "Reads and writes V2000 MOL files and RGfiles up to 999 atoms and bonds. SDF support is unconfirmed."
+    },
+    "mol-v3000": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/packages/chemkova_core/lib/src/formats/molfile.dart#L13-L14",
+      "note": "The molfile reader explicitly refuses V3000 files with a FormatException."
+    },
+    "smiles": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/packages/chemkova_core/lib/src/formats/smiles.dart#L30-L31",
+      "note": "Exports non-canonical SMILES with stereochemistry to the clipboard. SMILES import is not implemented."
+    },
+    "svg-export": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/docs/editor-reference.md#L1339",
+      "note": "Exports drawings as vector SVG matching the screen drawing list."
+    },
+    "pdf-export": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/docs/editor-reference.md#L1340",
+      "note": "Exports a tightly cropped single-page vector PDF or one page per frame with subsetted fonts."
+    },
+    "png-export": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/apps/chemkova/lib/src/ui/png_export.dart#L19",
+      "note": "Exports cropped PNG images at 300 dpi."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/apps/chemkova/lib/src/ui/png_export.dart#L22-L23",
+      "note": "PNG export defaults to a transparent background with an option for a white background."
+    }
+  },
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "chemkova",
+  "name": "ChemKova",
+  "tierReason": null,
+  "summary": "A cross-platform Dart and Flutter desktop editor for ACS-style structures, reaction schemes and catalytic cycles. It exports cropped vector PDFs, SVG, 300 dpi transparent PNGs, EMF clipboard vectors, V2000 molfiles and non-canonical SMILES.",
+  "website": "https://chemkova.com",
+  "repo": "https://github.com/emXXina/ChemKova",
+  "docs": "https://github.com/emXXina/ChemKova/blob/v1.0.3/docs/editor-reference.md",
+  "vendor": "M. Pauline Peters",
+  "license": {
+    "kind": "open-source",
+    "spdx": "GPL-3.0-or-later",
+    "text": "GPL-3.0-or-later for application code. Website media uses CC BY 4.0 and the ChemKova name and logo are all rights reserved.",
+    "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/REUSE.toml"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/README.md"
+  },
+  "platforms": {
+    "macos": true,
+    "windows": true,
+    "linux": true,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "Flutter canvas with custom SVG, PDF, PNG and EMF writers",
+    "chemistry": "chemkova_core (pure Dart)",
+    "ui": "Dart and Flutter",
+    "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/README.md"
+  },
+  "languages": [
+    "Dart"
+  ],
+  "caveats": [
+    "Windows and macOS release archives are unsigned. Linux requires Arial or Liberation Sans for matching label spacing in shared files and exports.",
+    "SMILES support is export-only and non-canonical. Molfile I/O is limited to V2000 with at most 999 atoms and 999 bonds and rejects V3000, query atoms and 3D coordinates.",
+    "Known limitations include no dative bonds, no SRU polymer Sgroup export in molfiles and no stereochemistry perception from chair or boat templates without explicit wedges or hashes."
+  ],
+  "references": [
+    "https://github.com/emXXina/ChemKova",
+    "https://github.com/emXXina/ChemKova/releases/tag/v1.0.3",
+    "https://github.com/emXXina/ChemKova/blob/v1.0.3/README.md",
+    "https://github.com/emXXina/ChemKova/blob/v1.0.3/KNOWN-LIMITATIONS.md",
+    "https://github.com/emXXina/ChemKova/blob/v1.0.3/docs/editor-reference.md",
+    "https://github.com/emXXina/ChemKova/blob/v1.0.3/REUSE.toml"
+  ],
+  "builtOn": {
+    "relation": "original",
+    "editor": null,
+    "libraries": [],
+    "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/README.md",
+    "note": "Chemistry and rendering code are written in pure Dart and Flutter. RDKit is used only in development conformance tests and is not shipped."
+  },
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": [],
+    "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/REUSE.toml",
+    "notice": null
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "1.0.3",
+    "date": "2026-12-21",
+    "source": "https://github.com/emXXina/ChemKova/releases/tag/v1.0.3",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/emXXina/ChemKova",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-11-06",
+    "commits": 446,
+    "contributors": 1,
+    "pushedAt": "2026-12-31T00:34:53Z",
+    "archived": false
+  }
+}

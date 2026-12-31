@@ -1,0 +1,448 @@
+{
+  "id": "p157",
+  "rank": 73,
+  "features": {
+    "smiles": {
+      "status": "yes",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "The canonical SMILES panel retained both molecules and their stereochemistry.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/radicraft/f-smiles.webp",
+        "caption": "The canonical SMILES panel retained both molecules and their stereochemistry."
+      }
+    },
+    "formula-mass": {
+      "status": "yes",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "The analysis panel reported C₈H₁₀N₄O₂ and a molecular weight of about 194.19.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/radicraft/f-formula-mass.webp",
+        "caption": "The analysis panel reported C₈H₁₀N₄O₂ and a molecular weight of about 194.19."
+      }
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "Saved caffeine and paclitaxel as vector drawings using the editor’s SVG export.",
+      "evidence": "tested"
+    },
+    "cdxml": {
+      "status": "yes",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "Imported the exported CDXML with all 62 heavy atoms. The MOL readback matched.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/radicraft/f-cdxml.webp",
+        "caption": "Imported the exported CDXML with all 62 heavy atoms. The MOL readback matched."
+      }
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "Saved and reopened paclitaxel as V2000 MOL. SDF exchange was not tested.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/radicraft/f-mol-sdf.webp",
+        "caption": "Saved and reopened paclitaxel as V2000 MOL. SDF exchange was not tested."
+      }
+    },
+    "editable-images": {
+      "status": "yes",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "Reopened a paclitaxel SVG with 62 editable atoms and 68 bonds.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/radicraft/f-editable-images.webp",
+        "caption": "Reopened a paclitaxel SVG with 62 editable atoms and 68 bonds."
+      }
+    },
+    "model-3d": {
+      "status": "yes",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "Rotated the generated model and checked all eight stereocenters from its XYZ coordinates.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/radicraft/f-model-3d.webp",
+        "caption": "Rotated the generated model and checked all eight stereocenters from its XYZ coordinates."
+      }
+    },
+    "properties": {
+      "status": "yes",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/src/chemistry/properties.ts",
+      "note": "The analysis panel calculated cLogP and polar surface area for paclitaxel.",
+      "evidence": "tested"
+    },
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/src/components/CheatsheetModal.tsx",
+      "note": "Single, double and triple bond drawing tools are bound to keys 1, 2 and 3."
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/src/components/CheatsheetModal.tsx",
+      "note": "Solid wedge, hashed wedge and wavy bond tools are bound to keys W, D and U."
+    },
+    "special-bonds": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/src/App.tsx",
+      "note": "Includes dative coordination bonds and metal-metal quadruple bonds."
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/src/components/CheatsheetModal.tsx",
+      "note": "Provides dedicated tools for benzene, cyclohexane, 5-membered and 4-membered rings."
+    },
+    "conformers": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/src/App.tsx",
+      "note": "Provides axial-equatorial chair and Newman projection tools alongside Haworth perspective bold bonds."
+    },
+    "chains": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/src/components/CheatsheetModal.tsx",
+      "note": "Includes a 2-click chain tool with cis or trans flipping."
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "Ships 182 built-in templates including amino acids, organometallics, ligands, fullerenes and macromolecules."
+    },
+    "custom-templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "Users can save custom scaffolds as reusable templates."
+    },
+    "abbreviations": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/src/chemistry/templates.ts",
+      "note": "Expanded superatom abbreviations such as OMe, OAc, OTf and NHAc carry SMILES and formula deltas."
+    },
+    "radicals": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/src/types.ts",
+      "note": "Atoms and canvas annotations support radicals, radical ions and lone pairs."
+    },
+    "keyboard-drawing": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/src/components/CheatsheetModal.tsx",
+      "note": "Hovering an atom or bond lets letter and number keys assign elements, charges and bond orders."
+    },
+    "selection-tools": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/src/App.tsx#L6747-L6774",
+      "note": "Lasso, rotation, flipping and resize handles are available."
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/src/types.ts",
+      "note": "Supports forward, equilibrium, resonance, retrosynthetic, no-reaction and catalytic arc arrows."
+    },
+    "mechanism-arrows": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/src/types.ts",
+      "note": "Supports curved electron-pushing arrows and fishhook arrows."
+    },
+    "orbitals": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "Includes atomic and molecular orbital shapes such as p and sp3 lone-pair orbitals."
+    },
+    "rich-text": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "Supports LaTeX chemical annotations and rich text labels with formatting controls."
+    },
+    "shapes": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/src/types.ts",
+      "note": "Includes rectangles, rounded rectangles, diamonds, ellipses, triangles, callouts and brackets."
+    },
+    "align": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/src/App.tsx#L2826-L2880",
+      "note": "Align selected objects by their edges or centers."
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/src/App.tsx",
+      "note": "Clean 2D structure command tidies drawn 2D coordinates."
+    },
+    "journal-styles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "Ships calibrated presets for ACS Document 1996, RSC, Wiley and Nature Portfolio."
+    },
+    "custom-styles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "Users can save custom style presets for reuse."
+    },
+    "color": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/src/types.ts",
+      "note": "Individual atoms, bonds and annotations carry color properties."
+    },
+    "color-highlight": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/src/types.ts",
+      "note": "Supports atom highlight colors and canvas highlight boxes."
+    },
+    "pictures": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md#L58",
+      "note": "A background image can be traced on the canvas. Exports omit the image."
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "Updates CIP R/S and E/Z labels locally while drawing."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "Includes an MS isotopic pattern simulator with stick and Gaussian profile views."
+    },
+    "name-to-structure": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "Ctrl+K finds and imports compounds by name, CAS number, SMILES or InChI."
+    },
+    "structure-to-name": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "Looks up IUPAC name and InChIKey on demand through PubChem over the internet."
+    },
+    "nmr-prediction": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "Simulates 1H, 13C, DEPT and schematic 2D COSY, HSQC and HMBC spectra locally with an optional online nmrdb.org lookup."
+    },
+    "biomolecules": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "Builds peptides directly from sequence notation."
+    },
+    "database-lookup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "Ctrl+K searches PubChem with live autocomplete."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/src/workers/conformerWorker.ts#L38-L65",
+      "note": "The conformer worker uses MMFF94 when the force field is available and the molecule has at most 220 atoms."
+    },
+    "crystals": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "Imports CIF files alongside PDB and XYZ."
+    },
+    "cdx": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "Documentation explicitly states binary .cdx files are not supported."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/src/parsers/sdfParser.ts",
+      "note": "Splits multi-record SDF inputs into separate connection table blocks."
+    },
+    "inchi": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "Imports compounds from InChI through the Ctrl+K dialog."
+    },
+    "pdf-export": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "Exports vector PDF directly in TypeScript."
+    },
+    "png-export": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "note": "Exports 300 and 600 DPI PNG with physical pHYs resolution metadata."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/src/App.tsx",
+      "note": "Export settings include a transparent background toggle."
+    }
+  },
+  "hands": {
+    "testedVersion": "1.4.1",
+    "testedOn": "2026-12-31",
+    "platform": "Chromium on macOS 27.0.1, Apple M1",
+    "route": "hosted",
+    "artifact": "https://lboujon.github.io/Radicraft/",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/radicraft/simple.svg",
+        "note": "Native SVG export with the default ACS Document 1996 style.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/radicraft/complex.svg",
+        "note": "The CDXML opened again in Radicraft and the resulting MOL retained all 11 centers.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/radicraft/threed.png",
+        "note": "The rotated model has 74 atoms. Independent XYZ analysis recovered all eight stereocenters.",
+        "structure": "match",
+        "coordinateCheck": "match"
+      }
+    ],
+    "canvas": "evidence/radicraft/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": []
+  },
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "radicraft",
+  "name": "Radicraft",
+  "tierReason": null,
+  "summary": "A browser and desktop editor for publication figures, reaction schemes, NMR simulation, stoichiometry tables and Gaussian or ORCA input preparation.",
+  "website": "https://lboujon.github.io/Radicraft/",
+  "repo": "https://github.com/LBoujon/Radicraft",
+  "docs": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+  "vendor": "Lucas Boujon",
+  "license": {
+    "kind": "open-source",
+    "spdx": "MIT",
+    "text": "MIT",
+    "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/LICENSE"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": true,
+    "linux": true,
+    "web": true,
+    "ios": true,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "SVG",
+    "chemistry": "OpenChemLib and chem-core",
+    "ui": "React and TypeScript with Electron on desktop",
+    "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/package.json"
+  },
+  "languages": [
+    "TypeScript"
+  ],
+  "caveats": [
+    "Prebuilt desktop packages target Windows and Linux. The web edition works offline as a PWA including Safari on iPhone and iPad.",
+    "Airplane mode disables PubChem lookups and optional online NMR predictions."
+  ],
+  "references": [
+    "https://lboujon.github.io/Radicraft/",
+    "https://github.com/LBoujon/Radicraft/releases/tag/v1.4.1",
+    "https://github.com/LBoujon/Radicraft/actions/runs/52842560611/job/163631186794",
+    "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+    "https://github.com/LBoujon/Radicraft/blob/v1.4.1/LICENSE",
+    "https://github.com/LBoujon/Radicraft/blob/v1.4.1/CITATION.cff",
+    "https://github.com/LBoujon/Radicraft/blob/v1.4.1/package.json",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md"
+  ],
+  "builtOn": {
+    "relation": "original",
+    "editor": null,
+    "libraries": [
+      "OpenChemLib",
+      "MathJax"
+    ],
+    "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/package.json",
+    "note": "Uses OpenChemLib for structure perception, physicochemical descriptors and MMFF94 conformers, alongside MathJax for LaTeX annotations."
+  },
+  "appKind": {
+    "desktop": true,
+    "web": true
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "1.4.1",
+    "date": "2026-12-30",
+    "source": "https://github.com/LBoujon/Radicraft/releases/tag/v1.4.1",
+    "note": "The deployed revision matches v1.4.1, including the patch released after v1.4.0.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/LBoujon/Radicraft",
+    "stars": 1,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-24",
+    "commits": 141,
+    "contributors": 1,
+    "pushedAt": "2026-12-30T21:21:59Z",
+    "archived": false
+  }
+}

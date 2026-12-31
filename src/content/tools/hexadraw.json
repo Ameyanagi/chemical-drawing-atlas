@@ -1,0 +1,352 @@
+{
+  "id": "p178",
+  "rank": 89,
+  "features": {
+    "smiles": {
+      "status": "yes",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw",
+      "note": "The text converter accepted both molecules and exported matching SMILES.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/hexadraw/f-smiles.webp",
+        "caption": "The text converter accepted both molecules and exported matching SMILES."
+      }
+    },
+    "mol-sdf": {
+      "status": "partial",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw",
+      "note": "MOL V2000, V3000 and 3D SDF exports verified. Import untested.",
+      "evidence": "tested"
+    },
+    "svg-export": {
+      "status": "partial",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#what-the-windows-tests-added",
+      "note": "Both SVG exports omitted single bonds. The gallery shows the PNGs, which preserved those bonds.",
+      "evidence": "tested"
+    },
+    "png-export": {
+      "status": "yes",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw",
+      "note": "Default 2D PNG at 600 dpi. Viewer PNG at 300 dpi.",
+      "evidence": "tested"
+    },
+    "model-3d": {
+      "status": "yes",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw",
+      "note": "Rotated the cholesterol model and saved 3D MOL and SDF files.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/hexadraw/f-model-3d.webp",
+        "caption": "Rotated the cholesterol model and saved 3D MOL and SDF files."
+      }
+    },
+    "rings": {
+      "status": "yes",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L57-L73",
+      "note": "The palette includes common rings and aromatic templates.",
+      "evidence": "ui",
+      "shot": {
+        "image": "evidence/hexadraw/f-rings.webp",
+        "caption": "The palette includes common rings and aromatic templates."
+      }
+    },
+    "cleanup": {
+      "status": "yes",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw",
+      "note": "Clean 2D visible. Left the automatic layout untouched.",
+      "evidence": "ui"
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw",
+      "note": "Solid, hashed and wavy bond tools visible.",
+      "evidence": "ui"
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw",
+      "note": "Both V3000 files matched the reference keys. Paclitaxel had no explicit absolute stereo collection.",
+      "evidence": "tested"
+    },
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L57-L73",
+      "note": "The palette has single, double and triple bonds."
+    },
+    "special-bonds": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L57-L73",
+      "note": "The editor supports dative bonds and several haptic coordination modes."
+    },
+    "chains": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L57-L73",
+      "note": "The guide lists a chain tool. Setting its length by dragging was not verified."
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L57-L73",
+      "note": "The library includes sugars, amino acids, coordination complexes and nanomaterials."
+    },
+    "abbreviations": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L105-L112",
+      "note": "Groups such as Ph, OMe and Boc expand into atoms for property calculations and 3D."
+    },
+    "atom-labels": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L57-L73",
+      "note": "Formal charges, isotopes and element choices are documented. Arbitrary atom labels were not verified."
+    },
+    "radicals": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L57-L73",
+      "note": "Radicals and electron pairs can be placed on atoms."
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L57-L73",
+      "note": "The editor includes equilibrium arrows with adjustable forward and reverse lengths."
+    },
+    "mechanism-arrows": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L94-L97",
+      "note": "The editor turns a catalytic cycle into editable curved arrows. Electron-specific arrowheads were not verified."
+    },
+    "orbitals": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L283-L302",
+      "note": "The artwork library includes orbitals and biochemistry symbols."
+    },
+    "rich-text": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L105-L112",
+      "note": "Text formatting includes font choices and formula subscripts. General superscript control was not verified."
+    },
+    "shapes": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L105-L112",
+      "note": "Adjustable brackets and parentheses are documented. Other shape editing controls remain unverified."
+    },
+    "journal-styles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L283-L302",
+      "note": "Built-in styles include ACS 1996, RSC, Nature and Wiley."
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L57-L73",
+      "note": "The editor assigns R/S and E/Z descriptors under the CIP rules."
+    },
+    "formula-mass": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L146-L153",
+      "note": "The properties panel computes formula, molar mass and exact mass."
+    },
+    "properties": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L146-L153",
+      "note": "Offline estimates include Wildman–Crippen logP and topological polar surface area."
+    },
+    "name-to-structure": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L57-L73",
+      "note": "The search box accepts compound names in English as well as CAS numbers."
+    },
+    "structure-to-name": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L57-L73",
+      "note": "The local naming command generates English IUPAC names for supported classes of compounds."
+    },
+    "markush": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L82-L86",
+      "note": "A variable-position substituent can attach an R label across a ring bond."
+    },
+    "database-lookup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L48-L52",
+      "note": "The editor can search PubChem on request. Local drawing works offline."
+    },
+    "cdxml": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L182-L185",
+      "note": "CDXML can preserve the complete HexaDraw document for reopening while exposing structures to other programs."
+    },
+    "cdx": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L208-L214",
+      "note": "Opens binary ChemDraw documents and uses CDX as the default save format."
+    },
+    "pdf-export": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L283-L302",
+      "note": "The publisher lists vector PDF output."
+    },
+    "office": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L208-L214",
+      "note": "Objects pasted into Word or PowerPoint can be edited in HexaDraw. Office was outside our Windows test."
+    },
+    "office-ole": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md#L208-L214",
+      "note": "The Windows guide describes double-clicking a pasted object to edit it in HexaDraw and update the Office document."
+    }
+  },
+  "hands": {
+    "testedVersion": "1.12.9",
+    "testedOn": "2026-12-31",
+    "platform": "Windows 11 x64, modified WPF test build",
+    "route": "source",
+    "artifact": "https://codeload.github.com/thgdsrbrANJOS/hexa-draw/zip/3ce859de7f1857e3c256395256a1e3113415ed44",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/hexadraw/simple.png",
+        "note": "Offline text conversion. Default ACS 1996 style.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/hexadraw/complex.png",
+        "note": "Oxygen labels touch, and bonds pass through central O and H labels.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/hexadraw/threed.png",
+        "note": "The ball-and-stick model rotated in depth. Its 3D MOL and SDF retained all eight centers.",
+        "structure": "match",
+        "coordinateCheck": "match"
+      }
+    ],
+    "canvas": "evidence/hexadraw/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "Two local WPF builds from v1.12.9 used isolated startup, file handling, network and capture settings. The chemistry and drawing code was unchanged.",
+      "The local Convert text to structure command accepts the fixture SMILES.",
+      "Caffeine is legible. Paclitaxel retains 11 centers despite overlapping labels and bonds.",
+      "Cholesterol opens as a rotatable model with 74 atoms including hydrogens.",
+      "The 3D MOL and SDF preserve all eight centers when inferred from coordinates."
+    ]
+  },
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "hexadraw",
+  "name": "HexaDraw",
+  "tierReason": null,
+  "summary": "A Windows editor for publication figures, catalytic cycles and laboratory setups. It can name structures locally and create rotatable molecular models.",
+  "website": "https://thgdsrbranjos.github.io/hexa-draw/",
+  "repo": "https://github.com/thgdsrbrANJOS/hexa-draw",
+  "docs": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md",
+  "vendor": "Thiago Anjos",
+  "license": {
+    "kind": "open-source",
+    "spdx": "MIT",
+    "text": "MIT",
+    "source": "https://github.com/thgdsrbrANJOS/hexa-draw"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/thgdsrbrANJOS/hexa-draw"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": true,
+    "linux": false,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "HexaDraw",
+    "chemistry": "HexaDraw",
+    "ui": "WPF",
+    "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md"
+  },
+  "languages": [
+    "C#"
+  ],
+  "caveats": [
+    "We used two local builds from v1.12.9 with changes to startup, registration, network access, file handling and capture. The drawing and chemistry code was unchanged.",
+    "The installer, launch behavior and Office integration were outside this test.",
+    "Both SVG exports lost single bonds. The 600 dpi PNG files retained them. Several labels overlap in the initial paclitaxel layout."
+  ],
+  "references": [
+    "https://github.com/thgdsrbrANJOS/hexa-draw",
+    "https://github.com/thgdsrbrANJOS/hexa-draw/releases/tag/v1.12.9",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#what-the-windows-tests-added",
+    "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md"
+  ],
+  "builtOn": null,
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "1.12.9",
+    "date": "2026-12-27",
+    "source": "https://github.com/thgdsrbrANJOS/hexa-draw/releases/tag/v1.12.9",
+    "note": "The release tag and About screen agree. Tests used modified builds from that source.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/thgdsrbrANJOS/hexa-draw",
+    "stars": 1,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-20",
+    "commits": 38,
+    "contributors": 1,
+    "pushedAt": "2026-12-27T19:12:36Z",
+    "archived": false
+  }
+}

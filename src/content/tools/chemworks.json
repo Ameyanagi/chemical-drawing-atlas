@@ -2,7 +2,7 @@
   "id": "p122",
   "slug": "chemworks",
   "name": "ChemWorks",
-  "rank": 148,
+  "rank": 181,
   "tier": "alternative",
   "tierReason": "It is a standalone 2D chemical drawing editor with SVG export for chemical structure figures.",
   "summary": "ChemWorks is a macOS editor for drawing 2D chemical structures and exporting structure images.",

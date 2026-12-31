@@ -2,7 +2,7 @@
   "id": "p28",
   "slug": "kekule-js",
   "name": "Kekule.js",
-  "rank": 54,
+  "rank": 55,
   "tier": "embeddable",
   "tierReason": "Its primary product is a JavaScript toolkit whose Composer editor is embedded into web applications.",
   "summary": "JavaScript toolkit for embedding chemical structure editors, molecule viewers, and cheminformatics functions in web applications.",
@@ -603,7 +603,8 @@
         "input": "smiles",
         "image": "evidence/kekule-js/threed.png",
         "note": "The model rotates, but its MOL and SMILES exports change cholesterol stereochemistry.",
-        "structure": "stereo"
+        "structure": "stereo",
+        "coordinateCheck": "stereo"
       }
     ],
     "canvas": "evidence/kekule-js/canvas.webp",

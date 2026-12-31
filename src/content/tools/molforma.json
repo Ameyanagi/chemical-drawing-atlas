@@ -1,0 +1,90 @@
+{
+  "id": "p181",
+  "rank": 192,
+  "features": {},
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "molforma",
+  "name": "MolForma",
+  "tierReason": "Its editing tools prepare molecular geometries for computational chemistry. We did not establish a 2D publication drawing workflow.",
+  "summary": "A desktop molecular builder for editing 3D coordinates, preparing NWChem jobs and reviewing calculation results.",
+  "website": "https://hnakada123.github.io/MolForma/",
+  "repo": "https://github.com/hnakada123/MolForma",
+  "docs": "https://github.com/hnakada123/MolForma/blob/v1.1.0/README.md",
+  "vendor": "hnakada123",
+  "license": {
+    "kind": "open-source",
+    "spdx": "GPL-2.0-or-later",
+    "text": "Source under GPL-2.0-or-later. Binaries linked with Open Babel follow GPL-2.0-only terms.",
+    "source": "https://github.com/hnakada123/MolForma/blob/v1.1.0/README.md#L125-L130"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/hnakada123/MolForma"
+  },
+  "platforms": {
+    "macos": true,
+    "windows": true,
+    "linux": true,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "VTK when available",
+    "chemistry": "Open Babel 3 with optional RDKit",
+    "ui": "Qt 6",
+    "source": "https://github.com/hnakada123/MolForma/blob/v1.1.0/README.md"
+  },
+  "languages": [
+    "C++"
+  ],
+  "caveats": [],
+  "references": [
+    "https://github.com/hnakada123/MolForma",
+    "https://github.com/hnakada123/MolForma/releases/tag/v1.1.0",
+    "https://github.com/hnakada123/MolForma/blob/v1.1.0/README.md"
+  ],
+  "builtOn": {
+    "relation": null,
+    "editor": null,
+    "libraries": [
+      "Open Babel",
+      "VTK",
+      "RDKit"
+    ],
+    "source": "https://github.com/hnakada123/MolForma/blob/v1.1.0/README.md",
+    "note": "Open Babel 3 handles formats and force fields. RDKit and VTK are optional build dependencies."
+  },
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "related",
+  "version": {
+    "name": "1.1.0",
+    "date": "2026-11-25",
+    "source": "https://github.com/hnakada123/MolForma/releases/tag/v1.1.0",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/hnakada123/MolForma",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-10-22",
+    "commits": 227,
+    "contributors": 1,
+    "pushedAt": "2026-12-12T11:41:17Z",
+    "archived": false
+  }
+}

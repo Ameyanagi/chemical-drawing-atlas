@@ -1,0 +1,131 @@
+{
+  "id": "p197",
+  "rank": 177,
+  "features": {
+    "rings": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://www.molsoft.com/chemical-editor.html",
+      "note": "The template collection includes rings. Aromatic ring controls are unconfirmed."
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.molsoft.com/chemical-editor.html",
+      "note": "Templates include amino acids, bases, bicyclic systems and drugs."
+    },
+    "keyboard-drawing": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://www.molsoft.com/chemical-editor.html",
+      "note": "The publisher lists sketching shortcuts without specifying changes to the atom or bond under the pointer."
+    },
+    "color-highlight": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.molsoft.com/chemical-editor.html",
+      "note": "The annotation command highlights selected chemical groups."
+    },
+    "formula-mass": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.molsoft.com/chemical-editor.html",
+      "note": "Formula and molecular weight update as the user draws."
+    },
+    "properties": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.molsoft.com/chemical-editor.html",
+      "note": "Live monitors include MolLogP and polar surface area."
+    },
+    "structure-to-name": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.molsoft.com/chemical-editor.html",
+      "note": "The property monitors include an IUPAC name for the drawing."
+    },
+    "markush": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://www.molsoft.com/chemical-editor.html",
+      "note": "The molecular editor explicitly supports Markush structures."
+    },
+    "smiles": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://www.molsoft.com/chemical-editor.html",
+      "note": "SMILES is displayed as the drawing changes. Import through this editor was not confirmed."
+    }
+  },
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "molsoft-icm-molecular-editor",
+  "name": "Molsoft ICM Molecular Editor",
+  "tierReason": null,
+  "summary": "Sketch molecules, Markush structures, reactions and pharmacophores in ICM-Chemist. The editor tracks properties and names as you draw.",
+  "website": "https://www.molsoft.com/chemical-editor.html",
+  "repo": null,
+  "docs": "https://www.molsoft.com/icm-chemist.html",
+  "vendor": "Molsoft LLC",
+  "license": {
+    "kind": "commercial",
+    "spdx": null,
+    "text": "Licensed as part of the desktop ICM product line.",
+    "source": "https://www.molsoft.com/products.html#licensing"
+  },
+  "price": {
+    "text": "Contact Molsoft for pricing. Trial available.",
+    "source": "https://www.molsoft.com/evaluation.html"
+  },
+  "platforms": {
+    "macos": true,
+    "windows": true,
+    "linux": true,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": false
+  },
+  "engine": {
+    "rendering": null,
+    "chemistry": null,
+    "ui": null,
+    "source": "https://www.molsoft.com/icm-chemist.html"
+  },
+  "languages": [],
+  "caveats": [
+    "This is the desktop editor. Molsoft also supplies a separate HTML5 editor.",
+    "The suite supports SMARTS search. The documentation does not establish editable SMARTS import or export in the sketcher."
+  ],
+  "references": [
+    "https://www.molsoft.com/chemical-editor.html",
+    "https://www.molsoft.com/chemical-search.html",
+    "https://www.molsoft.com/products.html",
+    "https://www.molsoft.com/icm-chemist.html",
+    "https://www.molsoft.com/products.html#licensing",
+    "https://www.molsoft.com/evaluation.html"
+  ],
+  "builtOn": null,
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "alternative",
+  "version": {
+    "name": null,
+    "date": null,
+    "source": "https://www.molsoft.com/chemical-editor.html",
+    "note": "The ICM documentation does not identify a separate molecular editor build.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": null
+}

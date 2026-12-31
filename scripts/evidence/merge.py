@@ -11,6 +11,7 @@ Hands-on results win over documentation. `ui` sightings only fill gaps.
 Exports, drawing-area crops and one app window per tool are published. The ChemDraw EULA bars republishing its own images, so it has no window.
 """
 import base64
+import hashlib
 import io
 import json
 import re
@@ -36,6 +37,7 @@ public = repo / "public/evidence"
 catalog = json.loads((repo / "src/data/features.json").read_text())["features"]
 feature_ids = [feature["id"] for feature in catalog]
 fixtures = json.loads((repo / "evidence/fixtures/index.json").read_text())
+coordinate_checks = json.loads((repo / "evidence/coordinate-checks.json").read_text())
 overrides = json.loads((repo / "scripts/evidence/overrides.json").read_text())
 perf = json.loads(p.read_text()) if (p := repo / "evidence/perf.json").exists() else {}
 tiers = json.loads((repo / "scripts/evidence/tiers.json").read_text())
@@ -128,6 +130,13 @@ def fit_svg(page, source: Path, target: Path) -> None:
     target.write_text(text.replace(root, f'{bare} viewBox="{left:.2f} {top:.2f} {wide:.2f} {tall:.2f}">', 1))
 
 
+def compare_key(key: str, fixture: str) -> str:
+    wanted = fixtures[fixture]["inchiKey"]
+    if key == wanted:
+        return "match"
+    return "stereo" if key[:14] == wanted[:14] else "mismatch"
+
+
 def structure_check(folder: Path, fixture: str) -> str | None:
     for suffix in ("mol", "sdf", "smi", "cdxml"):
         name = f"{fixture}-out.{suffix}"
@@ -146,8 +155,14 @@ def structure_check(folder: Path, fixture: str) -> str | None:
                 mol = Chem.MolFromMolFile(str(path), strictParsing=False)
         if mol is None:
             return None  # No key to compare. Describe unreadable files in the capture note.
-        key, wanted = Chem.MolToInchiKey(mol), fixtures[fixture]["inchiKey"]
-        return "match" if key == wanted else "stereo" if key[:14] == wanted[:14] else "mismatch"
+        result = compare_key(Chem.MolToInchiKey(mol), fixture)
+        # Standard InChI omits enhanced stereo groups. Our chiral fixtures each
+        # specify one stereoisomer, never a mixture or a choice of stereoisomers.
+        if result == "match" and fixtures[fixture]["stereocenters"] and any(
+            group.GetGroupType() != Chem.StereoGroupType.STEREO_ABSOLUTE for group in mol.GetStereoGroups()
+        ):
+            return "stereo"
+        return result
     return None
 
 
@@ -474,6 +489,20 @@ for tool in records:
         if prior.get("engine") and check["status"] in ("yes", "partial"):
             tool["features"][key]["engine"] = prior["engine"]
     apply_overrides(tool)
+    if hands := tool.get("hands"):
+        check = coordinate_checks.get(tool["id"])
+        for capture in hands["captures"]:
+            if capture["fixture"] != "threed":
+                continue
+            capture.pop("coordinateCheck", None)
+            if not check or check["testedOn"] != hands["testedOn"] or clean_version(check["testedVersion"]) != hands["testedVersion"]:
+                continue
+            if tool["id"] in selected or not refresh:
+                for name, digest in check["sha256"].items():
+                    file = raw / tool["id"] / name
+                    if not file.exists() or hashlib.sha256(file.read_bytes()).hexdigest() != digest:
+                        sys.exit(f"Coordinate evidence changed. Recheck the 3D export for {tool['id']}.")
+            capture["coordinateCheck"] = compare_key(check["inchiKey"], "threed")
     expected = tool.get("repo") or ""
     if not expected.startswith("https://github.com/"):
         tool["github"] = None

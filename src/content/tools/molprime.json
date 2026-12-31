@@ -2,7 +2,7 @@
   "id": "p105",
   "slug": "molprime",
   "name": "MolPrime+",
-  "rank": 141,
+  "rank": 170,
   "tier": "alternative",
   "tierReason": "A standalone mobile editor produces 2D chemical structure drawings and exports vector graphics in Word documents.",
   "summary": "Mobile editor for drawing chemical structures, calculating molecular properties, and exporting structure graphics.",

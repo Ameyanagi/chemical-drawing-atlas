@@ -2,7 +2,7 @@
   "id": "p79",
   "slug": "chemable",
   "name": "Chemable",
-  "rank": 51,
+  "rank": 52,
   "tier": "alternative",
   "tierReason": "Implemented desktop drawing, captions, reaction graphics and PNG export support standalone chemical figures, with incomplete vector export and UI connections.",
   "summary": "A desktop application for drawing chemical structures, reaction graphics and annotated molecular figures.",

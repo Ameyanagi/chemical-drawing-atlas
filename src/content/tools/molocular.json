@@ -2,7 +2,7 @@
   "id": "p45",
   "slug": "molocular",
   "name": "MolOcular",
-  "rank": 154,
+  "rank": 193,
   "tier": "related",
   "tierReason": "Publication-grade drawing document output is unverified for this experimental 2D structure editor, so it remains a related tool.",
   "summary": "A desktop 2D molecule editor for drawing structures and calculating molecular formulas and masses.",

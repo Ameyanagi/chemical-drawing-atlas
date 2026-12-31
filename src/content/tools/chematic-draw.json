@@ -653,7 +653,8 @@
         "input": "smiles",
         "image": "evidence/chematic-draw/threed.png",
         "note": "Full model visible. Rotation verified after capture.",
-        "structure": "match"
+        "structure": "match",
+        "coordinateCheck": "match"
       }
     ],
     "canvas": "evidence/chematic-draw/canvas.webp",

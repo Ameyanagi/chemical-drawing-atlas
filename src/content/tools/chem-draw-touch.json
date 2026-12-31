@@ -1,0 +1,99 @@
+{
+  "id": "p192",
+  "rank": 182,
+  "features": {
+    "templates": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://play.google.com/store/apps/details?id=com.jumpjones.exwmolchem&hl=en",
+      "note": "Google Play listing mentions structural templates without specifying which template families are included.",
+      "plan": "Chem Draw touch",
+      "planLevel": "paid"
+    },
+    "smiles": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://play.google.com/store/apps/details?id=com.jumpjones.exwmolchem&hl=en",
+      "note": "Google Play listing documents SMILES as an input format. SMILES export is unconfirmed.",
+      "plan": "Chem Draw touch",
+      "planLevel": "paid"
+    }
+  },
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "chem-draw-touch",
+  "name": "Chem Draw touch",
+  "tierReason": null,
+  "summary": "A paid Android chemical structure editor published by context inc that describes atom and bond drawing, valency rules, SMILES input and structural templates.",
+  "website": "https://play.google.com/store/apps/details?id=com.jumpjones.exwmolchem&hl=en",
+  "repo": null,
+  "docs": "https://play.google.com/store/apps/details?id=com.jumpjones.exwmolchem&hl=en",
+  "vendor": "context inc",
+  "license": {
+    "kind": "commercial",
+    "spdx": null,
+    "text": "Proprietary paid Android app on Google Play. No separate software license is published.",
+    "source": "https://play.google.com/store/apps/details?id=com.jumpjones.exwmolchem&hl=en"
+  },
+  "price": {
+    "text": "US$7.99 on Google Play in the US.",
+    "source": "https://play.google.com/store/apps/details?id=com.jumpjones.exwmolchem&hl=en&gl=US"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": false,
+    "linux": false,
+    "web": false,
+    "ios": false,
+    "android": true,
+    "offline": false
+  },
+  "engine": {
+    "rendering": null,
+    "chemistry": null,
+    "ui": null,
+    "source": null
+  },
+  "languages": [],
+  "caveats": [
+    "Independent Android app published by context inc. It is separate from and unrelated to Revvity ChemDraw.",
+    "Requires Android 7.0 or later. Offline operation and editable chemical file export formats are not documented in the Google Play listing.",
+    "The developer website listed on Google Play (hellofishshop.store) did not resolve on 2026-12-31. The privacy policy link points to a hosted browser page (v0-exwmoleditor.vercel.app) describing SVG export, but parity with the paid Android app is unverified."
+  ],
+  "references": [
+    "https://play.google.com/store/apps/details?id=com.jumpjones.exwmolchem",
+    "https://play.google.com/store/apps/details?id=com.jumpjones.exwmolchem&hl=en&gl=US",
+    "https://play.google.com/store/apps/details?id=com.jumpjones.exwmolchem&hl=en",
+    "https://v0-exwmoleditor.vercel.app/privacy",
+    "https://v0-exwmoleditor.vercel.app/about"
+  ],
+  "builtOn": null,
+  "appKind": {
+    "desktop": false,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [
+    {
+      "name": "Chem Draw touch",
+      "level": "paid",
+      "price": "US$7.99 one-time, Android (2026-12-31)"
+    }
+  ],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "5.0.0",
+    "date": "2026-05-14",
+    "source": "https://play.google.com/store/apps/details?id=com.jumpjones.exwmolchem&hl=en&gl=US",
+    "note": "Android edition. Google Play reports an update on 14 May 2026.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": null
+}

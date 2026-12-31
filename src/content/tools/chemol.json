@@ -1,0 +1,352 @@
+{
+  "id": "p172",
+  "rank": 146,
+  "features": {
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/src/model.rs#L25-L31",
+      "note": "Supports single, double, triple and aromatic bonds with 30-degree angular snapping."
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/src/model.rs#L56-L61",
+      "note": "Supports up-wedge, down-hash and undefined wavy bonds."
+    },
+    "special-bonds": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/src/model.rs#L25-L31",
+      "note": "BondOrder includes Coordinating bonds, while hydrogen and quadruple bond types are not present."
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md#L16",
+      "note": "Includes built-in Cycles templates supporting free placement, atom attachment and bond fusion."
+    },
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md#L25",
+      "note": "Toggles rings between aromatic and Kekule representations."
+    },
+    "chains": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/src/app/panels.rs#L306",
+      "note": "Toolbar provides a Draw Chains tool that drags out a zig-zag chain of chosen length."
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md#L16",
+      "note": "Built-in library includes Cycles, Chains, C-Groups, Miscellaneous, Amino Acids and Protecting Groups."
+    },
+    "abbreviations": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/src/chemistry.rs#L220",
+      "note": "Resolves chemical abbreviations through lookup_abbreviation for property calculations."
+    },
+    "atom-labels": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md#L15",
+      "note": "Sets elements from a periodic table, formal charges, isotopes and custom text labels."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/src/chemistry.rs#L997-L1048",
+      "note": "Adds bonded hydrogens. Removal excludes charged, isotopic and stereo-defining hydrogens."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/src/model.rs#L112-L118",
+      "note": "Numbers atoms across a molecule using Arabic, Roman or alphabetical numbering styles."
+    },
+    "radicals": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/src/model.rs#L81-L88",
+      "note": "Supports monoradicals, singlet and triplet biradicals, radical cations and radical anions."
+    },
+    "keyboard-drawing": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/src/app/commands.rs#L397-L398",
+      "note": "Pressing element or bond-order keys while hovering over an atom or bond edits it in place."
+    },
+    "selection-tools": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/src/app/panels.rs#L300-L303",
+      "note": "Toolbar provides Lasso selection along with move, rotate, resize and flip commands."
+    },
+    "perspective": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/src/app/canvas_input.rs#L578-L589",
+      "note": "Rotate3D drags and orbits a structure's XYZ coordinates directly on the 2D drawing canvas."
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/src/model.rs#L281-L286",
+      "note": "Draws forward, equilibrium, resonance and retrosynthesis arrows with above and below conditions."
+    },
+    "shapes": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/src/model.rs#L329-L337",
+      "note": "Draw mode creates lines, arrows, rectangles, rounded rectangles, ellipses, text and bracket boxes."
+    },
+    "align": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md#L20",
+      "note": "Aligns and distributes molecules and drawing objects."
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/src/chemistry.rs#L571",
+      "note": "2D Clean regularizes bond lengths and angles of selected or whole structures."
+    },
+    "journal-styles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md#L30",
+      "note": "Includes presets for ACS, Angewandte Chemie, Elsevier, Nature, RSC, Synlett, Synthesis and Tetrahedron."
+    },
+    "custom-styles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md#L30",
+      "note": "Supports reusable custom user drawing styles alongside journal presets."
+    },
+    "pages": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/src/model.rs#L1201-L1207",
+      "note": "Documents support multiple pages, paper presets and portrait or landscape orientation."
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/DESIGN.md#L86",
+      "note": "Check Structure lists valence errors, unusual charges, unassigned stereocenters and overlaps."
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/DESIGN.md#L68",
+      "note": "Computes R/S and E/Z stereodescriptors using IUPAC 2013 CIP rules 1a, 1b and 2."
+    },
+    "formula-mass": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md#L23",
+      "note": "Calculates molecular formula, exact mass, molecular weight, m/z ions and elemental composition."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md#L27",
+      "note": "Computes mass-spectrometry isotope patterns and common adducts."
+    },
+    "structure-to-name": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md#L28",
+      "note": "Generates offline IUPAC names via chematic-iupac and rustchem-iupac for common organic classes and R/S or E/Z stereo, reporting polycyclic heterocycles, isotopes, radicals, R-groups, polymers and reactions as unsupported."
+    },
+    "model-3d": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/ROADMAP.md#L135",
+      "note": "Rotates XYZ coordinates directly on the 2D drawing canvas, while a dedicated 3D viewer remains planned on the roadmap."
+    },
+    "geometry-optimization": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/DESIGN.md#L52",
+      "note": "DESIGN.md explicitly notes that 3D optimization is geometric relaxation rather than a physical force field and produces no energies."
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md#L34",
+      "note": "Reads and writes MDL MOL V2000 and multi-page SDF files."
+    },
+    "mol-v3000": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/DESIGN.md#L90",
+      "note": "DESIGN.md explicitly states that MOL and SDF support is V2000 only."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md#L34",
+      "note": "Supports multi-page SDF files."
+    },
+    "smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/DESIGN.md#L76",
+      "note": "Reads and writes canonical SMILES with tetrahedral and double-bond stereochemistry."
+    },
+    "svg-export": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/DESIGN.md#L140",
+      "note": "Exports recorded vector primitives as SVG at physical size."
+    },
+    "pdf-export": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/DESIGN.md#L141",
+      "note": "Writes vector PDF natively with one page for each page containing content."
+    },
+    "png-export": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/DESIGN.md#L142",
+      "note": "Exports PNG images from 150 to 1200 dpi."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/DESIGN.md#L142",
+      "note": "Supports optional transparent backgrounds on PNG export."
+    }
+  },
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "chemol",
+  "name": "CheMol",
+  "tierReason": null,
+  "summary": "A native Rust and egui desktop editor for multipage chemical structures and reaction schemes with journal styles, CIP descriptors and offline IUPAC naming. It exports SVG, vector PDF, transparent PNG up to 1200 dpi, canonical SMILES, V2000 MOL, SDF and XYZ.",
+  "website": "https://github.com/juanjosecas/chemol",
+  "repo": "https://github.com/juanjosecas/chemol",
+  "docs": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/DESIGN.md",
+  "vendor": null,
+  "license": {
+    "kind": "open-source",
+    "spdx": "Apache-2.0",
+    "text": "Apache-2.0",
+    "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/LICENSE"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": true,
+    "linux": true,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "Custom Rust scene surface over egui with native SVG, PDF and PNG writers",
+    "chemistry": "Original Rust core with chematic-chem, chematic-iupac, chematic-smiles, rustchem-io and rustchem-iupac for offline IUPAC naming",
+    "ui": "Rust with egui and eframe 0.31",
+    "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/Cargo.toml"
+  },
+  "languages": [
+    "Rust"
+  ],
+  "caveats": [
+    "Version 0.1.0 is a GitHub prerelease with no compiled binary assets attached. Running the editor requires compiling from source with Rust 1.89 or newer.",
+    "macOS compilation is unresolved at v0.1.0 because app/src/main.rs references winit without declaring it in app/Cargo.toml, and the release workflow targets Linux and Windows x86-64 only.",
+    "MOL and SDF support is limited to V2000 with at most 999 atoms and bonds, 3D optimization uses geometric relaxation rather than a physical force field, and a dedicated 3D view is still on the roadmap."
+  ],
+  "references": [
+    "https://github.com/juanjosecas/chemol",
+    "https://github.com/juanjosecas/chemol/releases/tag/v0.1.0",
+    "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md",
+    "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/DESIGN.md",
+    "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/Cargo.toml",
+    "https://github.com/juanjosecas/chemol/blob/v0.1.0/LICENSE",
+    "https://github.com/juanjosecas/chemol/blob/v0.1.0/ROADMAP.md"
+  ],
+  "builtOn": {
+    "relation": "original",
+    "editor": null,
+    "libraries": [
+      "chematic-chem",
+      "chematic-iupac",
+      "chematic-smiles",
+      "rustchem-io",
+      "rustchem-iupac"
+    ],
+    "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/Cargo.toml",
+    "note": "Native Rust editor written with egui and eframe. Offline IUPAC naming delegates to chematic-chem, chematic-iupac, chematic-smiles, rustchem-io and rustchem-iupac."
+  },
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": [
+      {
+        "name": "chematic-chem",
+        "license": "MIT OR Apache-2.0",
+        "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md#L28"
+      },
+      {
+        "name": "chematic-iupac",
+        "license": "MIT OR Apache-2.0",
+        "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md#L28"
+      },
+      {
+        "name": "chematic-smiles",
+        "license": null,
+        "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/Cargo.toml#L13-L18"
+      },
+      {
+        "name": "rustchem-io",
+        "license": null,
+        "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/Cargo.toml#L13-L18"
+      },
+      {
+        "name": "rustchem-iupac",
+        "license": null,
+        "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/Cargo.toml#L13-L18"
+      }
+    ],
+    "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/Cargo.toml",
+    "notice": null
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "0.1.0",
+    "date": "2026-12-30",
+    "source": "https://github.com/juanjosecas/chemol/releases/tag/v0.1.0",
+    "note": "Prerelease. The tag provided source code only.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/juanjosecas/chemol",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-27",
+    "commits": 22,
+    "contributors": 2,
+    "pushedAt": "2026-12-30T14:37:00Z",
+    "archived": false
+  }
+}

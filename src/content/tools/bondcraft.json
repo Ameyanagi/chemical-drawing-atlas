@@ -759,7 +759,8 @@
         "input": "smiles",
         "image": "evidence/bondcraft/threed.png",
         "note": "Built from SMILES. The 3D SDF retained the full cholesterol InChIKey.",
-        "structure": "match"
+        "structure": "match",
+        "coordinateCheck": "match"
       }
     ],
     "canvas": "evidence/bondcraft/canvas.webp",

@@ -1,0 +1,247 @@
+{
+  "id": "p187",
+  "rank": 161,
+  "features": {
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847",
+      "note": "Draws single, double and triple bonds.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "stereo-bonds": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847",
+      "note": "Documents wedge and hashed-wedge bonds. Wavy bonds are unconfirmed.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "rings": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847",
+      "note": "Documents ring tools without specifying dedicated aromatic ring tools.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "chains": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847",
+      "note": "The chain tool is documented. Dragging to a chosen length was not confirmed.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "abbreviations": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847",
+      "note": "Documents abbreviation placement, without specifying which groups are supported or whether they expand.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "selection-tools": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847",
+      "note": "Supports selection, move, rotate and copy-paste. Lasso selection, flip and resize are unconfirmed.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847",
+      "note": "Includes automatic 2D structure cleanup.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "formula-mass": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847",
+      "note": "Computes formula, molecular weight and exact mass locally on device.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/80/60/8180604a-90d0-849b-1633-24517d43b32f/03-structure-and-properties.png/650x1410bb.jpg",
+      "note": "The isotope table shows peak masses and their relative intensities.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "nmr-prediction": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://molecule-sketch-analysis-jp.fly.dev/support",
+      "note": "Estimates 1H and 13C chemical shifts on the publisher server with three free successful analyses per day, then one credit each. Solvent effects, multiplicity and full stereochemistry are outside release scope.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "polymers": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/11/e5/a311e575-704e-66d9-3343-c4054352c8bf/02-polymer.png/1024x1366bb.jpg",
+      "note": "The editor provides a repeat-unit tool and polymer properties.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "model-3d": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://molecule-sketch-analysis-jp.fly.dev/support",
+      "note": "Starts 3D viewing from a lightweight local conformer, with optional metered server 3D conformer calculation.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "cdxml": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847",
+      "note": "Exports CDXML files. CDXML import is not documented.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847",
+      "note": "Imports and exports Molfiles. SDF support is not documented.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847",
+      "note": "Imports and exports SMILES.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "svg-export": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847",
+      "note": "Exports SVG files.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "pdf-export": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847",
+      "note": "Documents PDF export, without explicitly confirming vector PDF output.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "png-export": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847",
+      "note": "Documents PNG export, without confirming 300 dpi or higher print resolution.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847",
+      "note": "Exports PNG images with a transparent background.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "ai-assistant": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847",
+      "note": "AI consultation via OpenAI proposes reaction, retrosynthesis and degradation structures and routes that can be drawn on a canvas. Uses purchased credits only, starting at three credits per request.",
+      "plan": "Calculation Credits",
+      "planLevel": "paid"
+    }
+  },
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "molvanilla",
+  "name": "MolVanilla",
+  "tierReason": null,
+  "summary": "An iPhone and iPad structure editor with local drawing, CDXML and vector export, on-device mass calculations and metered server-based NMR, 3D and AI consultation tools.",
+  "website": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847",
+  "repo": null,
+  "docs": "https://molecule-sketch-analysis-jp.fly.dev/support",
+  "vendor": "Keisuke Masuda",
+  "license": {
+    "kind": "freemium",
+    "spdx": null,
+    "text": "Proprietary under the Apple Standard EULA. Local drawing, saving, export and on-device calculations are free. Extra server analyses and AI consultations require non-expiring purchased credits.",
+    "source": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847"
+  },
+  "price": {
+    "text": "Free with three server analyses per day. Extra credits from US$0.49.",
+    "source": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": false,
+    "linux": false,
+    "web": false,
+    "ios": true,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": null,
+    "chemistry": "On-device formula, mass and initial 3D conformer calculations, with a Fly.io analysis server and OpenAI API for optional AI consultation",
+    "ui": null,
+    "source": "https://molecule-sketch-analysis-jp.fly.dev/privacy"
+  },
+  "languages": [],
+  "caveats": [
+    "Requires iOS 17.0 or iPadOS 17.0 or later. Apple lists compatibility on Apple Silicon Macs running macOS 14.0 or later and on visionOS 1.0 or later, without a native Mac edition.",
+    "Server-based NMR, property, MS/MS and 3D conformer runs require internet access and allow three free successful calculations per day, resetting at midnight Japan time, before spending one credit each.",
+    "AI consultation requires purchased credits only, starting at three credits per request plus two per extra retrosynthesis step, and sends structures and prompts to OpenAI through the publisher server after user consent.",
+    "No account or cloud sync is provided, so documents must be exported manually to move between devices."
+  ],
+  "references": [
+    "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847",
+    "https://itunes.apple.com/lookup?country=us&id=6806997847",
+    "https://molecule-sketch-analysis-jp.fly.dev/support",
+    "https://molecule-sketch-analysis-jp.fly.dev/privacy"
+  ],
+  "builtOn": null,
+  "appKind": {
+    "desktop": false,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [
+    {
+      "name": "Free",
+      "level": "free",
+      "price": "Free, unlimited drawing and local calculations plus three server analyses per day (2026-12-31)"
+    },
+    {
+      "name": "Calculation Credits",
+      "level": "paid",
+      "price": "US$0.49 (10 credits), US$1.99 (50 credits) or US$5.99 (200 credits), non-expiring (2026-12-31)"
+    }
+  ],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "1.4",
+    "date": "2026-10-07",
+    "source": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847",
+    "checkedOn": "2026-12-31"
+  },
+  "github": null
+}

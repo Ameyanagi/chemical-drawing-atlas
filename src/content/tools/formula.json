@@ -1,0 +1,378 @@
+{
+  "id": "p169",
+  "rank": 135,
+  "features": {
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L46-L47",
+      "note": "Draws single, double and triple bonds and cycles bond order by clicking with the Solid Bond tool."
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L47-L48",
+      "note": "Dedicated tools draw wedged, hashed and wavy bonds, and clicking a wedge flips its direction."
+    },
+    "double-bond-side": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/src/app.rs#L1356-L1361",
+      "note": "Clicking a double bond with the double-bond tool cycles placement across Auto, Center, Right and Left."
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/README.md#L36",
+      "note": "Includes 3- to 8-membered rings, benzene and cyclohexane chairs with press-and-hold preview."
+    },
+    "conformers": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L94",
+      "note": "Provides cyclohexane chair tools and a Sugar Builder that draws Haworth projections and ring conformers."
+    },
+    "chains": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L54",
+      "note": "Dragging with the chain tool creates a zig-zag chain while displaying the atom count."
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L91-L93",
+      "note": "Built-in libraries cover amino acids, aromatics, conformers, cycloalkanes, sugars, nucleic bases and nucleotides."
+    },
+    "abbreviations": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L57-L59",
+      "note": "Recognizes group labels such as CO2Me, NHBoc and PPh3 chemically and expands them with Expand Label."
+    },
+    "atom-labels": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L78",
+      "note": "Sets arbitrary labels, formal charges and isotopes such as 13C, 15N, 2H and 18O on atoms."
+    },
+    "radicals": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L73",
+      "note": "Places radical dots on atoms alongside formal charge signs."
+    },
+    "keyboard-drawing": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L98",
+      "note": "Pointing at an atom or bond and pressing a hotkey changes labels, adds substituents or fuses rings."
+    },
+    "selection-tools": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L153-L164",
+      "note": "Lasso and Marquee selections support moving, rotating, flipping and scaling."
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/README.md#L40-L41",
+      "note": "Provides 56 arrow styles including forward, balanced and unbalanced equilibrium, retrosynthetic and hollow arrows."
+    },
+    "mechanism-arrows": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/README.md#L41",
+      "note": "Includes curved electron-pushing arrows and half-headed arrows."
+    },
+    "reaction-data": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/src/formats.rs#L1901-L1903",
+      "note": "Splits structures across reaction arrows into reactants and products when reading and writing RXN files."
+    },
+    "rich-text": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L171-L173",
+      "note": "Captions support font size, bold, italic, underline, alignment, subscripts, superscripts and formula formatting."
+    },
+    "shapes": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L178-L179",
+      "note": "Provides geometric shapes, boxes, ellipses and brackets around selections."
+    },
+    "align": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L165-L166",
+      "note": "Aligns selected objects by edges or centers and distributes them evenly or by fixed gaps."
+    },
+    "groups": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L167",
+      "note": "Groups and ungroups objects so they move together, preserving groups in CDX and CDXML."
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L81-L82",
+      "note": "Clean Up Structure regularizes bond lengths and angles for selected structures or the whole drawing."
+    },
+    "journal-styles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/README.md#L83-L86",
+      "note": "Includes 22 built-in styles including ACS 1996, Wiley, Nature Research and RSC formats."
+    },
+    "custom-styles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/src/app.rs#L3499-L3502",
+      "note": "Loads and reapplies saved bond and font settings from another CDX, CDXML or CTP stationery file."
+    },
+    "color": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L181-L182",
+      "note": "Colors selected objects from a color wheel, RGB or hex values, or by element."
+    },
+    "pages": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L195-L196",
+      "note": "Controls paper size, orientation and margins on the canvas, while separate documents open in individual windows rather than multipage files."
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L84-L85",
+      "note": "Check Structure counts atoms with excessive bonds and marks them with a red box."
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/README.md#L141-L142",
+      "note": "Computes R/S and E/Z stereodescriptors from drawn structures when generating systematic IUPAC names."
+    },
+    "formula-mass": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L202-L203",
+      "note": "Computes molecular formula, exact mass, molecular weight and elemental analysis for the drawing or selection."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/README.md#L100-L101",
+      "note": "Calculates ion isotopic distributions as an m/z list and predicted mass spectrum with a peak table."
+    },
+    "properties": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/README.md#L103-L104",
+      "note": "Estimates log P, polar surface area, boiling and melting points, H-bond donors and acceptors, and rotatable bonds."
+    },
+    "name-to-structure": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L223",
+      "note": "Converts systematic and common names in English and Russian into structures offline."
+    },
+    "structure-to-name": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/README.md#L139-L140",
+      "note": "Generates systematic IUPAC names offline for organic structures, organometallics and phosphines, plus eight localized name languages."
+    },
+    "nmr-prediction": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/README.md#L111-L112",
+      "note": "Predicts 1H, 13C, 19F, 31P and 15N chemical shifts, multiplicities and coupling constants offline with peak-to-atom highlighting."
+    },
+    "markush": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L61-L63",
+      "note": "Supports variable attachment points across ring atoms. General R-group tables and atom lists are unconfirmed."
+    },
+    "biomolecules": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/README.md#L175-L177",
+      "note": "Handles protein, DNA and RNA sequences, FASTA import, cyclic and D-amino-acid peptides, and HELM-style monomer shapes."
+    },
+    "cdxml": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L282",
+      "note": "Opens and saves CDXML files and preserves unrecognized CDXML data on save."
+    },
+    "cdx": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L282",
+      "note": "Opens and saves binary CDX files and preserves unrecognized CDX data on save."
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L283-L284",
+      "note": "Opens and saves Molfile and SDfile formats."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L283",
+      "note": "Opens and saves V3000 Molfiles and RXN files."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/src/formats.rs#L1867-L1872",
+      "note": "Splits SD files on $$$$ delimiters and merges multiple records side by side on the canvas."
+    },
+    "smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L284",
+      "note": "Opens, pastes, copies and saves SMILES strings."
+    },
+    "rxn": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L283",
+      "note": "Opens and saves MDL RXN V2000 and V3000 files."
+    },
+    "svg-export": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L285",
+      "note": "Exports drawings and predicted NMR spectra as vector SVG."
+    },
+    "pdf-export": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L285",
+      "note": "Exports drawings and predicted NMR spectra as vector PDF."
+    },
+    "transparent-png": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/src/export.rs#L369",
+      "note": "Image export writes every pixel with full opacity alpha 255 rather than a transparent background."
+    },
+    "editable-images": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L288",
+      "note": "Exported PNG, SVG and PDF files cannot be reopened for editing. Only clipboard pictures carry embedded CDXML for pasting back."
+    },
+    "office": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md#L304-L305",
+      "note": "Structures copied into Word and PowerPoint carry embedded data on macOS and Windows, and Windows also supports double-click object editing."
+    },
+    "office-ole": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/README.md#L207-L208",
+      "note": "On Windows, pasted structures act as OLE objects in Word, PowerPoint, Excel and LibreOffice that reopen in Formula on double-click."
+    }
+  },
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "formula",
+  "name": "Formula",
+  "tierReason": null,
+  "summary": "An offline Rust and egui desktop editor for chemical structures, reaction schemes and biopolymers, with built-in IUPAC naming and NMR prediction. It reads and writes CDX, CDXML, MOL, SDF, RXN, CML, SMILES and FASTA without external chemistry libraries.",
+  "website": "https://github.com/Komnin1/formula",
+  "repo": "https://github.com/Komnin1/formula",
+  "docs": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md",
+  "vendor": "Arkadiy Bazhin",
+  "license": {
+    "kind": "open-source",
+    "spdx": "MIT",
+    "text": "MIT",
+    "source": "https://github.com/Komnin1/formula/blob/v0.0.209/LICENSE"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/Komnin1/formula/blob/v0.0.209/README.md"
+  },
+  "platforms": {
+    "macos": true,
+    "windows": true,
+    "linux": true,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "egui with native SVG, PDF, EPS and EMF writers and resvg rasterization",
+    "chemistry": "Original Rust implementation",
+    "ui": "Rust with egui and eframe 0.37.0",
+    "source": "https://github.com/Komnin1/formula/blob/v0.0.209/Cargo.toml"
+  },
+  "languages": [
+    "Rust"
+  ],
+  "caveats": [
+    "RDKit read 11 molecules from the publisher sample Examples.cdxml at v0.0.209, including caffeine and a cholesterol structure with all eight stereocenters unassigned. The application itself was not run.",
+    "The publisher notes that some binary CDX style tags are best guesses and that NMR shifts rely on increment rules fitted to about 23,000 published spectra.",
+    "Interface translations and localized compound names outside English and Russian have not been checked by native speakers."
+  ],
+  "references": [
+    "https://github.com/Komnin1/formula/blob/v0.0.209/examples/Examples.cdxml",
+    "https://github.com/Komnin1/formula/releases/tag/v0.0.209",
+    "https://github.com/Komnin1/formula/blob/v0.0.209/README.md",
+    "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md",
+    "https://github.com/Komnin1/formula/blob/v0.0.209/Cargo.toml",
+    "https://github.com/Komnin1/formula/blob/v0.0.209/THIRD-PARTY.md"
+  ],
+  "builtOn": {
+    "relation": "original",
+    "editor": null,
+    "libraries": [],
+    "source": "https://github.com/Komnin1/formula/blob/v0.0.209/README.md",
+    "note": "Written from scratch in Rust without third-party chemistry libraries. CDX and CDXML support follows publicly documented specifications."
+  },
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": [],
+    "source": "https://github.com/Komnin1/formula/blob/v0.0.209/THIRD-PARTY.md",
+    "notice": "https://github.com/Komnin1/formula/blob/v0.0.209/THIRD-PARTY-LICENSES.txt"
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "0.0.209",
+    "date": "2026-12-29",
+    "source": "https://github.com/Komnin1/formula/releases/tag/v0.0.209",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/Komnin1/formula",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-11-23",
+    "commits": 140,
+    "contributors": 1,
+    "pushedAt": "2026-12-29T06:09:04Z",
+    "archived": false
+  }
+}

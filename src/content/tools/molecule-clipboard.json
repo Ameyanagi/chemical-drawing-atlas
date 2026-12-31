@@ -2,7 +2,7 @@
   "id": "p87",
   "slug": "molecule-clipboard",
   "name": "Molecule Clipboard",
-  "rank": 59,
+  "rank": 60,
   "tier": "alternative",
   "tierReason": "Its JSME structure-input editor and RDKit inspector export individual structures rather than compose publication drawing documents.",
   "summary": "Browser tool for drawing, editing, inspecting, and sharing individual molecules.",

@@ -2,7 +2,7 @@
   "id": "p09",
   "slug": "medchem-designer",
   "name": "MedChem Designer",
-  "rank": 153,
+  "rank": 189,
   "tier": "related",
   "tierReason": "It focuses on molecular sketching and ADMET prediction, while public documentation does not establish ChemDraw-style publication document production.",
   "summary": "A molecular sketcher for designing compounds and predicting selected ADMET properties.",

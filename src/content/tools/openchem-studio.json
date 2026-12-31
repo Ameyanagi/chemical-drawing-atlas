@@ -1,6 +1,6 @@
 {
   "id": "p153",
-  "rank": 88,
+  "rank": 94,
   "features": {
     "smiles": {
       "status": "partial",
@@ -182,7 +182,8 @@
         "input": "smiles",
         "image": "evidence/openchem-studio/threed.png",
         "note": "The model rotated in depth. The MOL check covers the linked structure.",
-        "structure": "match"
+        "structure": "match",
+        "coordinateCheck": "match"
       }
     ],
     "canvas": "evidence/openchem-studio/canvas.webp",

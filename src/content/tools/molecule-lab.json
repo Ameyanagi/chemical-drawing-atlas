@@ -555,7 +555,8 @@
         "input": "lookup",
         "image": "evidence/molecule-lab/threed.png",
         "note": "Find 3D loaded the rotatable PubChem cholesterol model after local generation timed out.",
-        "structure": "match"
+        "structure": "match",
+        "coordinateCheck": "match"
       }
     ],
     "canvas": "evidence/molecule-lab/canvas.webp",

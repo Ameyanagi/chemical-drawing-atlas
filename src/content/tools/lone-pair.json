@@ -532,7 +532,8 @@
         "input": "smiles",
         "image": "evidence/lone-pair/threed.png",
         "note": "The 3D viewer generated a cholesterol conformer. The key checks its 74-atom SDF export.",
-        "structure": "match"
+        "structure": "match",
+        "coordinateCheck": "match"
       }
     ],
     "canvas": "evidence/lone-pair/canvas.webp",

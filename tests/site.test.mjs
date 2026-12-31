@@ -98,6 +98,105 @@ test('Related tools keep drawings outside the feature comparison', () => {
   for (const tool of related) assert.deepEqual(tool.features, {}, tool.name);
 });
 
+test('The homepage links to every profile and only compared tools appear in the picker', async () => {
+  const home = await fs.readFile(path.join(root, 'index.html'), 'utf8');
+  const compare = await fs.readFile(path.join(root, 'compare/index.html'), 'utf8');
+  const linked = new Set(Array.from(home.matchAll(/href="[^"]*\/tools\/([^/"]+)\/"/g), (match) => match[1]));
+  const picker = Array.from(compare.matchAll(/<input type="checkbox" value="([^"]+)"/g), (match) => match[1]);
+  assert.deepEqual(picker.sort(), tools.filter((tool) => tool.tier !== 'related').map((tool) => tool.slug).sort());
+  const watchlist = JSON.parse(await fs.readFile('src/data/watchlist.json', 'utf8'));
+  const pending = new Set(watchlist.map((item) => item.url));
+  for (const tool of tools) {
+    assert(linked.has(tool.slug), tool.name);
+    assert(!pending.has(tool.website) && !pending.has(tool.repo), tool.name);
+    if (tool.tier !== 'related') continue;
+    const page = await fs.readFile(path.join(root, 'tools', tool.slug, 'index.html'), 'utf8');
+    assert(page.includes('kept out of the feature comparison'), tool.name);
+    assert(!page.includes(`0 of ${features.length} checklist features`), tool.name);
+  }
+});
+
+test('The December editor survey links all 43 results to their published profiles', async () => {
+  const survey = await fs.readFile('evidence/editor-survey-2026-12-31.csv', 'utf8');
+  const entries = Array.from(survey.matchAll(/,(p\d+),([a-z]+),https:\/\/atlas\.reshiki\.com\/tools\/([a-z0-9-]+)\/\r?$/gm));
+  assert.equal(new Set(entries.map(([, id]) => id)).size, 43);
+  for (const [, id, tier, slug] of entries) {
+    const tool = tools.find((entry) => entry.id === id);
+    assert.equal(tool?.slug, slug, id);
+    assert.equal(tool.tier, tier, slug);
+    if (tier !== 'related') assert(Object.keys(tool.features).length > 0, slug);
+  }
+});
+
+test('Survey drawings retain format failures and stereo warnings alongside identity checks', () => {
+  const bySlug = new Map(tools.map((tool) => [tool.slug, tool]));
+  const studio = bySlug.get('chemstudio-workbench');
+  assert.equal(studio.features['mol-v3000'].status, 'partial');
+  for (const capture of studio.hands.captures.filter((item) => item.fixture !== 'simple')) {
+    assert.equal(capture.structure, 'stereo');
+    assert.match(capture.note, /mixture \(AND\)/);
+  }
+  const preset = bySlug.get('skeletal-studio').hands.captures.find((capture) => capture.fixture === 'simple');
+  assert(preset.image && preset.result === 'failed' && preset.structure === null);
+  const hexa = bySlug.get('hexadraw');
+  assert.equal(hexa.features['svg-export'].status, 'partial');
+  for (const capture of hexa.hands.captures.filter((item) => item.fixture !== 'threed')) {
+    assert.match(capture.image, /\.png$/);
+  }
+  assert.equal(bySlug.get('bime').features.smarts.status, 'partial');
+  const chemica = bySlug.get('chemica');
+  assert.equal(chemica.hands.testedVersion, '0.11.2');
+  assert.equal(chemica.features.smarts.status, 'partial');
+  assert.equal(chemica.features.smarts.evidence, 'tested');
+  assert.deepEqual(chemica.hands.captures.map((capture) => capture.structure), ['match', 'match', 'match']);
+  assert.equal(bySlug.get('chemeditor-quangtran').features.smarts.evidence, 'tested');
+});
+
+test('3D coordinate results trace back to the audited export for the same run', async () => {
+  const checks = JSON.parse(await fs.readFile('evidence/coordinate-checks.json', 'utf8'));
+  const { threed } = JSON.parse(await fs.readFile('evidence/fixtures/index.json', 'utf8'));
+  for (const tool of tools) {
+    const check = checks[tool.id];
+    const captures = tool.hands?.captures ?? [];
+    const checked = captures.filter((capture) => capture.coordinateCheck);
+    if (!check) {
+      assert.equal(checked.length, 0, tool.name);
+      continue;
+    }
+    assert.equal(checked.length, 1, tool.name);
+    assert.equal(checked[0].fixture, 'threed', tool.name);
+    assert.equal(check.testedOn, tool.hands.testedOn, tool.name);
+    const version = tool.hands.testedVersion;
+    if (version?.endsWith('…')) assert(check.testedVersion.startsWith(version.slice(0, -1)), tool.name);
+    else assert.equal(check.testedVersion, version, tool.name);
+    assert(Object.keys(check.sha256).length > 0, tool.name);
+    for (const digest of Object.values(check.sha256)) assert.match(digest, /^[0-9a-f]{64}$/, tool.name);
+    const result = check.inchiKey === threed.inchiKey ? 'match'
+      : check.inchiKey.slice(0, 14) === threed.inchiKey.slice(0, 14) ? 'stereo' : 'mismatch';
+    assert.equal(checked[0].coordinateCheck, result, tool.name);
+  }
+});
+
+test('Profiles, gallery and zoom distinguish linked records from 3D coordinates', async () => {
+  const gallery = await fs.readFile(path.join(root, 'drawings/index.html'), 'utf8');
+  for (const [slug, check, label] of [
+    ['reshiki', undefined, 'exported molecular record matched, 3D coordinates not checked'],
+    ['bondsmith', 'stereo', 'exported molecular record matched, 3D coordinates gave different stereochemistry'],
+    ['chemica', 'match', 'molecular identity matched in the record and from 3D coordinates'],
+    ['ketcher', 'match', 'stereochemistry changed in export, molecular identity matched from 3D coordinates'],
+  ]) {
+    const tool = tools.find((item) => item.slug === slug);
+    const model = tool.hands.captures.find((capture) => capture.fixture === 'threed');
+    assert.equal(model.structure, slug === 'ketcher' ? 'stereo' : 'match', slug);
+    assert.equal(model.coordinateCheck, check, slug);
+    const page = await fs.readFile(path.join(root, 'tools', slug, 'index.html'), 'utf8');
+    assert(page.toLowerCase().includes(label.toLowerCase()), slug);
+    const tile = gallery.split('<a ').find((link) => link.split('</a>')[0].includes(model.image));
+    assert(tile?.includes(`>${label}</p>`), slug);
+    assert(tile.match(/data-zoom-caption="([^"]+)"/)?.[1].includes(label), slug);
+  }
+});
+
 test('The comparison table starts with the chosen tools', async () => {
   const compare = await fs.readFile(path.join(root, 'compare/index.html'), 'utf8');
   const checked = [...compare.matchAll(/<input type="checkbox" value="([^"]+)" checked/g)].map((match) => match[1]).sort();

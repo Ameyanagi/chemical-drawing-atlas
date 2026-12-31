@@ -512,7 +512,8 @@
         "input": "smiles",
         "image": "evidence/formchem/threed.png",
         "note": "The 74-atom SDF from the conformer panel matched the reference key.",
-        "structure": "match"
+        "structure": "match",
+        "coordinateCheck": "match"
       }
     ],
     "canvas": "evidence/formchem/canvas.webp",

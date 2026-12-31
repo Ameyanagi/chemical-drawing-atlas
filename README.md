@@ -38,6 +38,8 @@ bun run test    # generated pages and internal links
 | `scripts/evidence/overrides.json` | Hand-written corrections applied last |
 | `evidence/versions.json` | Dated release checks, including unnumbered and historical builds |
 | `evidence/repositories.json` | Dated GitHub counts and the last verified statistics for unavailable projects |
+| [3D coordinate checks](evidence/coordinate-checks.json) | Source file hashes and molecular identities recovered from cholesterol coordinates |
+| [Editor survey](evidence/EDITOR-SURVEY-2026-12-31.md) | [43 profiles and their sources](evidence/editor-survey-2026-12-31.csv), comparison scope, exchange tests and stereo warnings |
 | `evidence/*.md` | The brief for each research and capture pass |
 | `evidence/perf.json` | Measured startup and page size |
 | `src/content/tools/*.json` | Generated records the site reads |
@@ -60,6 +62,13 @@ bun run check && bun run build && bun run test
 ```
 
 For an incremental update, include a new memory reading in the run manifest's `memory` field only if it was measured during that run. Older readings and retained screenshots keep their original attribution.
+
+To check a saved cholesterol model, run the coordinate check before merging its capture. Pass one 3D MOL, SDF or XYZ export per run. The script updates only the supplied runs and uses the first model in a multi-record SDF. The merge checks the file hashes when replacing a capture. A metadata refresh can reuse the dated results without the local files.
+
+```sh
+uv run scripts/evidence/check-coordinates.py evidence/raw/p143/threed-out.xyz
+uv run scripts/evidence/merge.py --refresh p143
+```
 
 ChemDraw is published as exported drawings only, because its license restricts republishing its interface and bundled images. `scripts/check-content.mjs` enforces this and the first and second listing positions.
 

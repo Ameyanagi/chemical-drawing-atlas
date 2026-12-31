@@ -2,7 +2,7 @@
   "id": "p139",
   "slug": "ketcherails",
   "name": "Ketcherails (ketcher-rails)",
-  "rank": 71,
+  "rank": 74,
   "tier": "embeddable",
   "tierReason": "It is a Rails engine for embedding a structure editor in applications, with host-managed templates and server chemistry services.",
   "summary": "A Rails component for embedding a 2D chemical structure editor with templates and server chemistry services.",

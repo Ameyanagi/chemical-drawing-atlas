@@ -2,7 +2,7 @@
   "id": "p52",
   "slug": "ferrum-chemical-forge",
   "name": "Ferrum Chemical Forge",
-  "rank": 92,
+  "rank": 98,
   "tier": "alternative",
   "tierReason": "A standalone 2D chemical document editor provides structure and reaction authoring, annotations, and vector SVG/PDF export.",
   "summary": "Pre-alpha desktop editor for drawing chemical structures, composing reaction documents, and exporting vector figures.",

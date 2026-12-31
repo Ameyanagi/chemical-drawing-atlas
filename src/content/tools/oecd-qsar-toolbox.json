@@ -1,0 +1,70 @@
+{
+  "id": "p195",
+  "rank": 195,
+  "features": {},
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "oecd-qsar-toolbox",
+  "name": "OECD QSAR Toolbox",
+  "tierReason": "The editor supplies input and search filters for chemical assessment. We did not establish a standalone publication figure workflow.",
+  "summary": "Draw target structures and author SMARTS subfragment searches in the Input module of the QSAR Toolbox.",
+  "website": "https://qsartoolbox.org/",
+  "repo": null,
+  "docs": "https://qsartoolbox.org/features/input/",
+  "vendor": "OECD and ECHA",
+  "license": {
+    "kind": "free",
+    "spdx": null,
+    "text": "Free to use. See the distributor’s terms.",
+    "source": "https://qsartoolbox.org/download/"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://qsartoolbox.org/"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": true,
+    "linux": false,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": false
+  },
+  "engine": {
+    "rendering": null,
+    "chemistry": null,
+    "ui": null,
+    "source": "https://qsartoolbox.org/features/input/"
+  },
+  "languages": [],
+  "caveats": [],
+  "references": [
+    "https://qsartoolbox.org/features/input/",
+    "https://qsartoolbox.org/download/",
+    "https://qsartoolbox.org/"
+  ],
+  "builtOn": null,
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "related",
+  "version": {
+    "name": "4.9.1",
+    "date": null,
+    "source": "https://qsartoolbox.org/download/",
+    "note": "Version on the public installer page.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": null
+}

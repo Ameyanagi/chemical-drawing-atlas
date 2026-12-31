@@ -5,7 +5,7 @@ import Mark from '../../components/Mark.astro';
 import Canvas from '../../components/Canvas.astro';
 import Thumb from '../../components/Thumb.astro';
 import { href } from '../../lib/paths';
-import { canvasImage, captureOf, coverage, featureCheckLabel, featureOf, firstCommit, hasDrawingEvidence, historyLabel, features, formatBytes, groups, inputNote, isTested, licenseNames, loadTools, mainLanguage, molecules, otherLanguages, planTag, plansLabel, platformNames, portedLabel, proofOf, reliesOn, rendererLabel, shotProvenance, shotZoom, starsLabel, structureNotes, testedVersion, thirdPartySummary, type Tool } from '../../lib/tools';
+import { canvasImage, captureCheckText, captureOf, coverage, featureCheckLabel, featureOf, firstCommit, hasDrawingEvidence, historyLabel, features, formatBytes, groups, inputNote, isTested, licenseNames, loadTools, mainLanguage, molecules, otherLanguages, planTag, plansLabel, platformNames, portedLabel, proofOf, reliesOn, rendererLabel, shotProvenance, shotZoom, starsLabel, testedVersion, thirdPartySummary, type Tool } from '../../lib/tools';
 
 export async function getStaticPaths() {
   const tools = await loadTools();
@@ -44,7 +44,7 @@ const drawnWith = testedOn ? (shownVersion?.includes(testedOn) ? shownVersion : 
 // Without an image the note is already the tile's placeholder, so only the input and key check are added.
 const drawingNotes = (capture: NonNullable<ReturnType<typeof captureOf>>) => [
   capture.input && sentence(capital(inputNote(capture.input))),
-  sentence(capture.structure ? capital(structureNotes[capture.structure]) : 'No key result'),
+  sentence(capital(captureCheckText(capture) ?? 'No key result')),
   capture.image && capture.note && sentence(capture.note),
 ].filter(Boolean).join(' ');
 const hasNotes = (capture: ReturnType<typeof captureOf>) => Boolean(capture?.image || capture?.structure);
@@ -90,7 +90,8 @@ const sourceLabel = (source: string) => (source.startsWith('help:') ? 'Built-in 
     <h1 class="text-5xl">{tool.name}</h1>
     <p class="lede mt-3">{tool.summary}</p>
     <p class="mt-4 flex flex-wrap gap-x-5">{links.map(([label, url]) => <a href={url ?? undefined}>{label}</a>)}</p>
-    <p class="text-muted mt-3">{licenseNames[tool.license.kind]}. {coverage(tool)} of {features.length} checklist features confirmed.</p>
+    <p class="text-muted mt-3">{licenseNames[tool.license.kind]}. {tool.tier === 'related' ? 'Related tool, kept out of the feature comparison.' : `${coverage(tool)} of ${features.length} checklist features fully or partly confirmed.`}</p>
+    {tool.tier === 'related' && tool.tierReason && <p class="mt-3 max-w-[66ch]">{tool.tierReason}</p>}
   </section>
 
   {tool.video && (
@@ -152,7 +153,6 @@ const sourceLabel = (source: string) => (source.startsWith('help:') ? 'Built-in 
       ))}
     </dl>
     {tool.caveats.length > 0 && <ul class="mt-5 max-w-[66ch] list-disc pl-5">{tool.caveats.map((item) => <li>{item}</li>)}</ul>}
-    {tool.tierReason && tool.tier === 'related' && <p class="mt-5 max-w-[66ch]">{tool.tierReason}</p>}
   </section>
 
   {shots.length > 0 && (

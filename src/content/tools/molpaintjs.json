@@ -1,0 +1,251 @@
+{
+  "id": "p162",
+  "rank": 112,
+  "features": {
+    "mol-sdf": {
+      "status": "yes",
+      "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/README.md",
+      "note": "Read V2000 MOL and wrote matching V2000 and V3000 files. SDF was not tested.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/molpaintjs/f-mol-sdf.webp",
+        "caption": "Read V2000 MOL and wrote matching V2000 and V3000 files. SDF was not tested."
+      }
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/README.md",
+      "note": "The V3000 writer retained both structures with the supplied coordinates.",
+      "evidence": "tested"
+    },
+    "ts-api": {
+      "status": "yes",
+      "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/README.md",
+      "note": "Loaded the fixtures with setDrawingMDL and read both MDL formats through the JavaScript API.",
+      "evidence": "tested"
+    },
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/src/Widget.js",
+      "note": "Toolbar exposes dedicated single, double and triple bond drawing tools."
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/src/Widget.js",
+      "note": "Toolbar exposes solid wedge, hashed wedge and wavy bond tools."
+    },
+    "rings": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/src/MolPaintJS.js",
+      "note": "Ships default benzene, cyclohexane and cyclopentane ring templates."
+    },
+    "chains": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/src/Widget.js",
+      "note": "Includes a dedicated chain drawing tool."
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/README.md",
+      "note": "Supports a configurable set of template molecules loaded from MOL files and icons."
+    },
+    "atom-labels": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/README.md",
+      "note": "Supports element selection, formal charge tools and isotopic composition editing."
+    },
+    "radicals": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/README.md",
+      "note": "Allows defining singlet, doublet and triplet electronic radical states."
+    },
+    "selection-tools": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/docs/help/index.html",
+      "note": "Pointer tool supports rectangular selection, translation and rotation without lasso selection, flip or resize."
+    },
+    "align": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/src/AlignmentTool.js",
+      "note": "Aligns selected objects along edges or centers and distributes them horizontally or vertically."
+    },
+    "formula-mass": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/src/AnalysisTool.js",
+      "note": "Analysis dialog computes molecular formula, average mass and exact mass."
+    },
+    "rxn": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/src/MolPaintJS.js",
+      "note": "Exposes MDL V3000 RXN writing via getMDLv3000RXN alongside RXN parsing."
+    },
+    "editable-images": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/ipb-halle/MolPaintJS/releases/tag/v0.4.0",
+      "note": "The release archive includes meta-png.umd.js for PNG metadata and reloading. We could not confirm the helper on the hosted demo."
+    },
+    "embed": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/README.md",
+      "note": "Embeds as an editor or read-only viewer via one molpaint.js script tag and newContext initialization."
+    }
+  },
+  "hands": {
+    "testedVersion": "0.4.0",
+    "testedOn": "2026-12-31",
+    "platform": "Chromium on macOS 27.0.1, Apple M1",
+    "route": "hosted",
+    "artifact": "https://ipb-halle.github.io/MolPaintJS/",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "mol",
+        "image": "evidence/molpaintjs/simple.png",
+        "note": "The V2000 and V3000 API outputs both matched.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "mol",
+        "image": "evidence/molpaintjs/complex.png",
+        "note": "Supplied coordinates. Both outputs matched. V3000 had no explicit stereo collection.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": null,
+        "image": null,
+        "note": "No rotatable cholesterol view verified.",
+        "structure": null
+      }
+    ],
+    "canvas": "evidence/molpaintjs/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": []
+  },
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "molpaintjs",
+  "name": "MolPaintJS",
+  "tierReason": null,
+  "summary": "A pure HTML5 and JavaScript embeddable molecule editor and viewer plugin from IPB Halle supporting MDL V2000 and V3000 MOL and RXN formats, configurable templates and editable PNG images.",
+  "website": "https://ipb-halle.github.io/MolPaintJS/",
+  "repo": "https://github.com/ipb-halle/MolPaintJS",
+  "docs": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/README.md",
+  "vendor": "Leibniz Institute of Plant Biochemistry",
+  "license": {
+    "kind": "open-source",
+    "spdx": "Apache-2.0",
+    "text": "Apache-2.0",
+    "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/LICENSE"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/README.md"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": false,
+    "linux": false,
+    "web": true,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "HTML5 Canvas",
+    "chemistry": "Native JavaScript CTAB parser and writers",
+    "ui": "Vanilla JavaScript",
+    "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/README.md"
+  },
+  "languages": [
+    "JavaScript"
+  ],
+  "caveats": [
+    "The GitHub Pages deployment is newer than the v0.4.0 release tag while still reporting version 0.4.0.",
+    "The 0.4.0 archive includes reaction roles, a V3000 RXN writer and Meta-PNG support. The hosted demo did not serve the standalone PNG helper at the paths checked."
+  ],
+  "references": [
+    "https://ipb-halle.github.io/MolPaintJS/",
+    "https://github.com/ipb-halle/MolPaintJS/releases/tag/v0.4.0",
+    "https://github.com/ipb-halle/MolPaintJS/actions/runs/22768063429/job/66041193513",
+    "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/README.md",
+    "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/LICENSE",
+    "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/NOTICE",
+    "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/docs/help/index.html",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md",
+    "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/docs/index.html#L23-L26",
+    "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/src/Context.js"
+  ],
+  "builtOn": {
+    "relation": "original",
+    "editor": null,
+    "libraries": [
+      "Meta-PNG"
+    ],
+    "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/NOTICE",
+    "note": "The distribution supplies Meta-PNG as a separate helper for storing chemistry in PNG files. Formatting uses sprintf."
+  },
+  "appKind": {
+    "desktop": false,
+    "web": true
+  },
+  "embedding": {
+    "methods": [
+      "script tag"
+    ],
+    "package": null,
+    "limit": "Multiple instances can run on one page. Optional templates, icons and FontAwesome assets are hosted alongside molpaint.js.",
+    "how": "Include molpaint.js in the page and call molPaintJS.newContext on a container ID followed by init and setDrawing."
+  },
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": [],
+    "notice": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/NOTICE",
+    "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/NOTICE"
+  },
+  "tier": "embeddable",
+  "version": {
+    "name": "0.4.0",
+    "date": "2024-03-31",
+    "source": "https://github.com/ipb-halle/MolPaintJS/releases/tag/v0.4.0",
+    "note": "The running Info dialog and API report 0.4.0 on a deployment newer than that tag.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/ipb-halle/MolPaintJS",
+    "stars": 8,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2019-07-31",
+    "commits": 161,
+    "contributors": 2,
+    "pushedAt": "2026-05-28T03:31:08Z",
+    "archived": false
+  }
+}

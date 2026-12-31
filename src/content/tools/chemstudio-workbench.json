@@ -1,0 +1,198 @@
+{
+  "id": "p166",
+  "rank": 108,
+  "features": {
+    "smiles": {
+      "status": "yes",
+      "source": "https://chemstudio-workbench.vercel.app/",
+      "note": "Both inputs gave matching canonical SMILES. The canvas MOL added a stereo group.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemstudio-workbench/f-smiles.webp",
+        "caption": "Both inputs gave matching canonical SMILES. The canvas MOL added a stereo group."
+      }
+    },
+    "formula-mass": {
+      "status": "yes",
+      "source": "https://chemstudio-workbench.vercel.app/",
+      "note": "The analysis panel reported C₈H₁₀N₄O₂ and a molecular weight of about 194.19.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemstudio-workbench/f-formula-mass.webp",
+        "caption": "The analysis panel reported C₈H₁₀N₄O₂ and a molecular weight of about 194.19."
+      }
+    },
+    "mol-v3000": {
+      "status": "partial",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#why-a-matching-inchikey-can-miss-a-problem",
+      "note": "The V3000 output marked all 11 paclitaxel centers and all eight cholesterol centers as AND mixtures.",
+      "evidence": "tested"
+    },
+    "model-3d": {
+      "status": "yes",
+      "source": "https://chemstudio-workbench.vercel.app/",
+      "note": "Rotated cholesterol in the RDKit conformer viewer. The canvas stereo group needs review.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemstudio-workbench/f-model-3d.webp",
+        "caption": "Rotated cholesterol in the RDKit conformer viewer. The canvas stereo group needs review."
+      }
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/suvradeepdatta7-lab/Chemstudio/blob/a4959293024e66c048def9286e9799199baa8955/README.md#L68-L72",
+      "note": "The validation service checks syntax, valence and connectivity."
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/suvradeepdatta7-lab/Chemstudio/blob/a4959293024e66c048def9286e9799199baa8955/README.md#L68-L72",
+      "note": "The editor and conversion service read and write MOL and SDF."
+    },
+    "svg-export": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/suvradeepdatta7-lab/Chemstudio/blob/a4959293024e66c048def9286e9799199baa8955/README.md#L101-L104",
+      "note": "The project lists SVG among the drawing export formats."
+    },
+    "png-export": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/suvradeepdatta7-lab/Chemstudio/blob/a4959293024e66c048def9286e9799199baa8955/README.md#L101-L104",
+      "note": "The editor exports PNG. No print resolution is specified."
+    }
+  },
+  "hands": {
+    "testedVersion": "0.3",
+    "testedOn": "2026-12-31",
+    "platform": "Chromium on macOS 27.0.1, Apple M1",
+    "route": "hosted",
+    "artifact": "https://chemstudio-workbench.vercel.app/",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/chemstudio-workbench/simple.png",
+        "note": "The analysis SMILES and canvas V3000 file agreed.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/chemstudio-workbench/complex.png",
+        "note": "SMILES matched. The V3000 file grouped all 11 centers as a mixture (AND).",
+        "structure": "stereo"
+      },
+      {
+        "fixture": "threed",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/chemstudio-workbench/threed.png",
+        "note": "The analysis SMILES matched. The 2D MOL grouped all eight centers as a mixture (AND).",
+        "structure": "stereo"
+      }
+    ],
+    "canvas": "evidence/chemstudio-workbench/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": []
+  },
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "chemstudio-workbench",
+  "name": "ChemStudio (suvradeepdatta7-lab)",
+  "tierReason": null,
+  "summary": "A browser workbench that sends structures from a Ketcher editor to RDKit for validation, format conversion and property calculations.",
+  "website": "https://chemstudio-workbench.vercel.app/",
+  "repo": "https://github.com/suvradeepdatta7-lab/Chemstudio",
+  "docs": "https://github.com/suvradeepdatta7-lab/Chemstudio/blob/a4959293024e66c048def9286e9799199baa8955/README.md",
+  "vendor": "suvradeepdatta7-lab",
+  "license": {
+    "kind": "unclear",
+    "spdx": null,
+    "text": "No software license confirmed.",
+    "source": "https://github.com/suvradeepdatta7-lab/Chemstudio"
+  },
+  "price": {
+    "text": "Source available. No price listed.",
+    "source": "https://github.com/suvradeepdatta7-lab/Chemstudio"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": false,
+    "linux": false,
+    "web": true,
+    "ios": false,
+    "android": false,
+    "offline": false
+  },
+  "engine": {
+    "rendering": "Ketcher",
+    "chemistry": "RDKit",
+    "ui": "React",
+    "source": "https://github.com/suvradeepdatta7-lab/Chemstudio/blob/a4959293024e66c048def9286e9799199baa8955/README.md"
+  },
+  "languages": [
+    "JavaScript",
+    "Python"
+  ],
+  "caveats": [
+    "Separate from Zoho ChemStudio.",
+    "The analysis SMILES matched both chiral references. The canvas V3000 records put all 11 paclitaxel centers and all eight cholesterol centers into AND groups, which denote mixtures. InChIKey alone missed that difference."
+  ],
+  "references": [
+    "https://chemstudio-workbench.vercel.app/",
+    "https://github.com/suvradeepdatta7-lab/Chemstudio/tree/a4959293024e66c048def9286e9799199baa8955",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#why-a-matching-inchikey-can-miss-a-problem",
+    "https://github.com/suvradeepdatta7-lab/Chemstudio/blob/a4959293024e66c048def9286e9799199baa8955/README.md",
+    "https://github.com/suvradeepdatta7-lab/Chemstudio"
+  ],
+  "builtOn": {
+    "relation": "wrapper",
+    "editor": "Ketcher",
+    "libraries": [
+      "RDKit"
+    ],
+    "source": "https://github.com/suvradeepdatta7-lab/Chemstudio/blob/a4959293024e66c048def9286e9799199baa8955/README.md",
+    "note": "The project lists Ketcher 3.21.0 and a Python service for RDKit analysis."
+  },
+  "appKind": {
+    "desktop": false,
+    "web": true
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "0.3",
+    "date": null,
+    "source": "https://chemstudio-workbench.vercel.app/",
+    "note": "The running workbench identified itself as v0.3.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/suvradeepdatta7-lab/Chemstudio",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-25",
+    "commits": 10,
+    "contributors": 1,
+    "pushedAt": "2026-12-28T02:59:43Z",
+    "archived": false
+  }
+}

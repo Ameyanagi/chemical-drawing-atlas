@@ -1,0 +1,420 @@
+{
+  "id": "p174",
+  "rank": 132,
+  "features": {
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/02-drawing-basics.md#L18",
+      "note": "Switches bonds between single, double and triple order via tools and hover keys 1, 2 and 3."
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/frontend/src/components/toolbars/chem_tools/chemToolsCatalog.ts#L245-L295",
+      "note": "Toolbar catalog provides Solid Wedge, Hashed Wedge and Wavy stereo bond tools."
+    },
+    "special-bonds": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/frontend/src/components/toolbars/chem_tools/chemToolsCatalog.ts#L147-L156",
+      "note": "Toolbar catalog provides dative, quadruple and hydrogen/dotted bond tools."
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/frontend/src/components/toolbars/chem_tools/chemToolsCatalog.ts#L353-L361",
+      "note": "Toolbar provides dedicated benzene, cyclohexane, cyclopentadiene and 3- to 8-membered ring tools."
+    },
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/02-drawing-basics.md#L19",
+      "note": "Toggles between Kekule alternating bonds and aromatic rings using RDKit perception."
+    },
+    "conformers": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/frontend/src/components/toolbars/chem_tools/chemToolsCatalog.ts#L433-L442",
+      "note": "Toolbar includes left and right chair cyclohexane conformer tools."
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/python_api/README.md#L36",
+      "note": "Documents 30 template categories covering 868 vector figures."
+    },
+    "abbreviations": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/02-drawing-basics.md#L26",
+      "note": "Expands group abbreviations such as COOH, Boc, Fmoc, Ph and Ts into atoms and contracts selected groups back into labels."
+    },
+    "radicals": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/frontend/src/components/toolbars/chem_tools/chemToolsCatalog.ts#L654-L663",
+      "note": "Toolbar provides tools to place radical dots and lone pairs on atoms."
+    },
+    "keyboard-drawing": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/02-drawing-basics.md#L18",
+      "note": "Hovering over a bond lets keys 1, 2, 3, W and H change bond order or stereo style."
+    },
+    "perspective": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/frontend/src/components/toolbars/chem_tools/chemToolsCatalog.ts#L77-L80",
+      "note": "Toolbar includes a 3D Perspective Rotate tool on the canvas."
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/frontend/src/components/toolbars/chem_tools/chemToolsCatalog.ts#L516-L526",
+      "note": "Toolbar includes forward, dashed, failed, retrosynthetic, equilibrium and resonance arrows."
+    },
+    "reaction-cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/02-drawing-basics.md#L34",
+      "note": "Aligns reactants and products evenly along the reaction arrow baseline and centers condition text."
+    },
+    "mechanism-arrows": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/frontend/src/components/toolbars/chem_tools/chemToolsCatalog.ts#L546-L556",
+      "note": "Toolbar provides 2-electron curved arrows and 1-electron radical fishhooks."
+    },
+    "reaction-data": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-bridge/src/codec/rxn.rs#L167-L169",
+      "note": "Decodes reactant and product $MOL blocks from RXN files and encodes molecules on each side of the arrow."
+    },
+    "atom-mapping": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/02-drawing-basics.md#L36",
+      "note": "Performs automatic reaction atom mapping using RDKit maximum common substructure matching."
+    },
+    "orbitals": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/README.md#L24",
+      "note": "README lists molecular orbital primitives in chemdraw-plugins."
+    },
+    "rich-text": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/README.md#L18",
+      "note": "Supports character-level fonts, sizes, bold, italic, underline, colors, subscripts, superscripts and formula auto-formatting."
+    },
+    "shapes": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/README.md#L13",
+      "note": "Stores geometric shapes, polymer brackets and rich text annotations in the native .xcdx document."
+    },
+    "align": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/03-academic-formatting.md#L40",
+      "note": "Aligns selected objects along edges or centers and distributes them horizontally or vertically."
+    },
+    "groups": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/03-academic-formatting.md#L41",
+      "note": "Groups and ungroups selected objects with Cmd+G and Shift+Cmd+G."
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/README.md#L43",
+      "note": "Includes 2D Clean Up in chemdraw-algorithms."
+    },
+    "journal-styles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/03-academic-formatting.md#L22-L25",
+      "note": "Provides ACS Document 1996, RSC Standard, Nature Research, Wiley Publication and Science of Synthesis presets."
+    },
+    "color": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/03-academic-formatting.md#L32",
+      "note": "Colors molecules, arrows, frames and text using standard, CPK and journal palettes."
+    },
+    "tlc-tables": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/README.md#L24",
+      "note": "Includes TLC plate objects in chemdraw-plugins."
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/04-chemical-analysis.md#L20",
+      "note": "RDKit structure checking flags valence errors, aromatic anomalies, unassigned stereocenters and overlaps."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/02-drawing-basics.md#L20",
+      "note": "Assigns Absolute, OR (or1..n) and AND (&1..n) enhanced stereo groups in the inspector."
+    },
+    "formula-mass": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/04-chemical-analysis.md#L19",
+      "note": "Calculates molecular formula, molecular weight, exact mass and elemental analysis."
+    },
+    "properties": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/04-chemical-analysis.md#L19",
+      "note": "Calculates cLogP, TPSA and hydrogen-bond donor and acceptor counts."
+    },
+    "name-to-structure": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/02-drawing-basics.md#L43",
+      "note": "Converts typed chemical names or SMILES into structures from the inspector."
+    },
+    "structure-to-name": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-plugins/src/structure_analysis.rs#L240-L306",
+      "note": "Estimates simple names from atom counts and bond types. The carbon count can give a branched isomer a straight-chain name."
+    },
+    "nmr-prediction": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/04-chemical-analysis.md#L26",
+      "note": "Predicts 1H and 13C NMR chemical shifts with peak-to-atom highlighting in the inspector and NMR workbench plugin."
+    },
+    "markush": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/README.md#L24",
+      "note": "Includes Markush structure tools supporting R-Logic rules."
+    },
+    "polymers": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/README.md#L13",
+      "note": "Models SRU polymer brackets natively in the .xcdx document."
+    },
+    "enumeration": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/README.md#L24",
+      "note": "Enumerates Markush structures using R-Logic rules and exports the set to SDF."
+    },
+    "biomolecules": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/README.md#L24",
+      "note": "Builds peptide, nucleic acid and HELM sequences and reads and writes HELM notation."
+    },
+    "model-3d": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/04-chemical-analysis.md#L38",
+      "note": "Chem3D plugin shows rotatable ball-and-stick, wireframe and CPK models from RDKit ETKDGv3 conformers with geometry measurements."
+    },
+    "cdxml": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-codecs/src/convert.rs#L629",
+      "note": "Imports and exports CDXML through chemdraw-codecs."
+    },
+    "cdx": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-codecs/src/convert.rs#L630",
+      "note": "Imports and exports binary CDX through chemdraw-codecs."
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-codecs/src/convert.rs#L490",
+      "note": "Imports and exports MOL and SDF files through chemdraw-codecs."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-codecs/src/convert.rs#L490",
+      "note": "Imports and exports MDL Molfile V3000 through chemdraw-codecs."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-codecs/src/convert.rs#L509-L513",
+      "note": "Splits multi-record SD files on $$$$ and lays out each structure in a grid on the document."
+    },
+    "smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-codecs/src/convert.rs#L537",
+      "note": "Imports and exports SMILES through chemdraw-codecs."
+    },
+    "rxn": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-codecs/src/convert.rs#L587",
+      "note": "Imports and exports MDL RXN files through chemdraw-codecs."
+    },
+    "svg-export": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-render/src/xcdx_export.rs#L41",
+      "note": "Exports native vector SVG directly from XcdxDocument."
+    },
+    "pdf-export": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-render/src/xcdx_export.rs#L46",
+      "note": "Exports native vector PDF 1.4 directly from XcdxDocument."
+    },
+    "png-export": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/src-tauri/src/commands/workspace.rs#L817-L820",
+      "note": "Desktop PNG export renders at 300 dpi via tiny-skia."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/src-tauri/src/commands/workspace.rs#L817-L820",
+      "note": "Desktop PNG export passes transparent true when rendering PNG files."
+    },
+    "python-api": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/python_api/README.md#L3",
+      "note": "Documents the PyO3 chemdraw Python SDK for in-memory informatics and live desktop canvas control."
+    },
+    "cli": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-codecs/src/bin/xcdx.rs#L3-L4",
+      "note": "The xcdx CLI converts between XCDX, CDXML, MOL, SDF, SMILES, PNG, SVG and PDF without the GUI."
+    },
+    "plugins": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/05-plugin-development.md#L54",
+      "note": "Documents a .cdxpkg plugin format running in an Extism WebAssembly sandbox with workbench UI slots."
+    }
+  },
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "chemdraw-rs",
+  "name": "ChemDraw-RS",
+  "tierReason": null,
+  "summary": "A Rust and Tauri desktop chemistry CAD suite built around a native .xcdx document kernel, React 19 UI, PyO3 Python SDK and WebAssembly plugin architecture. It is independent from Revvity ChemDraw and delegates cheminformatics analysis to a persistent Python RDKit worker.",
+  "website": "https://github.com/map-A/chemdraw-rs",
+  "repo": "https://github.com/map-A/chemdraw-rs",
+  "docs": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/README.md",
+  "vendor": null,
+  "license": {
+    "kind": "open-source",
+    "spdx": "MIT OR Apache-2.0",
+    "text": "MIT OR Apache-2.0 in Cargo.toml and README. The root LICENSE file contains only the MIT license text.",
+    "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/Cargo.toml"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/README.md"
+  },
+  "platforms": {
+    "macos": true,
+    "windows": true,
+    "linux": true,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "chemdraw-render (Rust with tiny-skia, CoreText, fontdb, ab_glyph and native SVG and PDF emitters)",
+    "chemistry": "Rust algorithms and boundary codecs with a persistent Python RDKit worker in chemdraw-plugins",
+    "ui": "Tauri 2.0 with React 19 and TypeScript",
+    "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/Cargo.toml"
+  },
+  "languages": [
+    "Rust",
+    "TypeScript",
+    "Python"
+  ],
+  "caveats": [
+    "Independent open-source project unrelated to Revvity ChemDraw.",
+    "The README states that the repository has moved to low-frequency maintenance mode.",
+    "Cargo.toml and the README specify MIT OR Apache-2.0, while the root LICENSE file contains only the MIT text.",
+    "Release v0.0.1 packages macOS DMG, Windows EXE and MSI, and Linux AppImage and amd64 .deb binaries. The tagged build has not been run to verify packaged RDKit availability or file round trips."
+  ],
+  "references": [
+    "https://github.com/map-A/chemdraw-rs",
+    "https://github.com/map-A/chemdraw-rs/releases/tag/v0.0.1",
+    "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/README.md",
+    "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/Cargo.toml",
+    "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/02-drawing-basics.md",
+    "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/03-academic-formatting.md",
+    "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/04-chemical-analysis.md",
+    "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/python_api/README.md"
+  ],
+  "builtOn": {
+    "relation": "original",
+    "editor": null,
+    "libraries": [
+      "RDKit"
+    ],
+    "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-plugins/src/rdkit_engine.rs",
+    "note": "Independent Rust and Tauri editor unrelated to Revvity ChemDraw. The chemdraw-plugins crate runs a persistent Python RDKit worker for cheminformatics tasks."
+  },
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": {
+    "origin": "original",
+    "name": "chemdraw-render",
+    "language": "Rust",
+    "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-render/src/lib.rs#L1-L8"
+  },
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": [
+      {
+        "name": "RDKit",
+        "license": "BSD-3-Clause",
+        "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-plugins/src/rdkit_engine.rs"
+      }
+    ],
+    "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/Cargo.toml",
+    "notice": null
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "0.0.1",
+    "date": "2026-12-27",
+    "source": "https://github.com/map-A/chemdraw-rs/releases/tag/v0.0.1",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/map-A/chemdraw-rs",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-10-06",
+    "commits": 116,
+    "contributors": 4,
+    "pushedAt": "2026-12-27T04:36:46Z",
+    "archived": false
+  }
+}

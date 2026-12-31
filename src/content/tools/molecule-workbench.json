@@ -1,0 +1,332 @@
+{
+  "id": "p177",
+  "rank": 152,
+  "features": {
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L38-L39",
+      "note": "Draws and changes single, double and triple bonds by dragging or clicking."
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/docs/product-features.md#L20",
+      "note": "Supports solid wedge, hashed wedge and wavy bond depictions."
+    },
+    "double-bond-side": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/src/editor/chemical-editor.ts#L744",
+      "note": "Inspector controls set double-bond placement to default, center, left or right."
+    },
+    "rings": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L39",
+      "note": "Provides benzene and six-membered ring tools. Dedicated tools for other ring sizes are unconfirmed."
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L33",
+      "note": "Includes a searchable molecule preview template library."
+    },
+    "abbreviations": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L46",
+      "note": "Expands defined abbreviations one level or recursively to real atoms and collapses connected selections back into editable abbreviations."
+    },
+    "atom-labels": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L41",
+      "note": "Edits all 118 elements, formal charges, isotopes and explicit hydrogen policies."
+    },
+    "radicals": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L41",
+      "note": "Edits radical spin states on atoms."
+    },
+    "selection-tools": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L40",
+      "note": "Box selection supports moving, 30-degree rotation, horizontal and vertical mirroring and batch property editing. Lasso and resize controls are unconfirmed."
+    },
+    "reaction-data": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L52",
+      "note": "Exchanges single-step RXN V2000 and V3000 reactions preserving reactant, product and reagent roles."
+    },
+    "atom-mapping": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L41",
+      "note": "Edits atom map numbers on atoms and preserves them across MOL, MRV, RXN and CDXML."
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L44",
+      "note": "Runs local RDKit 2D cleanup on ordinary complete molecules and checks isomeric SMILES before committing."
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L80",
+      "note": "Runs valence and integrity diagnostics and flags unknown valence states for review."
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L44",
+      "note": "Calculates common R/S and E/Z labels locally with RDKit WebAssembly."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/src/editor/document-inspector.ts#L11-L12",
+      "note": "Inspector assigns and edits Absolute, Or and And enhanced stereo groups and group numbers on atoms."
+    },
+    "formula-mass": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L44",
+      "note": "Calculates molecular formula, average molecular weight and monoisotopic exact mass via local RDKit."
+    },
+    "properties": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L44",
+      "note": "Calculates LogP and tPSA locally with RDKit WebAssembly."
+    },
+    "name-to-structure": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/docs/product-features.md#L230",
+      "note": "Documentation explicitly states that a name-to-structure engine is not yet integrated."
+    },
+    "markush": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/src/editor/advanced-inspector.ts#L50-L52",
+      "note": "Edits element lists, generic group names, any-atom queries and atom or bond query constraints, though Markush enumeration is not implemented."
+    },
+    "polymers": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L45",
+      "note": "Parses and edits SRU and MultipleGroup polymer brackets with repeat counts, connect modes and crossing bonds."
+    },
+    "model-3d": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/docs/product-features.md#L230",
+      "note": "Documentation explicitly states that 3D modeling is not implemented."
+    },
+    "cdxml": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L65",
+      "note": "Imports and exports CDXML with source-file preservation and compatibility diagnostics."
+    },
+    "cdx": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L64",
+      "note": "Imports ordinary 2D binary CDX and supports basic new export and source preservation, while full binary rebuild for complex models is incomplete."
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L67",
+      "note": "Imports and exports single-structure MOL V2000 and V3000 files. Multi-record SDF is explicitly unsupported."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L68",
+      "note": "Reads and writes MOL V3000 ATOM and BOND blocks while rejecting COLLECTION, SGROUP, query and 3D blocks."
+    },
+    "multi-sdf": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L72",
+      "note": "The README explicitly states that multi-record SDF is not yet integrated."
+    },
+    "smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L72",
+      "note": "Imports single-molecule SMILES and copies calculated SMILES via local RDKit."
+    },
+    "smarts": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L72",
+      "note": "The README explicitly states that SMARTS is not yet integrated."
+    },
+    "rxn": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L69",
+      "note": "Imports and exports single-step MDL RXN V2000 and V3000 files."
+    },
+    "svg-export": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L70",
+      "note": "Exports standalone vector SVG images via the UI or exportSvg()."
+    },
+    "editable-images": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L70",
+      "note": "The format table explicitly notes that SVG image output does not support chemical document round trips."
+    },
+    "ts-api": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L104-L108",
+      "note": "Provides a documented browser JavaScript and TypeScript SDK with createChemicalEditor, editor.import(), editor.export(), standalone importDocument and exportDocument, and execute(request)."
+    },
+    "mcp-agents": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/docs/ai-assistant.md#L177-L195",
+      "note": "The SDK offers runAiAssistant with custom transports and controls for approving edits. The project does not provide an MCP server."
+    },
+    "plugins": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/docs/extensions.md#L72-L73",
+      "note": "Supports instance-level plugin registration with custom commands, property panels and document or selection event subscriptions."
+    },
+    "embed": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L132",
+      "note": "Embeds as a Shadow DOM Web Component (chemical-editor) or ESM module via dist-sdk/chemical-editor.js."
+    },
+    "ai-assistant": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md#L166",
+      "note": "Optional AI assistant plugin connects to OpenAI Responses or Chat Completions endpoints and executes 14 structured tools covering 24 editing operations plus local RDKit calls."
+    }
+  },
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "molecule-workbench",
+  "name": "Molecule Workbench",
+  "tierReason": null,
+  "summary": "An independent TypeScript browser structure editor and embeddable Shadow DOM Web Component with format diagnostics, source-file preservation and an optional AI assistant plugin. Local RDKit.js WebAssembly handles 2D cleanup, properties, stereo perception and SMILES.",
+  "website": "https://github.com/zeratul0608/marvin-new",
+  "repo": "https://github.com/zeratul0608/marvin-new",
+  "docs": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/docs/product-features.md",
+  "vendor": null,
+  "license": {
+    "kind": "unclear",
+    "spdx": null,
+    "text": "No software license is specified in the repository or package.json. Only the bundled RDKit BSD-3-Clause notice is included under licenses/.",
+    "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/package.json"
+  },
+  "price": {
+    "text": "Not published",
+    "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": false,
+    "linux": false,
+    "web": true,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "SVG in a Shadow DOM Web Component",
+    "chemistry": "Original TypeScript data model and format adapters with @rdkit/rdkit 2026.9.1 WebAssembly",
+    "ui": "TypeScript, Vite and Web Components",
+    "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/package.json"
+  },
+  "languages": [
+    "TypeScript",
+    "JavaScript"
+  ],
+  "caveats": [
+    "Despite the repository name marvin-new, this is an independent project with its own data model and does not establish continuity with ChemAxon Marvin JS.",
+    "No software license file or package.json license field is present, and the package is marked private with no published releases or hosted demo.",
+    "Input limits cap text imports at 20 MB, native JSON at 80 MB, CDX at 2 MB, 2000 atoms and 2000 bonds per layer and 1000 atoms for local RDKit calculations.",
+    "Documentation explicitly notes that SMARTS, multi-record SDF, general Markush or polymer evaluation, 3D modeling, name-to-structure and MCP Server support are not implemented."
+  ],
+  "references": [
+    "https://github.com/zeratul0608/marvin-new",
+    "https://github.com/zeratul0608/marvin-new/tree/97ce8720b8f05a3f64f30d410c49603c27eff8f8",
+    "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md",
+    "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/package.json",
+    "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/docs/product-features.md",
+    "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/docs/extensions.md",
+    "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/docs/chemistry-engine.md"
+  ],
+  "builtOn": {
+    "relation": "original",
+    "editor": null,
+    "libraries": [
+      "RDKit"
+    ],
+    "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/package.json",
+    "note": "Independent browser editor and Web Component SDK with its own data model, unrelated to Marvin JS. Local chemistry calculations use @rdkit/rdkit 2026.9.1 WebAssembly."
+  },
+  "appKind": {
+    "desktop": false,
+    "web": true
+  },
+  "embedding": {
+    "methods": [
+      "Web Component",
+      "ESM module"
+    ],
+    "package": "@molecule-workbench/editor",
+    "limit": "Marked private in package.json and requires serving the adjacent rdkit-2026.9.1 WASM directory for local chemistry calculations.",
+    "how": "Import createChemicalEditor from dist-sdk/chemical-editor.js or register the chemical-editor custom element."
+  },
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": [
+      {
+        "name": "RDKit",
+        "license": "BSD-3-Clause",
+        "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/licenses/RDKit.BSD-3-Clause.txt"
+      }
+    ],
+    "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/package.json",
+    "notice": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/licenses/RDKit.BSD-3-Clause.txt"
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "0.1.0",
+    "date": null,
+    "source": "https://github.com/zeratul0608/marvin-new/tree/97ce8720b8f05a3f64f30d410c49603c27eff8f8",
+    "note": "The README identifies this version. No corresponding release was found.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/zeratul0608/marvin-new",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-10-27",
+    "commits": 4,
+    "contributors": 1,
+    "pushedAt": "2026-11-06T08:09:58Z",
+    "archived": false
+  }
+}

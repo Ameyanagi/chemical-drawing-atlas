@@ -2,7 +2,7 @@
   "id": "p76",
   "slug": "chemmd",
   "name": "ChemMD",
-  "rank": 76,
+  "rank": 80,
   "tier": "alternative",
   "tierReason": "Manual geometry, skeletal preview and vector SVG export support simple publication figures, although this remains an unreleased prototype.",
   "summary": "Text-first browser editor for creating 2D chemical structures and exporting SVG or PNG drawings.",

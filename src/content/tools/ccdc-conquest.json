@@ -1,0 +1,71 @@
+{
+  "id": "p198",
+  "rank": 184,
+  "features": {},
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "ccdc-conquest",
+  "name": "CCDC ConQuest",
+  "tierReason": "The Draw panel defines structural and geometric search criteria for crystallographic records.",
+  "summary": "Sketch a substructure and constrain properties such as charge, hybridization and ring membership to search the Cambridge Structural Database.",
+  "website": "https://www.ccdc.cam.ac.uk/solutions/software/conquest/",
+  "repo": null,
+  "docs": "https://www.ccdc.cam.ac.uk/media/conquest-1.pdf#page=18",
+  "vendor": "Cambridge Crystallographic Data Centre",
+  "license": {
+    "kind": "commercial",
+    "spdx": null,
+    "text": "CSD license. Access depends on the licensed tool set.",
+    "source": "https://www.ccdc.cam.ac.uk/solutions/csd-licence/"
+  },
+  "price": {
+    "text": "Contact CCDC for license options.",
+    "source": "https://www.ccdc.cam.ac.uk/solutions/csd-licence/"
+  },
+  "platforms": {
+    "macos": true,
+    "windows": true,
+    "linux": true,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": false
+  },
+  "engine": {
+    "rendering": null,
+    "chemistry": null,
+    "ui": null,
+    "source": "https://www.ccdc.cam.ac.uk/media/conquest-1.pdf#page=18"
+  },
+  "languages": [],
+  "caveats": [],
+  "references": [
+    "https://www.ccdc.cam.ac.uk/solutions/software/conquest/",
+    "https://www.ccdc.cam.ac.uk/media/conquest-1.pdf#page=18",
+    "https://www.ccdc.cam.ac.uk/solutions/csd-licence/",
+    "https://support.ccdc.cam.ac.uk/support/solutions/articles/103000306119-csd-portfolio-software-suites-requirements-and-supported-platforms"
+  ],
+  "builtOn": null,
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "related",
+  "version": {
+    "name": null,
+    "date": null,
+    "source": "https://www.ccdc.cam.ac.uk/solutions/software/conquest/",
+    "note": "The CCDC product page describes the search tool without identifying a current version.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": null
+}

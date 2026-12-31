@@ -2,7 +2,7 @@
   "id": "p32",
   "slug": "molsoft-html5-molecule-editor",
   "name": "Molsoft HTML5 Molecule Editor",
-  "rank": 58,
+  "rank": 59,
   "tier": "embeddable",
   "tierReason": "Its documented purpose is embedding a structure-input editor in web pages, with MOL and SMILES exchange.",
   "summary": "An embeddable browser editor for sketching chemical structures and exchanging MOL, SMILES and InChI data.",

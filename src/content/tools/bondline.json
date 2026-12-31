@@ -1,0 +1,344 @@
+{
+  "id": "p186",
+  "rank": 151,
+  "features": {
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Supports single, double and triple bonds by sketch recognition or tap-and-drag tools.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Supports solid wedges, hashed wedges and wavy bonds.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Draws three- to eight-membered rings, fused rings and aromatic circles.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "conformers": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Converts structures between Fischer, Haworth, Newman and chair projections while keeping stereochemical configuration.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Includes 181 built-in templates covering rings, amino acids, sugars, nucleobases, protecting groups and reagents.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "custom-templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Users can add their own templates to the template shelf.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "abbreviations": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Recognizes and types group abbreviations such as OH, NH2, Me, Ph and Boc in checked structures.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "atom-labels": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Supports charges, isotopes and typed or handwritten element and group labels.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "radicals": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Supports lone pairs and radicals on atoms.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Includes forward, equilibrium, resonance and retrosynthesis arrows with reagent and condition labels.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "mechanism-arrows": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Curly arrows attach to lone pairs, bonds and atoms.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "reaction-data": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Imports and exports RXN files. Exporting chemical structure files requires Bondline Pro.",
+      "plan": "Bondline Pro",
+      "planLevel": "paid"
+    },
+    "rich-text": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Captions support subscripts, charges, arrows and Greek letters. Font selection is unconfirmed.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Clean-up tidies drawn geometry without rearranging the structure.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "journal-styles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Includes style presets for journals and slides.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "custom-styles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Every style parameter can be edited and saved as a custom preset.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "pages": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Documents support multiple pages and folders in the Files app. Page size control is unconfirmed.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "tlc-tables": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Generates a stoichiometry table for schemes with equivalents, millimoles, mass, volume and yield. Editable free-form tables and TLC plates are unconfirmed.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Flags valence, stereobond and unknown-label problems with red marks and plain-word explanations.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Computes R/S and E/Z stereochemical descriptors as you draw.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "formula-mass": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Computes molecular formula, molar mass, exact mass and elemental analysis.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "structure-to-name": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://precisionapps.github.io/app-support-ghpages/bondline/",
+      "note": "PubChem can supply a compound name online. Systematic naming was not established.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "cdxml": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Imports and exports CDXML files. Structure file export requires Bondline Pro.",
+      "plan": "Bondline Pro",
+      "planLevel": "paid"
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Imports and exports MOL and SDF files. Structure file export requires Bondline Pro.",
+      "plan": "Bondline Pro",
+      "planLevel": "paid"
+    },
+    "smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Generates canonical SMILES and pastes SMILES text to draw structures. The plan for text exchange is unspecified."
+    },
+    "inchi": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Generates InChI and InChIKey on device and pastes InChI text to draw structures. The plan for text exchange is unspecified."
+    },
+    "rxn": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Imports and exports RXN files. Structure file export requires Bondline Pro.",
+      "plan": "Bondline Pro",
+      "planLevel": "paid"
+    },
+    "svg-export": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Exports vector SVG files. Vector export requires Bondline Pro.",
+      "plan": "Bondline Pro",
+      "planLevel": "paid"
+    },
+    "pdf-export": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Exports vector PDF files. Vector export requires Bondline Pro.",
+      "plan": "Bondline Pro",
+      "planLevel": "paid"
+    },
+    "png-export": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Documents PNG export, without confirming 300 dpi or higher print resolution."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "note": "Exports PNG images with a transparent background."
+    }
+  },
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "bondline",
+  "name": "Bondline",
+  "tierReason": null,
+  "summary": "An iPhone and iPad editor with Apple Pencil and finger sketch recognition for 2D structures, reaction schemes, projections and stoichiometry tables.",
+  "website": "https://precisionapps.github.io/app-support-ghpages/bondline/",
+  "repo": null,
+  "docs": "https://precisionapps.github.io/app-support-ghpages/bondline/",
+  "vendor": "MAKS Technology and Software",
+  "license": {
+    "kind": "freemium",
+    "spdx": null,
+    "text": "Proprietary under the Apple Standard EULA. Drawing, chemistry checks and picture copy are free in one notebook with up to twelve structures. Bondline Pro requires a subscription or one-time purchase.",
+    "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685"
+  },
+  "price": {
+    "text": "Free for up to 12 structures. Pro from US$2.99/week or US$59.99 once.",
+    "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": false,
+    "linux": false,
+    "web": false,
+    "ios": true,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": null,
+    "chemistry": "IUPAC InChI software for InChI and InChIKey, with PubChem for optional name lookup",
+    "ui": null,
+    "source": "https://precisionapps.github.io/app-support-ghpages/bondline/"
+  },
+  "languages": [],
+  "caveats": [
+    "Requires iOS 18.0 or iPadOS 18.0 or later. Apple lists compatibility on Apple Silicon Macs running macOS 15.0 or later and on visionOS 2.0 or later, without a native Mac edition.",
+    "The free tier is limited to one notebook with up to twelve structures and picture copy. Additional notebooks, more structures, chemical file export and vector export require Bondline Pro.",
+    "Optional compound naming sends the structure's InChIKey to PubChem over the internet. The app also sends anonymous usage events and uses RevenueCat for purchase checks.",
+    "The publisher groups SMILES and InChI with chemistry checks. It does not specify whether the free picture copy includes transparent PNG export."
+  ],
+  "references": [
+    "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+    "https://itunes.apple.com/lookup?country=us&id=6842694685",
+    "https://precisionapps.github.io/app-support-ghpages/bondline/",
+    "https://precisionapps.github.io/app-support-ghpages/bondline/privacy.html"
+  ],
+  "builtOn": {
+    "relation": null,
+    "editor": null,
+    "libraries": [
+      "InChI"
+    ],
+    "source": "https://precisionapps.github.io/app-support-ghpages/bondline/",
+    "note": "Computes InChI and InChIKey with the IUPAC InChI software and uses PubChem for optional name lookup. Drawing canvas internals are not disclosed."
+  },
+  "appKind": {
+    "desktop": false,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [
+    {
+      "name": "Free",
+      "level": "free",
+      "price": "Free, one notebook with up to twelve structures and picture copy (2026-12-31)"
+    },
+    {
+      "name": "Bondline Pro",
+      "level": "paid",
+      "price": "US$2.99/week, US$4.99/month, US$29.99/year or US$59.99 one-time (2026-12-31)"
+    }
+  ],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "summary": "Uses IUPAC InChI software for InChI and InChIKey, PubChem for optional name lookups and a handwriting label reader trained on the CC BY 4.0 UJI Pen Characters v2 dataset.",
+    "source": "https://precisionapps.github.io/app-support-ghpages/bondline/",
+    "notice": "https://precisionapps.github.io/app-support-ghpages/bondline/",
+    "libraries": [
+      {
+        "name": "InChI",
+        "license": null,
+        "source": "https://precisionapps.github.io/app-support-ghpages/bondline/"
+      }
+    ]
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "1.0.2",
+    "date": "2026-12-28",
+    "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+    "checkedOn": "2026-12-31"
+  },
+  "github": null
+}

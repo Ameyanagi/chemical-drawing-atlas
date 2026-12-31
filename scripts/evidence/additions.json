@@ -1127,5 +1127,3349 @@
       "source": "https://lonepair.app/license",
       "notice": "https://lonepair.app/license"
     }
+  },
+  {
+    "id": "p156",
+    "slug": "csz",
+    "name": "CSZ",
+    "tierReason": null,
+    "summary": "A browser editor for organic, organometallic and coordination chemistry with IUPAC-oriented rendering, journal styles, 3D force-field pre-optimization and ChemDraw file exchange.",
+    "website": "https://lrones.github.io/csz/",
+    "repo": "https://github.com/Lrones/csz",
+    "docs": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/README.md",
+    "vendor": null,
+    "license": {
+      "kind": "open-source",
+      "spdx": "Apache-2.0",
+      "text": "Apache-2.0",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/LICENSE"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/README.md"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": false,
+      "linux": false,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "SVG",
+      "chemistry": "RDKit 2026.9.3 and OpenChemLib",
+      "ui": "TypeScript and Vite",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/THIRD_PARTY_NOTICES.md"
+    },
+    "languages": [
+      "TypeScript"
+    ],
+    "caveats": [
+      "Version 1.0.0-rc.2 is a release candidate.",
+      "Runs offline as an installable web app or single HTML file. Online structure search is optional."
+    ],
+    "references": [
+      "https://lrones.github.io/csz/",
+      "https://github.com/Lrones/csz/releases/tag/v1.0.0-rc.2",
+      "https://github.com/Lrones/csz/actions/runs/50009749056/job/154156084705",
+      "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/README.md",
+      "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/LICENSE",
+      "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/THIRD_PARTY_NOTICES.md",
+      "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/docs/acceptance-1.0.md",
+      "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/docs/release-notes.md",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md"
+    ],
+    "builtOn": {
+      "relation": "original",
+      "editor": null,
+      "libraries": [
+        "RDKit",
+        "OpenChemLib"
+      ],
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/THIRD_PARTY_NOTICES.md",
+      "note": "RDKit supplies the chemistry core and stereochemical descriptors. OpenChemLib supplies 3D conformers and MMFF94s pre-optimization."
+    },
+    "appKind": {
+      "desktop": false,
+      "web": true
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": [
+        {
+          "name": "RDKit",
+          "license": "BSD-3-Clause",
+          "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/THIRD_PARTY_NOTICES.md"
+        },
+        {
+          "name": "OpenChemLib",
+          "license": "BSD-3-Clause",
+          "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/THIRD_PARTY_NOTICES.md"
+        }
+      ],
+      "notice": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/THIRD_PARTY_NOTICES.md",
+      "source": "https://github.com/Lrones/csz/blob/v1.0.0-rc.2/THIRD_PARTY_NOTICES.md"
+    }
+  },
+  {
+    "id": "p157",
+    "slug": "radicraft",
+    "name": "Radicraft",
+    "tierReason": null,
+    "summary": "A browser and desktop editor for publication figures, reaction schemes, NMR simulation, stoichiometry tables and Gaussian or ORCA input preparation.",
+    "website": "https://lboujon.github.io/Radicraft/",
+    "repo": "https://github.com/LBoujon/Radicraft",
+    "docs": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+    "vendor": "Lucas Boujon",
+    "license": {
+      "kind": "open-source",
+      "spdx": "MIT",
+      "text": "MIT",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/LICENSE"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": true,
+      "linux": true,
+      "web": true,
+      "ios": true,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "SVG",
+      "chemistry": "OpenChemLib and chem-core",
+      "ui": "React and TypeScript with Electron on desktop",
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/package.json"
+    },
+    "languages": [
+      "TypeScript"
+    ],
+    "caveats": [
+      "Prebuilt desktop packages target Windows and Linux. The web edition works offline as a PWA including Safari on iPhone and iPad.",
+      "Airplane mode disables PubChem lookups and optional online NMR predictions."
+    ],
+    "references": [
+      "https://lboujon.github.io/Radicraft/",
+      "https://github.com/LBoujon/Radicraft/releases/tag/v1.4.1",
+      "https://github.com/LBoujon/Radicraft/actions/runs/52842560611/job/163631186794",
+      "https://github.com/LBoujon/Radicraft/blob/v1.4.1/README.md",
+      "https://github.com/LBoujon/Radicraft/blob/v1.4.1/LICENSE",
+      "https://github.com/LBoujon/Radicraft/blob/v1.4.1/CITATION.cff",
+      "https://github.com/LBoujon/Radicraft/blob/v1.4.1/package.json",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md"
+    ],
+    "builtOn": {
+      "relation": "original",
+      "editor": null,
+      "libraries": [
+        "OpenChemLib",
+        "MathJax"
+      ],
+      "source": "https://github.com/LBoujon/Radicraft/blob/v1.4.1/package.json",
+      "note": "Uses OpenChemLib for structure perception, physicochemical descriptors and MMFF94 conformers, alongside MathJax for LaTeX annotations."
+    },
+    "appKind": {
+      "desktop": true,
+      "web": true
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p158",
+    "slug": "bime",
+    "name": "BIME",
+    "tierReason": null,
+    "summary": "A dependency-free JavaScript browser editor and headless CLI for 2D structures, SMARTS queries, reactions, atom-atom mapping and curved-arrow mechanisms.",
+    "website": "https://asad.github.io/bime-dist/workbench.html",
+    "repo": "https://github.com/asad/bime-dist",
+    "docs": "https://asad.github.io/bime-dist/docs.html",
+    "vendor": "BioInception PVT LTD",
+    "license": {
+      "kind": "open-source",
+      "spdx": "Apache-2.0",
+      "text": "Apache-2.0",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/LICENSE.txt"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/USER_GUIDE.md"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": false,
+      "linux": false,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "SVG",
+      "chemistry": "Native JavaScript engine with 16-step 2D layout and RDT atom mapper",
+      "ui": "Browser JavaScript",
+      "source": "https://asad.github.io/bime-dist/docs.html"
+    },
+    "languages": [
+      "JavaScript"
+    ],
+    "caveats": [
+      "The interactive workbench runs in a browser with zero external runtime dependencies. Standalone headless CLI binaries are also published for macOS, Linux and Windows.",
+      "Exports include a provenance stamp and watermark unless disabled with opt-out flags or publication presets.",
+      "The common-name lookup is separate from systematic naming. The aromatic circle toggle changes the display only."
+    ],
+    "references": [
+      "https://asad.github.io/bime-dist/workbench.html",
+      "https://github.com/asad/bime-dist/releases/tag/v3.0.5",
+      "https://github.com/asad/bime-dist/actions/runs/50830975287/job/156877992205",
+      "https://github.com/asad/bime-dist/blob/v3.0.5/README.md",
+      "https://asad.github.io/bime-dist/docs.html",
+      "https://github.com/asad/bime-dist/blob/v3.0.5/USER_GUIDE.md",
+      "https://github.com/asad/bime-dist/blob/v3.0.5/CLI.md",
+      "https://github.com/asad/bime-dist/blob/v3.0.5/LICENSE.txt",
+      "https://github.com/asad/bime-dist/blob/v3.0.5/NOTICE",
+      "https://github.com/asad/bime-dist/blob/v3.0.5/CITATION.cff",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md",
+      "https://github.com/asad/bime-dist/blob/v3.0.5/editor/MolEditor.js#L1837-L1844",
+      "https://github.com/asad/bime-dist/blob/v3.0.5/editor/MolEditor.js#L4968-L4996"
+    ],
+    "builtOn": {
+      "relation": "original",
+      "editor": null,
+      "libraries": [],
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/README.md",
+      "note": "Pure JavaScript implementation with zero runtime dependencies. Includes numeric parameters derived from EMBL-EBI Rhea data."
+    },
+    "appKind": {
+      "desktop": false,
+      "web": true
+    },
+    "embedding": {
+      "methods": [
+        "script tag"
+      ],
+      "package": "bime-dist",
+      "limit": "Load the signed single bundle or all 15 module scripts in documented order.",
+      "how": "Include dist/bime.min.js and initialize new MolEditor with a container ID, width and height."
+    },
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": [],
+      "notice": "https://github.com/asad/bime-dist/blob/v3.0.5/NOTICE",
+      "source": "https://github.com/asad/bime-dist/blob/v3.0.5/NOTICE"
+    }
+  },
+  {
+    "id": "p159",
+    "slug": "moledit",
+    "name": "MolEdit",
+    "tierReason": null,
+    "summary": "A Korean-language browser structure editor built with TypeScript, SVG and RDKit.js, supporting ring placement, group abbreviations, reaction arrows and MOL, SDF, SMILES and image export.",
+    "website": "https://sbtimlee-git.github.io/moledit/",
+    "repo": "https://github.com/sbtimlee-git/moledit",
+    "docs": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/README.md",
+    "vendor": null,
+    "license": {
+      "kind": "unclear",
+      "spdx": null,
+      "text": "No software license is specified in the repository.",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/package.json"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/README.md"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": false,
+      "linux": false,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "SVG",
+      "chemistry": "RDKit.js 2026.9.3",
+      "ui": "TypeScript and Vite",
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/package.json"
+    },
+    "languages": [
+      "TypeScript"
+    ],
+    "caveats": [
+      "The repository does not include a license file and uses placeholder package version 0.0.0.",
+      "The full build bundles RDKit.js for offline use. The single-file edition loads it from a CDN for canonical SMILES.",
+      "Shares its GitHub owner with MolPly. The exact relationship between the two repositories is unresolved."
+    ],
+    "references": [
+      "https://sbtimlee-git.github.io/moledit/",
+      "https://github.com/sbtimlee-git/moledit/tree/a550bf8bded8f5a6bde389c390962771fcf83863",
+      "https://github.com/sbtimlee-git/moledit/actions/runs/48613809394/job/149393236952",
+      "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/README.md",
+      "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/HANDOFF.md",
+      "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/package.json",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md",
+      "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/src/chem/rdkit.ts#L1-L14"
+    ],
+    "builtOn": {
+      "relation": "original",
+      "editor": null,
+      "libraries": [
+        "RDKit"
+      ],
+      "source": "https://github.com/sbtimlee-git/moledit/blob/a550bf8bded8f5a6bde389c390962771fcf83863/package.json",
+      "note": "Uses RDKit.js for canonical SMILES, InChI, V3000 import and 2D layout cleanup."
+    },
+    "appKind": {
+      "desktop": false,
+      "web": true
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p160",
+    "slug": "snapdraw",
+    "name": "SnapDraw",
+    "tierReason": null,
+    "summary": "An offline browser structure editor compiled from pure Rust to WebAssembly, with immediate-mode Canvas2D rendering, 61 ring templates, SMARTS functional-group perception and CDXML, MOL, SDF and SVG exchange.",
+    "website": "https://zogentry.github.io/snapdraw/",
+    "repo": "https://github.com/zogentry/snapdraw",
+    "docs": "https://github.com/zogentry/snapdraw/blob/v1.16.0/README.md",
+    "vendor": null,
+    "license": {
+      "kind": "open-source",
+      "spdx": "MIT",
+      "text": "MIT",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/LICENSE"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/README.md"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": false,
+      "linux": false,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "HTML5 Canvas2D",
+      "chemistry": "Pure Rust WebAssembly engine",
+      "ui": "Rust WebAssembly with zero JavaScript framework dependencies",
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/DESIGN.md"
+    },
+    "languages": [
+      "Rust"
+    ],
+    "caveats": [
+      "Builds into a self-contained single-file HTML bundle under 1 MB with zero network calls.",
+      "Designed to embed natively inside Rust WebAssembly electronic lab notebooks via SnapChemDrawer."
+    ],
+    "references": [
+      "https://zogentry.github.io/snapdraw/",
+      "https://github.com/zogentry/snapdraw/releases/tag/v1.16.0",
+      "https://github.com/zogentry/snapdraw/actions/runs/49730178794/job/153194818945",
+      "https://github.com/zogentry/snapdraw/blob/v1.16.0/README.md",
+      "https://github.com/zogentry/snapdraw/blob/v1.16.0/DESIGN.md",
+      "https://github.com/zogentry/snapdraw/blob/v1.16.0/LICENSE",
+      "https://github.com/zogentry/snapdraw/blob/v1.16.0/Cargo.toml",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md"
+    ],
+    "builtOn": {
+      "relation": "original",
+      "editor": null,
+      "libraries": [],
+      "source": "https://github.com/zogentry/snapdraw/blob/v1.16.0/DESIGN.md",
+      "note": "Pure Rust workspace compiled to WebAssembly with zero JavaScript canvas or chemistry runtime dependencies."
+    },
+    "appKind": {
+      "desktop": false,
+      "web": true
+    },
+    "embedding": {
+      "methods": [
+        "WebAssembly"
+      ],
+      "package": null,
+      "limit": "Exposed through the Rust SnapChemDrawer facade rather than a standalone npm package.",
+      "how": "Construct SnapChemDrawer with DrawerOptions and call mount on a host DOM element."
+    },
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p161",
+    "slug": "plesiosaur",
+    "name": "Plesiosaur",
+    "tierReason": null,
+    "summary": "An embeddable 2D molecule editor web component built on RDKit.js, with live sanitization, visual structure diffing and a JSON command and proposal API for scripts and AI agents.",
+    "website": "https://alleghenybio.github.io/plesiosaur/",
+    "repo": "https://github.com/alleghenybio/plesiosaur",
+    "docs": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/GUIDE.md",
+    "vendor": "Allegheny Biosciences, LLC",
+    "license": {
+      "kind": "open-source",
+      "spdx": "Apache-2.0",
+      "text": "Apache-2.0",
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/LICENSE"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/README.md"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": false,
+      "linux": false,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "RDKit.js SVG depiction",
+      "chemistry": "RDKit.js peer dependency",
+      "ui": "Vanilla JavaScript Web Component",
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/README.md"
+    },
+    "languages": [
+      "JavaScript"
+    ],
+    "caveats": [
+      "Version 1.0.0 is set in package.json without a matching release tag and is not yet published on npm.",
+      "Tested by the publisher in desktop Safari and Chrome. Firefox and phones are untested.",
+      "2D only and limited to 999 atoms. Refuses dative bonds, query bonds and racemic or relative stereo labels on load."
+    ],
+    "references": [
+      "https://alleghenybio.github.io/plesiosaur/",
+      "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/package.json",
+      "https://github.com/alleghenybio/plesiosaur/actions/runs/51573927087/job/159399794752",
+      "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/README.md",
+      "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/GUIDE.md",
+      "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/API.md",
+      "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/LICENSE",
+      "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/NOTICE",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md",
+      "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/API.md#L68-L96"
+    ],
+    "builtOn": {
+      "relation": "original",
+      "editor": null,
+      "libraries": [
+        "RDKit"
+      ],
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/NOTICE",
+      "note": "Requires RDKit.js as a host-supplied peer dependency for sanitization, stereochemistry and depiction."
+    },
+    "appKind": {
+      "desktop": false,
+      "web": true
+    },
+    "embedding": {
+      "methods": [
+        "Web Component",
+        "ES module"
+      ],
+      "package": null,
+      "limit": "Not published on npm yet. The host page must supply its own RDKit.js instance.",
+      "how": "Import Plesiosaur from plesiosaur.js, call Plesiosaur.useRDKit with an initialized RDKit module and place a plesiosaur-editor element in the page."
+    },
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": [
+        {
+          "name": "RDKit",
+          "license": "BSD-3-Clause",
+          "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/NOTICE"
+        }
+      ],
+      "notice": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/NOTICE",
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/NOTICE"
+    }
+  },
+  {
+    "id": "p162",
+    "slug": "molpaintjs",
+    "name": "MolPaintJS",
+    "tierReason": null,
+    "summary": "A pure HTML5 and JavaScript embeddable molecule editor and viewer plugin from IPB Halle supporting MDL V2000 and V3000 MOL and RXN formats, configurable templates and editable PNG images.",
+    "website": "https://ipb-halle.github.io/MolPaintJS/",
+    "repo": "https://github.com/ipb-halle/MolPaintJS",
+    "docs": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/README.md",
+    "vendor": "Leibniz Institute of Plant Biochemistry",
+    "license": {
+      "kind": "open-source",
+      "spdx": "Apache-2.0",
+      "text": "Apache-2.0",
+      "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/LICENSE"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/README.md"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": false,
+      "linux": false,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "HTML5 Canvas",
+      "chemistry": "Native JavaScript CTAB parser and writers",
+      "ui": "Vanilla JavaScript",
+      "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/README.md"
+    },
+    "languages": [
+      "JavaScript"
+    ],
+    "caveats": [
+      "The GitHub Pages deployment is newer than the v0.4.0 release tag while still reporting version 0.4.0.",
+      "The 0.4.0 archive includes reaction roles, a V3000 RXN writer and Meta-PNG support. The hosted demo did not serve the standalone PNG helper at the paths checked."
+    ],
+    "references": [
+      "https://ipb-halle.github.io/MolPaintJS/",
+      "https://github.com/ipb-halle/MolPaintJS/releases/tag/v0.4.0",
+      "https://github.com/ipb-halle/MolPaintJS/actions/runs/22768063429/job/66041193513",
+      "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/README.md",
+      "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/LICENSE",
+      "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/NOTICE",
+      "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/docs/help/index.html",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md",
+      "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/docs/index.html#L23-L26",
+      "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/src/Context.js"
+    ],
+    "builtOn": {
+      "relation": "original",
+      "editor": null,
+      "libraries": [
+        "Meta-PNG"
+      ],
+      "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/NOTICE",
+      "note": "The distribution supplies Meta-PNG as a separate helper for storing chemistry in PNG files. Formatting uses sprintf."
+    },
+    "appKind": {
+      "desktop": false,
+      "web": true
+    },
+    "embedding": {
+      "methods": [
+        "script tag"
+      ],
+      "package": null,
+      "limit": "Multiple instances can run on one page. Optional templates, icons and FontAwesome assets are hosted alongside molpaint.js.",
+      "how": "Include molpaint.js in the page and call molPaintJS.newContext on a container ID followed by init and setDrawing."
+    },
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": [],
+      "notice": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/NOTICE",
+      "source": "https://github.com/ipb-halle/MolPaintJS/blob/06daa3e61437694e6ee14741b889d7dec2b38abe/NOTICE"
+    }
+  },
+  {
+    "id": "p163",
+    "slug": "alchymist",
+    "name": "Alchymist",
+    "tierReason": null,
+    "summary": "Draw structures, name compounds and lay out reaction schemes in a browser. The inspector shows calculated masses and isotope peaks as you edit.",
+    "website": "https://alchymist.dev/editor",
+    "repo": null,
+    "docs": "https://alchymist.dev/guide/",
+    "vendor": "Alchymist",
+    "license": {
+      "kind": "unclear",
+      "spdx": null,
+      "text": "Proprietary service. Users retain ownership of their drawings.",
+      "source": "https://alchymist.dev/terms.html"
+    },
+    "price": {
+      "text": "The editor worked without an account or payment.",
+      "source": "https://alchymist.dev/editor"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": false,
+      "linux": false,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": false
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": null,
+      "ui": null,
+      "source": "https://alchymist.dev/guide/"
+    },
+    "languages": [],
+    "caveats": [
+      "The CDXML export dialog warned that physical unit metadata would be lost. We checked the drawing through the inspector’s SMILES."
+    ],
+    "references": [
+      "https://alchymist.dev/editor",
+      "https://alchymist.dev/guide/import-export.html",
+      "https://alchymist.dev/guide/reference/file-formats.html",
+      "https://alchymist.dev/guide/",
+      "https://alchymist.dev/terms.html",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": false,
+      "web": true
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p164",
+    "slug": "mymol-web",
+    "name": "MyMol Web (ChemIllusion)",
+    "tierReason": null,
+    "summary": "ChemIllusion’s browser workspace combines a Ketcher drawing canvas with teaching figures, slide layouts and molecular illustrations.",
+    "website": "https://chemillusion.com/generator",
+    "repo": null,
+    "docs": "https://chemillusion.com/products/mymol",
+    "vendor": "ChemIllusion",
+    "license": {
+      "kind": "freemium",
+      "spdx": null,
+      "text": "Hosted service with free tools and optional paid plans.",
+      "source": "https://chemillusion.com/products/mymol"
+    },
+    "price": {
+      "text": "Free drawing tools. MyMol Plus costs US$10/month or US$99/year.",
+      "source": "https://chemillusion.com/products/mymol"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": false,
+      "linux": false,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": false
+    },
+    "engine": {
+      "rendering": "Ketcher",
+      "chemistry": "RDKit",
+      "ui": null,
+      "source": "https://chemillusion.com/generator"
+    },
+    "languages": [],
+    "caveats": [
+      "We checked the browser generator without signing in. The mobile apps and Office add-ins have separate workflows.",
+      "We verified free access to the text input, MOL download and 3D viewer. Plan requirements for the Office add-in and other export options were not established."
+    ],
+    "references": [
+      "https://chemillusion.com/generator",
+      "https://chemillusion.com/products/mymol",
+      "https://chemillusion.com/pricing/roles",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md"
+    ],
+    "builtOn": {
+      "relation": "wrapper",
+      "editor": "Ketcher",
+      "libraries": [
+        "RDKit",
+        "CineMol"
+      ],
+      "source": "https://chemillusion.com/generator",
+      "note": "The web editor uses Ketcher. CineMol supplies the 3D preview."
+    },
+    "appKind": {
+      "desktop": false,
+      "web": true
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [
+      {
+        "name": "Free",
+        "level": "free",
+        "price": "Free"
+      },
+      {
+        "name": "MyMol Plus",
+        "level": "paid",
+        "price": "US$10/month or US$99/year"
+      }
+    ],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p165",
+    "slug": "zephyrlea",
+    "name": "Zephyrlea",
+    "tierReason": null,
+    "summary": "A Chinese-language molecular editor for teaching. Draw with Kekule.js, inspect RDKit calculations and open a 3D model alongside the drawing.",
+    "website": "https://mol-editor.zephyrlea.top",
+    "repo": "https://github.com/paliku520/zephyrlea-molecule-editor",
+    "docs": "https://github.com/paliku520/zephyrlea-molecule-editor/blob/v0.1.0/README.md",
+    "vendor": "paliku520",
+    "license": {
+      "kind": "open-source",
+      "spdx": "MIT",
+      "text": "MIT",
+      "source": "https://github.com/paliku520/zephyrlea-molecule-editor"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/paliku520/zephyrlea-molecule-editor"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": true,
+      "linux": false,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "Kekule.js",
+      "chemistry": "RDKit and OpenChemLib",
+      "ui": "React",
+      "source": "https://github.com/paliku520/zephyrlea-molecule-editor/blob/v0.1.0/README.md"
+    },
+    "languages": [
+      "TypeScript",
+      "Python"
+    ],
+    "caveats": [
+      "We tested the web edition. The main branch also describes a Windows build using Electron and a separate Python backend.",
+      "On the dark canvas the SVG export used light bond strokes. The gallery shows the canvas for contrast."
+    ],
+    "references": [
+      "https://mol-editor.zephyrlea.top",
+      "https://github.com/paliku520/zephyrlea-molecule-editor/tree/v0.1.0",
+      "https://github.com/paliku520/zephyrlea-molecule-editor/blob/9bed98a06cf7a6d56d0b02901e7cee758ce1fae1/README.md",
+      "https://github.com/paliku520/zephyrlea-molecule-editor/blob/v0.1.0/README.md",
+      "https://github.com/paliku520/zephyrlea-molecule-editor",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md",
+      "https://github.com/paliku520/zephyrlea-molecule-editor/blob/9bed98a06cf7a6d56d0b02901e7cee758ce1fae1/README.md#L105-L117"
+    ],
+    "builtOn": {
+      "relation": "wrapper",
+      "editor": "Kekule.js",
+      "libraries": [
+        "RDKit",
+        "3Dmol.js",
+        "OpenChemLib"
+      ],
+      "source": "https://github.com/paliku520/zephyrlea-molecule-editor/blob/v0.1.0/README.md",
+      "note": "The web edition runs chemistry locally in WebAssembly. The packaged desktop build uses a local Python service."
+    },
+    "appKind": {
+      "desktop": true,
+      "web": true
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p166",
+    "slug": "chemstudio-workbench",
+    "name": "ChemStudio (suvradeepdatta7-lab)",
+    "tierReason": null,
+    "summary": "A browser workbench that sends structures from a Ketcher editor to RDKit for validation, format conversion and property calculations.",
+    "website": "https://chemstudio-workbench.vercel.app/",
+    "repo": "https://github.com/suvradeepdatta7-lab/Chemstudio",
+    "docs": "https://github.com/suvradeepdatta7-lab/Chemstudio/blob/a4959293024e66c048def9286e9799199baa8955/README.md",
+    "vendor": "suvradeepdatta7-lab",
+    "license": {
+      "kind": "unclear",
+      "spdx": null,
+      "text": "No software license confirmed.",
+      "source": "https://github.com/suvradeepdatta7-lab/Chemstudio"
+    },
+    "price": {
+      "text": "Source available. No price listed.",
+      "source": "https://github.com/suvradeepdatta7-lab/Chemstudio"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": false,
+      "linux": false,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": false
+    },
+    "engine": {
+      "rendering": "Ketcher",
+      "chemistry": "RDKit",
+      "ui": "React",
+      "source": "https://github.com/suvradeepdatta7-lab/Chemstudio/blob/a4959293024e66c048def9286e9799199baa8955/README.md"
+    },
+    "languages": [
+      "JavaScript",
+      "Python"
+    ],
+    "caveats": [
+      "Separate from Zoho ChemStudio.",
+      "The analysis SMILES matched both chiral references. The canvas V3000 records put all 11 paclitaxel centers and all eight cholesterol centers into AND groups, which denote mixtures. InChIKey alone missed that difference."
+    ],
+    "references": [
+      "https://chemstudio-workbench.vercel.app/",
+      "https://github.com/suvradeepdatta7-lab/Chemstudio/tree/a4959293024e66c048def9286e9799199baa8955",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#why-a-matching-inchikey-can-miss-a-problem",
+      "https://github.com/suvradeepdatta7-lab/Chemstudio/blob/a4959293024e66c048def9286e9799199baa8955/README.md",
+      "https://github.com/suvradeepdatta7-lab/Chemstudio"
+    ],
+    "builtOn": {
+      "relation": "wrapper",
+      "editor": "Ketcher",
+      "libraries": [
+        "RDKit"
+      ],
+      "source": "https://github.com/suvradeepdatta7-lab/Chemstudio/blob/a4959293024e66c048def9286e9799199baa8955/README.md",
+      "note": "The project lists Ketcher 3.21.0 and a Python service for RDKit analysis."
+    },
+    "appKind": {
+      "desktop": false,
+      "web": true
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p167",
+    "slug": "chemeditor-quangtran",
+    "name": "ChemEditor (QuangTran2605)",
+    "tierReason": null,
+    "summary": "A Ketcher-based structure editor linked to a formula converter with molecular properties, 3D views and predicted NMR spectra.",
+    "website": "https://quangtran2605.github.io/ChemEditor/molecule_drawing.html",
+    "repo": "https://github.com/QuangTran2605/ChemEditor",
+    "docs": "https://github.com/QuangTran2605/ChemEditor/blob/4f25b6c566c0aead6bdf2547909098ec98472dcc/README.md",
+    "vendor": "QuangTran2605",
+    "license": {
+      "kind": "open-source",
+      "spdx": "MIT",
+      "text": "The project README specifies MIT. Third-party components have separate licenses.",
+      "source": "https://github.com/QuangTran2605/ChemEditor/blob/4f25b6c566c0aead6bdf2547909098ec98472dcc/README.md#license"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/QuangTran2605/ChemEditor/blob/4f25b6c566c0aead6bdf2547909098ec98472dcc/README.md#license"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": false,
+      "linux": false,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": false
+    },
+    "engine": {
+      "rendering": "Ketcher",
+      "chemistry": "RDKit.js and OpenChemLib",
+      "ui": null,
+      "source": "https://github.com/QuangTran2605/ChemEditor/blob/4f25b6c566c0aead6bdf2547909098ec98472dcc/README.md"
+    },
+    "languages": [
+      "JavaScript",
+      "HTML"
+    ],
+    "caveats": [
+      "The landing card names OpenChemLib, but the live molecule editor loaded Ketcher.",
+      "For a non-ring carbonyl query the SMARTS output preserved the filter on seven targets. The default SMILES output lost it."
+    ],
+    "references": [
+      "https://quangtran2605.github.io/ChemEditor/molecule_drawing.html",
+      "https://github.com/QuangTran2605/ChemEditor/tree/4f25b6c566c0aead6bdf2547909098ec98472dcc",
+      "https://github.com/QuangTran2605/ChemEditor/actions/runs/24048211218/job/70136980435",
+      "https://quangtran2605.github.io/ChemEditor/smiles_to_formula.html",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#smarts",
+      "https://github.com/QuangTran2605/ChemEditor/blob/4f25b6c566c0aead6bdf2547909098ec98472dcc/README.md",
+      "https://github.com/QuangTran2605/ChemEditor/blob/4f25b6c566c0aead6bdf2547909098ec98472dcc/README.md#license"
+    ],
+    "builtOn": {
+      "relation": "wrapper",
+      "editor": "Ketcher",
+      "libraries": [
+        "RDKit",
+        "3Dmol.js",
+        "OpenChemLib"
+      ],
+      "source": "https://github.com/QuangTran2605/ChemEditor/blob/4f25b6c566c0aead6bdf2547909098ec98472dcc/README.md",
+      "note": "Ketcher supplies the drawing canvas. The Formula Converter uses OpenChemLib to generate conformers and 3Dmol.js to display them."
+    },
+    "appKind": {
+      "desktop": false,
+      "web": true
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p168",
+    "slug": "skeletal-studio",
+    "name": "Skeletal Studio",
+    "tierReason": null,
+    "summary": "Draw skeletal formulas with a bond palette, ring stamps and a live formula and mass readout.",
+    "website": "https://traophunggs.github.io/skeletal/",
+    "repo": "https://github.com/traophungGS/skeletal",
+    "docs": null,
+    "vendor": "traophungGS",
+    "license": {
+      "kind": "unclear",
+      "spdx": null,
+      "text": "No software license confirmed.",
+      "source": "https://github.com/traophungGS/skeletal"
+    },
+    "price": {
+      "text": "The browser editor opened without an account or payment.",
+      "source": "https://traophunggs.github.io/skeletal/"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": false,
+      "linux": false,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": false
+    },
+    "engine": {
+      "rendering": "SVG",
+      "chemistry": null,
+      "ui": null,
+      "source": "https://github.com/traophungGS/skeletal/blob/fd0a3e9a20de9ad55faa544ccfdc7cd8f17be224/index.html#L2024-L2069"
+    },
+    "languages": [
+      "JavaScript",
+      "HTML"
+    ],
+    "caveats": [
+      "We tested only the built-in caffeine preset. Two coincident atom pairs hide two bonds, making the five-membered ring look triangular. The displayed formula alone does not verify the structure."
+    ],
+    "references": [
+      "https://traophunggs.github.io/skeletal/",
+      "https://github.com/traophungGS/skeletal/blob/fd0a3e9a20de9ad55faa544ccfdc7cd8f17be224/index.html#L2024-L2069",
+      "https://github.com/traophungGS/skeletal",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": false,
+      "web": true
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p169",
+    "slug": "formula",
+    "name": "Formula",
+    "tierReason": null,
+    "summary": "An offline Rust and egui desktop editor for chemical structures, reaction schemes and biopolymers, with built-in IUPAC naming and NMR prediction. It reads and writes CDX, CDXML, MOL, SDF, RXN, CML, SMILES and FASTA without external chemistry libraries.",
+    "website": "https://github.com/Komnin1/formula",
+    "repo": "https://github.com/Komnin1/formula",
+    "docs": "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md",
+    "vendor": "Arkadiy Bazhin",
+    "license": {
+      "kind": "open-source",
+      "spdx": "MIT",
+      "text": "MIT",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/LICENSE"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/README.md"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": true,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "egui with native SVG, PDF, EPS and EMF writers and resvg rasterization",
+      "chemistry": "Original Rust implementation",
+      "ui": "Rust with egui and eframe 0.37.0",
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/Cargo.toml"
+    },
+    "languages": [
+      "Rust"
+    ],
+    "caveats": [
+      "RDKit read 11 molecules from the publisher sample Examples.cdxml at v0.0.209, including caffeine and a cholesterol structure with all eight stereocenters unassigned. The application itself was not run.",
+      "The publisher notes that some binary CDX style tags are best guesses and that NMR shifts rely on increment rules fitted to about 23,000 published spectra.",
+      "Interface translations and localized compound names outside English and Russian have not been checked by native speakers."
+    ],
+    "references": [
+      "https://github.com/Komnin1/formula/blob/v0.0.209/examples/Examples.cdxml",
+      "https://github.com/Komnin1/formula/releases/tag/v0.0.209",
+      "https://github.com/Komnin1/formula/blob/v0.0.209/README.md",
+      "https://github.com/Komnin1/formula/blob/v0.0.209/docs/MANUAL.md",
+      "https://github.com/Komnin1/formula/blob/v0.0.209/Cargo.toml",
+      "https://github.com/Komnin1/formula/blob/v0.0.209/THIRD-PARTY.md"
+    ],
+    "builtOn": {
+      "relation": "original",
+      "editor": null,
+      "libraries": [],
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/README.md",
+      "note": "Written from scratch in Rust without third-party chemistry libraries. CDX and CDXML support follows publicly documented specifications."
+    },
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": [],
+      "source": "https://github.com/Komnin1/formula/blob/v0.0.209/THIRD-PARTY.md",
+      "notice": "https://github.com/Komnin1/formula/blob/v0.0.209/THIRD-PARTY-LICENSES.txt"
+    }
+  },
+  {
+    "id": "p170",
+    "slug": "chemkova",
+    "name": "ChemKova",
+    "tierReason": null,
+    "summary": "A cross-platform Dart and Flutter desktop editor for ACS-style structures, reaction schemes and catalytic cycles. It exports cropped vector PDFs, SVG, 300 dpi transparent PNGs, EMF clipboard vectors, V2000 molfiles and non-canonical SMILES.",
+    "website": "https://chemkova.com",
+    "repo": "https://github.com/emXXina/ChemKova",
+    "docs": "https://github.com/emXXina/ChemKova/blob/v1.0.3/docs/editor-reference.md",
+    "vendor": "M. Pauline Peters",
+    "license": {
+      "kind": "open-source",
+      "spdx": "GPL-3.0-or-later",
+      "text": "GPL-3.0-or-later for application code. Website media uses CC BY 4.0 and the ChemKova name and logo are all rights reserved.",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/REUSE.toml"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/README.md"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": true,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "Flutter canvas with custom SVG, PDF, PNG and EMF writers",
+      "chemistry": "chemkova_core (pure Dart)",
+      "ui": "Dart and Flutter",
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/README.md"
+    },
+    "languages": [
+      "Dart"
+    ],
+    "caveats": [
+      "Windows and macOS release archives are unsigned. Linux requires Arial or Liberation Sans for matching label spacing in shared files and exports.",
+      "SMILES support is export-only and non-canonical. Molfile I/O is limited to V2000 with at most 999 atoms and 999 bonds and rejects V3000, query atoms and 3D coordinates.",
+      "Known limitations include no dative bonds, no SRU polymer Sgroup export in molfiles and no stereochemistry perception from chair or boat templates without explicit wedges or hashes."
+    ],
+    "references": [
+      "https://github.com/emXXina/ChemKova",
+      "https://github.com/emXXina/ChemKova/releases/tag/v1.0.3",
+      "https://github.com/emXXina/ChemKova/blob/v1.0.3/README.md",
+      "https://github.com/emXXina/ChemKova/blob/v1.0.3/KNOWN-LIMITATIONS.md",
+      "https://github.com/emXXina/ChemKova/blob/v1.0.3/docs/editor-reference.md",
+      "https://github.com/emXXina/ChemKova/blob/v1.0.3/REUSE.toml"
+    ],
+    "builtOn": {
+      "relation": "original",
+      "editor": null,
+      "libraries": [],
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/README.md",
+      "note": "Chemistry and rendering code are written in pure Dart and Flutter. RDKit is used only in development conformance tests and is not shipped."
+    },
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": [],
+      "source": "https://github.com/emXXina/ChemKova/blob/v1.0.3/REUSE.toml",
+      "notice": null
+    }
+  },
+  {
+    "id": "p171",
+    "slug": "kekule-sketch",
+    "name": "Kekule Sketch",
+    "tierReason": null,
+    "summary": "An Electron desktop chemical structure editor with an original JavaScript 2D drawing engine and a custom RDKit WebAssembly build for format conversion and 3D conformers. It is independent from Kekule.js.",
+    "website": "https://github.com/sachinharle/kekule-sketch",
+    "repo": "https://github.com/sachinharle/kekule-sketch",
+    "docs": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md",
+    "vendor": "Sachin Harle",
+    "license": {
+      "kind": "open-source",
+      "spdx": "MIT",
+      "text": "MIT",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/LICENSE"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": true,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "HTML5 Canvas",
+      "chemistry": "Original JavaScript core with custom RDKit 2026.09.3 WebAssembly for conversion and 3D",
+      "ui": "Electron 45.8.2",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/package.json"
+    },
+    "languages": [
+      "JavaScript"
+    ],
+    "caveats": [
+      "Independent from Kekule.js despite the similar name.",
+      "Installers for macOS (Apple silicon and Intel), Windows and Linux AppImage are unsigned. Opening an SDF file loads only the first molecule, and XYZ files can be saved but not opened.",
+      "The README explicitly notes no R/S or E/Z perception, no query atoms or R-groups, no reaction arrows, no selection box and no binary formats such as CDX."
+    ],
+    "references": [
+      "https://github.com/sachinharle/kekule-sketch",
+      "https://github.com/sachinharle/kekule-sketch/releases/tag/v1.0.7",
+      "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md",
+      "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/package.json",
+      "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/CITATION.cff",
+      "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/src/vendor/rdkit/THIRD-PARTY-NOTICES.txt"
+    ],
+    "builtOn": {
+      "relation": "original",
+      "editor": null,
+      "libraries": [
+        "RDKit",
+        "InChI",
+        "RingDecomposerLib"
+      ],
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/src/vendor/rdkit/THIRD-PARTY-NOTICES.txt",
+      "note": "The 2D drawing editor and chemistry rules are original JavaScript independent of Kekule.js. A custom RDKit 2026.09.3 WebAssembly build adds file format conversion and 3D structure generation."
+    },
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": [
+        {
+          "name": "RDKit",
+          "license": "BSD-3-Clause",
+          "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/src/vendor/rdkit/THIRD-PARTY-NOTICES.txt#L4-L5"
+        },
+        {
+          "name": "InChI",
+          "license": "MIT",
+          "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/src/vendor/rdkit/THIRD-PARTY-NOTICES.txt#L39-L40"
+        },
+        {
+          "name": "RingDecomposerLib",
+          "license": "BSD-3-Clause",
+          "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/src/vendor/rdkit/THIRD-PARTY-NOTICES.txt#L66-L67"
+        }
+      ],
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/src/vendor/rdkit/THIRD-PARTY-NOTICES.txt",
+      "notice": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/src/vendor/rdkit/THIRD-PARTY-NOTICES.txt"
+    }
+  },
+  {
+    "id": "p172",
+    "slug": "chemol",
+    "name": "CheMol",
+    "tierReason": null,
+    "summary": "A native Rust and egui desktop editor for multipage chemical structures and reaction schemes with journal styles, CIP descriptors and offline IUPAC naming. It exports SVG, vector PDF, transparent PNG up to 1200 dpi, canonical SMILES, V2000 MOL, SDF and XYZ.",
+    "website": "https://github.com/juanjosecas/chemol",
+    "repo": "https://github.com/juanjosecas/chemol",
+    "docs": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/DESIGN.md",
+    "vendor": null,
+    "license": {
+      "kind": "open-source",
+      "spdx": "Apache-2.0",
+      "text": "Apache-2.0",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/LICENSE"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": true,
+      "linux": true,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "Custom Rust scene surface over egui with native SVG, PDF and PNG writers",
+      "chemistry": "Original Rust core with chematic-chem, chematic-iupac, chematic-smiles, rustchem-io and rustchem-iupac for offline IUPAC naming",
+      "ui": "Rust with egui and eframe 0.31",
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/Cargo.toml"
+    },
+    "languages": [
+      "Rust"
+    ],
+    "caveats": [
+      "Version 0.1.0 is a GitHub prerelease with no compiled binary assets attached. Running the editor requires compiling from source with Rust 1.89 or newer.",
+      "macOS compilation is unresolved at v0.1.0 because app/src/main.rs references winit without declaring it in app/Cargo.toml, and the release workflow targets Linux and Windows x86-64 only.",
+      "MOL and SDF support is limited to V2000 with at most 999 atoms and bonds, 3D optimization uses geometric relaxation rather than a physical force field, and a dedicated 3D view is still on the roadmap."
+    ],
+    "references": [
+      "https://github.com/juanjosecas/chemol",
+      "https://github.com/juanjosecas/chemol/releases/tag/v0.1.0",
+      "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md",
+      "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/DESIGN.md",
+      "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/Cargo.toml",
+      "https://github.com/juanjosecas/chemol/blob/v0.1.0/LICENSE",
+      "https://github.com/juanjosecas/chemol/blob/v0.1.0/ROADMAP.md"
+    ],
+    "builtOn": {
+      "relation": "original",
+      "editor": null,
+      "libraries": [
+        "chematic-chem",
+        "chematic-iupac",
+        "chematic-smiles",
+        "rustchem-io",
+        "rustchem-iupac"
+      ],
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/Cargo.toml",
+      "note": "Native Rust editor written with egui and eframe. Offline IUPAC naming delegates to chematic-chem, chematic-iupac, chematic-smiles, rustchem-io and rustchem-iupac."
+    },
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": [
+        {
+          "name": "chematic-chem",
+          "license": "MIT OR Apache-2.0",
+          "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md#L28"
+        },
+        {
+          "name": "chematic-iupac",
+          "license": "MIT OR Apache-2.0",
+          "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/README.md#L28"
+        },
+        {
+          "name": "chematic-smiles",
+          "license": null,
+          "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/Cargo.toml#L13-L18"
+        },
+        {
+          "name": "rustchem-io",
+          "license": null,
+          "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/Cargo.toml#L13-L18"
+        },
+        {
+          "name": "rustchem-iupac",
+          "license": null,
+          "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/Cargo.toml#L13-L18"
+        }
+      ],
+      "source": "https://github.com/juanjosecas/chemol/blob/v0.1.0/app/Cargo.toml",
+      "notice": null
+    }
+  },
+  {
+    "id": "p173",
+    "slug": "ketcher-in-rust",
+    "name": "Ketcher in Rust",
+    "tierReason": null,
+    "summary": "A native Rust and egui port of EPAM Ketcher for small molecules, reactions and macromolecules, adding journal styles, polymer chain calculations, PDF export and ChemSketch .sk2 import. Extended formats and chemistry operations load EPAM Indigo at run time.",
+    "website": "https://github.com/katalystnord/ketcher-rust",
+    "repo": "https://github.com/katalystnord/ketcher-rust",
+    "docs": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md",
+    "vendor": "Katalyst Nord",
+    "license": {
+      "kind": "open-source",
+      "spdx": "Apache-2.0",
+      "text": "Apache-2.0",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/LICENSE"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/README.md"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": true,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "Rust with egui, resvg and native SVG and PDF writers",
+      "chemistry": "Original Rust core with runtime-loaded EPAM Indigo",
+      "ui": "Rust with egui and eframe 0.35",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/Cargo.toml"
+    },
+    "languages": [
+      "Rust"
+    ],
+    "caveats": [
+      "Release v0.3.1 ships an Intel macOS archive, a Windows x86-64 archive and Linux AppImage and amd64 .deb packages. No Apple Silicon macOS release binary is provided, and the Windows and macOS archives are unsigned.",
+      "EPAM Indigo is not stored in the repository and must be downloaded with scripts/fetch-engine.py when building from source. Without Indigo, SMILES, InChI, layout, checks and calculated values do not work.",
+      "Only English is supported, atom and bond highlight colors are not saved to files, and image-to-structure recognition is omitted."
+    ],
+    "references": [
+      "https://github.com/katalystnord/ketcher-rust",
+      "https://github.com/katalystnord/ketcher-rust/releases/tag/v0.3.1",
+      "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/README.md",
+      "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md",
+      "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/NOTICE",
+      "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/Cargo.toml"
+    ],
+    "builtOn": {
+      "relation": "original",
+      "editor": null,
+      "libraries": [
+        "Indigo"
+      ],
+      "ported": [
+        "Ketcher"
+      ],
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/NOTICE",
+      "note": "A Rust and egui port of EPAM Ketcher 3.23.0-rc.1 that reuses Ketcher template libraries, monomer tables and icons. Extended formats and chemistry operations load EPAM Indigo at run time."
+    },
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": [
+        {
+          "name": "Ketcher",
+          "license": "Apache-2.0",
+          "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/NOTICE"
+        },
+        {
+          "name": "Indigo",
+          "license": "Apache-2.0",
+          "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/NOTICE"
+        }
+      ],
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/NOTICE",
+      "notice": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/NOTICE"
+    }
+  },
+  {
+    "id": "p174",
+    "slug": "chemdraw-rs",
+    "name": "ChemDraw-RS",
+    "tierReason": null,
+    "summary": "A Rust and Tauri desktop chemistry CAD suite built around a native .xcdx document kernel, React 19 UI, PyO3 Python SDK and WebAssembly plugin architecture. It is independent from Revvity ChemDraw and delegates cheminformatics analysis to a persistent Python RDKit worker.",
+    "website": "https://github.com/map-A/chemdraw-rs",
+    "repo": "https://github.com/map-A/chemdraw-rs",
+    "docs": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/README.md",
+    "vendor": null,
+    "license": {
+      "kind": "open-source",
+      "spdx": "MIT OR Apache-2.0",
+      "text": "MIT OR Apache-2.0 in Cargo.toml and README. The root LICENSE file contains only the MIT license text.",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/Cargo.toml"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/README.md"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": true,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "chemdraw-render (Rust with tiny-skia, CoreText, fontdb, ab_glyph and native SVG and PDF emitters)",
+      "chemistry": "Rust algorithms and boundary codecs with a persistent Python RDKit worker in chemdraw-plugins",
+      "ui": "Tauri 2.0 with React 19 and TypeScript",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/Cargo.toml"
+    },
+    "languages": [
+      "Rust",
+      "TypeScript",
+      "Python"
+    ],
+    "caveats": [
+      "Independent open-source project unrelated to Revvity ChemDraw.",
+      "The README states that the repository has moved to low-frequency maintenance mode.",
+      "Cargo.toml and the README specify MIT OR Apache-2.0, while the root LICENSE file contains only the MIT text.",
+      "Release v0.0.1 packages macOS DMG, Windows EXE and MSI, and Linux AppImage and amd64 .deb binaries. The tagged build has not been run to verify packaged RDKit availability or file round trips."
+    ],
+    "references": [
+      "https://github.com/map-A/chemdraw-rs",
+      "https://github.com/map-A/chemdraw-rs/releases/tag/v0.0.1",
+      "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/README.md",
+      "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/Cargo.toml",
+      "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/02-drawing-basics.md",
+      "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/03-academic-formatting.md",
+      "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/user/04-chemical-analysis.md",
+      "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/docs/python_api/README.md"
+    ],
+    "builtOn": {
+      "relation": "original",
+      "editor": null,
+      "libraries": [
+        "RDKit"
+      ],
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-plugins/src/rdkit_engine.rs",
+      "note": "Independent Rust and Tauri editor unrelated to Revvity ChemDraw. The chemdraw-plugins crate runs a persistent Python RDKit worker for cheminformatics tasks."
+    },
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": {
+      "origin": "original",
+      "name": "chemdraw-render",
+      "language": "Rust",
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-render/src/lib.rs#L1-L8"
+    },
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": [
+        {
+          "name": "RDKit",
+          "license": "BSD-3-Clause",
+          "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/crates/chemdraw-plugins/src/rdkit_engine.rs"
+        }
+      ],
+      "source": "https://github.com/map-A/chemdraw-rs/blob/v0.0.1/Cargo.toml",
+      "notice": null
+    }
+  },
+  {
+    "id": "p175",
+    "slug": "tsdraw",
+    "name": "TSDraw",
+    "tierReason": null,
+    "summary": "A TypeScript chemical structure editor shipped both as a single-file offline HTML page and as a Windows Bun-wrapped desktop installer. It supports 2D drawing, MOL and SMILES exchange, online PubChem, ChEMBL, PubMed and OPSIN lookups, an AI chat panel and a Claude Desktop MCP bridge.",
+    "website": "https://github.com/zhaowenl-ux/tsdraw",
+    "repo": "https://github.com/zhaowenl-ux/tsdraw",
+    "docs": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/README.md",
+    "vendor": "Zhaowen Luo",
+    "license": {
+      "kind": "open-source",
+      "spdx": "GPL-2.0-only",
+      "text": "GPL-2.0-only",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/package.json"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/README.md"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": true,
+      "linux": false,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "HTML5 Canvas",
+      "chemistry": "Original TypeScript core with online PubChem, ChEMBL, PubMed, Wikipedia and OPSIN lookups",
+      "ui": "TypeScript and Vite, with a local-server Bun browser launcher on Windows",
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/README.md"
+    },
+    "languages": [
+      "TypeScript"
+    ],
+    "caveats": [
+      "No GitHub releases or tags are published. The README and release/ directory list version 0.34, src/app/version.ts reads 0.35 and package.json reads 0.1.0.",
+      "The Windows installer is unsigned and runs a local-server Bun launcher (desktop/launcher.ts) that opens the editor in Edge, Chrome or the default browser. Building Linux or macOS desktop launchers requires compiling from source with Bun.",
+      "Database lookups, structure naming, OPSIN name resolution and the AI assistant require internet access, and AI chat requires user-supplied Anthropic, OpenAI or xAI API keys.",
+      "We tested the distributed 0.34 HTML file. Several bonds cross in its default paclitaxel layout."
+    ],
+    "references": [
+      "https://github.com/zhaowenl-ux/tsdraw",
+      "https://github.com/zhaowenl-ux/tsdraw/tree/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8",
+      "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/README.md",
+      "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/package.json",
+      "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/help.ts",
+      "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/mcp/README.md",
+      "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/src/app/version.ts",
+      "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/desktop/launcher.ts",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#additional-checks-before-publication",
+      "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/release/tsdraw.html"
+    ],
+    "builtOn": {
+      "relation": "original",
+      "editor": null,
+      "libraries": [],
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/package.json",
+      "note": "Written from scratch in TypeScript with no third-party runtime chemistry libraries."
+    },
+    "appKind": {
+      "desktop": true,
+      "web": true
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": [],
+      "source": "https://github.com/zhaowenl-ux/tsdraw/blob/29bae8cc2af0745a3ee62ecd8c1b9ef85a67cfb8/package.json",
+      "notice": null
+    }
+  },
+  {
+    "id": "p176",
+    "slug": "valence-studio",
+    "name": "Valence Studio",
+    "tierReason": null,
+    "summary": "An open-source macOS chemistry workbench combining an embedded Ketcher 2D editor, Three.js 3D conformer and crystal modeling, local multi-nucleus NMR prediction, a CLI and a 22-tool MCP server. It bundles RDKit, Indigo, Gemmi, tblite, OPSIN and NMR predictors behind a local Python FastAPI engine.",
+    "website": "https://github.com/Tongji-SESE-GuLab/Valence-Studio",
+    "repo": "https://github.com/Tongji-SESE-GuLab/Valence-Studio",
+    "docs": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/docs/guide.zh-CN.md",
+    "vendor": "Tongji-SESE-GuLab",
+    "license": {
+      "kind": "open-source",
+      "spdx": "Apache-2.0",
+      "text": "Apache-2.0 for Valence Studio code. Bundled components keep their own licenses, including LGPL-3.0-or-later for tblite and the nmrshiftdb2 Database License for NMR data.",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/README.md"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": false,
+      "linux": false,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "Ketcher 3.21.0 for 2D, Three.js 0.182.0 and WebGL for 3D, jsPDF and svg2pdf.js for PDF",
+      "chemistry": "RDKit 2026.9.3, EPAM Indigo 1.49.0, Gemmi 0.7.5, tblite 0.8.0, OPSIN 2.10.0, smiles-to-iupac 0.1.0, nmrflow-predictors 0.3.7 and CASCADE",
+      "ui": "Swift, AppKit and WebKit hosting React 18.3.1, TypeScript and Python FastAPI",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+    },
+    "languages": [
+      "Python",
+      "TypeScript",
+      "Swift",
+      "C++"
+    ],
+    "caveats": [
+      "Source-only repository with no published releases or tags. Building dist/Valence.app requires an Apple Silicon Mac on macOS 14 or later, Xcode Command Line Tools, JDK 11, Node.js 26 and uv.",
+      "The first build downloads OPSIN, the nmrflow HOSE index and two CASCADE model checkpoints before packaging an offline app.",
+      "The current interface is in Simplified Chinese, and the Kimi drawing assistant requires a Moonshot or Kimi API key or an OpenAI-compatible Chat Completions endpoint."
+    ],
+    "references": [
+      "https://github.com/Tongji-SESE-GuLab/Valence-Studio",
+      "https://github.com/Tongji-SESE-GuLab/Valence-Studio/tree/39a7a46b694e439401914d784cdf3b82177f56ee",
+      "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/README.md",
+      "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md",
+      "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/docs/guide.zh-CN.md",
+      "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/docs/agent.md",
+      "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/docs/design.md",
+      "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L56",
+      "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L55",
+      "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L57-L59"
+    ],
+    "builtOn": {
+      "relation": "wrapper",
+      "editor": "Ketcher",
+      "libraries": [
+        "RDKit",
+        "Indigo",
+        "Gemmi",
+        "tblite",
+        "OPSIN",
+        "smiles-to-iupac",
+        "nmrflow-predictors",
+        "CASCADE",
+        "Three.js"
+      ],
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md",
+      "note": "Embeds Ketcher 3.21.0 in a macOS Swift and WebKit workbench backed by a local Python FastAPI engine using RDKit, Indigo, Gemmi, tblite, OPSIN and NMR predictors."
+    },
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": [
+        {
+          "name": "Ketcher",
+          "license": "Apache-2.0",
+          "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+        },
+        {
+          "name": "Indigo",
+          "license": "Apache-2.0",
+          "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+        },
+        {
+          "name": "RDKit",
+          "license": "BSD-3-Clause",
+          "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+        },
+        {
+          "name": "Gemmi",
+          "license": "MPL-2.0",
+          "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+        },
+        {
+          "name": "tblite",
+          "license": "LGPL-3.0-or-later",
+          "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+        },
+        {
+          "name": "OPSIN",
+          "license": "MIT",
+          "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+        },
+        {
+          "name": "nmrflow-predictors",
+          "license": "BSD-3-Clause",
+          "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+        },
+        {
+          "name": "CASCADE",
+          "license": "MIT",
+          "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+        },
+        {
+          "name": "smiles-to-iupac",
+          "license": "MIT",
+          "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+        }
+      ],
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md",
+      "notice": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+    }
+  },
+  {
+    "id": "p177",
+    "slug": "molecule-workbench",
+    "name": "Molecule Workbench",
+    "tierReason": null,
+    "summary": "An independent TypeScript browser structure editor and embeddable Shadow DOM Web Component with format diagnostics, source-file preservation and an optional AI assistant plugin. Local RDKit.js WebAssembly handles 2D cleanup, properties, stereo perception and SMILES.",
+    "website": "https://github.com/zeratul0608/marvin-new",
+    "repo": "https://github.com/zeratul0608/marvin-new",
+    "docs": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/docs/product-features.md",
+    "vendor": null,
+    "license": {
+      "kind": "unclear",
+      "spdx": null,
+      "text": "No software license is specified in the repository or package.json. Only the bundled RDKit BSD-3-Clause notice is included under licenses/.",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/package.json"
+    },
+    "price": {
+      "text": "Not published",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": false,
+      "linux": false,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "SVG in a Shadow DOM Web Component",
+      "chemistry": "Original TypeScript data model and format adapters with @rdkit/rdkit 2026.9.1 WebAssembly",
+      "ui": "TypeScript, Vite and Web Components",
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/package.json"
+    },
+    "languages": [
+      "TypeScript",
+      "JavaScript"
+    ],
+    "caveats": [
+      "Despite the repository name marvin-new, this is an independent project with its own data model and does not establish continuity with ChemAxon Marvin JS.",
+      "No software license file or package.json license field is present, and the package is marked private with no published releases or hosted demo.",
+      "Input limits cap text imports at 20 MB, native JSON at 80 MB, CDX at 2 MB, 2000 atoms and 2000 bonds per layer and 1000 atoms for local RDKit calculations.",
+      "Documentation explicitly notes that SMARTS, multi-record SDF, general Markush or polymer evaluation, 3D modeling, name-to-structure and MCP Server support are not implemented."
+    ],
+    "references": [
+      "https://github.com/zeratul0608/marvin-new",
+      "https://github.com/zeratul0608/marvin-new/tree/97ce8720b8f05a3f64f30d410c49603c27eff8f8",
+      "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/README.md",
+      "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/package.json",
+      "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/docs/product-features.md",
+      "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/docs/extensions.md",
+      "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/docs/chemistry-engine.md"
+    ],
+    "builtOn": {
+      "relation": "original",
+      "editor": null,
+      "libraries": [
+        "RDKit"
+      ],
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/package.json",
+      "note": "Independent browser editor and Web Component SDK with its own data model, unrelated to Marvin JS. Local chemistry calculations use @rdkit/rdkit 2026.9.1 WebAssembly."
+    },
+    "appKind": {
+      "desktop": false,
+      "web": true
+    },
+    "embedding": {
+      "methods": [
+        "Web Component",
+        "ESM module"
+      ],
+      "package": "@molecule-workbench/editor",
+      "limit": "Marked private in package.json and requires serving the adjacent rdkit-2026.9.1 WASM directory for local chemistry calculations.",
+      "how": "Import createChemicalEditor from dist-sdk/chemical-editor.js or register the chemical-editor custom element."
+    },
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": [
+        {
+          "name": "RDKit",
+          "license": "BSD-3-Clause",
+          "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/licenses/RDKit.BSD-3-Clause.txt"
+        }
+      ],
+      "source": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/package.json",
+      "notice": "https://github.com/zeratul0608/marvin-new/blob/97ce8720b8f05a3f64f30d410c49603c27eff8f8/licenses/RDKit.BSD-3-Clause.txt"
+    }
+  },
+  {
+    "id": "p178",
+    "slug": "hexadraw",
+    "name": "HexaDraw",
+    "tierReason": null,
+    "summary": "A Windows editor for publication figures, catalytic cycles and laboratory setups. It can name structures locally and create rotatable molecular models.",
+    "website": "https://thgdsrbranjos.github.io/hexa-draw/",
+    "repo": "https://github.com/thgdsrbrANJOS/hexa-draw",
+    "docs": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md",
+    "vendor": "Thiago Anjos",
+    "license": {
+      "kind": "open-source",
+      "spdx": "MIT",
+      "text": "MIT",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": true,
+      "linux": false,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "HexaDraw",
+      "chemistry": "HexaDraw",
+      "ui": "WPF",
+      "source": "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md"
+    },
+    "languages": [
+      "C#"
+    ],
+    "caveats": [
+      "We used two local builds from v1.12.9 with changes to startup, registration, network access, file handling and capture. The drawing and chemistry code was unchanged.",
+      "The installer, launch behavior and Office integration were outside this test.",
+      "Both SVG exports lost single bonds. The 600 dpi PNG files retained them. Several labels overlap in the initial paclitaxel layout."
+    ],
+    "references": [
+      "https://github.com/thgdsrbrANJOS/hexa-draw",
+      "https://github.com/thgdsrbrANJOS/hexa-draw/releases/tag/v1.12.9",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#what-the-windows-tests-added",
+      "https://github.com/thgdsrbrANJOS/hexa-draw/blob/v1.12.9/README.md"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p179",
+    "slug": "zyfochem",
+    "name": "ZyfoChem",
+    "tierReason": null,
+    "summary": "An offline Windows package that adds drawing styles, scheme alignment and chemical property readouts to Ketcher.",
+    "website": "https://github.com/Dudo-z/ZyfoChem",
+    "repo": "https://github.com/Dudo-z/ZyfoChem",
+    "docs": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md",
+    "vendor": "Dudo-z",
+    "license": {
+      "kind": "free",
+      "spdx": null,
+      "text": "Free for individuals and organizations. Modification and redistribution of the original material require permission, subject to the license terms.",
+      "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/LICENSE"
+    },
+    "price": {
+      "text": "Free, including at work",
+      "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md#18-license"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": true,
+      "linux": false,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "Ketcher",
+      "chemistry": "Indigo",
+      "ui": null,
+      "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md"
+    },
+    "languages": [
+      "JavaScript",
+      "HTML"
+    ],
+    "caveats": [
+      "We opened the unmodified packaged web assets in Chromium on Windows 11. The Windows launcher was not tested.",
+      "The paclitaxel export replaced the canvas’s single ABS marker with 11 local abs labels."
+    ],
+    "references": [
+      "https://github.com/Dudo-z/ZyfoChem",
+      "https://github.com/Dudo-z/ZyfoChem/tree/81d79f30cc9748f40a12f4d37263af97470d0d4a",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#what-the-windows-tests-added",
+      "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md",
+      "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/LICENSE",
+      "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md#18-license"
+    ],
+    "builtOn": {
+      "relation": "wrapper",
+      "editor": "Ketcher",
+      "libraries": [
+        "Indigo"
+      ],
+      "source": "https://github.com/Dudo-z/ZyfoChem/blob/81d79f30cc9748f40a12f4d37263af97470d0d4a/README.md",
+      "note": "The About screen reported Ketcher 3.21.0 and Indigo 1.49.0."
+    },
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p180",
+    "slug": "molquill",
+    "name": "MolQuill",
+    "tierReason": "MolQuill generates drawings from instructions. Editing the resulting structures and layout takes place in ChemDraw.",
+    "summary": "Generate editable ChemDraw files, vector figures and raster previews from structured requests or an assistant.",
+    "website": "https://huangchengzhi123.github.io/molquill-chemdraw/",
+    "repo": "https://github.com/huangchengzhi123/molquill-chemdraw",
+    "docs": "https://github.com/huangchengzhi123/molquill-chemdraw/blob/v0.4.0/README.md",
+    "vendor": "huangchengzhi123",
+    "license": {
+      "kind": "open-source",
+      "spdx": "MIT",
+      "text": "MIT",
+      "source": "https://github.com/huangchengzhi123/molquill-chemdraw"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/huangchengzhi123/molquill-chemdraw"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": true,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "SVG",
+      "chemistry": "RDKit",
+      "ui": "Command line and MCP",
+      "source": "https://github.com/huangchengzhi123/molquill-chemdraw/blob/v0.4.0/README.md"
+    },
+    "languages": [
+      "Python"
+    ],
+    "caveats": [
+      "The portable CLI needs Python 3.11 or newer and compatible RDKit packages. Native CDX checks need a licensed Windows copy of ChemDraw.",
+      "We inspected the publisher’s sample CDXML. Its three structures matched the stated formulas and each had one S center. We did not run the generator."
+    ],
+    "references": [
+      "https://github.com/huangchengzhi123/molquill-chemdraw/blob/v0.4.0/gallery/series.cdxml",
+      "https://github.com/huangchengzhi123/molquill-chemdraw/releases/tag/v0.4.0",
+      "https://github.com/huangchengzhi123/molquill-chemdraw/blob/v0.4.0/README.md",
+      "https://github.com/huangchengzhi123/molquill-chemdraw",
+      "https://github.com/huangchengzhi123/molquill-chemdraw/blob/v0.4.0/skills/molquill-chemdraw/references/runtime.md"
+    ],
+    "builtOn": {
+      "relation": null,
+      "editor": null,
+      "libraries": [
+        "RDKit"
+      ],
+      "source": "https://github.com/huangchengzhi123/molquill-chemdraw/blob/v0.4.0/README.md",
+      "note": null
+    },
+    "appKind": {
+      "desktop": false,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p181",
+    "slug": "molforma",
+    "name": "MolForma",
+    "tierReason": "Its editing tools prepare molecular geometries for computational chemistry. We did not establish a 2D publication drawing workflow.",
+    "summary": "A desktop molecular builder for editing 3D coordinates, preparing NWChem jobs and reviewing calculation results.",
+    "website": "https://hnakada123.github.io/MolForma/",
+    "repo": "https://github.com/hnakada123/MolForma",
+    "docs": "https://github.com/hnakada123/MolForma/blob/v1.1.0/README.md",
+    "vendor": "hnakada123",
+    "license": {
+      "kind": "open-source",
+      "spdx": "GPL-2.0-or-later",
+      "text": "Source under GPL-2.0-or-later. Binaries linked with Open Babel follow GPL-2.0-only terms.",
+      "source": "https://github.com/hnakada123/MolForma/blob/v1.1.0/README.md#L125-L130"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/hnakada123/MolForma"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": true,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "VTK when available",
+      "chemistry": "Open Babel 3 with optional RDKit",
+      "ui": "Qt 6",
+      "source": "https://github.com/hnakada123/MolForma/blob/v1.1.0/README.md"
+    },
+    "languages": [
+      "C++"
+    ],
+    "caveats": [],
+    "references": [
+      "https://github.com/hnakada123/MolForma",
+      "https://github.com/hnakada123/MolForma/releases/tag/v1.1.0",
+      "https://github.com/hnakada123/MolForma/blob/v1.1.0/README.md"
+    ],
+    "builtOn": {
+      "relation": null,
+      "editor": null,
+      "libraries": [
+        "Open Babel",
+        "VTK",
+        "RDKit"
+      ],
+      "source": "https://github.com/hnakada123/MolForma/blob/v1.1.0/README.md",
+      "note": "Open Babel 3 handles formats and force fields. RDKit and VTK are optional build dependencies."
+    },
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p182",
+    "slug": "chemica",
+    "name": "Chemica",
+    "tierReason": null,
+    "summary": "An embeddable Ketcher editor with a JavaScript API for structure and reaction files. Its spectroscopy panel compares predicted shifts with measured NMR traces.",
+    "website": "https://chemica-modeler.netlify.app/",
+    "repo": "https://github.com/emirbay/Chemica",
+    "docs": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md",
+    "vendor": "emirbay",
+    "license": {
+      "kind": "open-source",
+      "spdx": "Apache-2.0",
+      "text": "Apache-2.0",
+      "source": "https://github.com/emirbay/Chemica"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/emirbay/Chemica"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": false,
+      "linux": false,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "Ketcher",
+      "chemistry": "Indigo and OpenChemLib",
+      "ui": null,
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md"
+    },
+    "languages": [
+      "JavaScript"
+    ],
+    "caveats": [
+      "The compatibility API supports a subset of Marvin JS calls. It uses Ketcher as its drawing engine.",
+      "Some SMARTS or SMILES exports can lose enhanced stereo or large-ring double-bond geometry. Consult the format notes before exchanging queries.",
+      "The 0.11.2 demo converted a ring carbonyl SMARTS predicate to a requirement for four ring bonds. It lost three matches on our test panel.",
+      "The public demo served a different bundle. Our tests used the packaged demo at the cited revision."
+    ],
+    "references": [
+      "https://github.com/emirbay/Chemica",
+      "https://github.com/emirbay/Chemica/tree/f6760c54e570d5e7855797a4bf59bc7a0c985c9a",
+      "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#additional-checks-before-publication",
+      "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/demo/index.html",
+      "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#smarts"
+    ],
+    "builtOn": {
+      "relation": "wrapper",
+      "editor": "Ketcher",
+      "libraries": [
+        "Indigo",
+        "OpenChemLib"
+      ],
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md",
+      "note": "Ketcher supplies the canvas. Indigo runs in WebAssembly and OpenChemLib generates conformers."
+    },
+    "appKind": {
+      "desktop": false,
+      "web": true
+    },
+    "embedding": {
+      "methods": [
+        "JavaScript",
+        "Web Component",
+        "iframe"
+      ],
+      "package": null,
+      "limit": "The documented iframe configuration is for same-site use.",
+      "how": "Serve the distribution and call Chemica.createEditor, or use the chemica-editor element."
+    },
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p183",
+    "slug": "ketcher-desktop",
+    "name": "Ketcher Desktop",
+    "tierReason": null,
+    "summary": "A desktop package of Ketcher that runs the standalone editor offline within Electron.",
+    "website": "https://katalystnord.github.io/ketcher-desktop/",
+    "repo": "https://github.com/katalystnord/ketcher-desktop",
+    "docs": "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md",
+    "vendor": "katalystnord",
+    "license": {
+      "kind": "open-source",
+      "spdx": "Apache-2.0",
+      "text": "Apache-2.0",
+      "source": "https://github.com/katalystnord/ketcher-desktop"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/katalystnord/ketcher-desktop"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": true,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "Ketcher",
+      "chemistry": "Indigo",
+      "ui": "Electron",
+      "source": "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md"
+    },
+    "languages": [
+      "JavaScript"
+    ],
+    "caveats": [
+      "The comparison follows the stable desktop release. The separate 3.23.0-rc.1 build is a release candidate."
+    ],
+    "references": [
+      "https://github.com/katalystnord/ketcher-desktop",
+      "https://github.com/katalystnord/ketcher-desktop/releases/tag/v3.21.0",
+      "https://github.com/katalystnord/ketcher-desktop/releases/tag/v3.23.0-rc.1",
+      "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md"
+    ],
+    "builtOn": {
+      "relation": "wrapper",
+      "editor": "Ketcher",
+      "libraries": [
+        "Miew",
+        "Indigo"
+      ],
+      "source": "https://github.com/katalystnord/ketcher-desktop/blob/v3.21.0/README.md",
+      "note": "This desktop distribution packages Ketcher with its WebAssembly chemistry engine and Miew viewer."
+    },
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p184",
+    "slug": "slice-designer",
+    "name": "SLICE Designer",
+    "tierReason": "The editor is designed for writing reaction rules and transformations. We did not find a general figure layout workflow.",
+    "summary": "Create reaction transformations by combining SMARTS patterns with chemical rules for structure generation.",
+    "website": "https://github.com/tarasovan/SLICE-public",
+    "repo": "https://github.com/tarasovan/SLICE-public",
+    "docs": "https://github.com/tarasovan/SLICE-public/blob/v1.0.3/README.md",
+    "vendor": "tarasovan",
+    "license": {
+      "kind": "open-source",
+      "spdx": "MIT",
+      "text": "MIT",
+      "source": "https://github.com/tarasovan/SLICE-public"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/tarasovan/SLICE-public"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": true,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": false
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": null,
+      "ui": null,
+      "source": "https://github.com/tarasovan/SLICE-public/blob/v1.0.3/README.md"
+    },
+    "languages": [
+      "Java"
+    ],
+    "caveats": [
+      "The v1.0.3 release links to SLICEDesigner-1.0.0.Setup.exe. We could not confirm the version inside the installer.",
+      "The macOS and Linux downloads are separate 1.0.0 releases. The 1.0.3 tag only links the Windows installer."
+    ],
+    "references": [
+      "https://github.com/tarasovan/SLICE-public",
+      "https://github.com/tarasovan/SLICE-public/releases/tag/v1.0.3",
+      "https://github.com/tarasovan/SLICE-public/blob/v1.0.3/README.md",
+      "https://github.com/tarasovan/SLICE-public/releases/tag/v1.0.0macos-x64",
+      "https://github.com/tarasovan/SLICE-public/releases/tag/v1.0.0-mac-silicon",
+      "https://github.com/tarasovan/SLICE-public/releases/tag/v1.0.0-linux"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p185",
+    "slug": "moiety",
+    "name": "moiety (fuyu-myk)",
+    "tierReason": "The drawings are generated from condensed text. The playground focuses on interpreting formulas and matching each atom to the text.",
+    "summary": "Type a condensed formula to see possible skeletal structures. The Rust parser and drawing code also run in a browser playground.",
+    "website": "https://fuyu-myk.github.io/moiety/",
+    "repo": "https://github.com/fuyu-myk/moiety",
+    "docs": "https://github.com/fuyu-myk/moiety/blob/v0.6.0/README.md",
+    "vendor": "fuyu-myk",
+    "license": {
+      "kind": "open-source",
+      "spdx": "MIT",
+      "text": "MIT",
+      "source": "https://github.com/fuyu-myk/moiety"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://github.com/fuyu-myk/moiety"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": false,
+      "linux": false,
+      "web": true,
+      "ios": false,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "moiety-draw",
+      "chemistry": null,
+      "ui": "Browser playground and command line",
+      "source": "https://github.com/fuyu-myk/moiety/blob/v0.6.0/README.md"
+    },
+    "languages": [
+      "Rust"
+    ],
+    "caveats": [],
+    "references": [
+      "https://github.com/fuyu-myk/moiety",
+      "https://github.com/fuyu-myk/moiety/releases/tag/v0.6.0",
+      "https://github.com/fuyu-myk/moiety/blob/v0.6.0/README.md"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": false,
+      "web": true
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p186",
+    "slug": "bondline",
+    "name": "Bondline",
+    "tierReason": null,
+    "summary": "An iPhone and iPad editor with Apple Pencil and finger sketch recognition for 2D structures, reaction schemes, projections and stoichiometry tables.",
+    "website": "https://precisionapps.github.io/app-support-ghpages/bondline/",
+    "repo": null,
+    "docs": "https://precisionapps.github.io/app-support-ghpages/bondline/",
+    "vendor": "MAKS Technology and Software",
+    "license": {
+      "kind": "freemium",
+      "spdx": null,
+      "text": "Proprietary under the Apple Standard EULA. Drawing, chemistry checks and picture copy are free in one notebook with up to twelve structures. Bondline Pro requires a subscription or one-time purchase.",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685"
+    },
+    "price": {
+      "text": "Free for up to 12 structures. Pro from US$2.99/week or US$59.99 once.",
+      "source": "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": false,
+      "linux": false,
+      "web": false,
+      "ios": true,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": "IUPAC InChI software for InChI and InChIKey, with PubChem for optional name lookup",
+      "ui": null,
+      "source": "https://precisionapps.github.io/app-support-ghpages/bondline/"
+    },
+    "languages": [],
+    "caveats": [
+      "Requires iOS 18.0 or iPadOS 18.0 or later. Apple lists compatibility on Apple Silicon Macs running macOS 15.0 or later and on visionOS 2.0 or later, without a native Mac edition.",
+      "The free tier is limited to one notebook with up to twelve structures and picture copy. Additional notebooks, more structures, chemical file export and vector export require Bondline Pro.",
+      "Optional compound naming sends the structure's InChIKey to PubChem over the internet. The app also sends anonymous usage events and uses RevenueCat for purchase checks.",
+      "The publisher groups SMILES and InChI with chemistry checks. It does not specify whether the free picture copy includes transparent PNG export."
+    ],
+    "references": [
+      "https://apps.apple.com/us/app/chemical-structure-bondline/id6842694685",
+      "https://itunes.apple.com/lookup?country=us&id=6842694685",
+      "https://precisionapps.github.io/app-support-ghpages/bondline/",
+      "https://precisionapps.github.io/app-support-ghpages/bondline/privacy.html"
+    ],
+    "builtOn": {
+      "relation": null,
+      "editor": null,
+      "libraries": [
+        "InChI"
+      ],
+      "source": "https://precisionapps.github.io/app-support-ghpages/bondline/",
+      "note": "Computes InChI and InChIKey with the IUPAC InChI software and uses PubChem for optional name lookup. Drawing canvas internals are not disclosed."
+    },
+    "appKind": {
+      "desktop": false,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [
+      {
+        "name": "Free",
+        "level": "free",
+        "price": "Free, one notebook with up to twelve structures and picture copy (2026-12-31)"
+      },
+      {
+        "name": "Bondline Pro",
+        "level": "paid",
+        "price": "US$2.99/week, US$4.99/month, US$29.99/year or US$59.99 one-time (2026-12-31)"
+      }
+    ],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "summary": "Uses IUPAC InChI software for InChI and InChIKey, PubChem for optional name lookups and a handwriting label reader trained on the CC BY 4.0 UJI Pen Characters v2 dataset.",
+      "source": "https://precisionapps.github.io/app-support-ghpages/bondline/",
+      "notice": "https://precisionapps.github.io/app-support-ghpages/bondline/",
+      "libraries": [
+        {
+          "name": "InChI",
+          "license": null,
+          "source": "https://precisionapps.github.io/app-support-ghpages/bondline/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "p187",
+    "slug": "molvanilla",
+    "name": "MolVanilla",
+    "tierReason": null,
+    "summary": "An iPhone and iPad structure editor with local drawing, CDXML and vector export, on-device mass calculations and metered server-based NMR, 3D and AI consultation tools.",
+    "website": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847",
+    "repo": null,
+    "docs": "https://molecule-sketch-analysis-jp.fly.dev/support",
+    "vendor": "Keisuke Masuda",
+    "license": {
+      "kind": "freemium",
+      "spdx": null,
+      "text": "Proprietary under the Apple Standard EULA. Local drawing, saving, export and on-device calculations are free. Extra server analyses and AI consultations require non-expiring purchased credits.",
+      "source": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847"
+    },
+    "price": {
+      "text": "Free with three server analyses per day. Extra credits from US$0.49.",
+      "source": "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": false,
+      "linux": false,
+      "web": false,
+      "ios": true,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": "On-device formula, mass and initial 3D conformer calculations, with a Fly.io analysis server and OpenAI API for optional AI consultation",
+      "ui": null,
+      "source": "https://molecule-sketch-analysis-jp.fly.dev/privacy"
+    },
+    "languages": [],
+    "caveats": [
+      "Requires iOS 17.0 or iPadOS 17.0 or later. Apple lists compatibility on Apple Silicon Macs running macOS 14.0 or later and on visionOS 1.0 or later, without a native Mac edition.",
+      "Server-based NMR, property, MS/MS and 3D conformer runs require internet access and allow three free successful calculations per day, resetting at midnight Japan time, before spending one credit each.",
+      "AI consultation requires purchased credits only, starting at three credits per request plus two per extra retrosynthesis step, and sends structures and prompts to OpenAI through the publisher server after user consent.",
+      "No account or cloud sync is provided, so documents must be exported manually to move between devices."
+    ],
+    "references": [
+      "https://apps.apple.com/us/app/molvanilla-molecule-editor/id6806997847",
+      "https://itunes.apple.com/lookup?country=us&id=6806997847",
+      "https://molecule-sketch-analysis-jp.fly.dev/support",
+      "https://molecule-sketch-analysis-jp.fly.dev/privacy"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": false,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [
+      {
+        "name": "Free",
+        "level": "free",
+        "price": "Free, unlimited drawing and local calculations plus three server analyses per day (2026-12-31)"
+      },
+      {
+        "name": "Calculation Credits",
+        "level": "paid",
+        "price": "US$0.49 (10 credits), US$1.99 (50 credits) or US$5.99 (200 credits), non-expiring (2026-12-31)"
+      }
+    ],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p188",
+    "slug": "chemcreate",
+    "name": "ChemCreate",
+    "tierReason": null,
+    "summary": "A native Mac, iPad and iPhone 2D structure editor with MOL, SDF and SMILES exchange plus on-device property, isotope and NMR calculations powered by RDKit and CSP5-derived models.",
+    "website": "https://github.com/Quickieee/cc-site",
+    "repo": null,
+    "docs": "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/HELP.md",
+    "vendor": "Zeyi Cai",
+    "license": {
+      "kind": "commercial",
+      "spdx": null,
+      "text": "Proprietary paid Apple App Store app. Bundled third-party components carry BSD-3-Clause, BSD-2-Clause, Boost Software License 1.0 and MIT licenses.",
+      "source": "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/THIRD_PARTY_NOTICES.txt"
+    },
+    "price": {
+      "text": "US$9.99 once for Mac, iPad and iPhone.",
+      "source": "https://apps.apple.com/us/app/chemcreate/id6822207195"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": false,
+      "linux": false,
+      "web": false,
+      "ios": true,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": "RDKit 2026.03.6 with RingDecomposerLib and CSP5-derived on-device NMR models",
+      "ui": null,
+      "source": "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/THIRD_PARTY_NOTICES.txt"
+    },
+    "languages": [],
+    "caveats": [
+      "Requires an Apple Silicon Mac with macOS 14.0 or later, iPhone with iOS 17.0 or later or iPad with iPadOS 17.0 or later. Apple also lists visionOS 1.0 or later compatibility.",
+      "Native .chemcreate documents preserve full annotations. Exporting to MOL, SDF or SMILES may drop drawing annotations, and the app warns before export.",
+      "Vector or image export formats are not documented in the store listing or help guide."
+    ],
+    "references": [
+      "https://apps.apple.com/us/app/chemcreate/id6822207195",
+      "https://itunes.apple.com/lookup?country=us&id=6822207195",
+      "https://github.com/Quickieee/cc-site",
+      "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/HELP.md",
+      "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/PRIVACY.md",
+      "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/THIRD_PARTY_NOTICES.txt"
+    ],
+    "builtOn": {
+      "relation": null,
+      "editor": null,
+      "libraries": [
+        "RDKit",
+        "RingDecomposerLib",
+        "CSP5"
+      ],
+      "source": "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/THIRD_PARTY_NOTICES.txt",
+      "note": "Bundles RDKit 2026.03.6, RingDecomposerLib and CSP5-derived NMR models on device. Drawing canvas internals are not disclosed."
+    },
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [
+      {
+        "name": "ChemCreate",
+        "level": "paid",
+        "price": "US$9.99 one-time, Mac, iPad and iPhone (2026-12-31)"
+      }
+    ],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "summary": "Bundles RDKit 2026.03.6, Boost 1.89.0, Better Enums, RingDecomposerLib and CSP5-derived NMR prediction models.",
+      "source": "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/THIRD_PARTY_NOTICES.txt",
+      "notice": "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/THIRD_PARTY_NOTICES.txt",
+      "libraries": [
+        {
+          "name": "RDKit",
+          "license": "BSD-3-Clause",
+          "source": "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/THIRD_PARTY_NOTICES.txt"
+        },
+        {
+          "name": "RingDecomposerLib",
+          "license": "BSD-3-Clause",
+          "source": "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/THIRD_PARTY_NOTICES.txt"
+        },
+        {
+          "name": "CSP5",
+          "license": "MIT",
+          "source": "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/THIRD_PARTY_NOTICES.txt"
+        }
+      ]
+    }
+  },
+  {
+    "id": "p189",
+    "slug": "wa-chem",
+    "name": "WA Chem",
+    "tierReason": null,
+    "summary": "A native SwiftUI and Metal 2D structure editor for Mac, iPad and iPhone with on-device Core ML image recognition, reaction schemes, local SDF asset libraries and ACS 1996 styling.",
+    "website": "https://wa-chem.fuluwa.top",
+    "repo": null,
+    "docs": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md",
+    "vendor": "建星 胡",
+    "license": {
+      "kind": "commercial",
+      "spdx": null,
+      "text": "Paid Apple App Store app with no subscriptions or in-app purchases. The publisher documentation states that an open-source license has not been decided.",
+      "source": "https://apps.apple.com/us/app/wa-chem/id6809643025"
+    },
+    "price": {
+      "text": "US$3.99 once for Mac, iPad and iPhone.",
+      "source": "https://apps.apple.com/us/app/wa-chem/id6809643025"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": false,
+      "linux": false,
+      "web": false,
+      "ios": true,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "Metal interactive canvas with CoreGraphics export",
+      "chemistry": "Original Swift chemistry core (WAChemChemistryCore) with Core ML on-device image recognition",
+      "ui": "SwiftUI",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md"
+    },
+    "languages": [
+      "Swift"
+    ],
+    "caveats": [
+      "Requires an Apple Silicon Mac running macOS 13.0 or later, or an iPhone or iPad running iOS or iPadOS 16.0 or later. No Windows edition is planned in the short term.",
+      "A self-hosted web edition is described on the publisher site, with its first public release package listed as pending.",
+      "On-device image recognition uses a self-trained Core ML model whose weights the publisher describes as still under active training and update.",
+      "The asset specification describes multiple SDF records. An older format overview describes only the first record. CDX import covers a limited subset and RXN supports export only."
+    ],
+    "references": [
+      "https://apps.apple.com/us/app/wa-chem/id6809643025",
+      "https://itunes.apple.com/lookup?country=us&id=6809643025",
+      "https://wa-chem.fuluwa.top",
+      "https://wa-chem.fuluwa.top/privacy/",
+      "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md",
+      "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/chemdraw-parity.md",
+      "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/asset-account-model.md",
+      "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/docs/DEVELOPMENT.md"
+    ],
+    "builtOn": {
+      "relation": "original",
+      "editor": null,
+      "libraries": [],
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md",
+      "note": "Built as a native Swift 6 app using SwiftUI, Metal, CoreGraphics and Core ML, with zero third-party dependencies in the Apple build."
+    },
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [
+      {
+        "name": "WA Chem",
+        "level": "paid",
+        "price": "US$3.99 one-time, Mac, iPad and iPhone (2026-12-31)"
+      }
+    ],
+    "renderer": {
+      "origin": "original",
+      "name": "WAChemAppleCanvas (Metal and CoreGraphics)",
+      "language": "Swift",
+      "source": "https://github.com/huluxiaohuowa/wachem-web/blob/43d63fdd68350b1059c5720d841b636c5d709e40/README.md"
+    },
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    },
+    "drawingStyle": "ACS 1996"
+  },
+  {
+    "id": "p190",
+    "slug": "flaskconnect",
+    "name": "FlaskConnect",
+    "tierReason": null,
+    "summary": "A Mac, Windows, iPad and iPhone app combining port-snapping laboratory apparatus diagrams with paid chemical structure, reaction scheme, orbital and 3D conformer tools on one canvas.",
+    "website": "https://flaskconnect.com/en/",
+    "repo": null,
+    "docs": "https://flaskconnect.com/en/manual",
+    "vendor": "FlaskConnect",
+    "license": {
+      "kind": "freemium",
+      "spdx": null,
+      "text": "Proprietary under the Apple Standard EULA on Apple platforms and Microsoft Store terms on Windows. Apparatus drawing and export are free. Chemical structures and reaction schemes require FlaskConnect Pro.",
+      "source": "https://flaskconnect.com/en/download"
+    },
+    "price": {
+      "text": "Free for apparatus. Pro costs US$3.99/month or US$39.99 once on the US App Store.",
+      "source": "https://apps.apple.com/us/app/flaskconnect-chemistry-draw/id6792490928"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": false,
+      "web": false,
+      "ios": true,
+      "android": false,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "Kivy and SDL2 with resvg and tiny-skia for vector rendering",
+      "chemistry": "RDKit 2024.x with MMFF force-field conformer energies and simple Hückel frontier orbitals",
+      "ui": "Kivy 2.x",
+      "source": "https://flaskconnect.com/en/licenses"
+    },
+    "languages": [
+      "Python"
+    ],
+    "caveats": [
+      "Requires macOS 12 or later on Apple Silicon, iOS or iPadOS 15 or later, or 64-bit Windows 10 or 11. Apple also lists visionOS 1.0 or later compatibility.",
+      "Drawing chemical structures and reaction schemes, 3D models, orbitals and opening external structure files require FlaskConnect Pro. Apple and Windows purchases are handled separately by their respective stores.",
+      "Export to PowerPoint, Word and Excel is available only on Windows and Mac. Windows does not sync automatically with iCloud, so .chemc files must be copied manually across platforms.",
+      "Optional compound lookup queries PubChem and Wikidata over the internet."
+    ],
+    "references": [
+      "https://apps.apple.com/us/app/flaskconnect-chemistry-draw/id6792490928",
+      "https://itunes.apple.com/lookup?country=us&id=6792490928",
+      "https://apps.microsoft.com/detail/9PJ5ZKF3MLS3",
+      "https://flaskconnect.com/en/",
+      "https://flaskconnect.com/en/manual",
+      "https://flaskconnect.com/en/download",
+      "https://flaskconnect.com/en/changelog",
+      "https://flaskconnect.com/en/licenses",
+      "https://flaskconnect.com/en/privacy",
+      "https://displaycatalog.mp.microsoft.com/v7.0/products/9PJ5ZKF3MLS3?market=US&languages=en-us"
+    ],
+    "builtOn": {
+      "relation": "original",
+      "editor": null,
+      "libraries": [
+        "RDKit"
+      ],
+      "source": "https://flaskconnect.com/en/licenses",
+      "note": "Built in Python 3.13 and Kivy, bundling RDKit 2024.x for chemistry and resvg with tiny-skia for vector rendering."
+    },
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [
+      {
+        "name": "Free",
+        "level": "free",
+        "price": "Free for apparatus, image and chemical file export, with iCloud sync on Apple devices (2026-12-31)"
+      },
+      {
+        "name": "FlaskConnect Pro",
+        "level": "paid",
+        "price": "US$3.99/month (first month free) or US$39.99 one-time, separate on Apple and Windows (2026-12-31)"
+      }
+    ],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "summary": "Bundles Python 3.13, Kivy 2.x, SDL2, RDKit 2024.x, NumPy, Pillow, lxml, python-pptx, python-docx, openpyxl, resvg and tiny-skia.",
+      "source": "https://flaskconnect.com/en/licenses",
+      "notice": "https://flaskconnect.com/en/licenses",
+      "libraries": [
+        {
+          "name": "RDKit",
+          "license": "BSD-3-Clause",
+          "source": "https://flaskconnect.com/en/licenses"
+        }
+      ]
+    },
+    "drawingStyle": "ACS"
+  },
+  {
+    "id": "p191",
+    "slug": "c-chem",
+    "name": "C.chem",
+    "tierReason": null,
+    "summary": "A free iOS and Android organic chemistry nomenclature and polarity app with freehand drawing recognition, bidirectional IUPAC naming, Haworth and Fischer projections and vector PDF or PNG export.",
+    "website": "https://conceptcraft.nl/app/cchem/?lang=en",
+    "repo": null,
+    "docs": "https://conceptcraft.nl/app/cchem/?lang=en",
+    "vendor": "ConceptCraft (Hans Kovi)",
+    "license": {
+      "kind": "free",
+      "spdx": null,
+      "text": "Proprietary free mobile app funded by non-personalized Google AdMob ads, with no account required.",
+      "source": "https://conceptcraft.nl/privacy?lang=en"
+    },
+    "price": {
+      "text": "Free with ads.",
+      "source": "https://conceptcraft.nl/app/cchem/?lang=en"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": false,
+      "linux": false,
+      "web": false,
+      "ios": true,
+      "android": true,
+      "offline": false
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": null,
+      "ui": null,
+      "source": null
+    },
+    "languages": [],
+    "caveats": [
+      "Requires iOS or iPadOS 15.0 or later, or Android 7.1 or later. Apple lists compatibility on Apple Silicon Macs running macOS 12.0 or later and on visionOS 1.0 or later, without a native Mac edition.",
+      "Teacher mode makes diagrams. Practice activities focus on organic nomenclature and polarity.",
+      "Shows non-personalized ads through Google AdMob. Joining the optional weekly leaderboard sends a chosen nickname and scores to Unity Gaming Services.",
+      "Editable chemical interchange formats such as MOL, SDF, SMILES or CDXML and offline operation are unverified."
+    ],
+    "references": [
+      "https://apps.apple.com/us/app/c-chem-organic-chemistry/id6804392281",
+      "https://itunes.apple.com/lookup?country=us&id=6804392281",
+      "https://play.google.com/store/apps/details?id=com.ConceptCraft.C.chem&hl=en",
+      "https://conceptcraft.nl/app/cchem/?lang=en",
+      "https://conceptcraft.nl/privacy?lang=en"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": false,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p192",
+    "slug": "chem-draw-touch",
+    "name": "Chem Draw touch",
+    "tierReason": null,
+    "summary": "A paid Android chemical structure editor published by context inc that describes atom and bond drawing, valency rules, SMILES input and structural templates.",
+    "website": "https://play.google.com/store/apps/details?id=com.jumpjones.exwmolchem&hl=en",
+    "repo": null,
+    "docs": "https://play.google.com/store/apps/details?id=com.jumpjones.exwmolchem&hl=en",
+    "vendor": "context inc",
+    "license": {
+      "kind": "commercial",
+      "spdx": null,
+      "text": "Proprietary paid Android app on Google Play. No separate software license is published.",
+      "source": "https://play.google.com/store/apps/details?id=com.jumpjones.exwmolchem&hl=en"
+    },
+    "price": {
+      "text": "US$7.99 on Google Play in the US.",
+      "source": "https://play.google.com/store/apps/details?id=com.jumpjones.exwmolchem&hl=en&gl=US"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": false,
+      "linux": false,
+      "web": false,
+      "ios": false,
+      "android": true,
+      "offline": false
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": null,
+      "ui": null,
+      "source": null
+    },
+    "languages": [],
+    "caveats": [
+      "Independent Android app published by context inc. It is separate from and unrelated to Revvity ChemDraw.",
+      "Requires Android 7.0 or later. Offline operation and editable chemical file export formats are not documented in the Google Play listing.",
+      "The developer website listed on Google Play (hellofishshop.store) did not resolve on 2026-12-31. The privacy policy link points to a hosted browser page (v0-exwmoleditor.vercel.app) describing SVG export, but parity with the paid Android app is unverified."
+    ],
+    "references": [
+      "https://play.google.com/store/apps/details?id=com.jumpjones.exwmolchem",
+      "https://play.google.com/store/apps/details?id=com.jumpjones.exwmolchem&hl=en&gl=US",
+      "https://play.google.com/store/apps/details?id=com.jumpjones.exwmolchem&hl=en",
+      "https://v0-exwmoleditor.vercel.app/privacy",
+      "https://v0-exwmoleditor.vercel.app/about"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": false,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [
+      {
+        "name": "Chem Draw touch",
+        "level": "paid",
+        "price": "US$7.99 one-time, Android (2026-12-31)"
+      }
+    ],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p193",
+    "slug": "molecular-constructor",
+    "name": "Molecular Constructor",
+    "tierReason": "Its editor builds and optimizes 3D geometries. We could not confirm a 2D publication drawing workflow.",
+    "summary": "A free 3D molecular builder and interactive geometry optimizer for Windows, macOS, Linux, Android and iOS.",
+    "website": "https://molconstr.com/",
+    "repo": null,
+    "docs": "https://molconstr.com/faq/",
+    "vendor": "Alexander Teplukhin",
+    "license": {
+      "kind": "free",
+      "spdx": null,
+      "text": "Proprietary freeware by Alexander Teplukhin. Free to use, copy, publish and distribute for personal, academic, commercial or government use, without modification, resale or derivative works.",
+      "source": "https://molconstr.com/license/"
+    },
+    "price": {
+      "text": "Free on desktop, Android and iOS.",
+      "source": "https://molconstr.com/faq/"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": true,
+      "web": false,
+      "ios": true,
+      "android": true,
+      "offline": true
+    },
+    "engine": {
+      "rendering": "Vulkan 1.0 on desktop and OpenGL ES 2.0 on mobile",
+      "chemistry": "Custom harmonic force-field geometry optimizer",
+      "ui": null,
+      "source": "https://molconstr.com/faq/"
+    },
+    "languages": [],
+    "caveats": [
+      "The desktop packages are 2.0.0. Google Play lists 1.5.4 and Apple lists 1.5.1. The Apple compatibility field and release notes disagree on iOS 12 support.",
+      "The desktop and mobile editions differ from the legacy Windows edition."
+    ],
+    "references": [
+      "https://play.google.com/store/apps/details?hl=en&id=com.alextepl.molconstr",
+      "https://play.google.com/store/apps/details?id=com.alextepl.molconstr&hl=en&gl=US",
+      "https://molconstr.com/",
+      "https://molconstr.com/download/",
+      "https://molconstr.com/mobile/",
+      "https://molconstr.com/faq/",
+      "https://molconstr.com/license/",
+      "https://play.google.com/store/apps/details?id=com.alextepl.molconstr&hl=en",
+      "https://apps.apple.com/us/app/molecular-constructor/id1299401504"
+    ],
+    "builtOn": {
+      "relation": "original",
+      "editor": null,
+      "libraries": [],
+      "source": "https://molconstr.com/faq/",
+      "note": "Custom 3D molecular builder and harmonic force-field optimizer across desktop and mobile."
+    },
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p194",
+    "slug": "smartseditor",
+    "name": "SMARTSeditor (Hamburg)",
+    "tierReason": "Its canvas defines substructure queries for matching molecules. It is specialized for query design.",
+    "summary": "A graphical SMARTS editor for building substructure patterns. Test a query against positive and negative examples and inspect the atom constraints.",
+    "website": "https://www.zbh.uni-hamburg.de/en/forschung/amd/software/smartseditor.html",
+    "repo": null,
+    "docs": "https://www.zbh.uni-hamburg.de/en/forschung/amd/software/smartseditor/smartseditor-doku.html",
+    "vendor": "University of Hamburg, ZBH",
+    "license": {
+      "kind": "free",
+      "spdx": null,
+      "text": "Available to academic and noncommercial users through the NAOMI ChemBio Suite.",
+      "source": "https://www.zbh.uni-hamburg.de/en/forschung/amd/software/smartseditor.html"
+    },
+    "price": {
+      "text": "Free for academic and noncommercial use after registration. Evaluation licenses are available.",
+      "source": "https://www.zbh.uni-hamburg.de/en/forschung/amd/software/smartseditor.html"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": true,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": false
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": null,
+      "ui": null,
+      "source": "https://www.zbh.uni-hamburg.de/en/forschung/amd/software/smartseditor/smartseditor-doku.html"
+    },
+    "languages": [],
+    "caveats": [
+      "The university lists disconnected SMARTS and stereo specifications as unsupported."
+    ],
+    "references": [
+      "https://www.zbh.uni-hamburg.de/en/forschung/amd/software/smartseditor.html",
+      "https://www.zbh.uni-hamburg.de/en/forschung/amd/software/smartseditor/smartseditor-doku.html"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p195",
+    "slug": "oecd-qsar-toolbox",
+    "name": "OECD QSAR Toolbox",
+    "tierReason": "The editor supplies input and search filters for chemical assessment. We did not establish a standalone publication figure workflow.",
+    "summary": "Draw target structures and author SMARTS subfragment searches in the Input module of the QSAR Toolbox.",
+    "website": "https://qsartoolbox.org/",
+    "repo": null,
+    "docs": "https://qsartoolbox.org/features/input/",
+    "vendor": "OECD and ECHA",
+    "license": {
+      "kind": "free",
+      "spdx": null,
+      "text": "Free to use. See the distributor’s terms.",
+      "source": "https://qsartoolbox.org/download/"
+    },
+    "price": {
+      "text": "Free",
+      "source": "https://qsartoolbox.org/"
+    },
+    "platforms": {
+      "macos": false,
+      "windows": true,
+      "linux": false,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": false
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": null,
+      "ui": null,
+      "source": "https://qsartoolbox.org/features/input/"
+    },
+    "languages": [],
+    "caveats": [],
+    "references": [
+      "https://qsartoolbox.org/features/input/",
+      "https://qsartoolbox.org/download/",
+      "https://qsartoolbox.org/"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p196",
+    "slug": "datawarrior",
+    "name": "DataWarrior / Osiris",
+    "tierReason": "DataWarrior is built around analysis tables and structure filters. Its sketcher enters molecules and search fragments into that workflow.",
+    "summary": "An interactive analysis application with a built-in editor for compounds, reactions and query fragments. Its query features can constrain atoms and bonds.",
+    "website": "https://openmolecules.org/datawarrior/index.html",
+    "repo": "https://github.com/thsa/datawarrior",
+    "docs": "https://openmolecules.org/help/chemistry.html",
+    "vendor": "OpenMolecules",
+    "license": {
+      "kind": "open-source",
+      "spdx": "GPL-3.0-or-later",
+      "text": "Source under GPL-3.0-or-later. The distributor lists separate terms for its installers.",
+      "source": "https://github.com/thsa/datawarrior/blob/master/README.md#license"
+    },
+    "price": {
+      "text": "Free for academic and commercial use. The distributed application may not be resold.",
+      "source": "https://openmolecules.org/datawarrior/index.html"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": true,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": false
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": "OpenChemLib",
+      "ui": null,
+      "source": "https://github.com/thsa/datawarrior"
+    },
+    "languages": [
+      "Java"
+    ],
+    "caveats": [
+      "The installer is 6.1.0. In-app updates may install a later version.",
+      "Query features stored in ID-Codes do not establish SMARTS file interchange."
+    ],
+    "references": [
+      "https://openmolecules.org/help/chemistry.html",
+      "https://openmolecules.org/datawarrior/download.html",
+      "https://github.com/thsa/datawarrior",
+      "https://github.com/thsa/datawarrior/blob/master/README.md#license",
+      "https://openmolecules.org/datawarrior/index.html"
+    ],
+    "builtOn": {
+      "relation": null,
+      "editor": null,
+      "libraries": [
+        "OpenChemLib",
+        "FXMolViewer"
+      ],
+      "source": "https://github.com/thsa/datawarrior",
+      "note": null
+    },
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p197",
+    "slug": "molsoft-icm-molecular-editor",
+    "name": "Molsoft ICM Molecular Editor",
+    "tierReason": null,
+    "summary": "Sketch molecules, Markush structures, reactions and pharmacophores in ICM-Chemist. The editor tracks properties and names as you draw.",
+    "website": "https://www.molsoft.com/chemical-editor.html",
+    "repo": null,
+    "docs": "https://www.molsoft.com/icm-chemist.html",
+    "vendor": "Molsoft LLC",
+    "license": {
+      "kind": "commercial",
+      "spdx": null,
+      "text": "Licensed as part of the desktop ICM product line.",
+      "source": "https://www.molsoft.com/products.html#licensing"
+    },
+    "price": {
+      "text": "Contact Molsoft for pricing. Trial available.",
+      "source": "https://www.molsoft.com/evaluation.html"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": true,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": false
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": null,
+      "ui": null,
+      "source": "https://www.molsoft.com/icm-chemist.html"
+    },
+    "languages": [],
+    "caveats": [
+      "This is the desktop editor. Molsoft also supplies a separate HTML5 editor.",
+      "The suite supports SMARTS search. The documentation does not establish editable SMARTS import or export in the sketcher."
+    ],
+    "references": [
+      "https://www.molsoft.com/chemical-editor.html",
+      "https://www.molsoft.com/chemical-search.html",
+      "https://www.molsoft.com/products.html",
+      "https://www.molsoft.com/icm-chemist.html",
+      "https://www.molsoft.com/products.html#licensing",
+      "https://www.molsoft.com/evaluation.html"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
+  },
+  {
+    "id": "p198",
+    "slug": "ccdc-conquest",
+    "name": "CCDC ConQuest",
+    "tierReason": "The Draw panel defines structural and geometric search criteria for crystallographic records.",
+    "summary": "Sketch a substructure and constrain properties such as charge, hybridization and ring membership to search the Cambridge Structural Database.",
+    "website": "https://www.ccdc.cam.ac.uk/solutions/software/conquest/",
+    "repo": null,
+    "docs": "https://www.ccdc.cam.ac.uk/media/conquest-1.pdf#page=18",
+    "vendor": "Cambridge Crystallographic Data Centre",
+    "license": {
+      "kind": "commercial",
+      "spdx": null,
+      "text": "CSD license. Access depends on the licensed tool set.",
+      "source": "https://www.ccdc.cam.ac.uk/solutions/csd-licence/"
+    },
+    "price": {
+      "text": "Contact CCDC for license options.",
+      "source": "https://www.ccdc.cam.ac.uk/solutions/csd-licence/"
+    },
+    "platforms": {
+      "macos": true,
+      "windows": true,
+      "linux": true,
+      "web": false,
+      "ios": false,
+      "android": false,
+      "offline": false
+    },
+    "engine": {
+      "rendering": null,
+      "chemistry": null,
+      "ui": null,
+      "source": "https://www.ccdc.cam.ac.uk/media/conquest-1.pdf#page=18"
+    },
+    "languages": [],
+    "caveats": [],
+    "references": [
+      "https://www.ccdc.cam.ac.uk/solutions/software/conquest/",
+      "https://www.ccdc.cam.ac.uk/media/conquest-1.pdf#page=18",
+      "https://www.ccdc.cam.ac.uk/solutions/csd-licence/",
+      "https://support.ccdc.cam.ac.uk/support/solutions/articles/103000306119-csd-portfolio-software-suites-requirements-and-supported-platforms"
+    ],
+    "builtOn": null,
+    "appKind": {
+      "desktop": true,
+      "web": false
+    },
+    "embedding": null,
+    "video": null,
+    "plans": [],
+    "renderer": null,
+    "enginesChecked": false,
+    "thirdParty": {
+      "libraries": []
+    }
   }
 ]

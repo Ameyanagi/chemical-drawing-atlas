@@ -1,0 +1,175 @@
+{
+  "id": "p168",
+  "rank": 116,
+  "features": {
+    "formula-mass": {
+      "status": "yes",
+      "source": "https://traophunggs.github.io/skeletal/",
+      "note": "The caffeine preset displayed the expected formula and mass despite overlapping atoms.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/skeletal-studio/f-formula-mass.webp",
+        "caption": "The caffeine preset displayed the expected formula and mass despite overlapping atoms."
+      }
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": "https://traophunggs.github.io/skeletal/",
+      "note": "The preset exported to SVG with two zero-length bonds.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/skeletal-studio/f-svg-export.webp",
+        "caption": "The preset exported to SVG with two zero-length bonds."
+      }
+    },
+    "bonds-core": {
+      "status": "yes",
+      "source": "https://traophunggs.github.io/skeletal/",
+      "note": "The bond palette offers single, double and triple bonds.",
+      "evidence": "ui",
+      "shot": {
+        "image": "evidence/skeletal-studio/f-bonds-core.webp",
+        "caption": "The bond palette offers single, double and triple bonds."
+      }
+    },
+    "stereo-bonds": {
+      "status": "partial",
+      "source": "https://traophunggs.github.io/skeletal/",
+      "note": "The palette includes solid and hashed wedges. Wavy bonds were not verified.",
+      "evidence": "ui"
+    },
+    "rings": {
+      "status": "yes",
+      "source": "https://traophunggs.github.io/skeletal/",
+      "note": "The ring palette includes benzene and three- through seven-membered rings.",
+      "evidence": "ui",
+      "shot": {
+        "image": "evidence/skeletal-studio/f-rings.webp",
+        "caption": "The ring palette includes benzene and three- through seven-membered rings."
+      }
+    }
+  },
+  "hands": {
+    "testedVersion": null,
+    "testedOn": "2026-12-31",
+    "platform": "Chromium on macOS 27.0.1, Apple M1",
+    "route": "hosted",
+    "artifact": "https://traophunggs.github.io/skeletal/",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "failed",
+        "input": "the built-in caffeine preset",
+        "image": "evidence/skeletal-studio/simple.svg",
+        "note": "Preset failed visually. Two zero-length bonds obscure the five-membered ring. No structure file verified.",
+        "structure": null
+      },
+      {
+        "fixture": "complex",
+        "result": "unsupported",
+        "input": null,
+        "image": null,
+        "note": "Only the caffeine preset was checked.",
+        "structure": null
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": null,
+        "image": null,
+        "note": "Only the caffeine preset was checked.",
+        "structure": null
+      }
+    ],
+    "canvas": "evidence/skeletal-studio/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": []
+  },
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "skeletal-studio",
+  "name": "Skeletal Studio",
+  "tierReason": null,
+  "summary": "Draw skeletal formulas with a bond palette, ring stamps and a live formula and mass readout.",
+  "website": "https://traophunggs.github.io/skeletal/",
+  "repo": "https://github.com/traophungGS/skeletal",
+  "docs": null,
+  "vendor": "traophungGS",
+  "license": {
+    "kind": "unclear",
+    "spdx": null,
+    "text": "No software license confirmed.",
+    "source": "https://github.com/traophungGS/skeletal"
+  },
+  "price": {
+    "text": "The browser editor opened without an account or payment.",
+    "source": "https://traophunggs.github.io/skeletal/"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": false,
+    "linux": false,
+    "web": true,
+    "ios": false,
+    "android": false,
+    "offline": false
+  },
+  "engine": {
+    "rendering": "SVG",
+    "chemistry": null,
+    "ui": null,
+    "source": "https://github.com/traophungGS/skeletal/blob/fd0a3e9a20de9ad55faa544ccfdc7cd8f17be224/index.html#L2024-L2069"
+  },
+  "languages": [
+    "JavaScript",
+    "HTML"
+  ],
+  "caveats": [
+    "We tested only the built-in caffeine preset. Two coincident atom pairs hide two bonds, making the five-membered ring look triangular. The displayed formula alone does not verify the structure."
+  ],
+  "references": [
+    "https://traophunggs.github.io/skeletal/",
+    "https://github.com/traophungGS/skeletal/blob/fd0a3e9a20de9ad55faa544ccfdc7cd8f17be224/index.html#L2024-L2069",
+    "https://github.com/traophungGS/skeletal",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md"
+  ],
+  "builtOn": null,
+  "appKind": {
+    "desktop": false,
+    "web": true
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "commit fd0a3e9a20",
+    "date": null,
+    "source": "https://github.com/traophungGS/skeletal/blob/fd0a3e9a20de9ad55faa544ccfdc7cd8f17be224/index.html#L2024-L2069",
+    "note": "Source snapshot only. We could not establish the exact version deployed on GitHub Pages.",
+    "current": false,
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/traophungGS/skeletal",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-11-13",
+    "commits": 1,
+    "contributors": 1,
+    "pushedAt": "2026-11-13T12:24:20Z",
+    "archived": false
+  }
+}

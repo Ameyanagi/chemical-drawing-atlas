@@ -1,0 +1,403 @@
+{
+  "id": "p182",
+  "rank": 51,
+  "features": {
+    "smiles": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#additional-checks-before-publication",
+      "note": "Loaded all three reference molecules and read matching SMILES back from the editor.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemica/f-smiles.webp",
+        "caption": "Loaded all three reference molecules and read matching SMILES back from the editor."
+      }
+    },
+    "inchi": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#additional-checks-before-publication",
+      "note": "The editor returned the complete reference InChIKeys for caffeine and paclitaxel.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemica/f-inchi.webp",
+        "caption": "The editor returned the complete reference InChIKeys for caffeine and paclitaxel."
+      }
+    },
+    "cdxml": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#additional-checks-before-publication",
+      "note": "Reopened the exported paclitaxel CDXML in a cleared editor and recovered the reference InChIKey.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemica/f-cdxml.webp",
+        "caption": "Reopened the exported paclitaxel CDXML in a cleared editor and recovered the reference InChIKey."
+      }
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#additional-checks-before-publication",
+      "note": "Saved both V2000 and V3000 and reopened the paclitaxel V3000 file. The 3D viewer also exported SDF.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemica/f-mol-sdf.webp",
+        "caption": "Saved both V2000 and V3000 and reopened the paclitaxel V3000 file. The 3D viewer also exported SDF."
+      }
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#additional-checks-before-publication",
+      "note": "V3000 files retained absolute groups on all 11 paclitaxel and all eight cholesterol stereocenters.",
+      "evidence": "tested"
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#additional-checks-before-publication",
+      "note": "The Structure panel returned SVG drawings of both reference molecules.",
+      "evidence": "tested"
+    },
+    "valence-check": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#additional-checks-before-publication",
+      "note": "Check reported four layout problems on paclitaxel and none on caffeine.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemica/f-valence-check.webp",
+        "caption": "Check reported four layout problems on paclitaxel and none on caffeine."
+      }
+    },
+    "formula-mass": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#additional-checks-before-publication",
+      "note": "The panel calculated C₈H₁₀N₄O₂ and 194.194 g/mol for caffeine.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemica/f-formula-mass.webp",
+        "caption": "The panel calculated C₈H₁₀N₄O₂ and 194.194 g/mol for caffeine."
+      }
+    },
+    "properties": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#additional-checks-before-publication",
+      "note": "The editor reported logP and polar surface area for both drawings.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemica/f-properties.webp",
+        "caption": "The editor reported logP and polar surface area for both drawings."
+      }
+    },
+    "smarts": {
+      "status": "partial",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#smarts",
+      "note": "The export changed [#6;R](=[#8]) to [#6;x4]=[#8]. RDKit lost the cyclohexanone match and both caffeine matches.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemica/f-smarts.webp",
+        "caption": "The export changed [#6;R](=[#8]) to [#6;x4]=[#8]. RDKit lost the cyclohexanone match and both caffeine matches."
+      }
+    },
+    "model-3d": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#additional-checks-before-publication",
+      "note": "Rotated cholesterol and exported a 74-atom MOL and 19 SDF conformers. All retained the eight reference centers.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemica/f-model-3d.webp",
+        "caption": "Rotated cholesterol and exported a 74-atom MOL and 19 SDF conformers. All retained the eight reference centers."
+      }
+    },
+    "geometry-optimization": {
+      "status": "partial",
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md#L28-L43",
+      "note": "The 3D panel generated and optimized 19 conformers using MMFF94. A separate minimization command was not confirmed.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemica/f-geometry-optimization.webp",
+        "caption": "The 3D panel generated and optimized 19 conformers using MMFF94. A separate minimization command was not confirmed."
+      }
+    },
+    "hydrogens": {
+      "status": "yes",
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md#L176",
+      "note": "The toolbar offers a command to add or remove explicit hydrogens.",
+      "evidence": "ui",
+      "shot": {
+        "image": "evidence/chemica/f-hydrogens.webp",
+        "caption": "The toolbar offers a command to add or remove explicit hydrogens."
+      }
+    },
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md#L163-L178",
+      "note": "The editor exposes aromatize and dearomatize commands."
+    },
+    "chains": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md#L163-L178",
+      "note": "A chain tool is listed. Dragging to a chosen length remains unverified."
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md#L163-L178",
+      "note": "The editor toolbar includes a template library and functional groups."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md#L84-L146",
+      "note": "The atomIndicesVisible setting shows atom numbers."
+    },
+    "reaction-data": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md#L150",
+      "note": "Exchanges reactions through RXN and RDF files."
+    },
+    "atom-mapping": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md#L163-L178",
+      "note": "Reaction mode offers atom mapping."
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md#L163-L178",
+      "note": "A structure cleanup command is available alongside layout."
+    },
+    "color-highlight": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md#L84-L146",
+      "note": "Use setHighlight to mark atoms by index."
+    },
+    "pictures": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md#L163-L178",
+      "note": "The editor exposes an image insertion tool."
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md#L163-L178",
+      "note": "The education toolbar includes a command to compute CIP labels."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md#L249-L254",
+      "note": "The enhanced stereo tool supports AND and OR groups. The format guide identifies the formats that preserve them."
+    },
+    "name-to-structure": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md#L150",
+      "note": "The documented API excludes compound names from its input formats."
+    },
+    "structure-to-name": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md#L150",
+      "note": "The documented API excludes compound names from its output formats."
+    },
+    "nmr-prediction": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md#L51-L62",
+      "note": "The spectroscopy panel predicts proton and carbon-13 shifts and links assignments to atoms."
+    },
+    "markush": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md#L163-L178",
+      "note": "The Markush toolbar offers R-groups and query atoms."
+    },
+    "cdx": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md#L150",
+      "note": "The documented import and export list includes binary CDX."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md#L271-L273",
+      "note": "The editor retains several SDF records with their data fields. Editing the structure can leave stored properties out of date."
+    },
+    "rxn": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md#L150",
+      "note": "Reads and writes V2000 and V3000 RXN."
+    },
+    "png-export": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md#L150",
+      "note": "PNG is available. Print resolution was not verified."
+    },
+    "ts-api": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md#L84-L146",
+      "note": "The JavaScript API controls structures, settings and events."
+    },
+    "embed": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md#L84-L146",
+      "note": "Embed with createEditor, a chemica-editor web component or a same-site iframe."
+    }
+  },
+  "hands": {
+    "testedVersion": "0.11.2",
+    "testedOn": "2026-12-31",
+    "platform": "Chromium on macOS 27.0.1, Apple M1",
+    "route": "source",
+    "artifact": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/demo/index.html",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/chemica/simple.svg",
+        "note": "Verified V2000, V3000, CDXML and SMILES.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/chemica/complex.svg",
+        "note": "Four layout warnings. The V3000 file recorded 11 absolute stereocenters.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/chemica/threed.png",
+        "note": "Rotated the model. All 19 conformers in the SDF preserved the eight reference stereocenters.",
+        "structure": "match",
+        "coordinateCheck": "match"
+      }
+    ],
+    "canvas": "evidence/chemica/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": [
+      "We ran the project’s packaged demo locally. Its header and JavaScript API reported 0.11.2.",
+      "The structure checker flagged two crossing bond pairs and two atoms lying on unconnected bonds in paclitaxel.",
+      "A SMARTS ring query lost its matches on export. The matching SMILES and MOL results apply to ordinary molecules."
+    ]
+  },
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "chemica",
+  "name": "Chemica",
+  "tierReason": null,
+  "summary": "An embeddable Ketcher editor with a JavaScript API for structure and reaction files. Its spectroscopy panel compares predicted shifts with measured NMR traces.",
+  "website": "https://chemica-modeler.netlify.app/",
+  "repo": "https://github.com/emirbay/Chemica",
+  "docs": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md",
+  "vendor": "emirbay",
+  "license": {
+    "kind": "open-source",
+    "spdx": "Apache-2.0",
+    "text": "Apache-2.0",
+    "source": "https://github.com/emirbay/Chemica"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/emirbay/Chemica"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": false,
+    "linux": false,
+    "web": true,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "Ketcher",
+    "chemistry": "Indigo and OpenChemLib",
+    "ui": null,
+    "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md"
+  },
+  "languages": [
+    "JavaScript"
+  ],
+  "caveats": [
+    "The compatibility API supports a subset of Marvin JS calls. It uses Ketcher as its drawing engine.",
+    "Some SMARTS or SMILES exports can lose enhanced stereo or large-ring double-bond geometry. Consult the format notes before exchanging queries.",
+    "The 0.11.2 demo converted a ring carbonyl SMARTS predicate to a requirement for four ring bonds. It lost three matches on our test panel.",
+    "The public demo served a different bundle. Our tests used the packaged demo at the cited revision."
+  ],
+  "references": [
+    "https://github.com/emirbay/Chemica",
+    "https://github.com/emirbay/Chemica/tree/f6760c54e570d5e7855797a4bf59bc7a0c985c9a",
+    "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#additional-checks-before-publication",
+    "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/demo/index.html",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#smarts"
+  ],
+  "builtOn": {
+    "relation": "wrapper",
+    "editor": "Ketcher",
+    "libraries": [
+      "Indigo",
+      "OpenChemLib"
+    ],
+    "source": "https://github.com/emirbay/Chemica/blob/f6760c54e570d5e7855797a4bf59bc7a0c985c9a/README.md",
+    "note": "Ketcher supplies the canvas. Indigo runs in WebAssembly and OpenChemLib generates conformers."
+  },
+  "appKind": {
+    "desktop": false,
+    "web": true
+  },
+  "embedding": {
+    "methods": [
+      "JavaScript",
+      "Web Component",
+      "iframe"
+    ],
+    "package": null,
+    "limit": "The documented iframe configuration is for same-site use.",
+    "how": "Serve the distribution and call Chemica.createEditor, or use the chemica-editor element."
+  },
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "embeddable",
+  "version": {
+    "name": "0.11.2",
+    "date": null,
+    "source": "https://github.com/emirbay/Chemica/tree/f6760c54e570d5e7855797a4bf59bc7a0c985c9a",
+    "note": "The packaged demo and browser API both reported 0.11.2.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/emirbay/Chemica",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-24",
+    "commits": 25,
+    "contributors": 1,
+    "pushedAt": "2026-12-31T08:10:31Z",
+    "archived": false
+  }
+}

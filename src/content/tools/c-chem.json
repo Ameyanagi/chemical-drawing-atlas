@@ -1,0 +1,125 @@
+{
+  "id": "p191",
+  "rank": 178,
+  "features": {
+    "stereo-bonds": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/c-chem-organic-chemistry/id6804392281",
+      "note": "Documents wedge bonds in building and checking exercises. Hashed wedges and wavy bonds are not explicitly confirmed."
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/01/37/83/01378367-83e3-9aaf-a455-1145d448a8e5/EN_4_build_2064x2752.png/768x1024bb.jpg",
+      "note": "The palette includes common ring sizes and a dedicated aromatic ring."
+    },
+    "conformers": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/c-chem-organic-chemistry/id6804392281",
+      "note": "Draws sugars as Haworth or Fischer projections."
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/c-chem-organic-chemistry/id6804392281",
+      "note": "Computes R/S and E/Z descriptors directly from drawn structures."
+    },
+    "name-to-structure": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/c-chem-organic-chemistry/id6804392281",
+      "note": "Draws structural formulas from typed chemical names."
+    },
+    "structure-to-name": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/c-chem-organic-chemistry/id6804392281",
+      "note": "Generates IUPAC names from drawn molecules across English, Dutch, German, French and Spanish."
+    },
+    "pdf-export": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/c-chem-organic-chemistry/id6804392281",
+      "note": "Exports vector PDF diagrams for tests, slides and worksheets."
+    },
+    "png-export": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/c-chem-organic-chemistry/id6804392281",
+      "note": "Exports PNG diagrams, including white artwork for dark slides. Print resolution of 300 dpi or better is unconfirmed."
+    }
+  },
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "c-chem",
+  "name": "C.chem",
+  "tierReason": null,
+  "summary": "A free iOS and Android organic chemistry nomenclature and polarity app with freehand drawing recognition, bidirectional IUPAC naming, Haworth and Fischer projections and vector PDF or PNG export.",
+  "website": "https://conceptcraft.nl/app/cchem/?lang=en",
+  "repo": null,
+  "docs": "https://conceptcraft.nl/app/cchem/?lang=en",
+  "vendor": "ConceptCraft (Hans Kovi)",
+  "license": {
+    "kind": "free",
+    "spdx": null,
+    "text": "Proprietary free mobile app funded by non-personalized Google AdMob ads, with no account required.",
+    "source": "https://conceptcraft.nl/privacy?lang=en"
+  },
+  "price": {
+    "text": "Free with ads.",
+    "source": "https://conceptcraft.nl/app/cchem/?lang=en"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": false,
+    "linux": false,
+    "web": false,
+    "ios": true,
+    "android": true,
+    "offline": false
+  },
+  "engine": {
+    "rendering": null,
+    "chemistry": null,
+    "ui": null,
+    "source": null
+  },
+  "languages": [],
+  "caveats": [
+    "Requires iOS or iPadOS 15.0 or later, or Android 7.1 or later. Apple lists compatibility on Apple Silicon Macs running macOS 12.0 or later and on visionOS 1.0 or later, without a native Mac edition.",
+    "Teacher mode makes diagrams. Practice activities focus on organic nomenclature and polarity.",
+    "Shows non-personalized ads through Google AdMob. Joining the optional weekly leaderboard sends a chosen nickname and scores to Unity Gaming Services.",
+    "Editable chemical interchange formats such as MOL, SDF, SMILES or CDXML and offline operation are unverified."
+  ],
+  "references": [
+    "https://apps.apple.com/us/app/c-chem-organic-chemistry/id6804392281",
+    "https://itunes.apple.com/lookup?country=us&id=6804392281",
+    "https://play.google.com/store/apps/details?id=com.ConceptCraft.C.chem&hl=en",
+    "https://conceptcraft.nl/app/cchem/?lang=en",
+    "https://conceptcraft.nl/privacy?lang=en"
+  ],
+  "builtOn": null,
+  "appKind": {
+    "desktop": false,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "2.1",
+    "date": "2026-12-31",
+    "source": "https://apps.apple.com/us/app/c-chem-organic-chemistry/id6804392281",
+    "checkedOn": "2026-12-31"
+  },
+  "github": null
+}

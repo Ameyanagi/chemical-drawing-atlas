@@ -2,7 +2,7 @@
   "id": "p108",
   "slug": "jmoldraw",
   "name": "JMolDraw",
-  "rank": 79,
+  "rank": 83,
   "tier": "alternative",
   "tierReason": "The standalone editor supports chemical structure drawing, rich-text captions and vector SVG export.",
   "summary": "A Java application for drawing and editing two-dimensional chemical structures.",

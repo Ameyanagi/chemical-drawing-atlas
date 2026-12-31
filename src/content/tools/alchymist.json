@@ -1,0 +1,318 @@
+{
+  "id": "p163",
+  "rank": 114,
+  "features": {
+    "smiles": {
+      "status": "yes",
+      "source": "https://alchymist.dev/editor",
+      "note": "The inspector returned matching SMILES for caffeine and paclitaxel.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/alchymist/f-smiles.webp",
+        "caption": "The inspector returned matching SMILES for caffeine and paclitaxel."
+      }
+    },
+    "formula-mass": {
+      "status": "yes",
+      "source": "https://alchymist.dev/editor",
+      "note": "The inspector reported C₈H₁₀N₄O₂ and a molecular weight of about 194.19.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/alchymist/f-formula-mass.webp",
+        "caption": "The inspector reported C₈H₁₀N₄O₂ and a molecular weight of about 194.19."
+      }
+    },
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/drawing.html",
+      "note": "Choose single, double and triple bonds with the 1, 2 and 3 keys."
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/stereochemistry.html",
+      "note": "The stereo drawer includes solid and hashed wedges and a wavy bond."
+    },
+    "double-bond-side": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/drawing.html",
+      "note": "Pressing 2 again moves the second line. A centered option is unconfirmed."
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/drawing.html",
+      "note": "The ring drawer offers rings of size three through eight and benzene."
+    },
+    "conformers": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/drawing.html",
+      "note": "The ring drawer includes a chair."
+    },
+    "chains": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/drawing.html",
+      "note": "Drag from an atom with the bond tool to grow a zigzag carbon chain."
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/drawing.html",
+      "note": "Built-in templates include amino acids, protecting groups, heterocycles and natural products."
+    },
+    "abbreviations": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/templates-and-groups.html",
+      "note": "Typing Boc or TMS on an attachment atom adds a chemically defined group."
+    },
+    "atom-labels": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/drawing.html",
+      "note": "The atom drawer accepts labels and the inspector edits formal charge. Isotope entry was not verified."
+    },
+    "keyboard-drawing": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/drawing.html",
+      "note": "Hover over a bond and press 2 to change it to a double bond."
+    },
+    "selection-tools": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/drawing.html",
+      "note": "Lasso a selection, rotate or resize a molecule with its handles, and flip it while preserving its configuration."
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/reactions-and-annotations.html",
+      "note": "Choose forward, retrosynthetic, harpoon or equilibrium arrows."
+    },
+    "mechanism-arrows": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/reactions-and-annotations.html",
+      "note": "Adjust curves with independent handles and choose full or half arrowheads."
+    },
+    "rich-text": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/reactions-and-annotations.html",
+      "note": "Text boxes support bold, italics, superscripts and subscripts. Font choice was not verified."
+    },
+    "shapes": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/reactions-and-annotations.html",
+      "note": "The reaction palette includes lines and brackets. Additional shape tools were not established."
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/drawing.html",
+      "note": "Clean 2D recomputes the layout and adjusts wedge positions."
+    },
+    "pages": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/sharing-and-pages.html",
+      "note": "A document can hold several pages. Page-size settings were not confirmed."
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/drawing.html",
+      "note": "Invalid bonds are rejected and the inspector flags valence problems."
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/stereochemistry.html",
+      "note": "The naming tool computes R and S descriptors from the drawing."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/mass-spectrometry.html",
+      "note": "The inspector computes isotope envelopes with masses and relative peak heights."
+    },
+    "name-to-structure": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/name-to-structure.html",
+      "note": "Import name accepts supported names and peptide sequences. Verification or sign-in may be required."
+    },
+    "structure-to-name": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/naming.html",
+      "note": "The naming command offers a systematic IUPAC name. Verification or sign-in may be required."
+    },
+    "biomolecules": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/reference/file-formats.html",
+      "note": "Imports FASTA records as peptide sequences with natural residue configurations."
+    },
+    "cdxml": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/reference/file-formats.html",
+      "note": "Reads and writes a documented subset of ChemDraw structures and drawing objects with a compatibility report."
+    },
+    "cdx": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/reference/file-formats.html",
+      "note": "Opens and writes binary CDX within a limited subset. The exporter reports rounding and unsupported features."
+    },
+    "mol-sdf": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/reference/file-formats.html",
+      "note": "Opens V2000 and V3000 MOL. The guide explicitly excludes Molfile export."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/reference/file-formats.html",
+      "note": "Accepts V3000 Molfile input."
+    },
+    "svg-export": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/reference/file-formats.html",
+      "note": "Exports the current page as vector SVG."
+    },
+    "pdf-export": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/reference/file-formats.html",
+      "note": "PDF pages contain raster artwork. The guide recommends SVG for vector figures."
+    },
+    "png-export": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://alchymist.dev/guide/reference/file-formats.html",
+      "note": "Exports PNG. The guide does not specify print resolution."
+    }
+  },
+  "hands": {
+    "testedVersion": null,
+    "testedOn": "2026-12-31",
+    "platform": "Chromium on macOS 27.0.1, Apple M1",
+    "route": "hosted",
+    "artifact": "https://alchymist.dev/editor",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/alchymist/simple.png",
+        "note": "Canvas detail at Fit zoom. The inspector returned the reference structure.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/alchymist/complex.png",
+        "note": "Canvas detail at Fit zoom. Checked the inspector’s SMILES.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": null,
+        "image": null,
+        "note": "No rotatable cholesterol view verified.",
+        "structure": null
+      }
+    ],
+    "canvas": "evidence/alchymist/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": []
+  },
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "alchymist",
+  "name": "Alchymist",
+  "tierReason": null,
+  "summary": "Draw structures, name compounds and lay out reaction schemes in a browser. The inspector shows calculated masses and isotope peaks as you edit.",
+  "website": "https://alchymist.dev/editor",
+  "repo": null,
+  "docs": "https://alchymist.dev/guide/",
+  "vendor": "Alchymist",
+  "license": {
+    "kind": "unclear",
+    "spdx": null,
+    "text": "Proprietary service. Users retain ownership of their drawings.",
+    "source": "https://alchymist.dev/terms.html"
+  },
+  "price": {
+    "text": "The editor worked without an account or payment.",
+    "source": "https://alchymist.dev/editor"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": false,
+    "linux": false,
+    "web": true,
+    "ios": false,
+    "android": false,
+    "offline": false
+  },
+  "engine": {
+    "rendering": null,
+    "chemistry": null,
+    "ui": null,
+    "source": "https://alchymist.dev/guide/"
+  },
+  "languages": [],
+  "caveats": [
+    "The CDXML export dialog warned that physical unit metadata would be lost. We checked the drawing through the inspector’s SMILES."
+  ],
+  "references": [
+    "https://alchymist.dev/editor",
+    "https://alchymist.dev/guide/import-export.html",
+    "https://alchymist.dev/guide/reference/file-formats.html",
+    "https://alchymist.dev/guide/",
+    "https://alchymist.dev/terms.html",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md"
+  ],
+  "builtOn": null,
+  "appKind": {
+    "desktop": false,
+    "web": true
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "alternative",
+  "version": {
+    "name": null,
+    "date": null,
+    "source": "https://alchymist.dev/editor",
+    "note": "The hosted editor did not expose a release number.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": null
+}

@@ -1,0 +1,289 @@
+{
+  "p102": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "2026-08-25",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.mol": "02da17ec8064ebf6af88be9ddb8d467dda0d889ee14fe5548b40ca4460e12fa0"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p11": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "1.19.9",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.sdf": "516534b791aa7e0820c22ade3af9069eaf5a43c8a8218372d9bd42a2910560b6"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p117": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "1.8.0",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.mol": "b77c54da42cd0fe1249cd02f276ecc8c00c45f6f3a42a48eef923daf261bf2d0"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p119": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "Ketcher 3.18.0 (2026-09-02 13:33:46)",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.mol": "b8ae9c5c3ac7e4cca8f4fd5041cd16d535f4025ef12b3345ff89a2790368ba8f"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p12": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "BSjLBmHV",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.mol": "82a7c34c10a53a53a359cd2673271bff6cf73bb457765f86f39ffa80e35c106c"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p127": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "e543055d",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.mol": "58a702f2f4273cd7efe2ca00f15f364195cf9910e6fcfbb0ccc423f01d431112"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p129": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "1.88.95",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.mol": "fe8aafc5c3adcd1e054153e042b63d2646a6414253c6bb105286b8cbdf8d7f20"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p13": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "3.21.0",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.mol": "0d580418fe0bc0bded72b336bd8fbed3861de9b10911f40440049803d120cda8"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p143": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "v1.3.3",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.xyz": "1270b8a694366e9da3c8938640bd9269e52a0212648633db7cb463b78c152db6"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-HEHHJMDJSA-N"
+  },
+  "p147": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "0.19.1",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.sdf": "fe92066beccf516d0b2bbaeccee7bcf393fd9633d9dafe75d14bd64371cffc8a"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p148": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "0.4.1",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.mol": "edfb0c8494bbd82dbd1e0f96c397f498cc222d9a36d4a77bc3b5f7ee1c529322"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p150": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "1.3.2",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.mol": "73e650b01d29c29c06ff5398151bf561090540e1fbbfc1cba88e36de11c5e7aa"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p153": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "0.12.0",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.mol": "650496311947a33e14d467ee4460d7fc009e9d74e58662bda0785a40f8ea8b5c"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p155": {
+    "testedOn": "2026-12-31",
+    "testedVersion": null,
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.sdf": "3b91d2fcf0bb9abfdca26b1484f4bd1dbb86f1b6796b347862e09eb304968288"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p156": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "1.0.0-rc.2",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.mol": "b2b27b4fd4425825075705ac472068c1a62c0d7edd04cb742134a6d83396ccb7"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p157": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "1.4.1",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.xyz": "36c2bbd857ef55b529bd2b21d16622964c5bab4e542addab6da3f8b2ba196482"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p178": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "1.12.9",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.mol": "a016796da4ff44561968ccc649eedbe289d3f86c297f08cb0353c3ebb973872b"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p182": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "0.11.2",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.mol": "e83c000c2d4b752ec7a66de8d64c433c0f82a0562b2dea0bb983e3f6c16b558c"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p22": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "2.1.1",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.mol": "63d5e94434e3683a2791d101ca0e251868f10ba3893a06acad353ae828d93cc0"
+    },
+    "atoms": 28,
+    "inchiKey": "YTKDRWNOWWOXOY-KAYWLYCHSA-N"
+  },
+  "p28": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "1.0.4.26052200",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.mol": "53fd086c8875eecfa2a19c00f87d54431e7e5fb874d02277b4ffaf4c34d20247"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-NYGKXSSOSA-N"
+  },
+  "p38": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "2.1.0",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.mol": "4e7d929f942743a2055a48550c7891eef5169268aeeca5ec56a70039f5fba05a"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p51": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "0.7.0",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.xyz": "22f1e278aeef12f45ab08789c098448c66dfaf267163530dfcaf875850e33106"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-LFGIZHSOSA-N"
+  },
+  "p66": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "0.2.9",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.sdf": "c269a4f970b2d9e370437ccd03886337031595eb32058aa4856584cf5a5802ce"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p67": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "0.1.402",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.mol": "86b425b2bf30362158f63f9862ff3ca4e9bad941c4841812b80c4a9d8df91bad"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p70": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "5.5.0",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.mol": "f5166d3ca85e5f67abd9883eb32234bccaf24c1544f063899fbb9667cedaa71d"
+    },
+    "atoms": 74,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  },
+  "p71": {
+    "testedOn": "2026-12-31",
+    "testedVersion": "3.7.0",
+    "checkedOn": "2026-12-31",
+    "rdkit": "2026.09.3",
+    "sha256": {
+      "threed-out.xyz": "6701805c92888e553c0ad45f721bcb5b0f995e3dc6e3d40af8e11adc4df6848d",
+      "threed-out.mol": "140312ace8d3c0e93feb79c3b50f7d048b844a30b6a047a19cd11f620a58ffd0"
+    },
+    "atoms": 28,
+    "inchiKey": "HVYWMOMLDIMFJA-DPAQBDIFSA-N"
+  }
+}

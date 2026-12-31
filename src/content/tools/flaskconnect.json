@@ -1,0 +1,377 @@
+{
+  "id": "p190",
+  "rank": 147,
+  "features": {
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/manual",
+      "note": "Draws bonds in Draw mode and clicks a bond to cycle between single, double and triple orders.",
+      "plan": "FlaskConnect Pro",
+      "planLevel": "paid"
+    },
+    "stereo-bonds": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/flaskconnect-chemistry-draw/id6792490928",
+      "note": "Documents wedge and hash stereobonds. Wavy bonds are unconfirmed.",
+      "plan": "FlaskConnect Pro",
+      "planLevel": "paid"
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/manual",
+      "note": "Includes sidebar ring templates and aromatic ring drawing.",
+      "plan": "FlaskConnect Pro",
+      "planLevel": "paid"
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/changelog",
+      "note": "Provides 13 apparatus templates and 8 structure and reaction-mechanism templates on Mac and Windows. Editing structure templates requires FlaskConnect Pro.",
+      "plan": "FlaskConnect Pro",
+      "planLevel": "paid"
+    },
+    "custom-templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/changelog",
+      "note": "Registers drawn structures in the compound library for reuse (Pro) and saves custom apparatus in My Parts (Free).",
+      "plan": "FlaskConnect Pro",
+      "planLevel": "paid"
+    },
+    "abbreviations": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/changelog",
+      "note": "Supports group abbreviations and condensed labels such as Me, t-Bu, CH3, C2H5 and CO2CH3 that count toward formula, molecular weight and SMILES.",
+      "plan": "FlaskConnect Pro",
+      "planLevel": "paid"
+    },
+    "atom-labels": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/manual",
+      "note": "Supports any periodic-table element and formal charges. Isotope labels are unconfirmed.",
+      "plan": "FlaskConnect Pro",
+      "planLevel": "paid"
+    },
+    "radicals": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/changelog",
+      "note": "Places movable lone pairs and radical marks on atoms.",
+      "plan": "FlaskConnect Pro",
+      "planLevel": "paid"
+    },
+    "selection-tools": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/manual",
+      "note": "Supports rectangular multi-select, rotation, horizontal or vertical flip and resize handles. Lasso selection is unconfirmed.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/manual",
+      "note": "Supports reaction arrows with conditions and equilibrium arrows with adjustable favored-side bias.",
+      "plan": "FlaskConnect Pro",
+      "planLevel": "paid"
+    },
+    "mechanism-arrows": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/changelog",
+      "note": "Includes curved electron-pushing arrows with half-headed single-electron tips.",
+      "plan": "FlaskConnect Pro",
+      "planLevel": "paid"
+    },
+    "reaction-data": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/flaskconnect-chemistry-draw/id6792490928",
+      "note": "Pro is required to draw reaction schemes or open existing RXN files for editing. The publisher lists export separately as free.",
+      "plan": "FlaskConnect Pro",
+      "planLevel": "paid"
+    },
+    "orbitals": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/manual",
+      "note": "Draws 2D and 3D HOMO and LUMO frontier orbital lobes computed with simple Hückel theory.",
+      "plan": "FlaskConnect Pro",
+      "planLevel": "paid"
+    },
+    "rich-text": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/manual",
+      "note": "Free text supports bold, italic, superscripts, subscripts and per-character coloring. Font family choice is unconfirmed.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "shapes": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/changelog",
+      "note": "Supports flowchart shapes and leader lines. Editable brackets and free curves are unconfirmed.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "align": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/manual",
+      "note": "Includes toolbar alignment commands. Even distribution spacing is unconfirmed.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "journal-styles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/manual",
+      "note": "Provides document-wide Structure Style presets including ACS.",
+      "plan": "FlaskConnect Pro",
+      "planLevel": "paid"
+    },
+    "color": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/manual",
+      "note": "Color apparatus, liquids and individual text characters for free. Ring fill requires Pro.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "color-highlight": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/flaskconnect-chemistry-draw/id6792490928",
+      "note": "Includes ring fill and a highlighter in version 1.2.0.",
+      "plan": "FlaskConnect Pro",
+      "planLevel": "paid"
+    },
+    "pictures": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/flaskconnect-chemistry-draw/id6792490928",
+      "note": "Imports photos or images to turn into transparent apparatus parts connected with tubing.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "formula-mass": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/changelog",
+      "note": "Computes molecular formula and molecular weight from drawn structures and condensed labels.",
+      "plan": "FlaskConnect Pro",
+      "planLevel": "paid"
+    },
+    "name-to-structure": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/manual",
+      "note": "Inserts structures from compound names or CAS numbers using online lookup.",
+      "plan": "FlaskConnect Pro",
+      "planLevel": "paid"
+    },
+    "structure-to-name": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/flaskconnect-chemistry-draw/id6792490928",
+      "note": "Online PubChem lookup returns names for a drawing. Systematic naming is unconfirmed.",
+      "plan": "FlaskConnect Pro",
+      "planLevel": "paid"
+    },
+    "database-lookup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/privacy",
+      "note": "Queries PubChem and Wikidata online for compound structures, names and physical properties.",
+      "plan": "FlaskConnect Pro",
+      "planLevel": "paid"
+    },
+    "model-3d": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/manual",
+      "note": "Displays rotatable 3D space-filling and ball-and-stick models with conformer stepping and optional 3D HOMO/LUMO lobes.",
+      "plan": "FlaskConnect Pro",
+      "planLevel": "paid"
+    },
+    "cdxml": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/flaskconnect-chemistry-draw/id6792490928",
+      "note": "Opens and edits CDXML files in FlaskConnect Pro and exports CDXML files on the free tier.",
+      "plan": "FlaskConnect Pro",
+      "planLevel": "paid"
+    },
+    "cdx": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/flaskconnect-chemistry-draw/id6792490928",
+      "note": "Opens and edits CDX files in FlaskConnect Pro and exports CDX files on the free tier.",
+      "plan": "FlaskConnect Pro",
+      "planLevel": "paid"
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/flaskconnect-chemistry-draw/id6792490928",
+      "note": "Opens and edits MOL and SDF files in FlaskConnect Pro and exports MOL and SDF files on the free tier.",
+      "plan": "FlaskConnect Pro",
+      "planLevel": "paid"
+    },
+    "smiles": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/manual",
+      "note": "Structures can be inserted from SMILES. A user-facing option to export SMILES was not confirmed.",
+      "plan": "FlaskConnect Pro",
+      "planLevel": "paid"
+    },
+    "rxn": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/flaskconnect-chemistry-draw/id6792490928",
+      "note": "The release notes explicitly list free RXN export. Drawing a reaction or opening a file to edit it requires Pro.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "svg-export": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/manual",
+      "note": "Exports vector SVG on Windows, Mac, iPhone and iPad.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "png-export": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/manual",
+      "note": "Exports PNG on all supported platforms, without confirming 300 dpi or higher print resolution.",
+      "plan": "Free",
+      "planLevel": "free"
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://flaskconnect.com/en/manual",
+      "note": "Supports transparent background PNG export.",
+      "plan": "Free",
+      "planLevel": "free"
+    }
+  },
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "flaskconnect",
+  "name": "FlaskConnect",
+  "tierReason": null,
+  "summary": "A Mac, Windows, iPad and iPhone app combining port-snapping laboratory apparatus diagrams with paid chemical structure, reaction scheme, orbital and 3D conformer tools on one canvas.",
+  "website": "https://flaskconnect.com/en/",
+  "repo": null,
+  "docs": "https://flaskconnect.com/en/manual",
+  "vendor": "FlaskConnect",
+  "license": {
+    "kind": "freemium",
+    "spdx": null,
+    "text": "Proprietary under the Apple Standard EULA on Apple platforms and Microsoft Store terms on Windows. Apparatus drawing and export are free. Chemical structures and reaction schemes require FlaskConnect Pro.",
+    "source": "https://flaskconnect.com/en/download"
+  },
+  "price": {
+    "text": "Free for apparatus. Pro costs US$3.99/month or US$39.99 once on the US App Store.",
+    "source": "https://apps.apple.com/us/app/flaskconnect-chemistry-draw/id6792490928"
+  },
+  "platforms": {
+    "macos": true,
+    "windows": true,
+    "linux": false,
+    "web": false,
+    "ios": true,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "Kivy and SDL2 with resvg and tiny-skia for vector rendering",
+    "chemistry": "RDKit 2024.x with MMFF force-field conformer energies and simple Hückel frontier orbitals",
+    "ui": "Kivy 2.x",
+    "source": "https://flaskconnect.com/en/licenses"
+  },
+  "languages": [
+    "Python"
+  ],
+  "caveats": [
+    "Requires macOS 12 or later on Apple Silicon, iOS or iPadOS 15 or later, or 64-bit Windows 10 or 11. Apple also lists visionOS 1.0 or later compatibility.",
+    "Drawing chemical structures and reaction schemes, 3D models, orbitals and opening external structure files require FlaskConnect Pro. Apple and Windows purchases are handled separately by their respective stores.",
+    "Export to PowerPoint, Word and Excel is available only on Windows and Mac. Windows does not sync automatically with iCloud, so .chemc files must be copied manually across platforms.",
+    "Optional compound lookup queries PubChem and Wikidata over the internet."
+  ],
+  "references": [
+    "https://apps.apple.com/us/app/flaskconnect-chemistry-draw/id6792490928",
+    "https://itunes.apple.com/lookup?country=us&id=6792490928",
+    "https://apps.microsoft.com/detail/9PJ5ZKF3MLS3",
+    "https://flaskconnect.com/en/",
+    "https://flaskconnect.com/en/manual",
+    "https://flaskconnect.com/en/download",
+    "https://flaskconnect.com/en/changelog",
+    "https://flaskconnect.com/en/licenses",
+    "https://flaskconnect.com/en/privacy",
+    "https://displaycatalog.mp.microsoft.com/v7.0/products/9PJ5ZKF3MLS3?market=US&languages=en-us"
+  ],
+  "builtOn": {
+    "relation": "original",
+    "editor": null,
+    "libraries": [
+      "RDKit"
+    ],
+    "source": "https://flaskconnect.com/en/licenses",
+    "note": "Built in Python 3.13 and Kivy, bundling RDKit 2024.x for chemistry and resvg with tiny-skia for vector rendering."
+  },
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [
+    {
+      "name": "Free",
+      "level": "free",
+      "price": "Free for apparatus, image and chemical file export, with iCloud sync on Apple devices (2026-12-31)"
+    },
+    {
+      "name": "FlaskConnect Pro",
+      "level": "paid",
+      "price": "US$3.99/month (first month free) or US$39.99 one-time, separate on Apple and Windows (2026-12-31)"
+    }
+  ],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "summary": "Bundles Python 3.13, Kivy 2.x, SDL2, RDKit 2024.x, NumPy, Pillow, lxml, python-pptx, python-docx, openpyxl, resvg and tiny-skia.",
+    "source": "https://flaskconnect.com/en/licenses",
+    "notice": "https://flaskconnect.com/en/licenses",
+    "libraries": [
+      {
+        "name": "RDKit",
+        "license": "BSD-3-Clause",
+        "source": "https://flaskconnect.com/en/licenses"
+      }
+    ]
+  },
+  "drawingStyle": "ACS",
+  "tier": "alternative",
+  "version": {
+    "name": "1.2.0",
+    "date": "2026-12-28",
+    "source": "https://apps.apple.com/us/app/flaskconnect-chemistry-draw/id6792490928",
+    "checkedOn": "2026-12-31"
+  },
+  "github": null
+}

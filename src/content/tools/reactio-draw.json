@@ -742,7 +742,8 @@
         "input": "smiles",
         "image": "evidence/reactio-draw/threed.png",
         "note": "Ball and stick built a rotatable conformer. The 74-atom 3D SDF retained all eight stereocentres.",
-        "structure": "match"
+        "structure": "match",
+        "coordinateCheck": "match"
       }
     ],
     "canvas": "evidence/reactio-draw/canvas.webp",

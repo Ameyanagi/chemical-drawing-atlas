@@ -1,0 +1,80 @@
+{
+  "id": "p185",
+  "rank": 190,
+  "features": {},
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "moiety",
+  "name": "moiety (fuyu-myk)",
+  "tierReason": "The drawings are generated from condensed text. The playground focuses on interpreting formulas and matching each atom to the text.",
+  "summary": "Type a condensed formula to see possible skeletal structures. The Rust parser and drawing code also run in a browser playground.",
+  "website": "https://fuyu-myk.github.io/moiety/",
+  "repo": "https://github.com/fuyu-myk/moiety",
+  "docs": "https://github.com/fuyu-myk/moiety/blob/v0.6.0/README.md",
+  "vendor": "fuyu-myk",
+  "license": {
+    "kind": "open-source",
+    "spdx": "MIT",
+    "text": "MIT",
+    "source": "https://github.com/fuyu-myk/moiety"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/fuyu-myk/moiety"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": false,
+    "linux": false,
+    "web": true,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "moiety-draw",
+    "chemistry": null,
+    "ui": "Browser playground and command line",
+    "source": "https://github.com/fuyu-myk/moiety/blob/v0.6.0/README.md"
+  },
+  "languages": [
+    "Rust"
+  ],
+  "caveats": [],
+  "references": [
+    "https://github.com/fuyu-myk/moiety",
+    "https://github.com/fuyu-myk/moiety/releases/tag/v0.6.0",
+    "https://github.com/fuyu-myk/moiety/blob/v0.6.0/README.md"
+  ],
+  "builtOn": null,
+  "appKind": {
+    "desktop": false,
+    "web": true
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "related",
+  "version": {
+    "name": "0.6.0",
+    "date": "2026-11-04",
+    "source": "https://github.com/fuyu-myk/moiety/releases/tag/v0.6.0",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/fuyu-myk/moiety",
+    "stars": 1,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-11-02",
+    "commits": 71,
+    "contributors": 1,
+    "pushedAt": "2026-11-04T21:22:54Z",
+    "archived": false
+  }
+}

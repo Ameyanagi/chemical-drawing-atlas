@@ -2,7 +2,7 @@
   "id": "p63",
   "slug": "chemfig-editor",
   "name": "ChemFig Editor",
-  "rank": 105,
+  "rank": 122,
   "tier": "related",
   "tierReason": "It compiles and previews user-written ChemFig/LaTeX source without providing a ChemDraw-style graphical drawing-document workflow.",
   "summary": "Browser interface for writing ChemFig/LaTeX code and compiling chemical structure images.",

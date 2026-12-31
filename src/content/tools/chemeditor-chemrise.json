@@ -567,8 +567,9 @@
         "result": "ok",
         "input": "sdf",
         "image": "evidence/chemeditor-chemrise/threed.png",
-        "note": "Rotatable SDF model after planar SMILES preview.",
-        "structure": "match"
+        "note": "Rotatable SDF model after planar SMILES preview. The input SDF had chiral flag 0. The exported MOL grouped all eight centers as a mixture (AND).",
+        "structure": "stereo",
+        "coordinateCheck": "match"
       }
     ],
     "canvas": "evidence/chemeditor-chemrise/canvas.webp",

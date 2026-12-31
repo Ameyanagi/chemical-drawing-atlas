@@ -611,7 +611,8 @@
         "input": "sdf",
         "image": "evidence/kendraw/threed.png",
         "note": "Rotatable Miew display of supplied 3D coordinates.",
-        "structure": "match"
+        "structure": "match",
+        "coordinateCheck": "match"
       }
     ],
     "canvas": "evidence/kendraw/canvas.webp",

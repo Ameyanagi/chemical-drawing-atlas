@@ -1,0 +1,242 @@
+{
+  "id": "p171",
+  "rank": 169,
+  "features": {
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L91",
+      "note": "Draws and changes single, double and triple bonds with toolbar tools or keys 1, 2 and 3."
+    },
+    "stereo-bonds": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L97",
+      "note": "Draws solid wedge and hashed bonds with flip support. Wavy bonds are not listed."
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L91",
+      "note": "Dedicated tools draw 3- to 7-membered rings and benzene."
+    },
+    "atom-labels": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L91",
+      "note": "Sets charges and common elements C, N, O, S, P, F, Cl, Br, I and H. Arbitrary labels and isotopes are unconfirmed."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L82",
+      "note": "Built-in Add H and Remove H commands toggle explicit hydrogens on 2D drawings, and Add H also places hydrogens in 3D."
+    },
+    "keyboard-drawing": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L131-L135",
+      "note": "Hovering over an atom or bond lets keys change elements, charges, bond orders and wedge stereo."
+    },
+    "reaction-arrows": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L158",
+      "note": "The Limits section explicitly states that there are no reaction arrows."
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L94",
+      "note": "Clean up 2D layout recalculates coordinates with Ctrl+L."
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L92",
+      "note": "Flags valence errors on the canvas with a red circle."
+    },
+    "stereo-perception": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L158",
+      "note": "The Limits and FAQ sections explicitly state there is no E/Z or R/S perception."
+    },
+    "formula-mass": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L92",
+      "note": "Displays live molecular formula, molecular weight and net charge."
+    },
+    "markush": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L158",
+      "note": "The Limits section explicitly states there are no query atoms or R-groups."
+    },
+    "model-3d": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L83",
+      "note": "Generate 3D builds a conformer with RDKit and opens a rotatable, zoomable 3D view with built-in geometry checks."
+    },
+    "geometry-optimization": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L65-L66",
+      "note": "MMFF94 or UFF minimization runs within Generate 3D when building a 3D structure. A separate command to minimize existing 3D coordinates is unconfirmed."
+    },
+    "cdx": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L158",
+      "note": "The Limits section explicitly states that binary formats such as ChemDraw CDX are not supported."
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L62-L63",
+      "note": "Opens and exports Molfiles and SD files, loading only the first record of an SD file."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L62-L63",
+      "note": "Opens and exports Molfile V3000 through the bundled RDKit WebAssembly build."
+    },
+    "multi-sdf": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L213",
+      "note": "The FAQ explicitly states that the app opens only the first molecule in an SDF file."
+    },
+    "smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L62-L63",
+      "note": "Reads and writes SMILES and exports CXSMILES."
+    },
+    "inchi": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md#L62-L63",
+      "note": "Opens and exports InChI and exports InChIKey through bundled RDKit."
+    },
+    "transparent-png": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/src/renderer.js#L377",
+      "note": "PNG export always fills the offscreen canvas with opaque white #fff before drawing."
+    }
+  },
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "kekule-sketch",
+  "name": "Kekule Sketch",
+  "tierReason": null,
+  "summary": "An Electron desktop chemical structure editor with an original JavaScript 2D drawing engine and a custom RDKit WebAssembly build for format conversion and 3D conformers. It is independent from Kekule.js.",
+  "website": "https://github.com/sachinharle/kekule-sketch",
+  "repo": "https://github.com/sachinharle/kekule-sketch",
+  "docs": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md",
+  "vendor": "Sachin Harle",
+  "license": {
+    "kind": "open-source",
+    "spdx": "MIT",
+    "text": "MIT",
+    "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/LICENSE"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md"
+  },
+  "platforms": {
+    "macos": true,
+    "windows": true,
+    "linux": true,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "HTML5 Canvas",
+    "chemistry": "Original JavaScript core with custom RDKit 2026.09.3 WebAssembly for conversion and 3D",
+    "ui": "Electron 45.8.2",
+    "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/package.json"
+  },
+  "languages": [
+    "JavaScript"
+  ],
+  "caveats": [
+    "Independent from Kekule.js despite the similar name.",
+    "Installers for macOS (Apple silicon and Intel), Windows and Linux AppImage are unsigned. Opening an SDF file loads only the first molecule, and XYZ files can be saved but not opened.",
+    "The README explicitly notes no R/S or E/Z perception, no query atoms or R-groups, no reaction arrows, no selection box and no binary formats such as CDX."
+  ],
+  "references": [
+    "https://github.com/sachinharle/kekule-sketch",
+    "https://github.com/sachinharle/kekule-sketch/releases/tag/v1.0.7",
+    "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/README.md",
+    "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/package.json",
+    "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/CITATION.cff",
+    "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/src/vendor/rdkit/THIRD-PARTY-NOTICES.txt"
+  ],
+  "builtOn": {
+    "relation": "original",
+    "editor": null,
+    "libraries": [
+      "RDKit",
+      "InChI",
+      "RingDecomposerLib"
+    ],
+    "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/src/vendor/rdkit/THIRD-PARTY-NOTICES.txt",
+    "note": "The 2D drawing editor and chemistry rules are original JavaScript independent of Kekule.js. A custom RDKit 2026.09.3 WebAssembly build adds file format conversion and 3D structure generation."
+  },
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": [
+      {
+        "name": "RDKit",
+        "license": "BSD-3-Clause",
+        "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/src/vendor/rdkit/THIRD-PARTY-NOTICES.txt#L4-L5"
+      },
+      {
+        "name": "InChI",
+        "license": "MIT",
+        "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/src/vendor/rdkit/THIRD-PARTY-NOTICES.txt#L39-L40"
+      },
+      {
+        "name": "RingDecomposerLib",
+        "license": "BSD-3-Clause",
+        "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/src/vendor/rdkit/THIRD-PARTY-NOTICES.txt#L66-L67"
+      }
+    ],
+    "source": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/src/vendor/rdkit/THIRD-PARTY-NOTICES.txt",
+    "notice": "https://github.com/sachinharle/kekule-sketch/blob/v1.0.7/src/vendor/rdkit/THIRD-PARTY-NOTICES.txt"
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "1.0.7",
+    "date": "2026-12-21",
+    "source": "https://github.com/sachinharle/kekule-sketch/releases/tag/v1.0.7",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/sachinharle/kekule-sketch",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-11-29",
+    "commits": 73,
+    "contributors": 5,
+    "pushedAt": "2026-12-21T13:26:04Z",
+    "archived": false
+  }
+}

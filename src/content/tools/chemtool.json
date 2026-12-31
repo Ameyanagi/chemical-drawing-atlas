@@ -2,7 +2,7 @@
   "id": "p94",
   "slug": "chemtool",
   "name": "Chemtool",
-  "rank": 128,
+  "rank": 155,
   "tier": "alternative",
   "tierReason": "It is a standalone 2D editor with structures, text, templates and vector export for publication figures.",
   "summary": "A standalone editor for drawing organic molecular structures and exporting chemical figures.",

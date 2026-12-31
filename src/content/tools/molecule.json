@@ -2,7 +2,7 @@
   "id": "p128",
   "slug": "molecule",
   "name": "Molecule",
-  "rank": 149,
+  "rank": 183,
   "tier": "alternative",
   "tierReason": "A standalone structure editor with multiple structures per page and PDF/vector sharing can produce 2D chemical drawing documents.",
   "summary": "Mobile chemical structure editor for drawing molecules, calculating formulae and masses, and sharing drawings.",

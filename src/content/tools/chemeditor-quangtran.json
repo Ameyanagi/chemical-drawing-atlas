@@ -1,0 +1,220 @@
+{
+  "id": "p167",
+  "rank": 107,
+  "features": {
+    "smiles": {
+      "status": "yes",
+      "source": "https://quangtran2605.github.io/ChemEditor/molecule_drawing.html",
+      "note": "Convert accepted both inputs. The editor returned matching SMILES.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemeditor-quangtran/f-smiles.webp",
+        "caption": "Convert accepted both inputs. The editor returned matching SMILES."
+      }
+    },
+    "smarts": {
+      "status": "yes",
+      "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#smarts",
+      "note": "In SMARTS mode the non-ring carbonyl query retained its selectivity on seven test targets.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemeditor-quangtran/f-smarts.webp",
+        "caption": "In SMARTS mode the non-ring carbonyl query retained its selectivity on seven test targets."
+      }
+    },
+    "formula-mass": {
+      "status": "yes",
+      "source": "https://github.com/QuangTran2605/ChemEditor/blob/4f25b6c566c0aead6bdf2547909098ec98472dcc/README.md#formula-converter-smiles_to_formulahtml",
+      "note": "The linked analysis tool reported C₂₇H₄₆O and 386.664 g/mol for cholesterol.",
+      "evidence": "tested"
+    },
+    "model-3d": {
+      "status": "yes",
+      "source": "https://github.com/QuangTran2605/ChemEditor/blob/4f25b6c566c0aead6bdf2547909098ec98472dcc/README.md",
+      "note": "Analyze opened a rotatable stick model in the linked Formula Converter.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/chemeditor-quangtran/f-model-3d.webp",
+        "caption": "Analyze opened a rotatable stick model in the linked Formula Converter."
+      }
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/QuangTran2605/ChemEditor/blob/4f25b6c566c0aead6bdf2547909098ec98472dcc/README.md#L29-L38",
+      "note": "The insertion palette includes 25 example molecules."
+    },
+    "reaction-data": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/QuangTran2605/ChemEditor/blob/4f25b6c566c0aead6bdf2547909098ec98472dcc/README.md#L29-L38",
+      "note": "The reaction editor can save a reaction in RXN format."
+    },
+    "nmr-prediction": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/QuangTran2605/ChemEditor/blob/4f25b6c566c0aead6bdf2547909098ec98472dcc/README.md#L57-L59",
+      "note": "The linked Formula Converter predicts proton and carbon-13 shifts and highlights atoms from the peak table."
+    },
+    "cdxml": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://quangtran2605.github.io/ChemEditor/molecule_drawing.html",
+      "note": "The editor accepts dropped CDXML files and offers CDXML output."
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://quangtran2605.github.io/ChemEditor/molecule_drawing.html",
+      "note": "The input field accepts dropped MOL files and the export menu offers Molfile. SDF was not verified."
+    },
+    "inchi": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/QuangTran2605/ChemEditor/blob/4f25b6c566c0aead6bdf2547909098ec98472dcc/README.md#L29-L38",
+      "note": "The editor exports InChI and InChIKey."
+    },
+    "rxn": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/QuangTran2605/ChemEditor/blob/4f25b6c566c0aead6bdf2547909098ec98472dcc/README.md#L29-L38",
+      "note": "Export reactions as RXN."
+    }
+  },
+  "hands": {
+    "testedVersion": "1.0",
+    "testedOn": "2026-12-31",
+    "platform": "Chromium on macOS 27.0.1, Apple M1",
+    "route": "hosted",
+    "artifact": "https://quangtran2605.github.io/ChemEditor/molecule_drawing.html",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/chemeditor-quangtran/simple.png",
+        "note": "The output field and the Ketcher canvas MOL agreed.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/chemeditor-quangtran/complex.png",
+        "note": "The Ketcher MOL retained the reference structure.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/chemeditor-quangtran/threed.png",
+        "note": "Rotated the converter’s stick model. The key checks its canonical SMILES only.",
+        "structure": "match"
+      }
+    ],
+    "canvas": "evidence/chemeditor-quangtran/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": []
+  },
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "chemeditor-quangtran",
+  "name": "ChemEditor (QuangTran2605)",
+  "tierReason": null,
+  "summary": "A Ketcher-based structure editor linked to a formula converter with molecular properties, 3D views and predicted NMR spectra.",
+  "website": "https://quangtran2605.github.io/ChemEditor/molecule_drawing.html",
+  "repo": "https://github.com/QuangTran2605/ChemEditor",
+  "docs": "https://github.com/QuangTran2605/ChemEditor/blob/4f25b6c566c0aead6bdf2547909098ec98472dcc/README.md",
+  "vendor": "QuangTran2605",
+  "license": {
+    "kind": "open-source",
+    "spdx": "MIT",
+    "text": "The project README specifies MIT. Third-party components have separate licenses.",
+    "source": "https://github.com/QuangTran2605/ChemEditor/blob/4f25b6c566c0aead6bdf2547909098ec98472dcc/README.md#license"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/QuangTran2605/ChemEditor/blob/4f25b6c566c0aead6bdf2547909098ec98472dcc/README.md#license"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": false,
+    "linux": false,
+    "web": true,
+    "ios": false,
+    "android": false,
+    "offline": false
+  },
+  "engine": {
+    "rendering": "Ketcher",
+    "chemistry": "RDKit.js and OpenChemLib",
+    "ui": null,
+    "source": "https://github.com/QuangTran2605/ChemEditor/blob/4f25b6c566c0aead6bdf2547909098ec98472dcc/README.md"
+  },
+  "languages": [
+    "JavaScript",
+    "HTML"
+  ],
+  "caveats": [
+    "The landing card names OpenChemLib, but the live molecule editor loaded Ketcher.",
+    "For a non-ring carbonyl query the SMARTS output preserved the filter on seven targets. The default SMILES output lost it."
+  ],
+  "references": [
+    "https://quangtran2605.github.io/ChemEditor/molecule_drawing.html",
+    "https://github.com/QuangTran2605/ChemEditor/tree/4f25b6c566c0aead6bdf2547909098ec98472dcc",
+    "https://github.com/QuangTran2605/ChemEditor/actions/runs/24048211218/job/70136980435",
+    "https://quangtran2605.github.io/ChemEditor/smiles_to_formula.html",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#smarts",
+    "https://github.com/QuangTran2605/ChemEditor/blob/4f25b6c566c0aead6bdf2547909098ec98472dcc/README.md",
+    "https://github.com/QuangTran2605/ChemEditor/blob/4f25b6c566c0aead6bdf2547909098ec98472dcc/README.md#license"
+  ],
+  "builtOn": {
+    "relation": "wrapper",
+    "editor": "Ketcher",
+    "libraries": [
+      "RDKit",
+      "3Dmol.js",
+      "OpenChemLib"
+    ],
+    "source": "https://github.com/QuangTran2605/ChemEditor/blob/4f25b6c566c0aead6bdf2547909098ec98472dcc/README.md",
+    "note": "Ketcher supplies the drawing canvas. The Formula Converter uses OpenChemLib to generate conformers and 3Dmol.js to display them."
+  },
+  "appKind": {
+    "desktop": false,
+    "web": true
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "1.0",
+    "date": null,
+    "source": "https://github.com/QuangTran2605/ChemEditor/tree/4f25b6c566c0aead6bdf2547909098ec98472dcc",
+    "note": "The application and README both identify version 1.0.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/QuangTran2605/ChemEditor",
+    "stars": 5,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-03-29",
+    "commits": 59,
+    "contributors": 1,
+    "pushedAt": "2026-04-09T18:08:16Z",
+    "archived": false
+  }
+}

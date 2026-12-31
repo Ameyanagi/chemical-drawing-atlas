@@ -2,7 +2,7 @@
   "id": "p38",
   "slug": "avogadro",
   "name": "Avogadro",
-  "rank": 104,
+  "rank": 121,
   "tier": "related",
   "tierReason": "Avogadro builds and visualizes 3D molecular models rather than authoring publication-grade 2D chemical drawing documents.",
   "summary": "A desktop editor for building, optimizing, and visualizing three-dimensional molecules and materials.",
@@ -92,7 +92,8 @@
         "input": "smiles",
         "image": "evidence/avogadro/threed.png",
         "note": "The 74-atom MOL reopened in Avogadro and matched the reference key.",
-        "structure": "match"
+        "structure": "match",
+        "coordinateCheck": "match"
       }
     ],
     "canvas": "evidence/avogadro/canvas.webp",

@@ -1,6 +1,6 @@
 {
   "id": "p150",
-  "rank": 98,
+  "rank": 109,
   "features": {
     "smiles": {
       "status": "yes",
@@ -60,7 +60,8 @@
         "input": "smiles",
         "image": "evidence/molboard/threed.png",
         "note": "The ball-and-stick model rotated in depth. The exported 3D MOL matched.",
-        "structure": "match"
+        "structure": "match",
+        "coordinateCheck": "match"
       }
     ],
     "canvas": null,

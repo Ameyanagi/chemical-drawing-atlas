@@ -34,9 +34,9 @@
     "stars": 970,
     "checkedOn": "2026-12-31",
     "firstCommit": "2010-11-04",
-    "commits": 8329,
+    "commits": 8330,
     "contributors": 271,
-    "pushedAt": "2026-12-31T08:36:51Z",
+    "pushedAt": "2026-12-31T09:29:42Z",
     "archived": false
   },
   "p18": {
@@ -226,9 +226,9 @@
     "stars": 19,
     "checkedOn": "2026-12-31",
     "firstCommit": "2026-12-01",
-    "commits": 104,
+    "commits": 105,
     "contributors": 2,
-    "pushedAt": "2026-12-31T08:36:07Z",
+    "pushedAt": "2026-12-31T09:00:08Z",
     "archived": false
   },
   "p50": {
@@ -400,7 +400,7 @@
     "firstCommit": "2026-10-12",
     "commits": 3067,
     "contributors": 6,
-    "pushedAt": "2026-12-31T08:49:23Z",
+    "pushedAt": "2026-12-31T11:04:54Z",
     "archived": false
   },
   "p68": {
@@ -811,6 +811,296 @@
     "commits": 12,
     "contributors": 2,
     "pushedAt": "2026-12-30T08:52:14Z",
+    "archived": false
+  },
+  "p156": {
+    "url": "https://github.com/Lrones/csz",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-11-29",
+    "commits": 159,
+    "contributors": 2,
+    "pushedAt": "2026-12-25T17:28:46Z",
+    "archived": false
+  },
+  "p157": {
+    "url": "https://github.com/LBoujon/Radicraft",
+    "stars": 1,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-24",
+    "commits": 141,
+    "contributors": 1,
+    "pushedAt": "2026-12-30T21:21:59Z",
+    "archived": false
+  },
+  "p158": {
+    "url": "https://github.com/asad/bime-dist",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-07-12",
+    "commits": 3,
+    "contributors": 1,
+    "pushedAt": "2026-12-21T15:12:12Z",
+    "archived": false
+  },
+  "p159": {
+    "url": "https://github.com/sbtimlee-git/moledit",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-09",
+    "commits": 13,
+    "contributors": 2,
+    "pushedAt": "2026-12-10T18:14:20Z",
+    "archived": false
+  },
+  "p160": {
+    "url": "https://github.com/zogentry/snapdraw",
+    "stars": 1,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-13",
+    "commits": 50,
+    "contributors": 1,
+    "pushedAt": "2026-12-16T05:53:53Z",
+    "archived": false
+  },
+  "p161": {
+    "url": "https://github.com/alleghenybio/plesiosaur",
+    "stars": 1,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-11-16",
+    "commits": 33,
+    "contributors": 1,
+    "pushedAt": "2026-12-24T11:18:48Z",
+    "archived": false
+  },
+  "p162": {
+    "url": "https://github.com/ipb-halle/MolPaintJS",
+    "stars": 8,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2019-07-31",
+    "commits": 161,
+    "contributors": 2,
+    "pushedAt": "2026-05-28T03:31:08Z",
+    "archived": false
+  },
+  "p165": {
+    "url": "https://github.com/paliku520/zephyrlea-molecule-editor",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-11-07",
+    "commits": 68,
+    "contributors": 1,
+    "pushedAt": "2026-11-15T08:21:47Z",
+    "archived": false
+  },
+  "p166": {
+    "url": "https://github.com/suvradeepdatta7-lab/Chemstudio",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-25",
+    "commits": 10,
+    "contributors": 1,
+    "pushedAt": "2026-12-28T02:59:43Z",
+    "archived": false
+  },
+  "p167": {
+    "url": "https://github.com/QuangTran2605/ChemEditor",
+    "stars": 5,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-03-29",
+    "commits": 59,
+    "contributors": 1,
+    "pushedAt": "2026-04-09T18:08:16Z",
+    "archived": false
+  },
+  "p168": {
+    "url": "https://github.com/traophungGS/skeletal",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-11-13",
+    "commits": 1,
+    "contributors": 1,
+    "pushedAt": "2026-11-13T12:24:20Z",
+    "archived": false
+  },
+  "p169": {
+    "url": "https://github.com/Komnin1/formula",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-11-23",
+    "commits": 140,
+    "contributors": 1,
+    "pushedAt": "2026-12-29T06:09:04Z",
+    "archived": false
+  },
+  "p170": {
+    "url": "https://github.com/emXXina/ChemKova",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-11-06",
+    "commits": 446,
+    "contributors": 1,
+    "pushedAt": "2026-12-31T00:34:53Z",
+    "archived": false
+  },
+  "p171": {
+    "url": "https://github.com/sachinharle/kekule-sketch",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-11-29",
+    "commits": 73,
+    "contributors": 5,
+    "pushedAt": "2026-12-21T13:26:04Z",
+    "archived": false
+  },
+  "p172": {
+    "url": "https://github.com/juanjosecas/chemol",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-27",
+    "commits": 22,
+    "contributors": 2,
+    "pushedAt": "2026-12-30T14:37:00Z",
+    "archived": false
+  },
+  "p173": {
+    "url": "https://github.com/katalystnord/ketcher-rust",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-27",
+    "commits": 76,
+    "contributors": 1,
+    "pushedAt": "2026-12-30T17:38:25Z",
+    "archived": false
+  },
+  "p174": {
+    "url": "https://github.com/map-A/chemdraw-rs",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-10-06",
+    "commits": 116,
+    "contributors": 4,
+    "pushedAt": "2026-12-27T04:36:46Z",
+    "archived": false
+  },
+  "p175": {
+    "url": "https://github.com/zhaowenl-ux/tsdraw",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-11-23",
+    "commits": 15,
+    "contributors": 2,
+    "pushedAt": "2026-12-31T02:24:10Z",
+    "archived": false
+  },
+  "p176": {
+    "url": "https://github.com/Tongji-SESE-GuLab/Valence-Studio",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-30",
+    "commits": 1,
+    "contributors": 1,
+    "pushedAt": "2026-12-30T08:47:01Z",
+    "archived": false
+  },
+  "p177": {
+    "url": "https://github.com/zeratul0608/marvin-new",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-10-27",
+    "commits": 4,
+    "contributors": 1,
+    "pushedAt": "2026-11-06T08:09:58Z",
+    "archived": false
+  },
+  "p178": {
+    "url": "https://github.com/thgdsrbrANJOS/hexa-draw",
+    "stars": 1,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-20",
+    "commits": 38,
+    "contributors": 1,
+    "pushedAt": "2026-12-27T19:12:36Z",
+    "archived": false
+  },
+  "p179": {
+    "url": "https://github.com/Dudo-z/ZyfoChem",
+    "stars": 2,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-20",
+    "commits": 1,
+    "contributors": 1,
+    "pushedAt": "2026-12-20T03:27:17Z",
+    "archived": false
+  },
+  "p180": {
+    "url": "https://github.com/huangchengzhi123/molquill-chemdraw",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-24",
+    "commits": 15,
+    "contributors": 3,
+    "pushedAt": "2026-12-26T17:14:57Z",
+    "archived": false
+  },
+  "p181": {
+    "url": "https://github.com/hnakada123/MolForma",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-10-22",
+    "commits": 227,
+    "contributors": 1,
+    "pushedAt": "2026-12-12T11:41:17Z",
+    "archived": false
+  },
+  "p182": {
+    "url": "https://github.com/emirbay/Chemica",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-24",
+    "commits": 25,
+    "contributors": 1,
+    "pushedAt": "2026-12-31T08:10:31Z",
+    "archived": false
+  },
+  "p183": {
+    "url": "https://github.com/katalystnord/ketcher-desktop",
+    "stars": 6,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-06-04",
+    "commits": 74,
+    "contributors": 1,
+    "pushedAt": "2026-12-30T17:04:37Z",
+    "archived": false
+  },
+  "p184": {
+    "url": "https://github.com/tarasovan/SLICE-public",
+    "stars": 2,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2025-07-07",
+    "commits": 46,
+    "contributors": 3,
+    "pushedAt": "2026-02-03T17:31:54Z",
+    "archived": false
+  },
+  "p185": {
+    "url": "https://github.com/fuyu-myk/moiety",
+    "stars": 1,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-11-02",
+    "commits": 71,
+    "contributors": 1,
+    "pushedAt": "2026-11-04T21:22:54Z",
+    "archived": false
+  },
+  "p196": {
+    "url": "https://github.com/thsa/datawarrior",
+    "stars": 171,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2021-01-20",
+    "commits": 712,
+    "contributors": 3,
+    "pushedAt": "2026-12-27T23:16:55Z",
     "archived": false
   }
 }

@@ -1,0 +1,276 @@
+{
+  "id": "p165",
+  "rank": 102,
+  "features": {
+    "smiles": {
+      "status": "yes",
+      "source": "https://mol-editor.zephyrlea.top",
+      "note": "The RDKit analysis panel returned both reference structures after SMILES import.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/zephyrlea/f-smiles.webp",
+        "caption": "The RDKit analysis panel returned both reference structures after SMILES import."
+      }
+    },
+    "formula-mass": {
+      "status": "yes",
+      "source": "https://mol-editor.zephyrlea.top",
+      "note": "The analysis panel reported C₈H₁₀N₄O₂ and a molecular weight of about 194.19.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/zephyrlea/f-formula-mass.webp",
+        "caption": "The analysis panel reported C₈H₁₀N₄O₂ and a molecular weight of about 194.19."
+      }
+    },
+    "svg-export": {
+      "status": "yes",
+      "source": "https://mol-editor.zephyrlea.top",
+      "note": "The downloaded paclitaxel SVG used light strokes for the dark canvas.",
+      "evidence": "tested"
+    },
+    "properties": {
+      "status": "yes",
+      "source": "https://mol-editor.zephyrlea.top",
+      "note": "The RDKit panel displayed cLogP and polar surface area for both drawings.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/zephyrlea/f-properties.webp",
+        "caption": "The RDKit panel displayed cLogP and polar surface area for both drawings."
+      }
+    },
+    "model-3d": {
+      "status": "yes",
+      "source": "https://mol-editor.zephyrlea.top",
+      "note": "The 74-atom cholesterol model opened in the interactive 3D viewer.",
+      "evidence": "ui",
+      "shot": {
+        "image": "evidence/zephyrlea/f-model-3d.webp",
+        "caption": "The 74-atom cholesterol model opened in the interactive 3D viewer."
+      }
+    },
+    "rings": {
+      "status": "yes",
+      "source": "https://github.com/paliku520/zephyrlea-molecule-editor/blob/v0.1.0/README.md",
+      "note": "The toolbar includes several ring sizes and a benzene tool.",
+      "evidence": "ui",
+      "shot": {
+        "image": "evidence/zephyrlea/f-rings.webp",
+        "caption": "The toolbar includes several ring sizes and a benzene tool."
+      }
+    },
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/paliku520/zephyrlea-molecule-editor/blob/v0.1.0/README.md",
+      "note": "The drawing toolbar includes single, double and triple bonds."
+    },
+    "stereo-bonds": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/paliku520/zephyrlea-molecule-editor/blob/v0.1.0/README.md",
+      "note": "The guide lists solid and hashed wedges. Wavy bonds are unconfirmed."
+    },
+    "special-bonds": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/paliku520/zephyrlea-molecule-editor/blob/v0.1.0/README.md",
+      "note": "A dative bond tool is documented. Other specialist types are unconfirmed."
+    },
+    "atom-labels": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/paliku520/zephyrlea-molecule-editor/blob/v0.1.0/README.md",
+      "note": "Atoms can be renamed and charged. Isotope input was not established."
+    },
+    "selection-tools": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/paliku520/zephyrlea-molecule-editor/blob/v0.1.0/README.md",
+      "note": "Lasso, rotation and flipping are documented. Resizing is unconfirmed."
+    },
+    "align": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/paliku520/zephyrlea-molecule-editor/blob/v0.1.0/README.md",
+      "note": "Arrange structures into aligned rows and columns."
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/paliku520/zephyrlea-molecule-editor/blob/v0.1.0/README.md",
+      "note": "OpenChemLib regenerates 2D coordinates."
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/paliku520/zephyrlea-molecule-editor/blob/v0.1.0/README.md",
+      "note": "RDKit highlights valence problems in red and blocks cleanup and 3D generation until corrected."
+    },
+    "markush": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/paliku520/zephyrlea-molecule-editor/blob/v0.1.0/README.md",
+      "note": "The editor includes R-group labels."
+    },
+    "mol-sdf": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/paliku520/zephyrlea-molecule-editor/blob/v0.1.0/README.md",
+      "note": "Opens MOL and SDF files. Export of these two formats was not established."
+    },
+    "rxn": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/paliku520/zephyrlea-molecule-editor/blob/v0.1.0/README.md",
+      "note": "Opens reaction files in RXN format."
+    },
+    "png-export": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/paliku520/zephyrlea-molecule-editor/blob/v0.1.0/README.md",
+      "note": "PNG export renders at twice the canvas scale. Print resolution was not established."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/paliku520/zephyrlea-molecule-editor/blob/v0.1.0/README.md",
+      "note": "The 2× PNG exporter supports a transparent background."
+    }
+  },
+  "hands": {
+    "testedVersion": "0.1.0",
+    "testedOn": "2026-12-31",
+    "platform": "Chromium on macOS 27.0.1, Apple M1",
+    "route": "hosted",
+    "artifact": "https://mol-editor.zephyrlea.top",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/zephyrlea/simple.png",
+        "note": "Canvas detail in the default dark theme.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/zephyrlea/complex.png",
+        "note": "The structure check uses the RDKit analysis panel’s SMILES.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/zephyrlea/threed.png",
+        "note": "The viewer showed 74 atoms. The identity check uses the analysis SMILES.",
+        "structure": "match"
+      }
+    ],
+    "canvas": "evidence/zephyrlea/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": []
+  },
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "zephyrlea",
+  "name": "Zephyrlea",
+  "tierReason": null,
+  "summary": "A Chinese-language molecular editor for teaching. Draw with Kekule.js, inspect RDKit calculations and open a 3D model alongside the drawing.",
+  "website": "https://mol-editor.zephyrlea.top",
+  "repo": "https://github.com/paliku520/zephyrlea-molecule-editor",
+  "docs": "https://github.com/paliku520/zephyrlea-molecule-editor/blob/v0.1.0/README.md",
+  "vendor": "paliku520",
+  "license": {
+    "kind": "open-source",
+    "spdx": "MIT",
+    "text": "MIT",
+    "source": "https://github.com/paliku520/zephyrlea-molecule-editor"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/paliku520/zephyrlea-molecule-editor"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": true,
+    "linux": false,
+    "web": true,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "Kekule.js",
+    "chemistry": "RDKit and OpenChemLib",
+    "ui": "React",
+    "source": "https://github.com/paliku520/zephyrlea-molecule-editor/blob/v0.1.0/README.md"
+  },
+  "languages": [
+    "TypeScript",
+    "Python"
+  ],
+  "caveats": [
+    "We tested the web edition. The main branch also describes a Windows build using Electron and a separate Python backend.",
+    "On the dark canvas the SVG export used light bond strokes. The gallery shows the canvas for contrast."
+  ],
+  "references": [
+    "https://mol-editor.zephyrlea.top",
+    "https://github.com/paliku520/zephyrlea-molecule-editor/tree/v0.1.0",
+    "https://github.com/paliku520/zephyrlea-molecule-editor/blob/9bed98a06cf7a6d56d0b02901e7cee758ce1fae1/README.md",
+    "https://github.com/paliku520/zephyrlea-molecule-editor/blob/v0.1.0/README.md",
+    "https://github.com/paliku520/zephyrlea-molecule-editor",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md",
+    "https://github.com/paliku520/zephyrlea-molecule-editor/blob/9bed98a06cf7a6d56d0b02901e7cee758ce1fae1/README.md#L105-L117"
+  ],
+  "builtOn": {
+    "relation": "wrapper",
+    "editor": "Kekule.js",
+    "libraries": [
+      "RDKit",
+      "3Dmol.js",
+      "OpenChemLib"
+    ],
+    "source": "https://github.com/paliku520/zephyrlea-molecule-editor/blob/v0.1.0/README.md",
+    "note": "The web edition runs chemistry locally in WebAssembly. The packaged desktop build uses a local Python service."
+  },
+  "appKind": {
+    "desktop": true,
+    "web": true
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": []
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "0.1.0",
+    "date": null,
+    "source": "https://github.com/paliku520/zephyrlea-molecule-editor/tree/v0.1.0",
+    "note": "This is the version of the hosted editor. The main branch also describes a separate desktop build.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/paliku520/zephyrlea-molecule-editor",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-11-07",
+    "commits": 68,
+    "contributors": 1,
+    "pushedAt": "2026-11-15T08:21:47Z",
+    "archived": false
+  }
+}

@@ -1,0 +1,394 @@
+{
+  "id": "p173",
+  "rank": 136,
+  "features": {
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/core/src/kinds.rs#L68-L73",
+      "note": "Supports single, double, triple and aromatic bonds."
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/core/src/kinds.rs#L85-L92",
+      "note": "Supports up wedge, down hash, either wavy and cis/trans stereo bonds."
+    },
+    "special-bonds": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/core/src/kinds.rs#L78-L79",
+      "note": "Supports dative and hydrogen bond types as well as haptic bonds."
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L7",
+      "note": "Dedicated ring tools and hover hotkeys place or fuse common rings."
+    },
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/indigo/src/lib.rs#L123-L124",
+      "note": "Aromatize and dearomatize commands convert rings through EPAM Indigo."
+    },
+    "chains": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L7",
+      "note": "Includes Ketcher's chain drawing tool."
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L11",
+      "note": "Bundles Ketcher's template library, functional groups, salts and solvents."
+    },
+    "custom-templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L11",
+      "note": "Saves drawings under User Templates with chosen attachment atoms and join bonds."
+    },
+    "abbreviations": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L12",
+      "note": "Supports S-group abbreviations and typed groups such as Boc."
+    },
+    "atom-labels": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L8-L9",
+      "note": "Provides the periodic table, extended table, formal charges and atom property editing."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/indigo/src/lib.rs#L126",
+      "note": "Folds and unfolds explicit hydrogens through EPAM Indigo."
+    },
+    "radicals": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/core/src/kinds.rs#L106-L112",
+      "note": "Supports singlet, doublet and triplet radical states on atoms."
+    },
+    "keyboard-drawing": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L69-L71",
+      "note": "Hover keys add or fuse rings, attach methyl groups and open an inline element or group prompt."
+    },
+    "selection-tools": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L10",
+      "note": "Rectangle, lasso and fragment selections support moving, rotating and flipping. Resizing is unconfirmed."
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/core/src/kinds.rs#L157-L160",
+      "note": "Supports forward, failed, retrosynthetic, equilibrium and unbalanced equilibrium arrows plus multi-tailed arrows."
+    },
+    "mechanism-arrows": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L78-L79",
+      "note": "Curved arrows including half-angle arcs stay anchored to nearby atoms and bonds during moves and layout."
+    },
+    "reaction-data": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/app/src/files.rs#L199",
+      "note": "Stores reactions structurally and reads and writes RXN V2000 and V3000 files."
+    },
+    "atom-mapping": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/indigo/src/lib.rs#L125",
+      "note": "Supports manual atom mapping and automatic reaction mapping through EPAM Indigo."
+    },
+    "shapes": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/core/src/kinds.rs#L184-L188",
+      "note": "Supports editable ellipse, rectangle and line shapes alongside polymer brackets."
+    },
+    "align": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L88-L89",
+      "note": "Aligns selected molecules, arrows and texts in line or distributes them evenly."
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/indigo/src/lib.rs#L120-L121",
+      "note": "Runs 2D layout and clean up through EPAM Indigo."
+    },
+    "journal-styles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L90",
+      "note": "Provides ACS, RSC, Wiley and Thieme drawing styles."
+    },
+    "custom-styles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L21",
+      "note": "Saves and loads drawing settings files using Ketcher setting names."
+    },
+    "color-highlight": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L34",
+      "note": "Highlights atoms and bonds in color from the canvas menu, though highlight colors are not saved to files."
+    },
+    "pictures": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L16",
+      "note": "Supports placing images alongside text and shapes on the canvas."
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/indigo/src/lib.rs#L129",
+      "note": "Runs structure checking through EPAM Indigo."
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L20",
+      "note": "Computes CIP stereodescriptors through EPAM Indigo."
+    },
+    "enhanced-stereo": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L15",
+      "note": "Ports Ketcher's enhanced stereochemistry support."
+    },
+    "formula-mass": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/indigo/src/lib.rs#L134-L138",
+      "note": "Calculates molecular weight, monoisotopic mass, most abundant mass, mass composition and gross formula via Indigo, plus polymer chain weights."
+    },
+    "markush": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L13",
+      "note": "Supports R-groups, R-group logic, attachment points, atom lists and custom queries."
+    },
+    "polymers": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L51-L53",
+      "note": "Creates SRU polymer repeating units across two bonds, computes chain weights and expands repeating units up to 200 units."
+    },
+    "biomolecules": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L23-L24",
+      "note": "Ports Macromolecules mode with monomer library, snake layout, sequence typing, RNA builder and HELM, FASTA, IDT, AxoLabs and BILN I/O."
+    },
+    "image-to-structure": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L33",
+      "note": "PORTING.md explicitly notes that structure recognition from images is not included."
+    },
+    "model-3d": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L32",
+      "note": "Includes an interactive 3D viewer with rotation, zoom, lines, ball-and-stick and licorice modes."
+    },
+    "cdxml": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/app/src/files.rs#L171",
+      "note": "Reads and writes CDXML files through EPAM Indigo."
+    },
+    "cdx": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/app/src/files.rs#L33-L36",
+      "note": "Reads binary CDX files and exports CDX through EPAM Indigo."
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/app/src/files.rs#L157-L160",
+      "note": "Reads and writes MOL and SDF files."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/app/src/files.rs#L158-L160",
+      "note": "Reads and writes V3000 Molfile, Rxnfile and SDF formats through EPAM Indigo."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/app/src/files.rs#L108-L109",
+      "note": "Reads multi-record SD files and arranges all molecules side by side on the canvas."
+    },
+    "smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/app/src/files.rs#L164-L166",
+      "note": "Reads and writes Daylight, Extended and Canonical SMILES through EPAM Indigo."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/app/src/files.rs#L163",
+      "note": "Reads and writes Daylight SMARTS queries through EPAM Indigo."
+    },
+    "inchi": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/app/src/files.rs#L168-L170",
+      "note": "Reads and writes InChI through EPAM Indigo, and exports InChI AuxInfo and InChIKey."
+    },
+    "rxn": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/app/src/files.rs#L189",
+      "note": "Reads and writes MDL RXN V2000 natively and V3000 through EPAM Indigo."
+    },
+    "svg-export": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/app/src/files.rs#L180",
+      "note": "Exports vector SVG natively without requiring Indigo."
+    },
+    "pdf-export": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md#L91",
+      "note": "Exports vector PDF sized to the drawing natively."
+    },
+    "png-export": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/app/src/dialogs/settings.rs#L46",
+      "note": "Settings provide 600 DPI high-resolution PNG export."
+    },
+    "transparent-png": {
+      "status": "no",
+      "evidence": "source",
+      "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/app/src/files.rs#L252-L256",
+      "note": "PNG rasterization explicitly composites transparent pixels onto opaque white."
+    }
+  },
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "ketcher-in-rust",
+  "name": "Ketcher in Rust",
+  "tierReason": null,
+  "summary": "A native Rust and egui port of EPAM Ketcher for small molecules, reactions and macromolecules, adding journal styles, polymer chain calculations, PDF export and ChemSketch .sk2 import. Extended formats and chemistry operations load EPAM Indigo at run time.",
+  "website": "https://github.com/katalystnord/ketcher-rust",
+  "repo": "https://github.com/katalystnord/ketcher-rust",
+  "docs": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md",
+  "vendor": "Katalyst Nord",
+  "license": {
+    "kind": "open-source",
+    "spdx": "Apache-2.0",
+    "text": "Apache-2.0",
+    "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/LICENSE"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/README.md"
+  },
+  "platforms": {
+    "macos": true,
+    "windows": true,
+    "linux": true,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "Rust with egui, resvg and native SVG and PDF writers",
+    "chemistry": "Original Rust core with runtime-loaded EPAM Indigo",
+    "ui": "Rust with egui and eframe 0.35",
+    "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/Cargo.toml"
+  },
+  "languages": [
+    "Rust"
+  ],
+  "caveats": [
+    "Release v0.3.1 ships an Intel macOS archive, a Windows x86-64 archive and Linux AppImage and amd64 .deb packages. No Apple Silicon macOS release binary is provided, and the Windows and macOS archives are unsigned.",
+    "EPAM Indigo is not stored in the repository and must be downloaded with scripts/fetch-engine.py when building from source. Without Indigo, SMILES, InChI, layout, checks and calculated values do not work.",
+    "Only English is supported, atom and bond highlight colors are not saved to files, and image-to-structure recognition is omitted."
+  ],
+  "references": [
+    "https://github.com/katalystnord/ketcher-rust",
+    "https://github.com/katalystnord/ketcher-rust/releases/tag/v0.3.1",
+    "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/README.md",
+    "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/PORTING.md",
+    "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/NOTICE",
+    "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/Cargo.toml"
+  ],
+  "builtOn": {
+    "relation": "original",
+    "editor": null,
+    "libraries": [
+      "Indigo"
+    ],
+    "ported": [
+      "Ketcher"
+    ],
+    "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/NOTICE",
+    "note": "A Rust and egui port of EPAM Ketcher 3.23.0-rc.1 that reuses Ketcher template libraries, monomer tables and icons. Extended formats and chemistry operations load EPAM Indigo at run time."
+  },
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": [
+      {
+        "name": "Ketcher",
+        "license": "Apache-2.0",
+        "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/NOTICE"
+      },
+      {
+        "name": "Indigo",
+        "license": "Apache-2.0",
+        "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/NOTICE"
+      }
+    ],
+    "source": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/NOTICE",
+    "notice": "https://github.com/katalystnord/ketcher-rust/blob/v0.3.1/NOTICE"
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "0.3.1",
+    "date": "2026-12-30",
+    "source": "https://github.com/katalystnord/ketcher-rust/releases/tag/v0.3.1",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/katalystnord/ketcher-rust",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-27",
+    "commits": 76,
+    "contributors": 1,
+    "pushedAt": "2026-12-30T17:38:25Z",
+    "archived": false
+  }
+}

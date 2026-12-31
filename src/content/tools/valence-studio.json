@@ -1,0 +1,442 @@
+{
+  "id": "p176",
+  "rank": 134,
+  "features": {
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Tools.tsx#L17-L18",
+      "note": "Exposed toolbar provides single, double and triple bond tools with keys 1, 2 and 3."
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Tools.tsx#L19-L20",
+      "note": "Exposed toolbar includes solid wedge, hashed wedge and wavy stereo bond tools."
+    },
+    "special-bonds": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Tools.tsx#L21",
+      "note": "Exposed toolbar includes dative coordination and hydrogen bond tools."
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Tools.tsx#L30-L32",
+      "note": "Exposed toolbar includes benzene, cyclopentadiene and 3- to 8-membered ring tools."
+    },
+    "aromaticity": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/main.tsx#L61",
+      "note": "Command menu exposes aromatize and dearomatize actions."
+    },
+    "hydrogens": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/main.tsx#L62",
+      "note": "Command menu exposes explicit hydrogen addition and removal commands."
+    },
+    "atom-numbering": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L153",
+      "note": "Export dialog and CLI draw command provide an atom-index numbering style."
+    },
+    "selection-tools": {
+      "status": "partial",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Tools.tsx#L25-L27",
+      "note": "Exposed toolbar provides rectangle and lasso selection with rotate and horizontal or vertical flip. Resizing is unconfirmed."
+    },
+    "reaction-arrows": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Tools.tsx#L35-L37",
+      "note": "Exposed toolbar includes forward, equilibrium, retrosynthetic, resonance and failed reaction arrows."
+    },
+    "mechanism-arrows": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Tools.tsx#L38-L39",
+      "note": "Exposed toolbar includes full curved arrows and single-electron fishhooks for reaction mechanisms."
+    },
+    "reaction-data": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/engine/toolset.py#L69",
+      "note": "Parses reaction SMILES and RXN blocks into separate reactants and products and calculates component properties."
+    },
+    "reaction-balance": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/engine/toolset.py#L69",
+      "note": "Checks element, isotope and charge balance and computes unique positive balancing coefficients."
+    },
+    "atom-mapping": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Tools.tsx#L40",
+      "note": "Exposed toolbar provides automatic, manual and clear reaction atom-mapping tools."
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/main.tsx#L55",
+      "note": "Cleans up drawn 2D layouts via Cmd+L and automatically cleans up single molecules."
+    },
+    "color": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/docs/guide.zh-CN.md#L33",
+      "note": "Sets custom colors on individual atoms, bonds, elements or full drawings and saves them in the project."
+    },
+    "pages": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/README.md#L33",
+      "note": "Saves editable multi-page .valence projects with tabs. Page-size controls are unconfirmed."
+    },
+    "pictures": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Tools.tsx#L45",
+      "note": "Exposed toolbar includes an image insertion tool."
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/main.tsx#L61",
+      "note": "Command menu exposes chemical structure checking."
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/main.tsx#L61",
+      "note": "Command menu and export styles compute and display CIP stereodescriptors."
+    },
+    "formula-mass": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/docs/guide.zh-CN.md#L34",
+      "note": "Displays molecular formula, molar mass and exact mass in the structure sidebar."
+    },
+    "isotope-pattern": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/docs/guide.zh-CN.md#L34",
+      "note": "Computes isotope distributions in the structure sidebar."
+    },
+    "properties": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L74",
+      "note": "Computes and exports cLogP, TPSA, HBD and HBA descriptors locally."
+    },
+    "name-to-structure": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/README.md#L30",
+      "note": "Resolves systematic and common names offline using bundled OPSIN and local name tables."
+    },
+    "structure-to-name": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md#L16",
+      "note": "Generates systematic name candidates with smiles-to-iupac and verifies them by round-trip reading with OPSIN."
+    },
+    "nmr-prediction": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/README.md#L32",
+      "note": "Predicts 1H, 13C, 19F, 31P and 11B shifts plus COSY, HSQC and HMBC correlations and traces peaks back to 2D atoms."
+    },
+    "markush": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Tools.tsx#L43-L44",
+      "note": "Exposed toolbar includes R-group labels, R-group fragments, attachment points and query atom tables."
+    },
+    "biomolecules": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L69-L71",
+      "note": "Exposes the Macromolecules editor for HELM, sequences, FASTA and peptides and exports FASTA, sequence and IDT files."
+    },
+    "model-3d": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/README.md#L31",
+      "note": "Provides a Three.js 3D viewer for comparing conformers, editing bond distances and angles, and inspecting trajectories."
+    },
+    "geometry-optimization": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/README.md#L31",
+      "note": "Runs force-field optimizations, constrained optimizations and torsion scans locally."
+    },
+    "crystals": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/README.md#L31",
+      "note": "Imports CIF files and expands crystal supercells and coordination polyhedra using Gemmi."
+    },
+    "cdxml": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/workbench.ts#L597-L619",
+      "note": "Exchanges structures through CDXML via EPAM Indigo."
+    },
+    "cdx": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/workbench.ts#L597-L619",
+      "note": "Exchanges structures through binary CDX via EPAM Indigo."
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/workbench.ts#L597-L619",
+      "note": "Exchanges structures through MOL and SDF files."
+    },
+    "mol-v3000": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L58",
+      "note": "Exports MOL V3000 connection tables via the drawing export panel."
+    },
+    "multi-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/docs/guide.zh-CN.md#L38",
+      "note": "Batch imports multi-record SDF files into the structure table and exports or opens multi-frame trajectory SDFs."
+    },
+    "smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L60",
+      "note": "Resolves SMILES input and exports SMILES and CXSMILES."
+    },
+    "smarts": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L62",
+      "note": "Matches SMARTS queries in the structure database and exports SMARTS from the canvas."
+    },
+    "inchi": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L63-L64",
+      "note": "Resolves InChI input and exports InChI and InChIKey strings."
+    },
+    "rxn": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L66-L67",
+      "note": "Parses RXN blocks and exports MDL RXN V2000 and V3000 files."
+    },
+    "reaction-smiles": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/engine/toolset.py#L69",
+      "note": "Parses reaction SMILES and exports reaction SMILES via the drawing export controls."
+    },
+    "svg-export": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/README.md#L33",
+      "note": "Exports vector SVG figures from both the app and the CLI."
+    },
+    "pdf-export": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md#L17",
+      "note": "Exports vector PDF figures using jsPDF and svg2pdf.js."
+    },
+    "transparent-png": {
+      "status": "yes",
+      "evidence": "source",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L156",
+      "note": "Export dialog includes a transparent-background toggle for PNG and 3D image exports."
+    },
+    "office": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/docs/guide.zh-CN.md#L38",
+      "note": "Exported Word DOCX and PowerPoint PPTX files embed vector figures and 2D canvas source data so dragging them back into Valence reopens them for editing."
+    },
+    "cli": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/README.md#L46-L48",
+      "note": "The valence CLI runs formula, draw, nmr, ask and batch JSON Lines RPC commands without opening the GUI."
+    },
+    "mcp-agents": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/README.md#L53",
+      "note": "Exposes 22 stdio MCP tools for lookup, drawing, format conversion, 3D modeling, NMR prediction and workspace proposals."
+    },
+    "ai-assistant": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/README.md#L37",
+      "note": "Built-in assistant supports Kimi K3.2 Flash and OpenAI-compatible Chat Completions models to draw, check and visually review structures and mechanisms."
+    }
+  },
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "valence-studio",
+  "name": "Valence Studio",
+  "tierReason": null,
+  "summary": "An open-source macOS chemistry workbench combining an embedded Ketcher 2D editor, Three.js 3D conformer and crystal modeling, local multi-nucleus NMR prediction, a CLI and a 22-tool MCP server. It bundles RDKit, Indigo, Gemmi, tblite, OPSIN and NMR predictors behind a local Python FastAPI engine.",
+  "website": "https://github.com/Tongji-SESE-GuLab/Valence-Studio",
+  "repo": "https://github.com/Tongji-SESE-GuLab/Valence-Studio",
+  "docs": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/docs/guide.zh-CN.md",
+  "vendor": "Tongji-SESE-GuLab",
+  "license": {
+    "kind": "open-source",
+    "spdx": "Apache-2.0",
+    "text": "Apache-2.0 for Valence Studio code. Bundled components keep their own licenses, including LGPL-3.0-or-later for tblite and the nmrshiftdb2 Database License for NMR data.",
+    "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/README.md"
+  },
+  "platforms": {
+    "macos": true,
+    "windows": false,
+    "linux": false,
+    "web": false,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "Ketcher 3.21.0 for 2D, Three.js 0.182.0 and WebGL for 3D, jsPDF and svg2pdf.js for PDF",
+    "chemistry": "RDKit 2026.9.3, EPAM Indigo 1.49.0, Gemmi 0.7.5, tblite 0.8.0, OPSIN 2.10.0, smiles-to-iupac 0.1.0, nmrflow-predictors 0.3.7 and CASCADE",
+    "ui": "Swift, AppKit and WebKit hosting React 18.3.1, TypeScript and Python FastAPI",
+    "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+  },
+  "languages": [
+    "Python",
+    "TypeScript",
+    "Swift",
+    "C++"
+  ],
+  "caveats": [
+    "Source-only repository with no published releases or tags. Building dist/Valence.app requires an Apple Silicon Mac on macOS 14 or later, Xcode Command Line Tools, JDK 11, Node.js 26 and uv.",
+    "The first build downloads OPSIN, the nmrflow HOSE index and two CASCADE model checkpoints before packaging an offline app.",
+    "The current interface is in Simplified Chinese, and the Kimi drawing assistant requires a Moonshot or Kimi API key or an OpenAI-compatible Chat Completions endpoint."
+  ],
+  "references": [
+    "https://github.com/Tongji-SESE-GuLab/Valence-Studio",
+    "https://github.com/Tongji-SESE-GuLab/Valence-Studio/tree/39a7a46b694e439401914d784cdf3b82177f56ee",
+    "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/README.md",
+    "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md",
+    "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/docs/guide.zh-CN.md",
+    "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/docs/agent.md",
+    "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/docs/design.md",
+    "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L56",
+    "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L55",
+    "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/web/src/Export.tsx#L57-L59"
+  ],
+  "builtOn": {
+    "relation": "wrapper",
+    "editor": "Ketcher",
+    "libraries": [
+      "RDKit",
+      "Indigo",
+      "Gemmi",
+      "tblite",
+      "OPSIN",
+      "smiles-to-iupac",
+      "nmrflow-predictors",
+      "CASCADE",
+      "Three.js"
+    ],
+    "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md",
+    "note": "Embeds Ketcher 3.21.0 in a macOS Swift and WebKit workbench backed by a local Python FastAPI engine using RDKit, Indigo, Gemmi, tblite, OPSIN and NMR predictors."
+  },
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": [
+      {
+        "name": "Ketcher",
+        "license": "Apache-2.0",
+        "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+      },
+      {
+        "name": "Indigo",
+        "license": "Apache-2.0",
+        "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+      },
+      {
+        "name": "RDKit",
+        "license": "BSD-3-Clause",
+        "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+      },
+      {
+        "name": "Gemmi",
+        "license": "MPL-2.0",
+        "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+      },
+      {
+        "name": "tblite",
+        "license": "LGPL-3.0-or-later",
+        "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+      },
+      {
+        "name": "OPSIN",
+        "license": "MIT",
+        "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+      },
+      {
+        "name": "nmrflow-predictors",
+        "license": "BSD-3-Clause",
+        "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+      },
+      {
+        "name": "CASCADE",
+        "license": "MIT",
+        "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+      },
+      {
+        "name": "smiles-to-iupac",
+        "license": "MIT",
+        "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+      }
+    ],
+    "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md",
+    "notice": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/blob/39a7a46b694e439401914d784cdf3b82177f56ee/THIRD_PARTY.md"
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "commit 39a7a46b69",
+    "date": null,
+    "source": "https://github.com/Tongji-SESE-GuLab/Valence-Studio/tree/39a7a46b694e439401914d784cdf3b82177f56ee",
+    "note": "Source revision. No numbered release was found.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/Tongji-SESE-GuLab/Valence-Studio",
+    "stars": 0,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-12-30",
+    "commits": 1,
+    "contributors": 1,
+    "pushedAt": "2026-12-30T08:47:01Z",
+    "archived": false
+  }
+}

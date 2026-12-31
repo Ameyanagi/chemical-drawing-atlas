@@ -45,11 +45,6 @@
   "summary": "Independent MCP chemistry renderer producing structures, reaction schemes, limited mechanisms, and optional CDXML without requiring ChemDraw."
  },
  {
-  "name": "ChemEditor (QuangTran2605)",
-  "url": "https://github.com/QuangTran2605/ChemEditor",
-  "summary": "Ketcher-based browser toolkit linking structure drawing to formula analysis, NMR/IR estimates, 3D viewing, and chemical-format export."
- },
- {
   "name": "ChemfigJS",
   "url": "https://github.com/herbigm/ChemfigJS",
   "summary": "Small JavaScript renderer creates SVG chemical structures from chemfig-like code, including bonds, rings, charges, and lone pairs."
@@ -233,11 +228,6 @@
   "name": "Scilligence TouchMol4Office",
   "url": "https://scilligence.com/touchmol4office-chemical-structures-word-excel/",
   "summary": "Office chemical editor with HELM biologics, structure interchange, assay curves, Excel templates and SAR analysis."
- },
- {
-  "name": "SLICE Designer",
-  "url": "https://github.com/tarasovan/SLICE-public",
-  "summary": "Reaction-transform authoring GUI combining chemical drawing, detailed SMARTS atom/bond editing and visual chemical logic construction."
  },
  {
   "name": "SmilesDrawer",

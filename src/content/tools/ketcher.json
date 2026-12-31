@@ -623,9 +623,9 @@
     "stars": 970,
     "checkedOn": "2026-12-31",
     "firstCommit": "2010-11-04",
-    "commits": 8329,
+    "commits": 8330,
     "contributors": 271,
-    "pushedAt": "2026-12-31T08:36:51Z",
+    "pushedAt": "2026-12-31T09:29:42Z",
     "archived": false
   },
   "hands": {
@@ -660,8 +660,9 @@
         "result": "ok",
         "input": "sdf",
         "image": "evidence/ketcher/threed.png",
-        "note": "Miew showed the supplied SDF coordinates with explicit hydrogens.",
-        "structure": "match"
+        "note": "Miew showed the supplied SDF coordinates with explicit hydrogens. The input SDF had chiral flag 0. The exported MOL grouped all eight centers as a mixture (AND).",
+        "structure": "stereo",
+        "coordinateCheck": "match"
       }
     ],
     "canvas": "evidence/ketcher/canvas.webp",

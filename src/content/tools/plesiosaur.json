@@ -1,0 +1,277 @@
+{
+  "id": "p161",
+  "rank": 118,
+  "features": {
+    "smiles": {
+      "status": "yes",
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/API.md",
+      "note": "The editor normalized both SMILES inputs without changing either structure.",
+      "evidence": "tested",
+      "shot": {
+        "image": "evidence/plesiosaur/f-smiles.webp",
+        "caption": "The editor normalized both SMILES inputs without changing either structure."
+      }
+    },
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/GUIDE.md",
+      "note": "Single, double and triple bond toolbar buttons and click cycling edit bond orders."
+    },
+    "stereo-bonds": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/GUIDE.md",
+      "note": "Stereo tool cycles single bonds through wedge, hash, wavy and plain."
+    },
+    "rings": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/GUIDE.md",
+      "note": "Includes 19 ring templates from cyclopropane through cyclooctane, benzene and common heterocycles."
+    },
+    "chains": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/GUIDE.md",
+      "note": "Chain tool drags a zig-zag carbon chain whose length follows drag distance."
+    },
+    "templates": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/GUIDE.md",
+      "note": "Provides 26 functional-group templates and 19 ring templates."
+    },
+    "atom-labels": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/API.md",
+      "note": "Supports any RDKit element, formal charges from -15 to +15 and optional isotope mass numbers through commands."
+    },
+    "keyboard-drawing": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/GUIDE.md#L54-L65",
+      "note": "Delete removes the object under the pointer. Element, charge and bond-order changes require clicks."
+    },
+    "selection-tools": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/GUIDE.md",
+      "note": "Supports box selection, move, rotate and flip without lasso selection or resizing."
+    },
+    "cleanup": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/GUIDE.md",
+      "note": "Clean uses RDKit to tidy the 2D layout while preserving orientation and stereochemistry."
+    },
+    "color-highlight": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/GUIDE.md",
+      "note": "Diff and proposal previews highlight added and changed atoms and bonds. General manual highlighting is unconfirmed."
+    },
+    "valence-check": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/GUIDE.md",
+      "note": "RDKit checks every edit before applying it, flashes offending atoms and proposes one-click fixes."
+    },
+    "stereo-perception": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/GUIDE.md",
+      "note": "R/S toggle displays computed R/S and E/Z stereochemistry labels."
+    },
+    "formula-mass": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/GUIDE.md",
+      "note": "Footer displays live molecular formula and molecular weight."
+    },
+    "model-3d": {
+      "status": "no",
+      "evidence": "docs",
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/GUIDE.md",
+      "note": "Documentation explicitly states Plesiosaur is 2D only and flattens 3D molfiles."
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/API.md",
+      "note": "Loads and exports V2000 molfiles via load and getMolblock. SDF support is unconfirmed."
+    },
+    "ts-api": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/API.md",
+      "note": "Documents methods load, getSmiles, getMolblock, getState, dispatch, propose and custom DOM events."
+    },
+    "mcp-agents": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/API.md",
+      "note": "Documents a deterministic JSON command and human-reviewed proposal interface designed for AI agents."
+    },
+    "embed": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/README.md",
+      "note": "Embeds in any web page as a framework-free plesiosaur-editor web component."
+    }
+  },
+  "hands": {
+    "testedVersion": "1.0.0",
+    "testedOn": "2026-12-31",
+    "platform": "Chromium on macOS 27.0.1, Apple M1",
+    "route": "hosted",
+    "artifact": "https://alleghenybio.github.io/plesiosaur/",
+    "ran": true,
+    "failure": null,
+    "downloadBytes": null,
+    "installedBytes": null,
+    "captures": [
+      {
+        "fixture": "simple",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/plesiosaur/simple.png",
+        "note": "Checked the normalized SMILES returned by the editor.",
+        "structure": "match"
+      },
+      {
+        "fixture": "complex",
+        "result": "ok",
+        "input": "smiles",
+        "image": "evidence/plesiosaur/complex.png",
+        "note": "The normalized SMILES retained all 11 stereocenters.",
+        "structure": "match"
+      },
+      {
+        "fixture": "threed",
+        "result": "unsupported",
+        "input": null,
+        "image": null,
+        "note": "No rotatable cholesterol view verified.",
+        "structure": null
+      }
+    ],
+    "canvas": "evidence/plesiosaur/canvas.webp",
+    "canvasLight": null,
+    "canvasDark": null,
+    "themes": null,
+    "memory": null,
+    "observations": []
+  },
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "plesiosaur",
+  "name": "Plesiosaur",
+  "tierReason": null,
+  "summary": "An embeddable 2D molecule editor web component built on RDKit.js, with live sanitization, visual structure diffing and a JSON command and proposal API for scripts and AI agents.",
+  "website": "https://alleghenybio.github.io/plesiosaur/",
+  "repo": "https://github.com/alleghenybio/plesiosaur",
+  "docs": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/GUIDE.md",
+  "vendor": "Allegheny Biosciences, LLC",
+  "license": {
+    "kind": "open-source",
+    "spdx": "Apache-2.0",
+    "text": "Apache-2.0",
+    "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/LICENSE"
+  },
+  "price": {
+    "text": "Free",
+    "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/README.md"
+  },
+  "platforms": {
+    "macos": false,
+    "windows": false,
+    "linux": false,
+    "web": true,
+    "ios": false,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": "RDKit.js SVG depiction",
+    "chemistry": "RDKit.js peer dependency",
+    "ui": "Vanilla JavaScript Web Component",
+    "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/README.md"
+  },
+  "languages": [
+    "JavaScript"
+  ],
+  "caveats": [
+    "Version 1.0.0 is set in package.json without a matching release tag and is not yet published on npm.",
+    "Tested by the publisher in desktop Safari and Chrome. Firefox and phones are untested.",
+    "2D only and limited to 999 atoms. Refuses dative bonds, query bonds and racemic or relative stereo labels on load."
+  ],
+  "references": [
+    "https://alleghenybio.github.io/plesiosaur/",
+    "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/package.json",
+    "https://github.com/alleghenybio/plesiosaur/actions/runs/51573927087/job/159399794752",
+    "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/README.md",
+    "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/GUIDE.md",
+    "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/API.md",
+    "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/LICENSE",
+    "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/NOTICE",
+    "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md",
+    "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/docs/API.md#L68-L96"
+  ],
+  "builtOn": {
+    "relation": "original",
+    "editor": null,
+    "libraries": [
+      "RDKit"
+    ],
+    "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/NOTICE",
+    "note": "Requires RDKit.js as a host-supplied peer dependency for sanitization, stereochemistry and depiction."
+  },
+  "appKind": {
+    "desktop": false,
+    "web": true
+  },
+  "embedding": {
+    "methods": [
+      "Web Component",
+      "ES module"
+    ],
+    "package": null,
+    "limit": "Not published on npm yet. The host page must supply its own RDKit.js instance.",
+    "how": "Import Plesiosaur from plesiosaur.js, call Plesiosaur.useRDKit with an initialized RDKit module and place a plesiosaur-editor element in the page."
+  },
+  "video": null,
+  "plans": [],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "libraries": [
+      {
+        "name": "RDKit",
+        "license": "BSD-3-Clause",
+        "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/NOTICE"
+      }
+    ],
+    "notice": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/NOTICE",
+    "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/NOTICE"
+  },
+  "tier": "embeddable",
+  "version": {
+    "name": "1.0.0",
+    "date": null,
+    "source": "https://github.com/alleghenybio/plesiosaur/blob/cd1405d692344371ed77ea008cb38211e43305c4/package.json",
+    "note": "The deployed package and README identify 1.0.0. The most recent tag was 1.0.0-rc.1.",
+    "checkedOn": "2026-12-31"
+  },
+  "github": {
+    "url": "https://github.com/alleghenybio/plesiosaur",
+    "stars": 1,
+    "checkedOn": "2026-12-31",
+    "firstCommit": "2026-11-16",
+    "commits": 33,
+    "contributors": 1,
+    "pushedAt": "2026-12-24T11:18:48Z",
+    "archived": false
+  }
+}

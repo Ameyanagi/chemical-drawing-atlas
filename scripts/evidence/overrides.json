@@ -440,6 +440,9 @@
       "Only the chemistry library was run on macOS. Its SVG exporter drew both 2D fixtures, but the paclitaxel drawing lost all eleven stereocentres."
     ]
   },
+  "p35": {
+    "tierReason": "Chemicalize offers property prediction and structure search through a service that embeds Marvin JS. The comparison covers that editor under Marvin JS."
+  },
   "p58": {
     "tierReason": "It automates an external Ketcher editor through MCP rather than providing its own publication drawing application, so it is not a standalone drawing tool."
   },

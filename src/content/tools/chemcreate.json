@@ -1,0 +1,200 @@
+{
+  "id": "p188",
+  "rank": 174,
+  "features": {
+    "bonds-core": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/HELP.md#L13-L16",
+      "note": "Clicking an existing bond cycles its order, and keys 1, 2 and 3 set single, double and triple bonds on Mac.",
+      "plan": "ChemCreate",
+      "planLevel": "paid"
+    },
+    "rings": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/HELP.md#L14",
+      "note": "Ring tool places, attaches and fuses ring variants. Dedicated aromatic ring tools are unconfirmed.",
+      "plan": "ChemCreate",
+      "planLevel": "paid"
+    },
+    "chains": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemcreate/id6822207195",
+      "note": "Documents chain drawing tools without detailing drag-to-length zig-zag chain behavior.",
+      "plan": "ChemCreate",
+      "planLevel": "paid"
+    },
+    "keyboard-drawing": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/HELP.md#L16",
+      "note": "On Mac, typing element symbols or keys 1 to 3 edits the selected atom, newly drawn endpoint or selected bond. Hover-without-selection editing is unconfirmed.",
+      "plan": "ChemCreate",
+      "planLevel": "paid"
+    },
+    "reaction-arrows": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemcreate/id6822207195",
+      "note": "Documents reaction arrows without confirming equilibrium, retrosynthetic or resonance arrow types.",
+      "plan": "ChemCreate",
+      "planLevel": "paid"
+    },
+    "formula-mass": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemcreate/id6822207195",
+      "note": "Computes molecular formulas, molecular weights and exact masses on device.",
+      "plan": "ChemCreate",
+      "planLevel": "paid"
+    },
+    "isotope-pattern": {
+      "status": "partial",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemcreate/id6822207195",
+      "note": "The listing describes isotope patterns and mass-to-charge ratios without specifying peak intensities.",
+      "plan": "ChemCreate",
+      "planLevel": "paid"
+    },
+    "properties": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemcreate/id6822207195",
+      "note": "Computes cLogP, TPSA and hydrogen-bond descriptors on device.",
+      "plan": "ChemCreate",
+      "planLevel": "paid"
+    },
+    "nmr-prediction": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemcreate/id6822207195",
+      "note": "Predicts 1H and 13C NMR chemical shifts and simulates theoretical spectra locally on device.",
+      "plan": "ChemCreate",
+      "planLevel": "paid"
+    },
+    "mol-sdf": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemcreate/id6822207195",
+      "note": "Imports and exports MOL and SDF files.",
+      "plan": "ChemCreate",
+      "planLevel": "paid"
+    },
+    "smiles": {
+      "status": "yes",
+      "evidence": "docs",
+      "source": "https://apps.apple.com/us/app/chemcreate/id6822207195",
+      "note": "Imports and exports SMILES.",
+      "plan": "ChemCreate",
+      "planLevel": "paid"
+    }
+  },
+  "hands": null,
+  "perf": null,
+  "downloadBytes": null,
+  "slug": "chemcreate",
+  "name": "ChemCreate",
+  "tierReason": null,
+  "summary": "A native Mac, iPad and iPhone 2D structure editor with MOL, SDF and SMILES exchange plus on-device property, isotope and NMR calculations powered by RDKit and CSP5-derived models.",
+  "website": "https://github.com/Quickieee/cc-site",
+  "repo": null,
+  "docs": "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/HELP.md",
+  "vendor": "Zeyi Cai",
+  "license": {
+    "kind": "commercial",
+    "spdx": null,
+    "text": "Proprietary paid Apple App Store app. Bundled third-party components carry BSD-3-Clause, BSD-2-Clause, Boost Software License 1.0 and MIT licenses.",
+    "source": "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/THIRD_PARTY_NOTICES.txt"
+  },
+  "price": {
+    "text": "US$9.99 once for Mac, iPad and iPhone.",
+    "source": "https://apps.apple.com/us/app/chemcreate/id6822207195"
+  },
+  "platforms": {
+    "macos": true,
+    "windows": false,
+    "linux": false,
+    "web": false,
+    "ios": true,
+    "android": false,
+    "offline": true
+  },
+  "engine": {
+    "rendering": null,
+    "chemistry": "RDKit 2026.03.6 with RingDecomposerLib and CSP5-derived on-device NMR models",
+    "ui": null,
+    "source": "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/THIRD_PARTY_NOTICES.txt"
+  },
+  "languages": [],
+  "caveats": [
+    "Requires an Apple Silicon Mac with macOS 14.0 or later, iPhone with iOS 17.0 or later or iPad with iPadOS 17.0 or later. Apple also lists visionOS 1.0 or later compatibility.",
+    "Native .chemcreate documents preserve full annotations. Exporting to MOL, SDF or SMILES may drop drawing annotations, and the app warns before export.",
+    "Vector or image export formats are not documented in the store listing or help guide."
+  ],
+  "references": [
+    "https://apps.apple.com/us/app/chemcreate/id6822207195",
+    "https://itunes.apple.com/lookup?country=us&id=6822207195",
+    "https://github.com/Quickieee/cc-site",
+    "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/HELP.md",
+    "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/PRIVACY.md",
+    "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/THIRD_PARTY_NOTICES.txt"
+  ],
+  "builtOn": {
+    "relation": null,
+    "editor": null,
+    "libraries": [
+      "RDKit",
+      "RingDecomposerLib",
+      "CSP5"
+    ],
+    "source": "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/THIRD_PARTY_NOTICES.txt",
+    "note": "Bundles RDKit 2026.03.6, RingDecomposerLib and CSP5-derived NMR models on device. Drawing canvas internals are not disclosed."
+  },
+  "appKind": {
+    "desktop": true,
+    "web": false
+  },
+  "embedding": null,
+  "video": null,
+  "plans": [
+    {
+      "name": "ChemCreate",
+      "level": "paid",
+      "price": "US$9.99 one-time, Mac, iPad and iPhone (2026-12-31)"
+    }
+  ],
+  "renderer": null,
+  "enginesChecked": false,
+  "thirdParty": {
+    "summary": "Bundles RDKit 2026.03.6, Boost 1.89.0, Better Enums, RingDecomposerLib and CSP5-derived NMR prediction models.",
+    "source": "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/THIRD_PARTY_NOTICES.txt",
+    "notice": "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/THIRD_PARTY_NOTICES.txt",
+    "libraries": [
+      {
+        "name": "RDKit",
+        "license": "BSD-3-Clause",
+        "source": "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/THIRD_PARTY_NOTICES.txt"
+      },
+      {
+        "name": "RingDecomposerLib",
+        "license": "BSD-3-Clause",
+        "source": "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/THIRD_PARTY_NOTICES.txt"
+      },
+      {
+        "name": "CSP5",
+        "license": "MIT",
+        "source": "https://github.com/Quickieee/cc-site/blob/6589ab8d5108021f74fb79817264147070c595dd/THIRD_PARTY_NOTICES.txt"
+      }
+    ]
+  },
+  "tier": "alternative",
+  "version": {
+    "name": "1.0",
+    "date": "2026-11-03",
+    "source": "https://apps.apple.com/us/app/chemcreate/id6822207195",
+    "checkedOn": "2026-12-31"
+  },
+  "github": null
+}

@@ -2,7 +2,7 @@
   "id": "p50",
   "slug": "elk-draw-rdkit",
   "name": "Elk_Draw RDKit",
-  "rank": 139,
+  "rank": 167,
   "tier": "alternative",
   "tierReason": "A standalone editor creates chemical drawing documents with structures, reactions, text and shapes, and supports editable Word objects.",
   "summary": "A Windows editor for chemical structures and reactions with RDKit descriptors, QSAR modeling, and editable Word integration.",
