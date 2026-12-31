@@ -324,8 +324,8 @@
   "license": {
     "kind": "freemium",
     "spdx": null,
-    "text": "The self-hosted web editor offers a free guest session. The Apple app requires a purchase. We found no open-source license grant for the full product.",
-    "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-TESTS-2026-12-31.md#p189"
+    "text": "The self-hosted web editor offers a free guest session. The Apple app requires a purchase. The publisher lists the web project’s license as undecided.",
+    "source": "https://github.com/huluxiaohuowa/wachem-web/blob/v0.1.81/README.md#L96-L98"
   },
   "price": {
     "text": "The Apple app costs US$3.99 once. We used the self-hosted editor in guest mode without payment.",
@@ -389,14 +389,14 @@
   "video": null,
   "plans": [
     {
-      "name": "WA Chem",
-      "level": "paid",
-      "price": "US$3.99 one-time, Mac, iPad and iPhone (2026-12-31)"
-    },
-    {
       "name": "Self-hosted web editor",
       "level": "free",
       "price": "Temporary guest editing in the self-hosted release. Hosting costs are separate."
+    },
+    {
+      "name": "WA Chem",
+      "level": "paid",
+      "price": "US$3.99 one-time, Mac, iPad and iPhone (2026-12-31)"
     }
   ],
   "renderer": {

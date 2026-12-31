@@ -88,8 +88,8 @@ test('Feature marks reflect tested exchange failures and unconfirmed rotation', 
 test('WA Chem separates the tested guest workspace from the native purchase', () => {
   const tool = bySlug.get('wa-chem');
   assert.equal(tool.license.kind, 'freemium');
-  assert(tool.plans.some((plan) => plan.level === 'free' && plan.name === 'Self-hosted web editor'));
-  assert(tool.plans.some((plan) => plan.level === 'paid'));
+  assert.equal(tool.plans[0].name, 'Self-hosted web editor');
+  assert.deepEqual(tool.plans.map((plan) => plan.level), ['free', 'paid']);
   for (const key of ['mol-sdf', 'multi-sdf', 'cdxml', 'formula-mass', 'stereo-bonds', 'chains', 'reaction-arrows']) {
     const mark = tool.features[key];
     assert.equal(mark.evidence, 'tested', key);
