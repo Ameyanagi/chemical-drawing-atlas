@@ -218,7 +218,7 @@ const tally = (tools: number, pictures: number, noun: string) => `${tools} tools
   // Filtering or resizing tiles by hand keeps the reader's place, judged from what is on screen rather than from a
   // possibly stale address. Nothing moves while the introduction is still on screen (the bar is not pinned yet), or when
   // `change` reports that the layout is unchanged.
-  const HEADING_GAP = 12; // The 0.75rem the CSS adds below the bar for section links.
+  const HEADING_GAP = 12; // The 0.75rem the sections' scroll margin adds below the bar.
 
   // The section being read: the one running under the bar, unless it is nearly finished and the next heading is already
   // in the upper half of the screen (where the highlighted section link also points).

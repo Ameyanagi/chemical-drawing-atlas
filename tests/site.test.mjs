@@ -730,13 +730,18 @@ test('Gallery tiles keep their real size, so section links land, and the counts 
   const html = await fs.readFile(path.join(root, 'drawings/index.html'), 'utf8');
   // Skipped rendering with a guessed tile height made long jumps such as #threed land among the paclitaxel tiles.
   let instantJumps = false;
+  let sectionMargin = false;
   for (const [, sheet] of html.matchAll(/<link rel="stylesheet" href="([^"]+)"/g)) {
     const css = await fs.readFile(path.join(root, sheet.split('?')[0].slice(sheet.indexOf('_astro/'))), 'utf8');
     assert.doesNotMatch(css, /content-visibility:\s*auto/, sheet);
     // A smooth history restore would run after, and undo, the landing when Back brings back different filters.
     instantJumps ||= /:has\(\.gallery-bar\)\s*\{[^}]*scroll-behavior:\s*auto/.test(css);
+    // The gap below the sticky bar is a margin on the sections, not root padding, so focusing a bar control never scrolls.
+    assert.doesNotMatch(css, /:has\(\.gallery-bar\)\s*\{[^}]*scroll-padding-top:\s*calc/, sheet);
+    sectionMargin ||= /\[data-gallery-section\][^{]*\{[^}]*scroll-margin-top:\s*calc/.test(css);
   }
   assert(instantJumps, 'The gallery scrolls instantly');
+  assert(sectionMargin, 'Sections keep their headings clear of the sticky bar');
   assert(html.includes('id="gallery-images"'), 'Images only filter');
   const sections = [...html.matchAll(/<section[^>]*\bid="([^"]+)"[^>]*data-gallery-section[^>]*>([\s\S]*?)<\/section>/g)];
   assert.deepEqual(sections.map(([, id]) => id), ['canvas', 'simple', 'complex', 'threed']);

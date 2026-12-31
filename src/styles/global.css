@@ -41,7 +41,11 @@ html:has(dialog[open]) { overflow: hidden; }
   html { scroll-behavior: smooth; scroll-padding-top: 1rem; scrollbar-gutter: stable; }
   /* The gallery jumps instantly: a smooth browser history restore would otherwise run after, and undo, the page's own
      landing when Back brings back different filters. Its jumps span thousands of pixels, where smoothing adds little. */
-  html:has(.gallery-bar) { scroll-behavior: auto; scroll-padding-top: calc(var(--gallery-bar, 6.5rem) + 0.75rem); }
+  html:has(.gallery-bar) { scroll-behavior: auto; scroll-padding-top: 0; }
+  /* The sticky bar's own controls must not count as hidden under it: a root scroll padding made the browser scroll the
+     page whenever a control took focus. So the gap is a margin on what is scrolled to inside the sections instead:
+     section links, and tiles reached by Tab or by closing an enlargement. */
+  [data-gallery-section], [data-gallery-section] :is(a, button, img) { scroll-margin-top: calc(var(--gallery-bar, 6.5rem) + 0.75rem); }
   body { @apply bg-page text-ink font-sans antialiased; font-size: 1.0625rem; line-height: 1.55; }
   h1, h2, h3 { @apply font-bold; letter-spacing: -0.02em; line-height: 1.1; text-wrap: balance; }
   a { @apply underline decoration-line underline-offset-3; }
