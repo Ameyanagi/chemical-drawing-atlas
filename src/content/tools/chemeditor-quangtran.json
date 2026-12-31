@@ -13,13 +13,13 @@
       }
     },
     "smarts": {
-      "status": "yes",
+      "status": "partial",
       "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#smarts",
-      "note": "In SMARTS mode the non-ring carbonyl query retained its selectivity on seven test targets.",
+      "note": "The non-ring query kept its matches. The ring query became [#6;x4]=[#8] and lost the cyclohexanone match and both caffeine matches.",
       "evidence": "tested",
       "shot": {
         "image": "evidence/chemeditor-quangtran/f-smarts.webp",
-        "caption": "In SMARTS mode the non-ring carbonyl query retained its selectivity on seven test targets."
+        "caption": "The SMARTS field shows [#6;x4]=[#8] after converting [#6;R](=[#8])."
       }
     },
     "formula-mass": {

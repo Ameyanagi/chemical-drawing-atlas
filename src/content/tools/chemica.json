@@ -45,7 +45,7 @@
     "mol-v3000": {
       "status": "yes",
       "source": "https://github.com/Ameyanagi/chemical-drawing-atlas/blob/main/evidence/EDITOR-SURVEY-2026-12-31.md#additional-checks-before-publication",
-      "note": "V3000 files retained absolute groups on all 11 paclitaxel and all eight cholesterol stereocenters.",
+      "note": "The 2D editor’s V3000 files marked all 11 paclitaxel and eight cholesterol centers as absolute. The separate 3D MOL and SDF used V2000.",
       "evidence": "tested"
     },
     "svg-export": {

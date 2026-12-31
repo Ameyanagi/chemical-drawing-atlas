@@ -132,6 +132,7 @@ test('Survey drawings retain format failures and stereo warnings alongside ident
   const bySlug = new Map(tools.map((tool) => [tool.slug, tool]));
   const studio = bySlug.get('chemstudio-workbench');
   assert.equal(studio.features['mol-v3000'].status, 'partial');
+  assert.match(studio.hands.captures.find((item) => item.fixture === 'simple').note, /V2000/);
   for (const capture of studio.hands.captures.filter((item) => item.fixture !== 'simple')) {
     assert.equal(capture.structure, 'stereo');
     assert.match(capture.note, /mixture \(AND\)/);
@@ -143,32 +144,45 @@ test('Survey drawings retain format failures and stereo warnings alongside ident
   for (const capture of hexa.hands.captures.filter((item) => item.fixture !== 'threed')) {
     assert.match(capture.image, /\.png$/);
   }
-  assert.equal(bySlug.get('bime').features.smarts.status, 'partial');
+  const tsdraw = bySlug.get('tsdraw');
+  assert.equal(tsdraw.hands.testedVersion, '0.34');
+  assert.deepEqual(tsdraw.hands.captures.map((item) => item.structure), ['match', 'match', null]);
+  for (const slug of ['bime', 'chemica', 'chemeditor-quangtran']) {
+    const query = bySlug.get(slug).features.smarts;
+    assert.equal(query.status, 'partial', slug);
+    assert.equal(query.evidence, 'tested', slug);
+  }
   const chemica = bySlug.get('chemica');
   assert.equal(chemica.hands.testedVersion, '0.11.2');
-  assert.equal(chemica.features.smarts.status, 'partial');
-  assert.equal(chemica.features.smarts.evidence, 'tested');
   assert.deepEqual(chemica.hands.captures.map((capture) => capture.structure), ['match', 'match', 'match']);
-  assert.equal(bySlug.get('chemeditor-quangtran').features.smarts.evidence, 'tested');
+});
+
+test('An AND group can differ from the reference while the supplied 3D coordinates match', () => {
+  for (const slug of ['ketcher', 'chemedit', 'chemeditor-chemrise', 'molbrett']) {
+    const tool = tools.find((item) => item.slug === slug);
+    const model = tool.hands.captures.find((item) => item.fixture === 'threed');
+    assert.equal(model.input, 'sdf', slug);
+    assert.equal(model.structure, 'stereo', slug);
+    assert.equal(model.coordinateCheck, 'match', slug);
+    assert.match(model.note, /chiral flag 0.*mixture \(AND\)/, slug);
+  }
 });
 
 test('3D coordinate results trace back to the audited export for the same run', async () => {
   const checks = JSON.parse(await fs.readFile('evidence/coordinate-checks.json', 'utf8'));
   const { threed } = JSON.parse(await fs.readFile('evidence/fixtures/index.json', 'utf8'));
-  for (const tool of tools) {
+  const audited = tools.filter((tool) => tool.hands?.captures.some((item) => item.coordinateCheck));
+  assert.deepEqual(audited.map((tool) => tool.id).sort(), Object.keys(checks).sort());
+  for (const tool of audited) {
     const check = checks[tool.id];
-    const captures = tool.hands?.captures ?? [];
-    const checked = captures.filter((capture) => capture.coordinateCheck);
-    if (!check) {
-      assert.equal(checked.length, 0, tool.name);
-      continue;
-    }
+    const checked = tool.hands.captures.filter((capture) => capture.coordinateCheck);
     assert.equal(checked.length, 1, tool.name);
     assert.equal(checked[0].fixture, 'threed', tool.name);
     assert.equal(check.testedOn, tool.hands.testedOn, tool.name);
-    const version = tool.hands.testedVersion;
-    if (version?.endsWith('…')) assert(check.testedVersion.startsWith(version.slice(0, -1)), tool.name);
-    else assert.equal(check.testedVersion, version, tool.name);
+    let version = check.testedVersion?.trim().replace(/^(\S+) \(\1\)$/, '$1') || null;
+    if (/^[0-9a-f]{40}$/.test(version)) version = `commit ${version.slice(0, 7)}`;
+    if (version?.length > 28) version = version.slice(0, 27) + '…';
+    assert.equal(tool.hands.testedVersion, version, tool.name);
     assert(Object.keys(check.sha256).length > 0, tool.name);
     for (const digest of Object.values(check.sha256)) assert.match(digest, /^[0-9a-f]{64}$/, tool.name);
     const result = check.inchiKey === threed.inchiKey ? 'match'

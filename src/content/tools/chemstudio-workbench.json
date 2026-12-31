@@ -79,7 +79,7 @@
         "result": "ok",
         "input": "smiles",
         "image": "evidence/chemstudio-workbench/simple.png",
-        "note": "The analysis SMILES and canvas V3000 file agreed.",
+        "note": "The analysis SMILES and canvas V2000 MOL agreed.",
         "structure": "match"
       },
       {

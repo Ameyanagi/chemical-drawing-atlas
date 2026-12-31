@@ -1,6 +1,6 @@
 # Chemical Drawing Atlas
 
-A hands-on comparison of chemical drawing software, at [atlas.reshiki.com](https://atlas.reshiki.com). Each tool draws the same three molecules, and every feature claim links to a screenshot, a manual or the source code. It also shows what each tool relies on, its license, price, size and memory use, with exact versions and dates.
+A hands-on comparison of chemical drawing software at [atlas.reshiki.com](https://atlas.reshiki.com). We test up to three reference molecules per tool and link feature claims to screenshots, manuals, source code or test notes. Profiles distinguish the version we ran from the latest release we could verify. They include dependencies, licenses, prices, download sizes and memory use where known.
 
 **This site is biased toward ReShiki, because its maintainer also maintains [ReShiki](https://reshiki.com). Please be careful.** The [method page](https://atlas.reshiki.com/how-we-test/) explains how tools are tested and listed.
 

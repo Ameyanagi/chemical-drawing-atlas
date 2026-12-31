@@ -333,6 +333,7 @@ def published_files(tools: list[dict]) -> set[str]:
 # Validate the whole requested batch before replacing the first published drawing.
 existing = [json.loads(p.read_text()) for p in sorted(content.glob("*.json"))]
 old_files = published_files(existing)
+published_runs = {tool["id"]: tool.get("hands") for tool in existing}
 paths = [] if refresh else sorted((research / "out").glob("p*.json"))
 if refresh:
     known = {t["id"] for t in existing + additions}
@@ -361,6 +362,22 @@ else:
                     and not (raw / t["id"] / "manifest.json").is_file()]
     if missing_runs:
         sys.exit(f"Missing raw runs for {', '.join(sorted(missing_runs))}. Use --refresh for a partial update.")
+for tool_id, check in coordinate_checks.items():
+    # Existing profiles store a shortened version label. A new run must match
+    # the full version and the actual exports before any images are replaced.
+    version = check["testedVersion"]
+    if refresh and tool_id not in selected:
+        run = published_runs.get(tool_id)
+        version = clean_version(version)
+    else:
+        folder = raw / tool_id
+        run = json.loads((folder / "manifest.json").read_text())
+        for name, digest in check["sha256"].items():
+            file = folder / name
+            if not file.is_file() or hashlib.sha256(file.read_bytes()).hexdigest() != digest:
+                sys.exit(f"Coordinate evidence changed. Recheck the 3D export for {tool_id}.")
+    if not run or check["testedOn"] != run["testedOn"] or version != run["testedVersion"]:
+        sys.exit(f"Stale coordinate check for {tool_id}. Recheck the export or remove the old audit entry.")
 if paths or selected:
     playwright = sync_playwright().start()
     browser = playwright.chromium.launch()
@@ -495,14 +512,8 @@ for tool in records:
             if capture["fixture"] != "threed":
                 continue
             capture.pop("coordinateCheck", None)
-            if not check or check["testedOn"] != hands["testedOn"] or clean_version(check["testedVersion"]) != hands["testedVersion"]:
-                continue
-            if tool["id"] in selected or not refresh:
-                for name, digest in check["sha256"].items():
-                    file = raw / tool["id"] / name
-                    if not file.exists() or hashlib.sha256(file.read_bytes()).hexdigest() != digest:
-                        sys.exit(f"Coordinate evidence changed. Recheck the 3D export for {tool['id']}.")
-            capture["coordinateCheck"] = compare_key(check["inchiKey"], "threed")
+            if check:
+                capture["coordinateCheck"] = compare_key(check["inchiKey"], "threed")
     expected = tool.get("repo") or ""
     if not expected.startswith("https://github.com/"):
         tool["github"] = None
