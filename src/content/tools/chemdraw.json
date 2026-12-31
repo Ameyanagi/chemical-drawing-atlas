@@ -487,10 +487,9 @@
       "status": "yes",
       "evidence": "tested",
       "source": "help:Transferring Objects.htm",
-      "note": "Native copy/paste between own ChemDraw documents retained caffeine chemistry.",
+      "note": "Paste Special → CDXML Text imported editable caffeine from ReShiki and BondCraft. Copy As → CDXML Text sent it back to each editor. Both returned structures matched the full caffeine InChIKey.",
       "plan": "ChemDraw Prime",
-      "planLevel": "paid",
-      "testedVersion": "26.0.0.6599"
+      "planLevel": "paid"
     },
     "office": {
       "status": "yes",
@@ -624,7 +623,7 @@
     "observations": [
       "Opened a new ACS Document 1996 for each SMILES and exported the automatic layout.",
       "Copy As SMILES preserved the full InChIKey of each molecule.",
-      "Paste Special accepted BondCraft CDXML text as an editable caffeine structure."
+      "Caffeine stayed editable after transfer through ChemDraw Prime 26.1 to and from both ReShiki 0.19.0 and BondCraft 0.2.9."
     ],
     "measuredVersion": "26.0.0.6599"
   },

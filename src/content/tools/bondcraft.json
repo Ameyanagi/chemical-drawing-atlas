@@ -589,7 +589,7 @@
       "status": "yes",
       "evidence": "tested",
       "source": "https://www.bondcraft.net/#manual",
-      "note": "Copy As → Other Formats → CDXML, then Paste Special → CDXML Text in ChemDraw Prime 26.1. Pasting the returned CDXML into BondCraft also preserved editable caffeine.",
+      "note": "Used Copy As → Other Formats → CDXML, then Paste Special → CDXML Text in ChemDraw Prime 26.1. Copying CDXML Text back gave editable caffeine with all 14 atoms, 15 bonds and the original InChIKey.",
       "shot": {
         "image": "evidence/bondcraft/f-clipboard-chemdraw.webp",
         "caption": "Editable caffeine after pasting ChemDraw’s CDXML text back into BondCraft."

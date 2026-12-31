@@ -617,7 +617,7 @@
       "status": "partial",
       "evidence": "tested",
       "source": "https://reshiki.com/developer/clipboard/#boundaries",
-      "note": "Copied CDXML into ChemDraw Prime 26.1 via Paste Special, then pasted CDXML Text back into ReShiki. The 14 atoms, 15 bonds and full caffeine InChIKey matched. Complex document objects were not tested.",
+      "note": "Pasted CDXML into ChemDraw Prime 26.1 with Paste Special, then copied CDXML Text back. All 14 atoms, 15 bonds and the caffeine InChIKey matched. The manual warns that unsupported objects can become pictures.",
       "shot": {
         "image": "evidence/reshiki/f-clipboard-chemdraw.webp",
         "caption": "Editable caffeine after its return from ChemDraw."

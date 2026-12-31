@@ -200,6 +200,17 @@ test('Drawings without pictures still show their recorded chemistry and limitati
   assert.match(windowsRun.features['keyboard-drawing'].testedVersion, /macOS/);
 });
 
+test('Editable CDXML round trips are attributed to the three current test runs', () => {
+  for (const slug of ['chemdraw', 'reshiki', 'bondcraft']) {
+    const tool = tools.find((tool) => tool.slug === slug);
+    const transfer = tool.features['clipboard-chemdraw'];
+    assert.equal(transfer.evidence, 'tested', slug);
+    assert.equal(transfer.testedVersion ?? tool.hands.testedVersion, tool.hands.testedVersion, slug);
+    assert.match(transfer.note, /CDXML Text/, slug);
+    assert.match(transfer.note, /InChIKey/, slug);
+  }
+});
+
 test('ChemDraw API marks match the edition we tested, and embedding is its own section', async () => {
   const features = tools.find((tool) => tool.slug === 'chemdraw').features;
   assert.equal(features['python-api'].status, 'partial');
