@@ -227,13 +227,12 @@ export function shotProvenance(tool: Tool, feature: string | Feature): string[] 
 export const priorMeasuredVersion = (tool: Tool, kind: 'perf' | 'memory' = 'perf') => {
   const version = (kind === 'perf' ? tool.perf?.measuredVersion : tool.hands?.memory?.measuredVersion) ?? tool.hands?.measuredVersion;
   if (version) return version !== testedVersion(tool) ? version : null;
-  // Without a label, a run made before the repository became unavailable is an earlier run, so it is named with its date.
+  // Without a label, figures from a successful run made before the repository became unavailable come from that earlier run.
+  // Only the drawing test has a recorded day, so the label names that day rather than a measurement date.
   const { hands, github } = tool;
-  if (!hands?.testedOn || !github?.unavailableOn || hands.testedOn >= github.unavailableOn) return null;
-  const tested = testedVersion(tool);
-  const date = seenOn(hands.testedOn);
-  if (!tested) return date;
-  return tested.includes(date) ? tested : `${tested} on ${date}`;
+  if (!hands?.ran || !hands.testedOn || !github?.unavailableOn || hands.testedOn >= github.unavailableOn) return null;
+  const drawn = `drawing tested ${seenOn(hands.testedOn)}`;
+  return hands.testedVersion ? `${hands.testedVersion}, ${drawn}` : `an earlier build, ${drawn}`;
 };
 
 const measuredSuffix = (tool: Tool, kind: 'perf' | 'memory') => {

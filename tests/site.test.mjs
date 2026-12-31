@@ -113,12 +113,10 @@ test('The comparison distinguishes checked releases, earlier runs and unavailabl
   assert.match(compare, /Drawn with 26\.1\.0\.6801 on 31 Dec 2026/);
   assert.match(compare, /Could not test 1\.1\.0 on 5 Nov 2026/);
   assert.match(compare, /last counted on 6 Nov 2026, repository unavailable on 31 Dec 2026/);
-  assert.match(compare, /measured with 1\.1\.0 on 5 Nov 2026/);
+  assert.match(compare, /measured with 1\.1\.0, drawing tested 5 Nov 2026/);
   assert.match(compare, /measured with the hosted 3\.18\.0 demo on 31 Dec 2026/);
   const ketcher = tools.find((tool) => tool.slug === 'ketcher');
   assert.equal(ketcher.hands.testedVersion, '3.21.0');
-  assert.equal(ketcher.hands.measuredVersion, undefined);
-  assert.equal(ketcher.hands.memory.runs, 3);
   for (const slug of ['chemdraw', 'chemdraft', 'reshiki', 'ketcher', 'moldraw']) {
     const { hands } = tools.find((tool) => tool.slug === slug);
     assert.equal(hands.memory.runs, 3, slug);
@@ -129,7 +127,6 @@ test('The comparison distinguishes checked releases, earlier runs and unavailabl
   assert.equal(marvin.hands.testedOn, '2026-12-31');
   assert.equal(marvin.perf, null);
   const reshiki = tools.find((tool) => tool.slug === 'reshiki');
-  assert.equal(reshiki.hands.measuredVersion, undefined);
   assert.equal(reshiki.github.checkedOn, reshiki.version.checkedOn);
   assert(compare.includes(`${reshiki.github.stars} stars`));
 });
@@ -195,13 +192,8 @@ test('ReShiki drawings and feature pictures all come from the current release', 
   assert.deepEqual(reshiki.hands.captures.map(({ fixture, result, structure }) => [fixture, result, structure]), [
     ['simple', 'ok', 'match'], ['complex', 'ok', 'match'], ['threed', 'ok', 'match'],
   ]);
-  for (const id of ['python-api', 'database-lookup', 'properties', 'png-export', 'reaction-data', 'atom-mapping', 'nmr-prediction']) {
-    assert.equal(reshiki.features[id].status, 'yes', id);
-    assert.equal(reshiki.features[id].evidence, 'tested', id);
-    assert.doesNotMatch(reshiki.features[id].note, /nightly/, id);
-  }
   const shots = Object.values(reshiki.features).filter((value) => value.shot);
-  assert(shots.length >= 48);
+  assert(shots.length >= 59);
   assert(shots.every(({ shot, testedVersion }) => !shot.fromRun && !testedVersion));
   assert(!reshiki.hands.canvasFromRun && reshiki.hands.canvasLight && reshiki.hands.canvasDark);
   const page = await fs.readFile(path.join(root, 'tools/reshiki/index.html'), 'utf8');
@@ -210,7 +202,27 @@ test('ReShiki drawings and feature pictures all come from the current release', 
     const hash = createHash('sha256').update(await fs.readFile(path.join(root, shot.image))).digest('hex');
     assert(page.includes(`${shot.image}?v=${hash.slice(0, 10)}`), shot.image);
   }
-  assert.equal(reshiki.features['image-to-structure'].evidence, 'docs');
+});
+
+test('The ReShiki comparison reflects the 0.19.0 checks and separates documented support from tests', async () => {
+  const { features: results } = tools.find((tool) => tool.slug === 'reshiki');
+  const documented = new Set(['image-to-structure', 'ai-assistant', 'office-ole', 'plugins']);
+  for (const { id } of features) {
+    const result = results[id];
+    assert.equal(result.status, id === 'plugins' ? 'no' : 'yes', id);
+    assert.equal(result.evidence, documented.has(id) ? 'docs' : 'tested', id);
+    assert.equal(result.testedVersion, undefined, id);
+    assert.doesNotMatch(result.note, /nightly/, id);
+  }
+  assert.match(results.office.note, /Word for Mac/);
+  assert.match(results.plugins.source, /v0\.19\.0\/docs\/feature-status\.md/);
+  const compare = await fs.readFile(path.join(root, 'compare/index.html'), 'utf8');
+  const rows = compare.split('<tr data-row>').slice(1);
+  assert.equal(rows.length, features.length);
+  for (const row of rows) {
+    const id = row.match(/href="[^"]*\/features\/([^/]+)\//)?.[1];
+    assert.equal(row.match(/data-tool="reshiki" data-value="(\w+)"/)?.[1], results[id].status, id);
+  }
 });
 
 test('The issue submissions and the two OpenDraw projects keep distinct, checked runs', () => {
