@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@astrojs/ts-content-mapper": "0.2.0",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "typescript": "7.1.0-dev.20261128.1"
   }
 }
