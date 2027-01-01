@@ -41,18 +41,30 @@ async function siteBase() {
 
 test('Shared links expose a large image in the static Open Graph and X card tags', async () => {
   const png = await fs.readFile(path.join(root, 'social-card.png'));
+  assert(png.length < 5_000_000, 'Keep the preview image below 5 MB');
   assert.equal(png.subarray(0, 8).toString('hex'), '89504e470d0a1a0a');
+  assert.equal(png.readUInt32BE(8), 13);
+  assert.equal(png.toString('ascii', 12, 16), 'IHDR');
   assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1200, 630]);
+  assert(png.includes('IDAT'), 'Missing preview PNG image data');
+  assert.equal(png.subarray(-12).toString('hex'), '0000000049454e44ae426082', 'Missing PNG end chunk');
   const version = createHash('sha256').update(png).digest('hex').slice(0, 10);
   const image = `${await siteBase()}social-card.png?v=${version}`;
-  for (const page of ['index.html', 'drawings/index.html', 'compare/index.html', 'tools/reshiki/index.html']) {
-    const html = await fs.readFile(path.join(root, page), 'utf8');
-    const head = html.slice(0, html.indexOf('</head>'));
-    const canonical = head.match(/rel="canonical" href="([^"]+)"/)[1];
-    const tags = Object.fromEntries(
-      [...head.matchAll(/<meta (?:property="(og:[^"]+)"|name="(twitter:[^"]+)") content="([^"]*)"/g)]
-        .map(([, og, twitter, value]) => [og ?? twitter, value]),
-    );
+  for (const page of (await walk(root)).filter((name) => name.endsWith('.html'))) {
+    const html = await fs.readFile(page, 'utf8');
+    const head = html.match(/<head>(.*?)<\/head>/s)?.[1]
+      .replace(/<!--.*?-->|<(script|noscript|style|template)\b[^>]*>.*?<\/\1>/gs, '');
+    assert(head, `${page} lacks a static head`);
+    const canonical = head.match(/rel="canonical" href="([^"]+)"/)?.[1];
+    assert(canonical, `${page} lacks a canonical URL`);
+    const tags = {};
+    for (const [, og, twitter, value] of head.matchAll(/<meta (?:property="(og:[^"]+)"|name="(twitter:[^"]+)") content="([^"]*)"/g)) {
+      const key = og ?? twitter;
+      assert(!Object.hasOwn(tags, key), `${page} repeats ${key}`);
+      tags[key] = value;
+    }
+    assert.equal(tags['og:title'], head.match(/<title>(.*?)<\/title>/s)?.[1], page);
+    assert.equal(tags['og:description'], head.match(/name="description" content="([^"]*)"/)?.[1], page);
     assert.equal(tags['og:url'], canonical, page);
     assert.equal(tags['og:image'], new URL(image, canonical).href, page);
     assert.equal(tags['og:image:type'], 'image/png', page);
